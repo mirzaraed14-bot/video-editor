@@ -87,3 +87,5 @@ Related: [[feedback-usage-budget]].
     - No extra Opus cold-check agent.
     - The Opus manager does no mechanical work itself (frame grabs, PSNR, composites, sheet scans). A Sonnet agent does it and flags; the manager views only the flagged items and decides.
     - Builders are resumed only when needed, with short hand-backs.
+
+**Standing from Mon 30 Nov 2026 (Main Brain's WEEK-PLAN.md, relaying Affan):** RESEARCH sessions run on Opus with the Fable advisor. EDITING runs in a NEW Sonnet session, started only when Affan gives the edit prompt, never by a research session moving on to build. The 27 Nov "all Sonnet until the reset" plan ended at the 30 Nov 07:00 reset.

@@ -1,0 +1,63 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "osndDDRZx4UHs3mSIIlZMZwmJ1o",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "5D66Onr6UMI-3OKA74BLiLAV0rE",
+      "id": "4ogRpiQAjMY",
+      "snippet": {
+        "publishedAt": "2026-11-21T22:34:33Z",
+        "channelId": "UCvn-qljhpBY6WU3_hqWozwg",
+        "title": "Ishowspeed Cried Because Of Messi 🥺🙏",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/4ogRpiQAjMY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/4ogRpiQAjMY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/4ogRpiQAjMY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/4ogRpiQAjMY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/4ogRpiQAjMY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "StreamSide",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Ishowspeed Cried Because Of Messi 🥺🙏",
+          "description": ""
+        }
+      },
+      "statistics": {
+        "viewCount": "584880",
+        "likeCount": "6220",
+        "favoriteCount": "0",
+        "commentCount": "137"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 1
+  }
+}
+

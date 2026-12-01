@@ -1,10 +1,16 @@
 # BRIEF: Double Coverage sample, Masvidal UFC pay (Onyx, YouTube look)
 
-## ▶ STATUS 2026-11-26 ~09:00 PKT (Sonnet builder): BUILDING, v3 check render in progress. Not final.
-- Cut done: `outputs/doublecoverage-masvidal-ufc-pay.mp4` 39.74 s, 1191 f, 29.97 fps, 8 pieces, all edges frame-grid hand-set (`work/cut/make_edl.py`), large-v3 read of the cut verbatim.
-- Fallbacks taken (DIRECTION § 1): "But" KEPT (voiced flap, no gap: P2b starts on "But at least minimum"), "fight, so then" kept continuous, "you know," kept, "like you said," kept (so S11-S13 = ONE continuous run, no joint). Audio wording: "against Usman IN five days notice", "the money THAT I brought in", "called upon me", UFC (ASR hears "UC").
-- Burns clip: `ufc-rise-of-gilbert-burns.mp4` (the first pull hit a bot check). Boxing = `pbc-wilder-fury2-full` 720p (S3 pan on the face-off, S11 bottom arena wide).
-- Re-run: `bash projects/doublecoverage-masvidal-ufc-pay/yt/run_all.sh vN [grade|overlay]`; cut: `work/cut/make_edl.py` -> `splice_local.sh` -> `retime.py` (whisperx venv); B clips: `yt/cutclips.py`.
+## ▶ STATUS 2026-11-26 ~12:20 PKT (Sonnet builder): v8 (the fix round, called v7 in the request) = FINAL. v6 kept as `outputs/...sample-yt.v6.keep.mp4` (fallback).
+- Final `outputs/doublecoverage-masvidal-ufc-pay.sample-yt.final.mp4` (= v8), copy `X:\Claude Projects\Exports\doublecoverage-masvidal-ufc-pay.yt.final.mp4`, proof sheet beside it. 39.44 s, 1182 f, 29.97 fps, -12.1 LUFS / -1.7 dBTP, 8 swishes (cue_check PASS, none weak), A/V xcorr 0 ms, base-frame lag 0 at S5/S8/S13.
+- Fix round: P1 in = 105.572 (the dip after the inhale, no "You know"), P3 out = 41.374 right after "sixty" ("percent" dropped; the isolated P3 slice reads "about 60."), captions re-pinned, S1 0.6 s, S11 bottom from a clean continuous Fury shot (no signs), weak sharpen (mask 0.2 / sharp 0.15, `yt/sharpen_local.py`) on S3 and the S11 bottom (cleaner than 0.55/0.40 at 1:1: halos gone), ESPN stack inside y200-790 (back card tilt 0), SEAM MOVED to y846 = the caption base (captions on the seam, watermark 940), hook prints "BUDGE. UNTIL..." (job-local overlay JS override), $20M S11 card starts after the cut, caption "PAY PER VIEWS".
+- Could not do: 60 px headroom above the S11 top face. His hair sits at the top of the close source frame (src y ~0-5), so at ANY seam the top panel shows the hair 5-10 px from the top (not cut). Seam 846 kept (face box top >= 60 at z0 1.78 would not fix hair headroom). Whole-file ASR reads "about six." at the P3 joint only because the next word is glued on; the isolated P3 audio reads "about 60.". Cut-off venue signs: Bud Light / Coca-Cola strips are visible at the top of the S11 bottom panel (venue signage, not graphics).
+- Re-run: `bash projects/doublecoverage-masvidal-ufc-pay/yt/run_all.sh vN [grade|overlay]`; checks: `uv run yt/qa_checks.py <mp4>`, `yt/caption_diff.py`, `yt/lips.py`, `yt/cue_check.py`.
+
+## REACTION PREP (REACTIONS-LEAN.md): waiting for Affan's recording
+- Nothing runs before his OBS file exists (prep.sh copies it into `raw/`, syncs, transcribes once, builds `work/tx.txt` and the play map). No cut, no ASR, no Premiere now.
+- When he has recorded: `bash presets/youtube-shorts/onyx-samples/kit/reactions/tools/prep.sh doublecoverage-masvidal-ufc-pay <obs> <camera> projects/_onyx-doublecoverage-2026-11/research/shorts/lcHRLhBrPCA.mp4 projects/doublecoverage-masvidal-ufc-pay/outputs/doublecoverage-masvidal-ufc-pay.sample-yt.final.mp4`
+  (their Short = the reference they posted, 1080x1920 29.97; our-yt = the v8 final; no IG version exists for this prospect, so no `<our-ig>`), then `tools/avatar.sh doublecoverage-masvidal-ufc-pay @doublecoveragetv` and `tools/palette.sh doublecoverage-masvidal-ufc-pay`. Reaction max 3:00, his whole credential intro stays.
+- Sample is NOT SENT; the email session sends it. Predictions are locked in the engine's RESULTS.md (2026-11-26).
 
 (older status below)
 ## ▶ STATUS 2026-11-26 ~05:20 PKT: SEQUENCE v2 sent for Affan's OK. Nothing built. State and log: `RUN.md`; the sequence: `SEQUENCE.md`.

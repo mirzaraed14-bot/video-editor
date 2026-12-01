@@ -24,5 +24,6 @@ watching the cut.
 - Ready by the edit's delivery (he exports within minutes).
 - His face = a LAUGH first (his GTA 41 note, 24 Nov: "pick a frame where im laughing"); shock only if the moment has no laugh.
   Find the peak with a 0.2 s burst, not a 0.5 s sheet. Accent purple #B330FC since that note (spec § 11 #2).
+- Take 2 (11-27): when the moment has no laugh he picked a laugh from ANOTHER reel over the moment's real shock; pimples removed, moles kept.
 - Spec: `presets/youtube/affan-afterhours/REACTION-THUMBNAILS.md` § 10b. Related: [[feedback-thumbnails-proven-formats]],
   [[feedback-gta-own-style-only]], [[feedback-sourced-stills-must-be-hq]].

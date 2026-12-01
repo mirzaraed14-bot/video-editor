@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "Qg1Iu4c8JzqP0UrLmwYmiReOzqQ",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "Xo_EPKDGs4piLVq7-k46zX1rsi0",
+      "id": "UCRcgy6GzDeccI7dkbbBna3Q",
+      "snippet": {
+        "title": "LEMMiNO",
+        "description": "Long-form videos about space and mysteries and whatnot.",
+        "customUrl": "@lemmino",
+        "publishedAt": "2012-02-15T10:24:20Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_n9UULHnAEc-yMg6URdgtNDvUqeu-SXR3WMV2ObydPnLg=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_n9UULHnAEc-yMg6URdgtNDvUqeu-SXR3WMV2ObydPnLg=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_n9UULHnAEc-yMg6URdgtNDvUqeu-SXR3WMV2ObydPnLg=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "LEMMiNO",
+          "description": "Long-form videos about space and mysteries and whatnot."
+        },
+        "country": "SE"
+      },
+      "statistics": {
+        "viewCount": "687611560",
+        "subscriberCount": "5930000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "171"
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "HpbcEChyuZ8CVVKRQw5tJnCDzg0",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "v8obnq87HVwAqq7pwlBtu9PiAI4",
+      "id": "UCbp9MyKCTEww4CxEzc_Tp0Q",
+      "snippet": {
+        "title": "Stokes Twins",
+        "description": "Alan and Alex Stokes\nBusiness: business@stokestwins.com\n",
+        "customUrl": "@stokestwins",
+        "publishedAt": "2008-04-11T21:49:14Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_licRUYkb1mqyEXaQPq67wtqgk7qinfWOEvc6gjnsSofu4=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_licRUYkb1mqyEXaQPq67wtqgk7qinfWOEvc6gjnsSofu4=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_licRUYkb1mqyEXaQPq67wtqgk7qinfWOEvc6gjnsSofu4=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Stokes Twins",
+          "description": "Alan and Alex Stokes\nBusiness: business@stokestwins.com\n"
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "34152761271",
+        "subscriberCount": "151000000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "488"
+      }
+    }
+  ]
+}

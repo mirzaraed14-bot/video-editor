@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "MF4uYbS0qgEQZNxxKjIoXk2jvKw",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "BRATDd5ChuPKuDe9vAX_IibzeYI",
+      "id": "UCTkXRDQl0luXxVQrRQvWS6w",
+      "snippet": {
+        "title": "Dream",
+        "description": "I am DREAM. I like playing games, streaming, coding, and making videos with my FRIENDS!",
+        "customUrl": "@dream",
+        "publishedAt": "2014-02-08T18:20:05Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/In7JtEzLm2klae8nEa04D9OEYn_Sz8DUCEEs3lon3db0d2B7Ng4-jNRWv3C5hetujaqAj9mwBg=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/In7JtEzLm2klae8nEa04D9OEYn_Sz8DUCEEs3lon3db0d2B7Ng4-jNRWv3C5hetujaqAj9mwBg=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/In7JtEzLm2klae8nEa04D9OEYn_Sz8DUCEEs3lon3db0d2B7Ng4-jNRWv3C5hetujaqAj9mwBg=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Dream",
+          "description": "I am DREAM. I like playing games, streaming, coding, and making videos with my FRIENDS!"
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "4514593134",
+        "subscriberCount": "34800000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "312"
+      }
+    }
+  ]
+}

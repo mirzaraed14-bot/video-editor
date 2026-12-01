@@ -27,3 +27,5 @@ one"), and those only resolve against the picture.
 only; their timeline timecode (top-left of the timeline panel), read at each narration segment, maps every "here"
 to a clip. Overlay slots are marked by dragging the face clips up to V2. Caveat to state honestly: frames are sampled, not watched as motion, so a note
 about how a MOVE feels (easing, how a transition reads) needs to be said in words as well as shown.
+
+**2026-11-30 (Bonnie STOP 2 Tella, 2:21):** the screen audio was NOT muted this time: the first ~54 s is his raw cut playing under the recording, his narration starts at 56 s (a `highpass,dynaudnorm` transcript separates them by content). The faster-whisper CUDA run fails under `-I` (`cublas64_12.dll`): run it on CPU int8. He marked the overlay slots by DRAGGING face clips up to V2 in his own cut and deleted the covers / labels I had placed: read his live timeline (`run_window.py --readback`) FIRST, the V2 clips are the slots, and his deletions are decisions. Read the word times of every "here" / "same with this" from the word JSON, then the timeline timecode at those seconds. See [[feedback-creators-hand-is-not-a-bug]].

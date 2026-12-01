@@ -1,0 +1,48 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "Qp4XX4l8SM_6N2JpvQD7RPz2nAM",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "Geg9GWusd70u2qh-uz3iqN-C9DU",
+      "id": "UCoy0tQFWHBzD3dwqN_OcVjQ",
+      "snippet": {
+        "title": "brightside",
+        "description": "",
+        "customUrl": "@brightside",
+        "publishedAt": "2005-11-18T11:12:25Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_mOpeA1XIx8qPKH2VyDFdWuGPfqq7d0I3UD9pVGRmw=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_mOpeA1XIx8qPKH2VyDFdWuGPfqq7d0I3UD9pVGRmw=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_mOpeA1XIx8qPKH2VyDFdWuGPfqq7d0I3UD9pVGRmw=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "brightside",
+          "description": ""
+        }
+      },
+      "statistics": {
+        "viewCount": "0",
+        "subscriberCount": "149",
+        "hiddenSubscriberCount": false,
+        "videoCount": "0"
+      }
+    }
+  ]
+}

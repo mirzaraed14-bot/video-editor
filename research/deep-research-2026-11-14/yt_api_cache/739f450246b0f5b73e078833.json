@@ -1,0 +1,87 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "NLYNCVjtz399kyx8LmJZ1Napg-k",
+  "pageInfo": {
+    "totalResults": 7,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "Y4ChvlOJQT-aObRdeB0w_gBpUvE",
+      "id": "UCLRWn7-LyfzPMZQWtjpHxDg",
+      "statistics": {
+        "viewCount": "1339",
+        "subscriberCount": "10",
+        "hiddenSubscriberCount": false,
+        "videoCount": "9"
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "etag": "flCKdXaw3J97_DZEKIb4eGP9e8k",
+      "id": "UCt099hXo0zEjX6D8BtnSU9Q",
+      "statistics": {
+        "viewCount": "2330095",
+        "subscriberCount": "2710",
+        "hiddenSubscriberCount": false,
+        "videoCount": "94"
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "etag": "PJ38ybnX9HqCcU4Mda3UshogJbg",
+      "id": "UCB0asA_XMVfvZzeqyrVjY5Q",
+      "statistics": {
+        "viewCount": "4178535",
+        "subscriberCount": "8610",
+        "hiddenSubscriberCount": false,
+        "videoCount": "37"
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "etag": "bNtBPg_42M8VsxCiDk_FHFcZULQ",
+      "id": "UCs3QBEnB3yIVTgmKUQgBgzw",
+      "statistics": {
+        "viewCount": "7205407",
+        "subscriberCount": "22600",
+        "hiddenSubscriberCount": false,
+        "videoCount": "30"
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "etag": "fswZ9Gjd8wa6HaLOl2wMgZPrWto",
+      "id": "UCAoh4SPrihNxqW3X5zmwSgA",
+      "statistics": {
+        "viewCount": "36861263",
+        "subscriberCount": "103000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "72"
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "etag": "SQvnbNBaBuc5IkK2tmaKFjhBVac",
+      "id": "UCWE2r57hvdP_Zx2YmGK4Adw",
+      "statistics": {
+        "viewCount": "3151585",
+        "subscriberCount": "9160",
+        "hiddenSubscriberCount": false,
+        "videoCount": "59"
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "etag": "bDby3t3ucxCPgt9v2oBi1mcg15g",
+      "id": "UCAh-yAny8vwe3DW5XOgUuCw",
+      "statistics": {
+        "viewCount": "36420554",
+        "subscriberCount": "73400",
+        "hiddenSubscriberCount": false,
+        "videoCount": "118"
+      }
+    }
+  ]
+}

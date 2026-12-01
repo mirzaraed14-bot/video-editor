@@ -1,0 +1,104 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "Xk1CNF5-CPctpw8U2k5BP_AN4qs",
+  "regionCode": "PK",
+  "pageInfo": {
+    "totalResults": 23,
+    "resultsPerPage": 2
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "jDfUW1zXyAHqpPjdVBaDtNq3ItQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "4AsDGaWLGuE"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-26T15:03:03Z",
+        "channelId": "UCoNKXaXG3xYHA-Udw6MY3Tg",
+        "title": "¡POLÉMICA en GTA 6! Alexa D’Agostino, guionista de Rockstar, en el punto de mira 😱",
+        "description": "Nueva polémica alrededor de GTA 6 y Rockstar Games! Alexa D'Agostino, cuyo nombre aparece en los créditos oficiales de GTA ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/4AsDGaWLGuE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/4AsDGaWLGuE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/4AsDGaWLGuE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/4AsDGaWLGuE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/4AsDGaWLGuE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Popika Gameplays",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-26T15:03:03Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "-3GdZ2EiV8mBDqQyqFM63ZrJPzM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "f8pYq5Un7Mc"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-26T13:04:16Z",
+        "channelId": "UCjo-hrq2Zp2LHVUgmMCQckw",
+        "title": "🚨 GTA 6: ¡ESCÁNDALO con Alexa D’Agostino, la GUIONISTA detrás de Lucía!",
+        "description": "LA POLÉMICA DE GTA 6 ESTÁ FUERA DE CONTROL! Alexa D'Agostino, guionista vinculada a la creación de Lucía Caminos, ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/f8pYq5Un7Mc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/f8pYq5Un7Mc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/f8pYq5Un7Mc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/f8pYq5Un7Mc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/f8pYq5Un7Mc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/f8pYq5Un7Mc/sardefault.jpg",
+            "width": 941,
+            "height": 1672
+          }
+        },
+        "channelTitle": "Jeicoli",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-26T13:04:16Z"
+      }
+    }
+  ]
+}

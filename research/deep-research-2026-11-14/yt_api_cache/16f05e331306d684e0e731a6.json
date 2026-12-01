@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "epOZklKghhZUubsHf4dxZ1ZEQZ0",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "7pVjA9Tg87FwfBKxYMs-hohY3-w",
+      "id": "UCFAiFyGs6oDiF1Nf-rRJpZA",
+      "snippet": {
+        "title": "Technoblade",
+        "description": "I play video games too much. I might not be the best, but I do have hot elbows.\n\nMy merch: https://technoblade.com\n\nMy twitter: https://twitter.com/Technothepig\n\navatar by https://twitter.com/AmyTheMudkip\nbanner by https://www.youtube.com/channel/UCd6BuNIVkn5oDBeDsr6HIGQ",
+        "customUrl": "@technoblade",
+        "publishedAt": "2013-10-28T23:56:24Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_lrcAGP3htFIscbmyoevZ_YtEXgpuW1YvtnCs5PY4CK0NA=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_lrcAGP3htFIscbmyoevZ_YtEXgpuW1YvtnCs5PY4CK0NA=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_lrcAGP3htFIscbmyoevZ_YtEXgpuW1YvtnCs5PY4CK0NA=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Technoblade",
+          "description": "I play video games too much. I might not be the best, but I do have hot elbows.\n\nMy merch: https://technoblade.com\n\nMy twitter: https://twitter.com/Technothepig\n\navatar by https://twitter.com/AmyTheMudkip\nbanner by https://www.youtube.com/channel/UCd6BuNIVkn5oDBeDsr6HIGQ"
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "2180565170",
+        "subscriberCount": "23400000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "1000"
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "xViSBtBpQfkxNmXXgaW46xzkOIg",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "l0_tfDbzFLcyqTawgWSp8H9baF4",
+      "id": "UClt01z1wHHT7c5lKcU8pxRQ",
+      "snippet": {
+        "title": "hbomberguy",
+        "description": "I make videos\n\nSend all enquiries to contact@hbomb.zone",
+        "customUrl": "@hbomberguy",
+        "publishedAt": "2006-05-28T10:30:39Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_mxzfZOQ4VUZ45Hu8oPlkl6xz9OVnHKpn4yKPkNcOVQGcI=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_mxzfZOQ4VUZ45Hu8oPlkl6xz9OVnHKpn4yKPkNcOVQGcI=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_mxzfZOQ4VUZ45Hu8oPlkl6xz9OVnHKpn4yKPkNcOVQGcI=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "hbomberguy",
+          "description": "I make videos\n\nSend all enquiries to contact@hbomb.zone"
+        },
+        "country": "GB"
+      },
+      "statistics": {
+        "viewCount": "295365606",
+        "subscriberCount": "1890000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "69"
+      }
+    }
+  ]
+}

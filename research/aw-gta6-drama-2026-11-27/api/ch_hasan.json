@@ -1,0 +1,88 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "qdQl3XOwk5kmjETyTrH-elNLC-U",
+  "pageInfo": {
+    "totalResults": 2,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "qDGl4dHeMS_pC68CSRKMGTMi1so",
+      "id": "UCtoaZpBnrd0lhycxYJ4MNOQ",
+      "snippet": {
+        "title": "HasanAbi",
+        "description": "the revolution will not be televised. \nlive everyday at https://www.twitch.tv/hasanabi\ncheck out my gaming channel https://www.youtube.com/channel/UCoatplmazYmGMPe-3LRCeyg\n",
+        "customUrl": "@hasanabi",
+        "publishedAt": "2015-06-15T19:21:54Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_n5ebqncYr_RQi6dwWsZ_oZtI4M6MsC7d_jjCNYpp5Et68=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_n5ebqncYr_RQi6dwWsZ_oZtI4M6MsC7d_jjCNYpp5Et68=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_n5ebqncYr_RQi6dwWsZ_oZtI4M6MsC7d_jjCNYpp5Et68=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "HasanAbi",
+          "description": "the revolution will not be televised. \nlive everyday at https://www.twitch.tv/hasanabi\ncheck out my gaming channel https://www.youtube.com/channel/UCoatplmazYmGMPe-3LRCeyg\n"
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "1410127020",
+        "subscriberCount": "2060000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "4141"
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "etag": "1px9n4yNfLxC3Njl6Z4XJbLBZxw",
+      "id": "UCBBQ9PIs8ARguuwVJZowGIg",
+      "snippet": {
+        "title": "Hasanabi Productions",
+        "description": "Fan Channel \n\nYour home for transformed Hasanabi clips, memes and react videos. \n\nEdits include additional commentary/animations and audio effects to enhance and transform the original content.  Videos often use programs such as Premiere, After Effects, Photoshop, Paint.net, FL Studio, and Audacity.\n\nHasanabi (AKA Hasan Piker) is an American Twitch streamer and political commentator. He is known for covering the news and discussing politics from a left-wing perspective. He also plays a variety of video games, reacts to funny videos and occasionally checks out memes made by the community. \n\nNot affiliated with Hasan Piker, ",
+        "customUrl": "@hasanabiproductionsfanchannel",
+        "publishedAt": "2021-01-02T19:43:43.234966Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/UyBKFnZn3r7hLT9qiNtj3L_9hD750xrW2uHpPV2sXk2DlyMVlH3PyvZBg2AQWyZap6hYMFI2eE4=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/UyBKFnZn3r7hLT9qiNtj3L_9hD750xrW2uHpPV2sXk2DlyMVlH3PyvZBg2AQWyZap6hYMFI2eE4=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/UyBKFnZn3r7hLT9qiNtj3L_9hD750xrW2uHpPV2sXk2DlyMVlH3PyvZBg2AQWyZap6hYMFI2eE4=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Hasanabi Productions",
+          "description": "Fan Channel \n\nYour home for transformed Hasanabi clips, memes and react videos. \n\nEdits include additional commentary/animations and audio effects to enhance and transform the original content.  Videos often use programs such as Premiere, After Effects, Photoshop, Paint.net, FL Studio, and Audacity.\n\nHasanabi (AKA Hasan Piker) is an American Twitch streamer and political commentator. He is known for covering the news and discussing politics from a left-wing perspective. He also plays a variety of video games, reacts to funny videos and occasionally checks out memes made by the community. \n\nNot affiliated with Hasan Piker, "
+        }
+      },
+      "statistics": {
+        "viewCount": "403231924",
+        "subscriberCount": "351000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "3030"
+      }
+    }
+  ]
+}
+

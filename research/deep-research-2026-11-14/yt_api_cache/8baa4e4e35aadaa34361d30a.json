@@ -1,0 +1,48 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "fgvDXrWTFndw7eLaurYndMpPwjQ",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "bGWtb-sZsmuywO1WpsX5Mh4PWRw",
+      "id": "UCHJsI6d5kv8lPVqHqSOcq8Q",
+      "snippet": {
+        "title": "Jack “Jack Doherty” Doherty",
+        "description": "",
+        "customUrl": "@jackdoherty1",
+        "publishedAt": "2019-05-18T01:27:04Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_lEkHIN8F7GAVzsopiAEpaF1SXb9ucH5QJKd3McLrNLgb8=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_lEkHIN8F7GAVzsopiAEpaF1SXb9ucH5QJKd3McLrNLgb8=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_lEkHIN8F7GAVzsopiAEpaF1SXb9ucH5QJKd3McLrNLgb8=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Jack “Jack Doherty” Doherty",
+          "description": ""
+        }
+      },
+      "statistics": {
+        "viewCount": "0",
+        "subscriberCount": "40",
+        "hiddenSubscriberCount": false,
+        "videoCount": "0"
+      }
+    }
+  ]
+}

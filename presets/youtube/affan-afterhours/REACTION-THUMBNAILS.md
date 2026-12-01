@@ -342,3 +342,10 @@ Log his review notes of every reaction thumbnail here as *note → change → fi
 - **More face, less torso** → `face_size` 0.64 → 0.78 (`face_offset` [34, 11]): the crown at the top edge, the ear in frame, the glasses ~25 px clear of the card, the shirt only at the bottom. For his 3/4 cam frames start at 0.78.
 - **White glow toned down a little** → new job keys `sky_glow` / `sky_max` in the builder, now defaulting to 0.24 / 0.90 (was .35 / .96).
 - **His hand:** in the laugh frame his hand is up by the mic, which falls behind the card, so it can't show. To show a hand, pick a frame where it is near his face (left of x≈490 on the canvas).
+
+**GTA 41 take 2 (27 Nov, his re-record, no glasses): "remake the thumbnail ... pretty much everything is the same"**
+- **A re-record moves things.** The alligator went from the first reel to the last (tl 16:43), and on take 2 he never laughs at it. So read the new cut's EDL before reusing a pick; never assume the old timings.
+- **When the moment has no laugh:** build the MAIN with his best laugh on the take (another reel, labelled as such) and an ALT with his real reaction to the moment. He picks. (`thumbnails/gta41-npc/take2/`)
+- **The Higgsfield enhance changes his face every time.** Moles were erased on all 3 frames so far, and teeth/braces were redrawn on 2 of 3. The restore step is mandatory: grid the real vs the enhanced face at 2×, list every mole and the teeth, and put them back (`take2/watch/hf_restore.py spot:x,y,r ell:x,y,rx,ry,angle`).
+- **A mic paint-out next to the chin is an inpaint of his shirt only** (mask the background as well), never a flat colour. A flat fill left a hard-edged block at 1920 (`take2/watch/remove_mic_2166.py`).
+- **His pick on take 2: the LAUGH version (another reel's laugh) over the real alligator shock, plus "remove the pimple on my cheek".** So a laugh beats moment-sync for him. A pimple is removed (`take2/watch/remove_blemish.py`: the enhanced frame's skin in that spot); moles stay (the restore step).

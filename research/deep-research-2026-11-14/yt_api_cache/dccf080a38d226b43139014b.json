@@ -1,0 +1,143 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "8QTvf8nFUg0AGh9uvzDNIIvQDbc",
+  "regionCode": "PK",
+  "pageInfo": {
+    "totalResults": 114,
+    "resultsPerPage": 3
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "O21I1k3FarQjHmI1W2qwyPaojUM",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "AtuANiDMtTE"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-26T03:49:06Z",
+        "channelId": "UCxmBdyDn-qDX-F7ygzVAkEw",
+        "title": "GTA 6 writer leaves X after harassment #GTA6",
+        "description": "Reported (Gaming Route, Nov 25, 2026, citing Video Games Chronicle): one of the writers who worked on GTA 6 deleted an ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/AtuANiDMtTE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/AtuANiDMtTE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/AtuANiDMtTE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/AtuANiDMtTE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/AtuANiDMtTE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Moonlight-Gamer",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-26T03:49:06Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "bS-yLitQaNuOpfOO3ognNvM4oAU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "mOXI5EW_r1o"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-26T11:36:34Z",
+        "channelId": "UCKmKe28khCAmSHPlLrgoMaQ",
+        "title": "GTA 6 Writer QUITS X!",
+        "description": "GTA 6 writer Alexa D'Agostino quits X after the Lucia backlash — the GTA 6 writer deleted her X account on November 24, 2026, ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/mOXI5EW_r1o/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/mOXI5EW_r1o/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/mOXI5EW_r1o/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/mOXI5EW_r1o/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/mOXI5EW_r1o/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "The Daily Spawn",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-26T11:36:34Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "79XKJ7chpJ-sFZSM8m05W3qKOp8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "3FMYfQU3sC0"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-26T11:34:27Z",
+        "channelId": "UCKmKe28khCAmSHPlLrgoMaQ",
+        "title": "GTA 6 Writer QUITS X After Lucia Backlash!",
+        "description": "GTA 6 writer Alexa D'Agostino quits X after the Lucia backlash — the GTA 6 writer deleted her X account after online harassment ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/3FMYfQU3sC0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/3FMYfQU3sC0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/3FMYfQU3sC0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/3FMYfQU3sC0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/3FMYfQU3sC0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "The Daily Spawn",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-26T11:34:27Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,864 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "AV5wCOdHocOy0m3Qog0BRqwSHgE",
+  "nextPageToken": "Z2V0X3JhbmtlZF9zdHJlYW1zLS1Dc0VCQ0lBRUZSZTMwVGdhdGdFS3NRRUkyRjhRZ0FRWUJ5S21BUnVaV3BScWhINWNxTk5nTXBHN3FUekNPQld6TWE4MExRTWlmNkZDSVBQYmd2R09WVnBOdEhXT2FpMG9vbUNFUjZuMDBtSXJEYlo4ZEtHNkZZWlR6UUFYNDhMamhGWVdWbThsVVBaSjhCaVFJQldNVks5Q1pxanNsSTB5TlZoYWl6QVNoUkFCUXlMaVlzY1pOaDBTYTA3TkszRGY0UUk5b3VpamFUdGttLS11TXRrVUhRSUVyUV92eUpSeG1uMGhSNUIySlJEWWlYYjVyZUNlc3ZPNGtfQ1dRVUxnNl9FUUdSSUZDTUFnR0FBU0JRaW9JQmdBRWdVSWlDQVlBQklGQ0lrZ0dBQVNCUWlHSUJnQUVnY0loQ0FRRXhnQkVnVUloeUFZQUJJRkNMc2dHQUFTQndpRklCQU1HQUZRQUZnQg==",
+  "pageInfo": {
+    "totalResults": 25,
+    "resultsPerPage": 25
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "-eQ7rtvlhPBEqquG9ZuWQL0_zkI",
+      "id": "Ugy3FSKuiHV5G7VrRGR4AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "dR9Js0EHx8UWxCEBm0oBVT-puaY",
+          "id": "Ugy3FSKuiHV5G7VrRGR4AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "Some people forget that celebrities have feelings too",
+            "textOriginal": "Some people forget that celebrities have feelings too",
+            "authorDisplayName": "@APEX-coasters",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/VJpVNjRcA5RzvgGQIEmiHFxlNZMHccJMFcXWSCm1V22KdriplzvOS9hGXxA_d5bSfDf-EtlU6w=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@APEX-coasters",
+            "authorChannelId": {
+              "value": "UCD9nQ-HXvw2JQ__GNyf5IcQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 5058,
+            "publishedAt": "2026-11-15T13:48:21Z",
+            "updatedAt": "2026-11-15T13:48:21Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 62,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "RC4BUyNdK5OQInMcq-u079Nfw_I",
+      "id": "UgyWDfT_HbvquPEBajh4AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "ixT9fd5k9CuoSvauzo8Jm2ULiOA",
+          "id": "UgyWDfT_HbvquPEBajh4AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "That made me cry he was the king of pop and now one was nice to him.",
+            "textOriginal": "That made me cry he was the king of pop and now one was nice to him.",
+            "authorDisplayName": "@bridgetmccraw7832",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/kBPJcAXUi_5Fs1iF7A7pIHwn2EJAIPcNpIkA54qnw_ooUOCXR-khzipMC2LLKyI9QOIgmfUdFg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@bridgetmccraw7832",
+            "authorChannelId": {
+              "value": "UCNEBYnDCVprr5T61F-o-xJw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 85,
+            "publishedAt": "2026-11-18T18:28:15Z",
+            "updatedAt": "2026-11-18T18:28:15Z",
+            "imageUrl": "https://i.ytimg.com/c_exp/UgyWDfT_HbvquPEBajh4AaABAg/IMLxNx9s2hg8Q_webp_animated_original_aspect_ratio.webp?sqp=CMyOs9gGGOCoAQ==&rs=AOn4CLCvDqwvEUbCOHixnO1BVyB7cXd8gg"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "L7OWtidHDhHm1C1qSyiE5gke0BQ",
+      "id": "UgxynRS0hrVyse2vTpR4AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "ze8Bo7ymnAwGAoLBleoJdY8eyRQ",
+          "id": "UgxynRS0hrVyse2vTpR4AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "That „it hurts me” was soo painful🥀💔😭",
+            "textOriginal": "That „it hurts me” was soo painful🥀💔😭",
+            "authorDisplayName": "@Sophie112-t6g",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mA5iYFWQWr-erQfOrpRSPi7uAL1ykOBKRSbPBDp88Z1xyBT7Je5IKp6_AckwgwsDEc-Q=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Sophie112-t6g",
+            "authorChannelId": {
+              "value": "UCY1688Aj0zAAi5z15BhTZBA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2229,
+            "publishedAt": "2026-11-15T16:06:14Z",
+            "updatedAt": "2026-11-15T16:06:55Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 6,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "AlpCZ1_pbiwnEu04Ajh2ZmHdaBM",
+      "id": "UgzlLmPWWVt--OV8cWN4AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "QkamjhfJSHJAO3Ntmdcgm2Y0o4c",
+          "id": "UgzlLmPWWVt--OV8cWN4AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "He is the most purest soul who is misunderstood",
+            "textOriginal": "He is the most purest soul who is misunderstood",
+            "authorDisplayName": "@auausave_fan",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/EjWCBre-JQojp_YLlUYjhgkivWCCrFOG8_C3mwcWpMAB_IuAaL9irzQYzupu1qf48UowZLE2fA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@auausave_fan",
+            "authorChannelId": {
+              "value": "UCgUXFdrCRRFglsxqTlV3Hbw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 967,
+            "publishedAt": "2026-11-18T15:53:14Z",
+            "updatedAt": "2026-11-18T15:53:14Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 66,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "hz7UVVKpOachVpZ1QRbpFlo5GBY",
+      "id": "Ugy2Fbl9_2p_Y_WI9M94AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "xs8XzUzhpOE1wmbDgX7NReXFums",
+          "id": "Ugy2Fbl9_2p_Y_WI9M94AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "He sounded genuinely hurt people said that about his disease",
+            "textOriginal": "He sounded genuinely hurt people said that about his disease",
+            "authorDisplayName": "@DrPepperJNL",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mu9RVNornyP24Bwt2pwiF5SfBqS5zx25QT3-4pUVUrfw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@DrPepperJNL",
+            "authorChannelId": {
+              "value": "UCfmA_7Uw8rIEfh2j77Jll_A"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 583,
+            "publishedAt": "2026-11-15T14:47:35Z",
+            "updatedAt": "2026-11-15T14:47:35Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 5,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "sNLcsBrXt69uURgowtDpzvY-gXE",
+      "id": "UgzIKtQAgq7M_35bDb14AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "FcZSdZD-0Ya3UhcIUi5I0leGOjo",
+          "id": "UgzIKtQAgq7M_35bDb14AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "It&#39;s just sad that michael jackson had to spend almost the rest of his life being called names like weird and strange it&#39;s just sad that people really forget celebrities have hearts and feelings too 😞😭🥀",
+            "textOriginal": "It's just sad that michael jackson had to spend almost the rest of his life being called names like weird and strange it's just sad that people really forget celebrities have hearts and feelings too 😞😭🥀",
+            "authorDisplayName": "@startxunamystar",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/rpFS1XNdN6Do_e-xRXvbkfU8FPy-GdPHa20yJ4e-FmwfA5ItNcorzSvvXEdeecjtBkvrLUfu_w=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@startxunamystar",
+            "authorChannelId": {
+              "value": "UCAddaBAjIUWYzsctNkXVEFA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 40,
+            "publishedAt": "2026-11-21T02:16:11Z",
+            "updatedAt": "2026-11-21T02:16:26Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "DHzRctq8H-dbVObVDIyOUBfF4XY",
+      "id": "Ugy4q-zKwfKSwI0Xc0l4AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "8TowXICrybm0g9dAL7MXtuKUHeU",
+          "id": "Ugy4q-zKwfKSwI0Xc0l4AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "“And that hurts me” 😭💔🥀had me crying",
+            "textOriginal": "“And that hurts me” 😭💔🥀had me crying",
+            "authorDisplayName": "@Firehuman.u3k",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/eojRmt9U37K6SPzWuyJlCLMXpDQQI890ALV5XRa1miFNehO91stFaOetJ0eh48Hu4hiBC1rqfg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Firehuman.u3k",
+            "authorChannelId": {
+              "value": "UCukKkkVATBU80hH6n5CinOA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 146,
+            "publishedAt": "2026-11-17T22:00:25Z",
+            "updatedAt": "2026-11-17T22:00:34Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 3,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "CjBxA7L_Bjg_lWbTrTzhN9Bf-Do",
+      "id": "Ugxc_gno7bBYMrMo0oV4AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "4VS2Cgv-euKyYxFX8mJjFkX_3qw",
+          "id": "Ugxc_gno7bBYMrMo0oV4AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "He was a man with a kids heart",
+            "textOriginal": "He was a man with a kids heart",
+            "authorDisplayName": "@reallybluebricksyt",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/vWCd2xY2XX0QR8Q-r4FwWIVZtTdqtxDAP-_YnIGzbd1OZqJXodY6-4rBiZDTTgRVC6qEbj_lzQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@reallybluebricksyt",
+            "authorChannelId": {
+              "value": "UCmipYimw5f48FH7Rgx3E6vw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 8,
+            "publishedAt": "2026-11-18T23:56:59Z",
+            "updatedAt": "2026-11-18T23:56:59Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "d-ij1XTGY8inE8gNRqM604zuI-M",
+      "id": "Ugy6pjHiZmoSC0_3gqt4AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "QxKjHPOZPWZaSQMxriM8Y9FRzvo",
+          "id": "Ugy6pjHiZmoSC0_3gqt4AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "He was sooooo misunderstood by people and I feel soo bad and I hope he is now at peace",
+            "textOriginal": "He was sooooo misunderstood by people and I feel soo bad and I hope he is now at peace",
+            "authorDisplayName": "@CallumWilkinson-q1e",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/U0CR1xb7Z4SNf3M-fhjvniSUH07sRfwC4BXrWqXiidvOOdsIvABjSvGHTf26MLYxDuSwwwGH=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@CallumWilkinson-q1e",
+            "authorChannelId": {
+              "value": "UC27XUdeU5OH7i4tquQkTBZA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 424,
+            "publishedAt": "2026-11-16T08:10:19Z",
+            "updatedAt": "2026-11-16T08:10:19Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "kSf9WXdUR_zh-9tD9inWUyBq7e0",
+      "id": "UgwyodkkvC3nMRQ1PTp4AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "DA3JJ4IEj5p3nuEhSeKRMsqUUF0",
+          "id": "UgwyodkkvC3nMRQ1PTp4AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "&#39;It&#39;s not nice&#39;..... I&#39;m crying",
+            "textOriginal": "'It's not nice'..... I'm crying",
+            "authorDisplayName": "@noras-j7k",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/wmIbTKbhyHIxv4P3Lmsdwan939bsQCzJ7Glh3_97WIbU_UhtzL7l82VqfqTwpZCkiIZvd0hAEA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@noras-j7k",
+            "authorChannelId": {
+              "value": "UCv7x3W9zHldNJ8vAL0BEXTg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-11-18T08:42:25Z",
+            "updatedAt": "2026-11-18T08:42:25Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "GQo3zcoD_Q8hE1UcUASAeuuBh8A",
+      "id": "UgzVkz1X_cgYlxzd2b14AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "FKMDHsCgDVzFOkiQm9JCtPz8iB0",
+          "id": "UgzVkz1X_cgYlxzd2b14AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "I would give this man a hug",
+            "textOriginal": "I would give this man a hug",
+            "authorDisplayName": "@Megan-m7d",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lCcLaQxWcvI2EGO1Yx8JghVogwuIvweQtKO2WljVQO8Z9U-9WIqXep9b4I_4RwnbLfMQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Megan-m7d",
+            "authorChannelId": {
+              "value": "UCC0oOGBu-BZvJsg3GwbRj4A"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 627,
+            "publishedAt": "2026-11-15T16:08:12Z",
+            "updatedAt": "2026-11-15T16:08:12Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 20,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "HVwB8DsvHdXVmnzDFc84K0GDPdY",
+      "id": "Ugze_0H0HYRnDQp6D7J4AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "JQx_yOmg6Zwa8nxYnLGvhP1TuJU",
+          "id": "Ugze_0H0HYRnDQp6D7J4AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "It hurts his feelings🥺🥺😭😭",
+            "textOriginal": "It hurts his feelings🥺🥺😭😭",
+            "authorDisplayName": "@ArpiMesropyan-x4j",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nLOZiVoOnOY9sRG6PEfbeJQZgNEc94Ld_-R0YhapW-QHpFlNNHtQIwpPu8VJKX5wVYKg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@ArpiMesropyan-x4j",
+            "authorChannelId": {
+              "value": "UCQJK9Zn9HioOWnOdofTGdeA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-11-26T22:17:26Z",
+            "updatedAt": "2026-11-26T22:17:26Z",
+            "imageUrl": "https://i.ytimg.com/c_exp/Ugze_0H0HYRnDQp6D7J4AaABAg/IMVazqhDgEcAw_webp_animated_original_aspect_ratio.webp?sqp=CILFs9gGGOCoAQ==&rs=AOn4CLCWt8XM0LWAoRhsCJr3GIkm7oAl-g"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "h-2l2ytf3HYT1VGrpBOGsJU9fp4",
+      "id": "UgxXDUTK-2YKw7vp6XV4AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "W9UnBBr8bw5eH-8y9LgsGJWhBA0",
+          "id": "UgxXDUTK-2YKw7vp6XV4AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "I literally felt really hurt when I got to know.. he had a skin disorder.. people never believed him.. and I can see his emotions..through the screen... people calling him weirdo just because he was suffering from something he can&#39;t even help with is actually really unfair.. yes Mike I agree when people say you don&#39;t wanna be who you are it hurts you.. It hurts me too it hurts all of your fans... you were a legend. You still a legend.. people really misunderstood him that much he was just a man.. just like all of us.. he was not a story character or robot.. not even machine..he was really sad... amd I understand him when he said he has a heart too.. he genuinely do..a big heart. It was really unfair.. he had suffered alot 😔😔😔",
+            "textOriginal": "I literally felt really hurt when I got to know.. he had a skin disorder.. people never believed him.. and I can see his emotions..through the screen... people calling him weirdo just because he was suffering from something he can't even help with is actually really unfair.. yes Mike I agree when people say you don't wanna be who you are it hurts you.. It hurts me too it hurts all of your fans... you were a legend. You still a legend.. people really misunderstood him that much he was just a man.. just like all of us.. he was not a story character or robot.. not even machine..he was really sad... amd I understand him when he said he has a heart too.. he genuinely do..a big heart. It was really unfair.. he had suffered alot 😔😔😔",
+            "authorDisplayName": "@AaruJi-s9m",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/RoWnv85jng8FKLS8s33YfdPE3fJ65_YvcTaXMghdcntSylnb0pA0DQiqHTkXEZLtR_Cd4h4Ing=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@AaruJi-s9m",
+            "authorChannelId": {
+              "value": "UCV3-b3hFSAS1S4DypOYKAsA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 27,
+            "publishedAt": "2026-11-15T19:27:49Z",
+            "updatedAt": "2026-11-15T19:27:49Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "4pZiitC9L0AeKnmu0Bd_bJlxSWg",
+      "id": "Ugwt7EpS2EhTeQQcAEZ4AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "oBL7rp4b4WGghhGq-xb0ntp-dq4",
+          "id": "Ugwt7EpS2EhTeQQcAEZ4AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "This brakes my heart people have feelings celebrities do to 🥺😖😢😔",
+            "textOriginal": "This brakes my heart people have feelings celebrities do to 🥺😖😢😔",
+            "authorDisplayName": "@Eden-z9p3b",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/AW3-4sYOufd2B2O26_nR-F4wJhLOz7N60mo7ryleTXiotMHtwzt-NEBGihX1xae-OgzVsuXAUQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Eden-z9p3b",
+            "authorChannelId": {
+              "value": "UCAifPs8lczSaEqHD4i9kujg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-11-20T18:54:55Z",
+            "updatedAt": "2026-11-20T18:54:55Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Pp58WZyILnXndQ2NUghcAES0yjU",
+      "id": "UgxKn9wTZFQ6gC7jDYB4AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "7huC7NtkGGsy8W1tbjz3IzYd0kg",
+          "id": "UgxKn9wTZFQ6gC7jDYB4AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "He is telling the truth❤❤😢😮 it started when he was like 20😢",
+            "textOriginal": "He is telling the truth❤❤😢😮 it started when he was like 20😢",
+            "authorDisplayName": "@AliceBrighton-k9f",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nHNmhgK4mtwlkvbYzWQNsHe7dvV4nJKisK6SmVW8O7u9Pa8T0cWxyinae9f8_eisKzEw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@AliceBrighton-k9f",
+            "authorChannelId": {
+              "value": "UC4iWBtqG8ODjJO5e7Fitlpw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 258,
+            "publishedAt": "2026-11-15T09:54:42Z",
+            "updatedAt": "2026-11-15T09:54:42Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 3,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "n_xup9liGmcw-PZs3szaYgxve-M",
+      "id": "UgxX10hbPKU7hgCdMXJ4AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "blz8BqGjj8VXKWYC9cyszzcxFFg",
+          "id": "UgxX10hbPKU7hgCdMXJ4AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "Michael had feelings to ❤❤❤",
+            "textOriginal": "Michael had feelings to ❤❤❤",
+            "authorDisplayName": "@AshleyCharley-lh5jt",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l5LLkTg-D-orAjIv3QnONs9TM45y_AotBXm2mRPRn4eltxYktPs1EaE6EeEfGMXSfLHQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@AshleyCharley-lh5jt",
+            "authorChannelId": {
+              "value": "UC1TusHFPtmvzuERTNb9KZUQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 4,
+            "publishedAt": "2026-11-24T21:12:30Z",
+            "updatedAt": "2026-11-24T21:12:30Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "3ZaVfx0nx3bzjgOwxn0x-8gGkJo",
+      "id": "Ugw2SN_G6e1HVRvnh3d4AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "PNqGqupx3IbvHFax7af_kHbzo6Y",
+          "id": "Ugw2SN_G6e1HVRvnh3d4AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "He was so popular an established media outlet referred to him after his death as the second most popular person after Jesus Christ. that is something rare!",
+            "textOriginal": "He was so popular an established media outlet referred to him after his death as the second most popular person after Jesus Christ. that is something rare!",
+            "authorDisplayName": "@LeahCinematics",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/j02cPE69rSWBD2RcxaO230PwksCH4xhkVR1FOvpC42eG5xb9OQomy7n9AY73M7Ea2euVc1JjNg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@LeahCinematics",
+            "authorChannelId": {
+              "value": "UCNC9SBDHMG1vzVK07lTMxIg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 553,
+            "publishedAt": "2026-11-15T05:03:47Z",
+            "updatedAt": "2026-11-15T05:15:03Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 36,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "aoh-zX8h5obxqbNXjLtk1r8rlVQ",
+      "id": "UgziLIe7BQJeIRjIMYN4AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "BoCd8JvkMA9dC3GkEJIvVGNNfSc",
+          "id": "UgziLIe7BQJeIRjIMYN4AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "He has feelings to and he can’t help it but he is healed in heaven ❤",
+            "textOriginal": "He has feelings to and he can’t help it but he is healed in heaven ❤",
+            "authorDisplayName": "@Micheal-jackson-fan35",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/nhG-dZLQLTr1_-f631OXhPr4RQKincnnwB7Ge5mpeZmkn6JzlC4D32eypuQmIZwKAJx19lAMtQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Micheal-jackson-fan35",
+            "authorChannelId": {
+              "value": "UCUjyvpIh7HbhqELT1R713AQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-11-19T18:41:51Z",
+            "updatedAt": "2026-11-19T18:41:51Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "pE7fnRvGBZ0fmGE0j-TYjvfolp8",
+      "id": "UgxlH74NFz-hjNz3lXV4AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "zlPKESLIUTKLYfMhVKMD-VFTxfI",
+          "id": "UgxlH74NFz-hjNz3lXV4AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "Rest in peace Michael Jackson rest in peace hopefully in heaven is beautiful❤😢",
+            "textOriginal": "Rest in peace Michael Jackson rest in peace hopefully in heaven is beautiful❤😢",
+            "authorDisplayName": "@wolflil5578",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/DOktWrZECUx8MYCcqb87vpcz1vVbYyGSZfHviI9Jh9oI2tTXv-RwSSxGyXt8AOLPCjzpKFzz5A=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@wolflil5578",
+            "authorChannelId": {
+              "value": "UCcZPqV_Tku_hxkhPa51CXug"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 38,
+            "publishedAt": "2026-11-16T07:06:45Z",
+            "updatedAt": "2026-11-16T07:06:45Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "6vWc2pwqomtmOOR9BlyPpe-bE_w",
+      "id": "UgwqmW3eyNJ8DDz_qhh4AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "PhWkm6ELOWfqIyTaVi_0qkr6H2M",
+          "id": "UgwqmW3eyNJ8DDz_qhh4AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "I have vitiligo myself and I don&#39;t understand how anyone can discriminate against someone because of their skin color. It&#39;s not about skin color, but about personality and feelings. Disrespect has nothing to do with it. So please, hang in there and keep fighting until you reach your goal. Even with an illness. ❤",
+            "textOriginal": "I have vitiligo myself and I don't understand how anyone can discriminate against someone because of their skin color. It's not about skin color, but about personality and feelings. Disrespect has nothing to do with it. So please, hang in there and keep fighting until you reach your goal. Even with an illness. ❤",
+            "authorDisplayName": "@Leon-YT-ccPAULPXX",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/luCWyh1z3nbxweVeitrZuFNK3vvQW8rVqCpu9rCEF7QQcwnLV1W0pyea6Oz-pkU7njewvwGd=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Leon-YT-ccPAULPXX",
+            "authorChannelId": {
+              "value": "UCCbRj1i_po___L0ajNMhuMA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-11-28T09:52:25Z",
+            "updatedAt": "2026-11-28T09:52:25Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "02tPIaPHVEfpOu7Ivybedk6zhCU",
+      "id": "UgwqGMb-kA-kjaR-YTd4AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "v_0_5qd89afEdPZHDqw9FIp_G9U",
+          "id": "UgwqGMb-kA-kjaR-YTd4AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "There’s celebrities we don’t deserve because they are mean and cruel and then there’s celebrities like Michael Jackson and Princess Diana that were too good for this world R.I.P I’m glad I got to live to see people realize Michael Jackson wasn’t the villain he was portrayed as.",
+            "textOriginal": "There’s celebrities we don’t deserve because they are mean and cruel and then there’s celebrities like Michael Jackson and Princess Diana that were too good for this world R.I.P I’m glad I got to live to see people realize Michael Jackson wasn’t the villain he was portrayed as.",
+            "authorDisplayName": "@garrettcarmichael1119",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/gW94x52BY162JnEcjU7eXJsXEga-ufIwY916gBJit8WnxMLeDjxfxROXxlrgoOS86RoEgdQI=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@garrettcarmichael1119",
+            "authorChannelId": {
+              "value": "UC7zvvVGKzgA6NWtKEwRx80A"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 82,
+            "publishedAt": "2026-11-15T08:17:34Z",
+            "updatedAt": "2026-11-15T08:17:34Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "wejatq-Ly3fpxg6BUCeLioDwRkU",
+      "id": "UgxIbiGdAXZ-uyeygSx4AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "UnCb74FvRyHlk3baiFGZzFNUcOE",
+          "id": "UgxIbiGdAXZ-uyeygSx4AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "It&#39;s so easy to blame someone Especially when the person is famous, \u003cbr\u003eBecause there will always be people to hate on them.",
+            "textOriginal": "It's so easy to blame someone Especially when the person is famous, \nBecause there will always be people to hate on them.",
+            "authorDisplayName": "@破壊神七",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/0I0id6XhVj1pIH6jMmJq59iZAo0H9eJNFwbuO8_03YUNV8Wms7LX6qxSBoyyPWfzkgMk8LsK8g=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@%E7%A0%B4%E5%A3%8A%E7%A5%9E%E4%B8%83",
+            "authorChannelId": {
+              "value": "UCz2eweS6xnE6CcbbnDb4XVw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-11-26T09:51:20Z",
+            "updatedAt": "2026-11-26T09:51:20Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "icWTqdmSXCivMt_lu9Yrl0rN12M",
+      "id": "UgwGRgBgfDWXieDjx8J4AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "jSwzBBl9523DwRLDP1CNRvUofGw",
+          "id": "UgwGRgBgfDWXieDjx8J4AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "he’s so calm ❤️ fly high in heaven 🦅",
+            "textOriginal": "he’s so calm ❤️ fly high in heaven 🦅",
+            "authorDisplayName": "@ArielPlayzSAB",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/yop6pk2FXbgvSNtc11wnNyMD_kwwqnNkubJCfKbMcv_d1RBO31wRCun7uiGFyrx36vdyk7XTVg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@ArielPlayzSAB",
+            "authorChannelId": {
+              "value": "UCuiotf6Lm2wJTIUTXG4viTw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 65,
+            "publishedAt": "2026-11-15T21:07:23Z",
+            "updatedAt": "2026-11-15T21:07:23Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "VB5jDGmwYrCiVmIpyKmBfdoLJMA",
+      "id": "UgyMmgMhDFuwd1GDKMJ4AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "YBNPJg2w71GI4CQ4rk_-GYbRnGY",
+          "id": "UgyMmgMhDFuwd1GDKMJ4AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "I MISSS HIM EVEN THOUGH I WAS NOT BORN IN HIS ERA, LUV U MICHAEL",
+            "textOriginal": "I MISSS HIM EVEN THOUGH I WAS NOT BORN IN HIS ERA, LUV U MICHAEL",
+            "authorDisplayName": "@ganjuaditya",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nKfMDkoQc9i805w1jOyee8lWABe6l94c0bcWnTTPkMqp-6=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@ganjuaditya",
+            "authorChannelId": {
+              "value": "UCG-IQDTscDH3i3RsXe4-r6w"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-11-21T20:20:10Z",
+            "updatedAt": "2026-11-21T20:20:10Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Vw-9qr_5zoctoJQ35a3AF-sx3Zg",
+      "id": "Ugzcy33fFrhNmOaLOWp4AaABAg",
+      "snippet": {
+        "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+        "videoId": "BdjHlU2c8lg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "V8TTiGBs33TyQjJcDFJFaYhJzu0",
+          "id": "Ugzcy33fFrhNmOaLOWp4AaABAg",
+          "snippet": {
+            "channelId": "UCy2vByAZhHucf8wV1Lr8hKw",
+            "videoId": "BdjHlU2c8lg",
+            "textDisplay": "He is my favorite and i hate that people accuse him of false things 💔",
+            "textOriginal": "He is my favorite and i hate that people accuse him of false things 💔",
+            "authorDisplayName": "@Nella-c7t",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nfaS9vjq2Wu5GonnDUIOhRL2y6pnzLaoMqhU-6dfu7LLR1aLU8I2-k3XCvlqvcw0YKRQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Nella-c7t",
+            "authorChannelId": {
+              "value": "UC6XHmRbOqTImEiKAuP62_DA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 14,
+            "publishedAt": "2026-11-15T21:09:49Z",
+            "updatedAt": "2026-11-15T21:09:49Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    }
+  ]
+}
+

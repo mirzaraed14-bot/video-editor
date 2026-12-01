@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "2TsYLI6Upqcs9XOnTTF9ISnSa2I",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "xouJlC7pSUfrrrfFNwFjHfDYwlQ",
+      "id": "UCNIuvl7V8zACPpTmmNIqP2A",
+      "snippet": {
+        "title": "OverSimplified",
+        "description": "Explaining things in an OverSimplified way\n\n",
+        "customUrl": "@oversimplified",
+        "publishedAt": "2006-10-28T11:29:15Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_nbHJmmJigQKWgdRGLBfVXYqRAsc1QMp3SfVEAwjMp9o-o=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_nbHJmmJigQKWgdRGLBfVXYqRAsc1QMp3SfVEAwjMp9o-o=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_nbHJmmJigQKWgdRGLBfVXYqRAsc1QMp3SfVEAwjMp9o-o=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "OverSimplified",
+          "description": "Explaining things in an OverSimplified way\n\n"
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "1444635427",
+        "subscriberCount": "9700000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "33"
+      }
+    }
+  ]
+}

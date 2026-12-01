@@ -131,6 +131,7 @@ log what they changed — even when they say nothing.
 - Backup the project before the first write; scope every write to the named sequence; never touch A1 voice effects.
 - Sequences they pre-make are often 60.00 fps for 59.94 footage — set 59.94 while empty.
 - Keep improvised jokes; cut retakes, stumbles, dead air (channel standing rule since 2026-09-25).
+- Reaction / talk raws keep EVERY line he said, in his order: only pre-roll, stumbles (last take wins), dead air and lines a brief bans go, each listed with its reason. An edit brief asks for the WHOLE timeline in one go: no pilot gate, any intro question asked at the end. On-screen labels only from his words (Affan 2026-12-01, video 48: "you removed the whole intro ... should have been at least 5-6 minutes"; memory `feedback-reaction-keep-his-lines-deliver-full`).
 - Fetch YouTube B-roll yourself, H.264 (`memory/feedback-youtube-sourcing.md`); name what you pull first.
 - Higgsfield credits only with approval (`memory/reference-higgsfield-connector.md`).
 - Nothing lives only in chat: `projects/<job>/RUN.md` with a ▶ STATUS block; lessons → LESSONS.md; every job in `JOBS.md`.

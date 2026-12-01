@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "wXy6Jc-CaiogfTMCetJ3Nq_7dE0",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "r8oT-EaFIp0tVP_TwBJdF3tQaHU",
+      "id": "UCkS8bfIrm38QCSQeOqRxR4A",
+      "snippet": {
+        "title": "Hannah Stocking",
+        "description": "Today is the greatest day of my life. ",
+        "customUrl": "@hannahstocking",
+        "publishedAt": "2013-09-26T17:55:07Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_k3wkPW7g3Z1G_Cq0cRnQ8ksFKxoHw3dfMtI5f57VQO-A=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_k3wkPW7g3Z1G_Cq0cRnQ8ksFKxoHw3dfMtI5f57VQO-A=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_k3wkPW7g3Z1G_Cq0cRnQ8ksFKxoHw3dfMtI5f57VQO-A=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Hannah Stocking",
+          "description": "Today is the greatest day of my life. "
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "5123379045",
+        "subscriberCount": "10400000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "1137"
+      }
+    }
+  ]
+}

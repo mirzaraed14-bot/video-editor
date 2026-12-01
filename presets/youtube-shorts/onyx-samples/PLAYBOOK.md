@@ -1,6 +1,7 @@
 # Onyx sample Shorts: THE PROCEDURE
 
 From a host's "yes" to a finished sample Short plus Affan's reaction video, ready to email.
+**2026-11-27, Affan: NO MORE FACE-CAM REACTIONS.** "I really don't want to do these reaction videos because they get ignored like I would say 95% of the time"; on the before/after replacement: "that's a good idea actually so I don't have to record anything". The reaction (§ 7) is replaced by a code-built BEFORE/AFTER review (their Short, 2-3 on-screen pointers, then our sample; no recording from Affan), kit `kit/before-after/` (pilot: Double Coverage). The email after the yes is S7 in `my-businesses/onyx-email-formats.md`. Funnel that drove it (11-27): 38 samples, 21 approvals, 1 client.
 Numbers and look: [README.md](README.md). Lessons: [LESSONS.md](LESSONS.md) (its last section, "Standing rules", is the short list).
 **What's live right now and the job history: [JOBS.md](JOBS.md)** (▶ STATUS at its top).
 

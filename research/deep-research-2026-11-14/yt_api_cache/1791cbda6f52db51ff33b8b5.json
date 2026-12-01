@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "ySKLU0Rk4Su9F9BkT21XA4qHR2A",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "A4S1l2aB22xjz07UmchEK_wMvb8",
+      "id": "UC_k6e2PPDUnxEdMJC9Q044g",
+      "snippet": {
+        "title": "Adam W",
+        "description": "Adam W",
+        "customUrl": "@adamw",
+        "publishedAt": "2015-10-04T00:45:46Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/buX9y9Ml0MixrkSl5kyMVKskdu9GRS3wf2a8BGbFY4mE5QWOrIkaDMX8i_OlnjRwwlFqQDvYKA=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/buX9y9Ml0MixrkSl5kyMVKskdu9GRS3wf2a8BGbFY4mE5QWOrIkaDMX8i_OlnjRwwlFqQDvYKA=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/buX9y9Ml0MixrkSl5kyMVKskdu9GRS3wf2a8BGbFY4mE5QWOrIkaDMX8i_OlnjRwwlFqQDvYKA=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Adam W",
+          "description": "Adam W"
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "19912042385",
+        "subscriberCount": "21000000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "1224"
+      }
+    }
+  ]
+}

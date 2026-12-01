@@ -1,0 +1,55 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "Et2msDLZdl037X0bB1ThHrXP8ak",
+  "regionCode": "PK",
+  "pageInfo": {
+    "totalResults": 50,
+    "resultsPerPage": 1
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "1YHCFx3fFGVV_yKZaZvkrI3QXv4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "j2TinDauTEI"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-23T04:23:24Z",
+        "channelId": "UCMwJJL5FJFuTRT55ksbQ4GQ",
+        "title": "Rockstar is f*cked..",
+        "description": "Asmongold reacts to GTA 6 voice actress Lexie Shoaibi's controversial TikToks about men, sparking backlash against Rockstar ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/j2TinDauTEI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/j2TinDauTEI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/j2TinDauTEI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/j2TinDauTEI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/j2TinDauTEI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Asmongold Clips",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-23T04:23:24Z"
+      }
+    }
+  ]
+}

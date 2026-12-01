@@ -2,6 +2,17 @@
 
 Set by Affan on Mon 23 Nov 2026. Every lane manager reads this at the start of each day's work.
 
+## Week of Mon 30 Nov: 91 uploads a week (about 13 a day)
+Today's list (Mon 30 Nov):
+
+| Lane | Today |
+|---|---|
+| English | 1 long-form: research on the PC, edit on the Mac. 2 English Shorts cut from it (Mac). Maybe a batch of 7 more longs to record for the week. |
+| Abundance Wisdom | 3 Shorts: GTA 6, Harry Potter (the Bonnie Short, unless something better turns up), and Michael Jackson. MJ needs a NEW angle: the last variant didn't perform. Compare MJ against IShowSpeed to find the more viral angle today. |
+| Urdu | 1 Short |
+| Onyx | 7 organic reels for Affan to record, posted one a day. Also: the faceless-review email numbers, follow-ups for everyone who hasn't replied, and 20 new emails today. |
+| Afterhours (GTA) | 1 Short on the news that people are now playing GTA 6 on PC. GTA Shorts only go viral as news, played menacing and funny. |
+
 ## The goal
 Push as hard as possible until the end of 2026 and make as much money as we can: more videos, more Onyx clients, more channel revenue. Quality is not traded away. In his words: "if I compromise on the quality like we can make 150 videos per week and none of them will go viral".
 
@@ -40,6 +51,12 @@ Urdu (@affanwizu) has reached 50K followers, the goal for the year. Now go all o
 | Advisor | **Fable** | One or two calls per video, at the topic-and-hook lock and the final review |
 
 Each advisor call re-reads the whole session uncached, so call it from small, fresh sessions, never from a giant one.
+
+**From Mon 30 Nov (Affan's rule, standing):**
+- **Research and idea sessions run on Opus:** finding the topic, the angle, the hook, the script, the sources.
+- **Editing runs on Sonnet in a NEW session.** Start it only when Affan gives the prompt to start editing. Never edit inside the research session.
+- **Fable is the advisor.**
+- In his words: "all the research based sessions will be running on Opus and all the execution AKA the editing will be running on sonnet and Fable will be used as an advisor".
 
 ## Budget: the real constraint
 Weekly cap: about $2,150–2,450 of usage, so **1% ≈ $22**. The meter read about $27 per 1% on 23 Nov, so older percentages based on $22 run about 20% high. Lean per-job costs, measured in October (memory: `reference-usage-costs`):

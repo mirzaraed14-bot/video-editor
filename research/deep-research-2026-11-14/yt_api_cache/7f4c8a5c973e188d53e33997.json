@@ -1,0 +1,48 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "u7oXtE4GLRGiLO10N01poF8sBZU",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "8cl7izE8rcYb9qR3s-K23AfC3fw",
+      "id": "UCMCzQGnRBx29bemSKM4nA4w",
+      "snippet": {
+        "title": "Colin Amazing",
+        "description": "That's Amazing's little brothers Colin and Owen are \"amazing\" at almost anything!\n\nMake sure to subscribe and turn on the bell notifications!",
+        "customUrl": "@colinamazing",
+        "publishedAt": "2019-08-09T16:00:13Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_nLbAkZAEw1SXPyW0SzKIBpFQFZeylXWo08B8agE2iPouQ=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_nLbAkZAEw1SXPyW0SzKIBpFQFZeylXWo08B8agE2iPouQ=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_nLbAkZAEw1SXPyW0SzKIBpFQFZeylXWo08B8agE2iPouQ=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Colin Amazing",
+          "description": "That's Amazing's little brothers Colin and Owen are \"amazing\" at almost anything!\n\nMake sure to subscribe and turn on the bell notifications!"
+        }
+      },
+      "statistics": {
+        "viewCount": "16535058690",
+        "subscriberCount": "16400000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "294"
+      }
+    }
+  ]
+}

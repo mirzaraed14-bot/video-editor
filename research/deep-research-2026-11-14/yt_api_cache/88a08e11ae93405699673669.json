@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "k2g8GpHPSO1XoKX53Bf1Gn_mYtY",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "od492_jJcB4mLirm83KhmjpDlYw",
+      "id": "UC5gxP-2QqIh_09djvlm9Xcg",
+      "snippet": {
+        "title": "Alan's Universe",
+        "description": "⭐️ NOW PLAYING ON NETFLIX\n",
+        "customUrl": "@alanchikinchow",
+        "publishedAt": "2020-02-03T21:46:56.654258Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/lA3SEmZbetaDHX6K4BlrWRpNLfJh5pT74-DZWpvKueB3wpoD6RhkxpxVfbnUBoExK2ctCQ7Pjw=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/lA3SEmZbetaDHX6K4BlrWRpNLfJh5pT74-DZWpvKueB3wpoD6RhkxpxVfbnUBoExK2ctCQ7Pjw=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/lA3SEmZbetaDHX6K4BlrWRpNLfJh5pT74-DZWpvKueB3wpoD6RhkxpxVfbnUBoExK2ctCQ7Pjw=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Alan's Universe",
+          "description": "⭐️ NOW PLAYING ON NETFLIX\n"
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "65299534473",
+        "subscriberCount": "104000000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "1845"
+      }
+    }
+  ]
+}

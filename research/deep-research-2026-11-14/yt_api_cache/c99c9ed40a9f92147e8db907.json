@@ -1,0 +1,21 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "d9BHETybzI2u7zoJO2ssleU-LNg",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "4VsUAnOujfjmJUXC4yfTfT64Eas",
+      "id": "b0y6iNlO9tg",
+      "statistics": {
+        "viewCount": "612810",
+        "likeCount": "18772",
+        "favoriteCount": "0",
+        "commentCount": "108"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 1
+  }
+}

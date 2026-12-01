@@ -1,0 +1,50 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "VvgzF40O4x33QYZxnvJbX07e5Uo",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "NdwcPeyzpYzbwj_jUZK5fIxoezY",
+      "id": "UCfdNM3NAhaBOXCafH7krzrA",
+      "snippet": {
+        "title": "The Infographics Show",
+        "description": "Facts are fun, but most are presented in boring and badly edited videos. The Infographics Show focuses on making animated motion infographic videos, made in a fun and entertaining way. \n\nSoftware that we use: Adobe Audition for voice recording, Adobe Illustrator for dealing with vectors, and Adobe After Effects for animation. \n\nIf you want to sponsor a video or discuss any other business-related things, you can get our email below.\n\n",
+        "customUrl": "@theinfographicsshow",
+        "publishedAt": "2011-02-26T21:19:36Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_lXfGenrTAobxcy-fKXlzwvp7w2l7IlLOVk0jS7NUZZTGQ=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_lXfGenrTAobxcy-fKXlzwvp7w2l7IlLOVk0jS7NUZZTGQ=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_lXfGenrTAobxcy-fKXlzwvp7w2l7IlLOVk0jS7NUZZTGQ=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "The Infographics Show",
+          "description": "Facts are fun, but most are presented in boring and badly edited videos. The Infographics Show focuses on making animated motion infographic videos, made in a fun and entertaining way. \n\nSoftware that we use: Adobe Audition for voice recording, Adobe Illustrator for dealing with vectors, and Adobe After Effects for animation. \n\nIf you want to sponsor a video or discuss any other business-related things, you can get our email below.\n\n"
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "7061424648",
+        "subscriberCount": "15500000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "6416"
+      }
+    }
+  ]
+}

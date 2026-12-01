@@ -1,0 +1,88 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "mLQDsQeyfAhkk2K-a-6IeUZu9LI",
+  "pageInfo": {
+    "totalResults": 2,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "w_SV_tzU1DdYveTJYwdK8-XC2eo",
+      "id": "UCVkzm9Hy6TMV5WvoHsLkkbA",
+      "snippet": {
+        "title": "ARAKO TV",
+        "description": "Observations, Opinions, Advice, Comedy & Entertainment. Hopefully helping and inspiring a few on the way.",
+        "customUrl": "@arakotv",
+        "publishedAt": "2020-06-02T18:14:22.422333Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_l086v4gWQySBlgRqyJ5iSarE4oZ8UwenQSJj7sH6cMJlQ=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_l086v4gWQySBlgRqyJ5iSarE4oZ8UwenQSJj7sH6cMJlQ=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_l086v4gWQySBlgRqyJ5iSarE4oZ8UwenQSJj7sH6cMJlQ=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "ARAKO TV",
+          "description": "Observations, Opinions, Advice, Comedy & Entertainment. Hopefully helping and inspiring a few on the way."
+        },
+        "country": "ES"
+      },
+      "statistics": {
+        "viewCount": "996729668",
+        "subscriberCount": "1200000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "1033"
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "etag": "9hzXKY58IXsaw2WGUhFt4ajE6FY",
+      "id": "UCMwJJL5FJFuTRT55ksbQ4GQ",
+      "snippet": {
+        "title": "Asmongold Clips",
+        "description": "The official Asmongold Clips channel for all of his shorter stream content (Highlights, Reactions & More). Asmongold Clips is owned by Asmongold and run by Daily Dose of Asmongold, with the main goal of bringing you the best moments from the stream.\n\nContacts:\n► https://twitter.com/DAsmongold\n► dailydoseofasmongoldyt@gmail.com\n",
+        "customUrl": "@asmongoldclips",
+        "publishedAt": "2021-12-11T13:51:33.297594Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/bhaGFNhcwX1Cd0BwafhAvgrk5Aiw7w6NwmuJD8EOURPt07ZALmxCuM7W7FHHeQGa6OOJxpxG-Q=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/bhaGFNhcwX1Cd0BwafhAvgrk5Aiw7w6NwmuJD8EOURPt07ZALmxCuM7W7FHHeQGa6OOJxpxG-Q=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/bhaGFNhcwX1Cd0BwafhAvgrk5Aiw7w6NwmuJD8EOURPt07ZALmxCuM7W7FHHeQGa6OOJxpxG-Q=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Asmongold Clips",
+          "description": "The official Asmongold Clips channel for all of his shorter stream content (Highlights, Reactions & More). Asmongold Clips is owned by Asmongold and run by Daily Dose of Asmongold, with the main goal of bringing you the best moments from the stream.\n\nContacts:\n► https://twitter.com/DAsmongold\n► dailydoseofasmongoldyt@gmail.com\n"
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "3933325901",
+        "subscriberCount": "1900000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "4832"
+      }
+    }
+  ]
+}

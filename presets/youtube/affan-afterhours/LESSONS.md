@@ -882,3 +882,82 @@ tag, SFX and body bed, and every punch-in; nothing disabled, no keyframes, no ef
 - **"caps" + a sequence tab, then "both are ABW 11"** = English captions on each named sequence, his last cap (4 words), one job folder per sequence (`projects/abw11-seqNN-short/`).
 - **A job rebuilt by `presets/instagram/affanwizu/sequence_reference.py` has no `brief/tracks.txt`:** `workflows/sequence-captions.py srt` now falls back to `transcript/sequence.json` (both SRTs byte-identical either way; Seq 21 unchanged).
 - **With Premiere open, large-v3 on the CPU floor can't load (mkl_malloc at 7 GB free):** run GPU-only, `WHISPERX_NO_CPU=1 WHISPERX_COMPUTE=int8_float16 WHISPERX_BATCH=8`, under the ASR lock (abort if busy) and `lock.sh gpu`.
+
+## 2026-11-26 · GTA 41 take 2 v2 FULL build (B044-B101 after his "Yes, build it all" on the pilot)
+Build lessons (his verdicts on the full cut go below when he reviews it):
+- **A reel crop is taken from the function that cut the mezz, never re-derived.** The chunk framework's own `column_crop` used the banner crop after obs 549.25, a 5 % zoom that lost the reel top. It was caught against mezz/reels4 (44-47 dB vs 12-17 dB). Change: `take2/v2/cut/lib.py` now mirrors `ve_common.reel_crop`.
+- **Enlargements frame the REFERENT, never a body; children are never in an enlargement; a window never cuts a baked caption mid-word.** Found on the bikini phone punch, the wound, the pantsless man with kids at the bottom, the register and the runner. Change: those became a column callback freeze or a landscape WIDE card instead of a portrait punch. Rule in `take2/v2/cut/chunks/c1/GATE.md` § Rules, used by every chunk.
+- **A streamer label shows only while that streamer's cam is on screen; it sits clear of the caption pill AND the face** (re-measured on the true crop; three streamers lean in, so their labels moved to the top of the cam). A label hides under a caption HL it touches. Change: `take2/v2/cut/labels/`, B2a's placement.
+- **A WIDE card is at most the pilot size (1136x646 with an 8 px border)**: the 1496 px Chrome card covered the face-cam box. Change: `v2/assets/wide/B090_chrome_crash_1136.png`.
+- **No overlay (label / HL / card) sits over a whip; an HL starts no earlier than its freeze.** Change: `take2/v2/premiere/full/build_plan.py` `whip_fit` + check_offline.
+- **A freeze insert holds the face-cam box (the held camera frame)** instead of blinking it off. Change: `take2/v2/cut/build_edl.py`.
+- **The screen recording carries his cursor + Instagram's volume popup**; cleaning them was the longest step. Take-1 donor frames beat inpainting (R070 smear 21.8 -> 37 dB). What can't be cleaned leaves faint ghosts (R270, R214). **Ask him to hide the cursor and keep the mouse off the player when recording reels.**
+- **Status:** delivered 26 Nov ~11:25 PKT as "GTA 41 - NPC Reactions take 2 v2 full", 18:44; his review is pending.
+- **His verdict on the full v2 (26 Nov): "overall his video is much better"**, with notes:
+  - the uncanny meme: "just gray my face, don't freeze my video" -> a live grey face, no freeze-frame inserts (change: REACTION-STYLE);
+  - "censor words not full sentences" -> the bleep covers the word only;
+  - "censor fuck" -> every f-word bleeped;
+  - "no bg funny music from epidemic" -> reactions get a funny Epidemic bed;
+  - "emphasis cut zooms need to be a lot more" -> the KSI+ move budget (<= 5.5 moves / min, >= 70 % at 1.00) is too low for him;
+  - "intro bad"; "'I wonder' cut is abrupt" -> natural endings beat a mid-vowel cut.
+
+- **Take 2 thumbnail pick (27 Nov): the laugh version, "remove the pimple on my cheek".** → a laugh from elsewhere in the video beats the
+  moment's real (shock) reaction for him; pimples are removed from his face, moles stay. Files: `REACTION-THUMBNAILS.md` § 13, `GTA 6/FEEDBACK.md`.
+- **His v3 notes (27 Nov ~08:10), verbatim:** "The background music has to be cut when the cut zoom takes place to make it more emphasized and also when I'm reacting to the actual video and the video is being played definitely cut out the music like completely and turn the volume down like -3db the music is kinda overtaking my voice and also clean my voice out it has echo".
+  - The rules:
+    - The bed drops out HARD on every cut zoom and returns at the cut back.
+    - It is OFF whenever a reel is playing.
+    - It plays only under his talking and the freezes.
+    - It sits ~16 LU under his voice (13.4 was too loud).
+    - His voice gets a de-reverb (camera mic in his room = echo).
+  - Changes: v3 A7 Level keys; DeReverb on every A1 piece (`take2/v2/premiere/v3/`). Goes into REACTION-STYLE when it is next revised.
+- **Also found by the v3 frame review:**
+  - A 1.50 zoom must not cut his hair crown by more than ~20 px; the window moves up, else use 1.30.
+  - A zoom ends before his face drifts more than ~300 px off-centre.
+  - Readable f-words in a reel's own subtitles get masked too, as overlay patches in the subtitle's style.
+
+
+- **2026-11-27, video 45 (Mandy + writer drama script): no outlet tags, and theory is allowed.** His words: "And don't be a little softy like say the facts as they are I don't want no according to this apparently that like we have hard facts here and I want to make a video around that and I want to theorize a little bit as well".
+  - Change made: a brief rule ("REPORTED: state it naming the outlet") was overridden. Every fact is said flat, unprovable details are cut, and three short theory beats open "my theory" / "my bet" (READ-ALOUD.md draft 3).
+  - File: `X:/Claude Projects/GTA 6/research/drama-mandy-writer-2026-11-27/READ-ALOUD.md`; FEEDBACK.md 2026-11-27; memory `feedback-no-hedging-confirmed-facts.md`.
+  - For the next brief: write "flat, no outlet tags; cut what we can't stand behind; his theories opened as his", not "name the outlet".
+
+- **2026-11-27, video 46 (challenge pitch): helper agents slipped on the standing rules.** One browser helper let ~3 s of a YouTube video play before its pause held (breaks work-in-silence); two wrote a scratch file to the C: temp dir (deleted); one clicked in the shared browser pane while another session drove it.
+  - Change made: none yet in code. For the next brief: tell every browser helper to load pages with playback blocked (read the transcript panel or the page text, never press play), to set its temp dir on X:, and to open its own tab instead of clicking in a pane another session uses.
+  - File: JOBS row 46; the session's report.
+
+- **2026-11-28, video 46 (challenge pitch): a mechanic-first filter produced textbook ideas.** His words: "your ideas are not that good ... the viral ideas are soo good such as live a normal life video yours are text book fricking ideas and you did all that effort just to give me that look at the viral ideas how all of them peak curiosity 'oh i never thought of that i want to see'".
+  - Change made: re-pitch on a curiosity-first filter (the premise first, then possible / not done / stakes as checks); memory `feedback-gta-ideas-curiosity-first.md`.
+  - For the next idea brief: open with "would a viewer say 'I never thought of that, I want to see it'?" and the 1M+ curiosity winners as the bar, before any feasibility work.
+
+- **2026-11-28, video 45 (Mandy drama): the style for a scripted face-cam talk = KSI+ cutting mixed with the pink poster cards.** His words: "Also one more thing I want before I start recording this is a file which basically explain the explains the editing style of this video I want a kind of like a mix of the KSI plus editing style that we executed recently and the normal style the motion graphics pink motion graphics that we do like a mixture so I want a handoff file or something so that my Mac can handle it because I'm very low on usage here so I'm going to be editing this video there".
+  - Change made: the Mac handoff `X:/Mac-handoff/GTA/video-45/HANDOFF.md` sets the mix with numbers. Defaults he must confirm (§ 8), above all the bed dropping on the 1.50 zooms only, not on every zoom (his GTA 41 note).
+  - After his review of the Mac edit: write his KEEP/NEVER verdicts here, and settle the bed-drop rule in REACTION-STYLE. **Settled 28 Nov: "Big zooms only"** (the bed drops on the 1.50 zooms, never the 1.30 steps); REACTION-STYLE should carry it at the next KSI+ job.
+
+- **2026-11-30, video 46: an Instagram helper loaded one page without a fresh pace.sh slot** (its call passed a stray "." argument, so the pacing call failed silently).
+  - Change made: none in code. For the next brief: a helper checks pace.sh's exit status before every Instagram load and stops if it fails.
+
+- **2026-11-30, GTA 41 (KSI+ reaction): the intro graphics and editing were "not good at all".** His words: "and also make sure that you properly learn the ksi+ style there are still a few things that can be better such as the into graphics and editing concepts because the previous reaction video intro editing you did was not good at all".
+  - Misread: his 26 Nov "intro bad" was answered in v3 by cutting the highway-ambush story (Q5 offered only keep/cut the story). The graphics and editing of the opener were never offered as the problem.
+  - The hub's frame read (`projects/gta6-npc-organic/take2/v2/opener/opener_compare.jpg` vs KSI+ `research/ksiplus-style-2026-11-23/frames/MgNMUQz5H5Q/hook_0-15_2fps.png`):
+    - plate: ours is a thin, see-through cloud texture; KSI+'s is a dense, photoreal explosion with smoke and debris filling the frame behind him;
+    - title: ours is small and parked to his right (about a third of the width); KSI+'s words run the full width, each line about a quarter of the frame tall, stacked across his body with him in front;
+    - push: ours crops the title off the right edge ("GT", "FUNN") and lands on him looking down; KSI+'s push lands on his face with the giant letters still filling behind him;
+    - performance: KSI+ talks big and gestures through the opener; ours reads calm (a recording note for him, not an edit fix).
+  - Change made: a study chip (30 Nov) re-reads all 7 local KSI+ openers and the body's editing concepts, then writes REACTION-STYLE v2 with a buildable § INTRO. For the next follow-up: ask which layer is bad (content / graphics / editing / sound).
+
+- **2026-11-30, video 48 (KSI+ reaction, pilot build): five build mistakes found by checking the rendered frames, not by reading the code.** Pilot = opener + first 75 s; Affan's intro verdict is still pending, so these are build lessons, not his notes.
+  - Title legibility: with him matted in front, "PC" and "DRAMA" were half hidden behind his head and torso. Change made: the line positions were chosen by a numeric visibility search against the matte (each word at least 85 % visible), then re-checked on a sheet. File: `projects/gta6-pc-didnt-wait/work/opener/opener48.py` (layout '2').
+  - Cards clipped at their own edge twice (the MY BET line and the "60+ FPS" label of the fact card). Change made: text-fit loops that shrink the type until it fits the card, then a frame check on the card's last words. File: `work/opener/scene48.py` (`bet_card`, `fact_card`).
+  - A swear word on a post (a poster's "Holy shit!") sat in the first post stills. My first blur silently did nothing (the system Python had no OpenCV), and only the OCR re-sweep caught it. Change made: `work/opener/privacy_sweep.py` OCRs a frame every ~1.7 s of every rendered scene after EVERY re-render and lists links, repo or download words, handles, swears. Rule: no blur is done until the sweep comes back clean.
+  - The counter card first showed the clip's earliest readout (21.8 / 130.8) while he says "21 ... 128". Change made: the card uses the crop whose numbers match his words (21.4 / 128.4), with the highlight landing on each number as he says it. File: `work/opener/scenes48.json` (G11). Rule: a number on screen must equal the number he says.
+  - A re-render must go to a new path before it is re-placed (`scenes_v2/G11.mov`), same as the lab-notes frame-index rule.
+  - Found by an advisor review of my own renders after the first pass (v3 rebuild, same day): a censored swear ("f*cking") still readable on a post, because my sweep regex had no pattern for an asterisk and, worse, the first sweep read the OLD render folder; the encode used the default colour matrix (a measured 2.7-level shift against the camera at the face cuts); some graphic entrances had no SFX; the punch-in stills had no UNOFFICIAL label; the whip-out showed the room between two posts; a zoom sat on a span where he reads. Change made: sweep regex widened and pointed at the live folder, explicit bt709/tv on every decode and encode, an entrance-by-entrance SFX list reconciled against `scenes48.json`, pills on stills, the whip smears the previous scene, zooms only where his eyes are on the lens. Rule: after any re-render check that the checker is reading the NEW files.
+
+## 1 Dec 2026 — video 48 (GTA 6 PC drama): "you removed the whole intro and lots of bits, I have no full video"
+- **Lesson:** on his off-the-cuff reaction raws the spoken lines ARE the content; the warm-up carries his thesis. A generic "relevant != necessary" kill rule + an agent flow review cut 6.4 min of speech to 3:55, deleted the warm-up (so only the "these videos are fake" lines were left), and the pilot gate meant he came back to no video. → **Change:** `work/cut/build_cuts_v4.py` keeps every line in his order; kills only pre-roll, stutters (last take wins), dead air >= 0.65 s and lines a written brief bans; every remaining kill is listed with its reason. Result 6:22. → Owners: `projects/gta6-pc-didnt-wait/work/cut/PLAN-v4-fullbuild.md`, memory `feedback-reaction-keep-his-lines-deliver-full`.
+- **Lesson:** labels I add must come from his words. UNVERIFIED pills on every post and a "25 verified / 60+ unverified" card (from a script he never recorded) turned "alleged, I'm not confirming any of this" into a verdict. → **Change:** `scene48.py` has no VERIFIED/UNVERIFIED text; `ALLEGED` (his word) on the post, UNOFFICIAL only on leaked-build footage.
+- **Lesson:** do not stop at a pilot when he has said he needs the video on his return; deliver the whole timeline (cut + sound + graphics), ask the intro question at the END. → **Change:** build order in `PLAN-v4-fullbuild.md`.
+- **Lesson:** a CG fire plate behind the opener reads fake (41: "not good at all"; 48: "half baked"). → **Change:** `opener48.py --plate posts` (the posts he reacts to fired back to back, dark, hot-tinted), push x1.55 so the title stays readable. Whether he likes it = open.
+- **Lesson (tooling):** a mechanical ASR review of the SPLICED cut (`work/cut/review-mech/v4/`) found 11 leaked/clipped words the aligner timestamps hid; run it on every cut before graphics. The reviewer must use medium.en and the RAM gate while he edits in Premiere (his Premiere crashed on parallel large-v3 on 14 Nov).
+- **Lesson (hub):** the pilot gate that left him with no video came from the hub's own edit brief (chip task_65a67f64: "PILOT = opener + first 60-90 s to him before the graphics go on the rest"), not only the session. → **Change:** EDITOR § 6: an edit brief asks for the whole timeline in one go; any intro question is non-blocking and asked at the end.

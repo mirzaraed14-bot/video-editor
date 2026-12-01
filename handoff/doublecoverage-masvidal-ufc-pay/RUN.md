@@ -3,7 +3,25 @@
 Job folder for the sample. Research files: `projects/_onyx-doublecoverage-2026-11/research/` (API data, transcripts, searches,
 CANDIDATES.md). Sequence: `SEQUENCE.md` here. Brief + teardown: `BRIEF.md` here.
 
-## ▶ STATUS 2026-11-26 ~07:00 PKT: AFFAN'S OK RECEIVED, BUILDING (YouTube look, H1 + O1). Not rendered yet.
+## ▶ STATUS 2026-11-26 ~13:10 PKT: DONE, v8 = FINAL (YouTube look, H1 + O1), main QC + Opus cold read done (0 blockers). NOT SENT (the email session sends).
+- **Final:** `outputs/doublecoverage-masvidal-ufc-pay.sample-yt.final.mp4` (= v8), 39.44 s, 1182 f, 29.97 fps, -12.1 LUFS / -1.7 dBTP. Copy (byte-identical,
+  checked): `X:\Claude Projects\Exports\doublecoverage-masvidal-ufc-pay.yt.final.mp4`. Proof sheet beside the final. Fallback: `...v6.keep.mp4`.
+- **Main QC of the EXPORTED v6 (the Sonnet builder's first export), then one fix round, then QC of v8.** v6 defects found and fixed in v8: "percent" cut to "per-"
+  on the first 60 (dropped, P3 out 41.374), a 0.2 s inhale at frame 0 (P1 in 105.572), FURY broadcast sign half-cut in the S11 bottom (new clean Fury
+  slice), captions off the split seam (seam moved to the caption base y846, Affan's rule), hook punctuation restored (BUDGE. UNTIL...), ESPN back card
+  moved inside y200, $20M card ghost before the cut, PAY PER VIEWS, weaker sharpen on the two 720p boxing shots.
+- **Checked on v8 by main:** whole-file large-v3 ASR (full wording as planned, only ASR mishears "20 years", "we went"), 12 transition strips (no stray frame,
+  no ghost), 1:1 crops of S11 and the ESPN stack, hook on frame 0 with the stop and ellipsis, first sample near zero. Earlier (same pipeline): audio xcorr 0 ms
+  and base-frame lag 0 frames at S1/S5/S8/S11/S13, cue_check PASS (8 cues, phone band -19.5 dB), ebur128 -12.1 / -1.7.
+- **Known, accepted (low):** the P3 tail keeps about 25 ms of the "per" aspiration (HF -42 dB, 25 dB under the voice, under the 15 ms crossfade) after "sixty";
+  S11 top face hair sits 5-10 px from the panel top (source framing, not cut); Bud Light / Coca-Cola venue strips show at the top of the S11 bottom panel and
+  sit behind the card title; Dana White's lips move while Masvidal's voice plays (cutaway); limiter pinned 287 samples in 30 events (0.015 %), inaudible.
+- **Opus cold read (fresh Opus subagent, file + checklist only): 0 blockers.** PASS on hook, cut, captions, graphics timing and facts, transitions, loudness, measured lip sync. Items and my rulings: captions over B-roll faces (S12 bandana close-up, S3 announcer) = ACCEPTED, the caption base is constant by Affan's rule and his 2026-10-31 note allows a caption on the mouth of a full-bleed face; the translucent $20M card over Fury's cheek at 7.0-7.6 s = accepted (the pan moves under a fixed card); EA SPORTS logo on the cage at 0.6-2.0 s = arena signage, accepted; a natural 0.50 s pause at 16.8-17.3 s inside one piece = accepted (never cut him mid-phrase); the second $20M card lands about 7 frames (0.23 s) after the spoken "twenty" = known, NOT fixed (the one fix round is used); "SO THEY WENT WITH" vs "so we went with" = ASR disagreement, "they" is the meaning.
+- **For Affan to LISTEN to (nobody has heard it):** v8 at 11.2-11.4 s, the end of "about sixty" before "Unfortunately". The cut was ruled at source 41.335, the builder used 41.374, and the two ASR passes split between "60" and "six" there. If it sounds clipped, the fix is P3 out = 41.335 and a full re-run (a picture round, about 35 min).
+- **His call (design):** the seam sits at y846 = the caption base (his rule), so the S11 top panel is about 44 % of the frame where the look's README says 56-57 %, and his hair touches the panel top. Fallback if he dislikes it: seam = caption base = 1092 (the Ruslan setup).
+- **Paperwork done:** cost row in JOBS.md ($77.58 = 3.53 % of the week, session-cost.py session 1f0b6282, subagents included), locked predictions in the engine's RESULTS.md (PLAYBOOK step 5), reaction prep note in BRIEF (REACTIONS-LEAN needs his OBS file first; nothing else can run). File identity re-checked after the Opus read: final = v8 = Exports copy (same md5), no python/ffmpeg running. No email, no show-notes row, no Barbell Logic.
+
+## (previous) STATUS 2026-11-26 ~07:00 PKT: AFFAN'S OK RECEIVED, BUILDING (YouTube look, H1 + O1). Not rendered yet.
 - **The OK (direct, in this session, 2026-11-26 ~06:45 PKT):** "OK, build it" (answer to "OK the Masvidal sequence as written (H1 + O1), or
   switch to H2?"). Look: YouTube only (the week plan's "one look"; no IG feed to aim at).
 - **Build source:** `raw/masvidal-ep.mkv` = the chapter video (VP9 1920x1080, 29.97) with its audio padded to start at pts 0 (PCM 48 kHz).
@@ -72,3 +90,5 @@ posting daily has fixed that. My inference, not checked: someone (in-house or an
 - 2026-11-26 ~05:15: chapter video (21:30-26:05, 1080p) in; 28 frames checked; cold read (Sonnet) found 9 defects, all fixed in
   SEQUENCE v2; the 4 remaining candidate Shorts stopped in the queue. Waiting for Affan's OK.
 - 2026-11-26 06:50-09:00 (Sonnet builder): cut (8 pieces; four drops not clean on envelope/spectrogram -> fallbacks), caption transcript force-aligned per piece + hand pins (retime.py), ESPN page captured (page-record --full) and sentences copied verbatim, B clips cut to yt/assets/broll/cut-*.mp4, faces scanned, grade tuned on two stills (Ruslan-style gentle look), v1/v2 picture renders (machine memory errors: retry loop in run_all.sh), v3 in progress.
+- 2026-11-26 ~10:45 (Sonnet builder): v6 promoted to final (Exports copy + proof sheet). Fixes since v3: E2 + hand-pinned first words, whips into every shot, $20M cards redrawn big in the overlay, captions at one base y850 (cards re-laid above y800), S11 boxing clip moved off a camera cut, cue levels to phone -19.5 dB. Sonnet reviewer: 3 low items (cut-off FURY sign, watermark over logo, hook over logo), none fixed.
+- 2026-11-26 ~12:20 (Sonnet builder): fix round from main's QC: cut re-spliced (P1 in, P3 out), captions re-pinned, S11 bottom re-cut, per-shot weak sharpen, ESPN stack, seam 846, hook punctuation, S11 card timing; v8 promoted to final (v7 had the S11 top face too small/headroom issue, replaced by v8).

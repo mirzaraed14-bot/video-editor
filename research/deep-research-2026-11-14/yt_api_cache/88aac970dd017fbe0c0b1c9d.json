@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "7gCBMLcA17n_ZQd_8xvwZPYQtgg",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "b2QhTLboTAIcLmCJPcjzNOBbu2I",
+      "id": "UCsXVk37bltHxD1rDPwtNM8Q",
+      "snippet": {
+        "title": "Kurzgesagt – In a Nutshell",
+        "description": "Animation videos explaining things with optimistic nihilism since 12,013.\n\nWe’re a team of illustrators, animators, number crunchers and one dog who aim to spark curiosity about science and the world we live in. To us nothing is boring if you tell a good story.\n\nFor updates on our videos and other news from the kurzgesagt universe follow us on Twitter, Facebook, Instagram and LinkedIn.\n",
+        "customUrl": "@kurzgesagt",
+        "publishedAt": "2013-07-09T20:17:20Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Kurzgesagt – In a Nutshell",
+          "description": "Animation videos explaining things with optimistic nihilism since 12,013.\n\nWe’re a team of illustrators, animators, number crunchers and one dog who aim to spark curiosity about science and the world we live in. To us nothing is boring if you tell a good story.\n\nFor updates on our videos and other news from the kurzgesagt universe follow us on Twitter, Facebook, Instagram and LinkedIn.\n"
+        },
+        "country": "DE"
+      },
+      "statistics": {
+        "viewCount": "4031295353",
+        "subscriberCount": "25800000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "403"
+      }
+    }
+  ]
+}

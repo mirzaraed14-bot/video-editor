@@ -1,0 +1,50 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "hdbo93FuUqVRrlCEIyf69UhUkUw",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "ikuD6obRBwiwm-1sdhJ0b2DaPIQ",
+      "id": "UCQIUhhcmXsu6cN6n3y9-Pww",
+      "snippet": {
+        "title": "Jesser",
+        "description": "Subscribe?\n\n★FOLLOW ME ON SOCIAL MEDIA★\n●Twitter @Jesser\n●Instagram @Jesser\n\nBucketsquad Apparel - https://bucketsquad.com/\nBucketsquad IG - https://www.instagram.com/bucketsquadshop/\n",
+        "customUrl": "@jesser",
+        "publishedAt": "2012-07-09T14:47:06Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/pJe9dElbAj7ZlcGducMEoxfGWu5cKcwnmB7Qu1qKm_dzR0jukIV4myZUhj78P2nt0L3fPuA7rQ=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/pJe9dElbAj7ZlcGducMEoxfGWu5cKcwnmB7Qu1qKm_dzR0jukIV4myZUhj78P2nt0L3fPuA7rQ=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/pJe9dElbAj7ZlcGducMEoxfGWu5cKcwnmB7Qu1qKm_dzR0jukIV4myZUhj78P2nt0L3fPuA7rQ=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Jesser",
+          "description": "Subscribe?\n\n★FOLLOW ME ON SOCIAL MEDIA★\n●Twitter @Jesser\n●Instagram @Jesser\n\nBucketsquad Apparel - https://bucketsquad.com/\nBucketsquad IG - https://www.instagram.com/bucketsquadshop/\n"
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "15104301503",
+        "subscriberCount": "51600000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "1788"
+      }
+    }
+  ]
+}

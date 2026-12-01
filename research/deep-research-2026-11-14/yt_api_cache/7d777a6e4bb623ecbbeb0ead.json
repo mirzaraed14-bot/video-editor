@@ -1,0 +1,21 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "ZRc4U0G-BAKVkGiIGzqn-ho82KY",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "pbId3-gSDXru8oU3harDPgQfgrk",
+      "id": "QUBA-89NAn4",
+      "statistics": {
+        "viewCount": "1536386",
+        "likeCount": "37468",
+        "favoriteCount": "0",
+        "commentCount": "498"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 1
+  }
+}

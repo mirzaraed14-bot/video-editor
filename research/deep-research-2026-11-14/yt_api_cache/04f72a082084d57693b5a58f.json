@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "aq7PY3GrE-6PiC48c3V6zcfPCTQ",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "r0hTwAdV251OyIEQoH9voqcE9tQ",
+      "id": "UCT_CSXR_a20b1_fR6VMjp_A",
+      "snippet": {
+        "title": "Alix Earle",
+        "description": "a hot mess. ",
+        "customUrl": "@alixearle",
+        "publishedAt": "2022-07-02T03:04:50.935907Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/NakgWReEtPC02UpL7ymhpm95wBE8l_ieX_N10rB2Qh1o5pqjRnchMZZvgKu03Z5K5ehNsUWCQg=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/NakgWReEtPC02UpL7ymhpm95wBE8l_ieX_N10rB2Qh1o5pqjRnchMZZvgKu03Z5K5ehNsUWCQg=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/NakgWReEtPC02UpL7ymhpm95wBE8l_ieX_N10rB2Qh1o5pqjRnchMZZvgKu03Z5K5ehNsUWCQg=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Alix Earle",
+          "description": "a hot mess. "
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "37076911",
+        "subscriberCount": "381000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "436"
+      }
+    }
+  ]
+}

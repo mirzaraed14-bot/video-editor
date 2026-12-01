@@ -1,0 +1,76 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "iV0LdB0n0EShcAOgj2aDCKOSCck",
+  "pageInfo": {
+    "totalResults": 6,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "m7puOh1KRQvkLkUiPkFWO6fKzno",
+      "id": "UCAh-yAny8vwe3DW5XOgUuCw",
+      "statistics": {
+        "viewCount": "36787713",
+        "subscriberCount": "73600",
+        "hiddenSubscriberCount": false,
+        "videoCount": "119"
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "etag": "WbLE7SxmxPPbEZapH9Bav1pwGMI",
+      "id": "UCjRRxuI4_S7rlC1lzmwL_Ag",
+      "statistics": {
+        "viewCount": "242297591",
+        "subscriberCount": "155000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "303"
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "etag": "2MbVn8VM0PViyMl8bHxFsWfsHoY",
+      "id": "UCr-yePllQkuBSV6ccCpKDvw",
+      "statistics": {
+        "viewCount": "22286252",
+        "subscriberCount": "134000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "1849"
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "etag": "HXb7WDMVdkB9ZdLuD7l5AKMDSUs",
+      "id": "UCm8YgDXpUL-VR7kZhjHXRDQ",
+      "statistics": {
+        "viewCount": "193928016",
+        "subscriberCount": "602000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "132"
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "etag": "Yz253eiJxDEd-R3RbZsf-TW5Cc0",
+      "id": "UCdJSnxemih-PU8DNWIGNr_A",
+      "statistics": {
+        "viewCount": "18345538",
+        "subscriberCount": "36200",
+        "hiddenSubscriberCount": false,
+        "videoCount": "23"
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "etag": "SOBSlDxYm9GKT6eFYV6kWY-Pv30",
+      "id": "UCA9qGBjTJ5qppO5ayYbif4A",
+      "statistics": {
+        "viewCount": "183648008",
+        "subscriberCount": "336000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "69"
+      }
+    }
+  ]
+}

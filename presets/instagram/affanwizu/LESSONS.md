@@ -3,6 +3,11 @@
 Format: *lesson → change made → file*. Newest first. A lesson that repeats becomes a rule in
 `deep-talks-style.md` / `roman-urdu.md` / `PLAYBOOK.md`.
 
+## 2026-12-01: "remove the echo from my mic" (ABW11 Sequence 31)
+- **Lesson:** an echo request on a caption job is a voice clean-up of HIS cut, and the in-Premiere route (DeReverb on every A1 clip, as on the GTA 41 job) needs QE, which works only on the ACTIVE sequence. His active sequence was another job's ("GTA 48 - PC Didn't Wait"), and we never switch it. Then the bridge stopped answering mid-job (heartbeat fresh, ping timeouts), so the file could not be placed either.
+- **Change:** `dereverb_voice.py` (WPE + gentle late-echo suppression, level-matched) runs offline on the lossless A1 rebuild that `sequence_reference.py` leaves in `%TMP%/seqref_<job>/audio.wav`; the WAV is sample-aligned to the sequence, so placement is A3 at 00:00 + mute A1. Judged by measurement, never by listening: room floor in quiet frames, fastest decay rate, quiet-frame bin jumps (warble). Seq 31: floor -6 dB, decays ~40 % faster, no warble.
+- **File:** `presets/instagram/affanwizu/dereverb_voice.py`; job `projects/abw11-seq31-short/RUN.md`. Open: whether he wants it placed for him, and whether the strength is right by ear.
+
 ## 2026-11-26: voices on A2-A4 are not in the rebuild (ABW11 Sequence 26)
 - **`sequence_reference.py` rebuilds V1/A1 only.** Seq 26 (a two-character skit) had 12 of his recorded voice clips on A2-A4 (Premiere "Captured Audio"), which the A1-only cut would have left uncaptioned. Read `transcript/sequence.json` for `a` clips with `t >= 1` before transcribing; mix them in at their `s`/`i0` (ffmpeg atrim + adelay + amix normalize=0) and keep only the mixed cut in `raw/` (build.py and caption_qa refuse two files there).
 - **A skit that is all character dialogue gets no quotes** (quotes mark speech inside narration); said in the hand-off so he can overrule.

@@ -1,5 +1,7 @@
 # Onyx reactions: the LEAN recipe (2026-11-23)
 
+**RETIRED 2026-11-27 (Affan: no more face-cam reactions; see PLAYBOOK.md top note).** Replaced by the code-built BEFORE/AFTER review, kit `kit/before-after/`. Kept for reference only; do not start a reaction from this file unless Affan asks for one by name.
+
 **Affan, 2026-11-23:** "Samples can be heavy using sonnet as execution, reactions have to lean down." The week asks for 30 reactions, so
 each one is built in **ONE fresh Sonnet session**, target **≤ $18 API-priced (0.8 % of the week)**. Batch 9 measured **$106 a reaction
 (≈ 4.8 %)** with `workflows/session-cost.py` (split under "No longer done"). A reaction goes to ONE prospect with the approval ask.

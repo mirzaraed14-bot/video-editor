@@ -103,6 +103,12 @@ news or source quality had been checked. Each one then failed a line here.
 ## 3. Freshness and proof
 - [ ] **YouTube Shorts searched** for this beat at this angle (several phrasings), with view counts and publish dates
       written down. A prior Short of 100K+ on the same beat and angle = entry tax; spell out how ours differs, or kill it.
+      **Except our own old words (hub 27 Nov 2026, from `research/aw-mj-2026-11-27/TEARDOWN-v2.md` § 3, so § 3 matches
+      G4):** lines from OUR OWN Shorts 3+ months old are PROOF, not tax, when the payoff is new (BEST Dad was 67 % reused
+      footage and held 0.93x of its 651K original; the tax on those words is why we locked it at 120-300K and it did 607K).
+      A retelling names its payoff witness against the original's (the three downgrades landed at 0.08-0.39x; a hypothesis,
+      n = 5). The same pair within 10 days of a visible win is named as a risk (4 lost, 2 won), not an automatic kill. After
+      his cut, lock the prediction again with his ending, before upload.
 - [ ] **Proof the beat works:** Instagram reels (likes and shares, his beat-mining method) and/or YouTube uploads of the
       same moment, with numbers.
 - [ ] His own channel's history checked: was this subject, lane or beat already used, and how did it do (RESULTS.md and

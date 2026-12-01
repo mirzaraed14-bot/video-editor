@@ -1,0 +1,60 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "YFeNcuGHVbTzqNuUZAvkS993nq4",
+  "regionCode": "PK",
+  "pageInfo": {
+    "totalResults": 127,
+    "resultsPerPage": 1
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "wWiNgpdtrYKqXgIvonxUUu-HuvQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Xiwn4Xm1n9k"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-26T22:12:11Z",
+        "channelId": "UCnzH20dkOmlZyoKrz4R2WOA",
+        "title": "Asmongold on the GTA 6 writer backlash",
+        "description": "Asmongold reacts to the backlash around GTA 6's writer, who deleted her account after an old blog and tweets resurfaced, and to ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Xiwn4Xm1n9k/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Xiwn4Xm1n9k/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Xiwn4Xm1n9k/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Xiwn4Xm1n9k/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Xiwn4Xm1n9k/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/Xiwn4Xm1n9k/sardefault.jpg",
+            "width": 941,
+            "height": 1672
+          }
+        },
+        "channelTitle": "Asmon Clips",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-26T22:12:11Z"
+      }
+    }
+  ]
+}

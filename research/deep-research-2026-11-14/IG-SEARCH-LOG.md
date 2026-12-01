@@ -1168,3 +1168,154 @@ Correction to the follow-up rows above: the stamps "17:2x", "17:3x" and "17:4x" 
 - 2026-11-26 04:49:50 post DfXmsnLDa2m (@khabib_nurmohagmadov fan page, 2026-11-05, UFC Q3 revenue $513M / Paramount): 18 likes / 13 comments [doublecoverage]
 - 2026-11-26 04:52:16 keyword "boxing vs ufc pay": 0 tiles on first read, then the renderer froze (CDP timeout); tab closed, doublecoverage IG work stopped (8 loads, 3 posts read) [doublecoverage]
 - 2026-11-26 post DflHeXNydXy (@twohottakes, the permitted story, page rendered 0x0, no read) + post DfnGPIJImmj (its UPDATE reel: 17.8K likes / 81 comments / 47 reposts / 428 shares, 2026-11-11) [tht-sample]
+
+## gta6-drama 2026-11-27
+
+| query | time | results |
+|---|---|---|
+| gta 6 mandy actress | 05:24 | 24 tiles |
+- 2026-11-27 gta6-drama keyword "gta 6 mandy actress": 24 tiles (5 posts read: her own announcement post, Df8wwJAPpzb, DgLybHHjRls, DgFY3dmAM9E, DgF_3EqykFR)
+- 2026-11-27 gta6-drama keyword "lexie shoaibi": 0 results ("No results")
+- 2026-11-27 gta6-drama keyword "gta 6 woke": 24 tiles (3 posts read: DgNZkx1hHGE, DgOVSXhBaRu, Df_OAaeKuJD)
+- 2026-11-27 gta6-drama keyword "gta 6 writer": 14 tiles (1 post read: DgJGxcMETmy, off-topic Boondocks writer)
+
+## gta6-drama 2026-11-27 (pass 2)
+- "asmongold gta 6" — 2026-11-27 — 24 tiles (opened 4: asmongood parody, noteightthoughts 26.4K, znlsgaming 9.7K, asmonjuicers 4.8K)
+- "asmongold mandy" — 2026-11-27 — 24 tiles (opened 5: gaming_op_vibe 19.6K, melee.streamers, asmongood, metagamingclips)
+- "hasan mandy" — 2026-11-27 — 24 tiles (opened 3: hasanhighlights, mysticdramainc, klypza.hq)
+- "male loneliness epidemic gta" — 2026-11-27 — 0 tiles
+- "gta 6 controversy" — 2026-11-27 — 24 tiles (opened 1: marcotrunzo 252.8K, caption "hidden truths", topic unclear, not counted)
+- "gta 6 voice actress" — 2026-11-27 — 24 tiles (opened 1: gta6_hub Manni L Perez mix-up meme)
+- "gta 6 writer manipulate men" — 2026-11-27 — 0 tiles
+- "gta 6 lucia writer" — 2026-11-27 — 24 tiles (opened 4: cursednews4u, chillimmedia, justchillim, digitaleanimeen)
+- "xqc mandy gta" — 2026-11-27 — 0 tiles (No results)
+
+## gta6-drama 2026-11-27 (pass 3)
+- "asmongold ai voice actors": No results (IG returned empty).
+- "asmongold ai replace": 12 tiles, mostly off-topic (meme/photo posts); on-topic opened: DgLaLJDPL5D, DgBPm2BhBk0.
+- "hasan asmongold": 14 tiles, no captions on grid; opened DgLdoYUycZZ, DgD81VwlD9A.
+- No AI-replace-voice-actors beat found on IG yet.
+
+## gta6-drama 2026-11-27 (writer pass)
+- search "gta 6 writer": 48 tiles; mostly Nov 24-26 image posts; read 4 (chillimmedia 16.9K likes, justchillim 27.7K, cursednews4u 16.7K); 2 more posts timed out (Chrome renderer froze)
+- STOPPED after 4 reads: Chrome extension tab became unresponsive (CDP timeouts, connection lost). Not an Instagram block; no BLOCKED flag set. Remaining ~12 phrasings and TikTok not run.
+- 2026-11-27 gta6-drama (main session, after the agent's Chrome stall) keyword "gta 6 writer blog": 0 results
+- 2026-11-27 gta6-drama keyword "lucia writer": 24 tiles (~12 on-topic image/meme posts 22-26 Nov; opened DgNxd6CCs3w reel 27 likes, DgNahojDm15 1.1K)
+- 2026-11-27 gta6-drama keyword "gta 6 writer deleted": 0 results
+- 2026-11-27 gta6-drama keyword "rockstar writer": 24 tiles (same pool; opened DgNhCaEPDRc 45 likes, DgKNNwGyGh1 Dan Houser reel 192 likes)
+
+## video45-drama 2026-11-27 (Mandy actress / Asmongold / writer proof pass)
+- 2026-11-27 video45-drama keyword "asmongold ai voice actors": 0 results
+- 2026-11-27 video45-drama keyword "ai replace voice actors": 24 tiles, 0 recent, 0 on-topic
+- 2026-11-27 video45-drama keyword "sag aftra video game strike": 24 tiles, 4 recent, 0 on-topic; opened DgNY101R0bc (19 likes, off-topic)
+- 2026-11-27 video45-drama keyword "hasan asmongold gta 6": 24 tiles, 9 recent, ~5 on-topic; opened DgKn-R9xb8G 14.4K, DgFss5Bj63E, DgDXZEkvkiM, DgLdoYUycZZ (all small)
+- 2026-11-27 video45-drama keyword "hasan piker mandy": 0 results
+- 2026-11-27 video45-drama keyword "gta 6 review bomb": 0 results
+- 2026-11-27 video45-drama keyword "gta 6 metacritic": 24 tiles, 12 recent (Nov 21), ~4 on-topic; opened DgAfsYpieXr 1.6K likes (critics 99 vs users 5.6)
+- 2026-11-27 video45-drama keyword "gta 6 drama": 24 tiles, 18 recent, ~12 on-topic (Lucia/writer); opened DgLJMnWg1R3 22.4K likes, DgIzqhmoylh 16.5K, DgNQ6WRpaMT 526
+- 2026-11-27 video45-drama keyword "mandy gta 6": 24 tiles, 19 recent, memes; opened DgCxDBIgPov 1.3K
+- 2026-11-27 video45-drama keyword "rockstar writer harassment": 0 results
+- 2026-11-27 video46-challenge (merged by the Afterhours dispatcher from `X:/Claude Projects/GTA 6/research/mrbeast-challenges-2026-11-27/IG-SEARCH-LOG-ENTRIES.md`; full tables in that folder's INSTAGRAM.md): Pass 1 (helper 1, 09:00-10:04, 22 searches, 41 post pages, 9 reels tabs) and pass 2 (helper 2, 10:17-10:45, 9 searches, 28 post pages, 4 reels tabs). The full tables are `INSTAGRAM.md` § 1 and § 6.1. Queries: i survived 24 hours gta 6; gta 6 challenge; gta 6 mrbeast; gta 6 hardcore one life; gta 6 24 hours; #gta6challenge; gta 6 survive; gta 6 hide and seek; gta 6 npc challenge; gta 6 hardcore; gta 6 $1 vs $1000000; gta 6 giving money; gta 6 hurricane; gta 6 swamp; gta 6 last to leave; gta 6 prison escape; gta 6 zoo; #gta6survival; gta 6 survival mode; gta 6 impossible; i survived gta 6; gta 6 100 hours; gta 6 5 stars; gta 6 escape police (No results); gta 6 wanted level; gta 6 every county (No results); gta 6 police chase (No results); gta 6 bulldozer; gta 6 one life; gta 6 escape; gta 6 county. Total 31 (22 + 9).
+- 2026-11-30 aw30-mjspeed keyword "ishowspeed michael jackson": No results; opened none
+- 2026-11-30 aw30-mjspeed keyword "speed next michael jackson": No results; opened none
+- 2026-11-30 aw30-mjspeed keyword "ishowspeed usain bolt": 24-post grid; opened DgDobFFTFfA (521.3K likes / 49K shares), DgGdSvxDT9k (tiny), DgJJNiDCkz- (43 likes)
+- 2026-11-30 aw30-mjspeed keyword "speed 10.35": No results; opened none
+- 2026-11-30 aw30-mjspeed reels tab @ishowspeed (55.6M followers): 15 tiles; DgDdOyuSV1S "AM I FASTER THAN USAIN BOLT?!" 86.5M views / 4.1M likes / 201K shares
+- 2026-11-30 aw30-mjspeed keyword "michael jackson vitiligo": No results; opened none
+- 2026-11-30 aw30-mjspeed keyword "#michaeljacksonvitiligo": 24-post grid; opened DYKm-nrER6w (@explain, 152.5K likes / 1.8K reposts)
+- 2026-11-30 aw30-mjspeed keyword "#michaeljacksonfans": only 3 tiles (lazy-load stalled); opened none
+- 2026-11-30 loved-hated-ig keyword "most loved vs most hated youtubers": 24 tiles, 3 on-topic (of 3 opened); opened DFtEZPJpDv2 8.2K likes, DFdnpXhOGOo 35K likes, DdtsIGkhrMz 50 likes
+- 2026-11-30 loved-hated-ig keyword "most hated youtubers": 24 tiles, 2 on-topic (of 2 new opened); opened DXHD04bCZBv 13.3K likes, DfDMYp2SPo5 46 likes
+- 2026-11-30 loved-hated-ig keyword "faceless youtubers": 24 tiles, 1 on-topic (of 1 opened); opened DWlUh0yDE3n 93.6K likes
+- 2026-11-30 loved-hated-ig keyword "technoblade" (+ "technoblade never dies"): 0 tiles (No results both)
+- 2026-11-30 loved-hated-ig keyword "5 minute crafts fake": 24 tiles, 1 on-topic (of 1 opened); opened DewF6XTOFNJ 18 likes
+- 2026-11-30 loved-hated-ig keyword "kurzgesagt ai slop": 0 tiles (No results)
+- 2026-11-30 loved-hated-ig keyword "dream speedrun cheating": 24 tiles, 1 on-topic (of 1 opened); opened DeZvu_aR6Da 279.4K likes
+- 2026-11-30 loved-hated-ig keyword "fake movie trailers ai": 24 tiles, 1 on-topic (of 1 opened); opened DS5AShDjtps 54.5K likes
+- 2026-11-30 loved-hated-ig keyword "internet historian plagiarism": 0 tiles (No results)
+- 2026-11-30 loved-hated-ig keyword "ai true crime fake": 0 tiles (No results)
+- 2026-11-30 aw30-gta6 keyword "ned luke": 24 tiles, ~12 recent, ~4 on-topic; opened DgSBrqSSY0n 9 likes (nofriesgta, 28 Nov)
+- 2026-11-30 aw30-gta6 keyword "ned luke gta 6": 5 tiles, ~3 recent, ~2 on-topic; opened Df7i89ylnwf 2.7K likes (hiphopnowtv, 19 Nov)
+- 2026-11-30 aw30-gta6 keyword "michael boat gta 6": 24 tiles, ~20 recent, ~3 on-topic; opened DgReZjcBaEm 9 likes (clipitgta6, 28 Nov, "THAT'S MY BOAT" Ned plays GTA 6)
+- 2026-11-30 aw30-gta6 keyword "ned luke boat": 24 tiles, ~6 recent, ~3 on-topic; opened DgNz4X1Imb0 84 likes (donny_raider, 26 Nov, "Come get your boat back")
+- 2026-11-30 aw30-gta6 keyword "the final mission ned luke": 0 tiles (No results)
+- 2026-11-30 aw30-gta6 keyword "nickeh30 valkyrae": 0 tiles (No results)
+- 2026-11-30 aw30-gta6 keyword "nickeh30 gta 6": 24 tiles, ~22 recent, ~1 on-topic opened; opened DgWZVN2NgSk 4 likes (gtatappedofficial, 30 Nov)
+- 2026-11-30 aw30-gta6 profile /ned_luke/reels/ (1.3M followers): opened Df5rRuosI2o 235.8K likes (cameo collab, 18 Nov, 2M views), DgAdVjAK4F- 52.3K likes (thedanzaproject collab, 802K views), DgQz277sQk_ 56.4K likes (Ned's GTA 6 playthru Ep 4, 805K views)
+- 2026-11-30 aw30-gta6 post checks (no search): opened Df5rRuosI2o 235.8K likes (Ned farewell Cameo, 18 Nov), DgQz277sQk_ 56.5K likes (Ned Ep 4 selfie promo, 27 Nov, no boat)
+- 2026-11-30 aw30-gta6 keyword "nickeh30": 24 tiles, ~3 recent, ~24 on-topic; opened DgWf3oHOGy7 3 likes
+- 2026-11-30 aw30-gta6 tag "#nickeh30": 5 tiles, ~5 on-topic; none opened
+- 2026-11-30 aw30-gta6 keyword "nick eh 30 gta 6": 5 tiles, ~5 on-topic; none opened
+- 2026-11-30 aw30-gta6 keyword "jynxzi nickeh30": 24 tiles, ~24 on-topic; opened DgHY6uOBg3u 254.1K likes (24 Nov), DgNwHfHy1HU 47K and DgKM57zI4O1 223.2K from other searches
+- 2026-11-30 aw30-gta6 keyword "stableronaldo nickeh30": 24 tiles, ~24 on-topic; opened DgTOYW8B_hW 22 likes, DgPBQEXo5NB 137 likes
+- 2026-11-30 aw30-mjspeed keyword "speed dad": 14 tiles; opened DgMWjRxzniq (702.9K likes / 31.6K shares, 26 Nov), DfnweMbzzKh ("he makes me proud everyday", 242.6K / 4.1K shares)
+- 2026-11-30 aw30-mjspeed keyword "ishowspeed dad proud": No results; opened none
+- 2026-11-30 aw30-mjspeed keyword "speed mom hung up": No results; opened none
+- 2026-11-30 aw30-mjspeed keyword "speed dad bus": 12 tiles; opened DbB6EHDTzuR (159.3K / 714 shares), Da_M896BdXP (375.7K / 8.2K shares)
+- 2026-11-30 aw30-mjspeed keyword "speed dad world cup": 12 tiles; opened DbDSQxAguab (21.5K / 253 shares); other two top tiles already read
+- 2026-11-30 aw30-mjspeed tag #ishowspeeddad: 12 tiles; opened DYFpDpNxJJe (605 / 120 counters, 8 May), Df90bIPOdZI (3 likes)
+- 2026-11-30 aw-lh-shorts keyword "most loved vs most hated shorts youtubers": 0 tiles ("No results"), 0 on-topic; opened none
+- 2026-11-30 aw-lh-shorts keyword "shorts youtubers ranked": 0 tiles ("No results"), 0 on-topic; opened none
+- 2026-11-30 aw30-mjspeed-balcony keyword "michael jackson balcony": 24 tiles; opened DW41qfSEVps (Munich 1992, off-topic, 237 likes)
+- 2026-11-30 aw30-mjspeed-balcony keyword "michael jackson baby balcony berlin": No results; opened none
+- 2026-11-30 aw30-mjspeed-balcony keyword "michael jackson baby balcony": 24 tiles; opened DOWC3UaALu6 (769.3K likes / 49.5K shares), DYECHY8iES- (28.5K / 5.4K shares)
+- 2026-11-30 aw30-mjspeed-balcony keyword "bigi jackson father proud": No results; opened none
+- 2026-11-30 aw30-mjspeed-balcony keyword "bigi jackson": 24 tiles; opened Dc2NkXMsZv3 (51.4K / 3.6K shares, King of Popcorn 2026), DbTq_VRyW5G (14.1K / 931 shares)
+- 2026-11-30 aw30-mjspeed-balcony keyword "balcony baby now": No results; opened none
+- 2026-11-30 aw-lh-shorts keyword "khaby lame ai twin": ~24 tiles, 2+ on-topic; opened DYmZT8zgC09 4.5K likes / 198 com / 26 (21 May 2026), DUIG0EDifAp 12.8K likes / 36 com / 18 (30 Jan 2026)
+- 2026-11-30 aw-lh-shorts keyword "clavicular banned youtube": 24 tiles, 2+ on-topic; opened DXfaNi0kovC 13.8K likes / 2.4K com (23 Apr 2026), DXfxPrDlHCl 5.1K likes / 234 com (24 Apr 2026)
+- 2026-11-30 aw-lh-shorts keyword "jack doherty arrested": 0 tiles ("No results"), 0 on-topic; opened none
+- 2026-11-30 aw-lh-shorts keyword "jack doherty" (plain name, after "jack doherty arrested" empty): 24 tiles, 2 opened; DZdGNmNoqsb 79.8K likes / 1.3K shares (11 Jun 2026), DeS35MkAk_R 10.6K likes / 2K com (10 Oct 2026, his own "I will be back soon" post)
+- 2026-11-30 aw-lh-shorts keyword "druski erika kirk": 0 tiles ("No results"), 0 on-topic; opened none
+- 2026-11-30 aw-lh-shorts keyword "druski skit backlash" (after "druski erika kirk" empty): 24 tiles, 2+ on-topic; opened DWcm-MGjB0b 89.4K likes / 689 com (28 Mar 2026), DZN5c8lkp63 1.7K likes / 494 com (5 Jun 2026)
+- 2026-11-30 aw-lh-shorts keyword "ishowspeed streamer of the year": 0 tiles ("No results"), 0 on-topic; opened none (plain-name rows already in this log from 17 Nov: Dad7ULhDBmo 24.7M likes, DaoRmePEwcw 9.7M likes, reused)
+- 2026-11-30 aw-lh-shorts keyword "alan chikin chow": 24 tiles, mostly his own posts; opened DgIH-HihU8a (24 Nov 2026, own reel, counts 19 / 191, likes hidden), DTvcneID9KC (own, Netflix x Hybe, 398 / 121)
+- 2026-11-30 aw-lh-shorts keyword "jesser basketball": 24 tiles, 2 opened; DfDC9Xotk-z 159.9K likes / 1.7K shares (28 Oct 2026, his own dunk reel), DfapTITD1N3 123 likes (6 Nov 2026, @doingnothingaverage, tiny)
+- 2026-11-30 aw-lh-shorts keyword "nick digiovanni": 24 tiles, own posts; opened DW6tQ8wjR37 516.9K likes / 143.1K shares (18 Apr 2026), DfSDAtoBp7d 24.2K likes / 5.5K shares (3 Nov 2026)
+- 2026-11-30 aw-lh-shorts keyword "scottykfitness doxxing": 0 tiles ("No results"), 0 on-topic; opened none
+- 2026-11-30 aw-lh-shorts keyword "scottykfitness" (plain, after "scottykfitness doxxing" empty): 24 tiles, own posts; opened DUbxc7NjgOg 116.2K likes (6 Feb 2026, "Response", comments off), DTOmUkJjtds 26.4K likes / 730 com (7 Jan 2026)
+- 2026-11-30 aw-lh-shorts keyword "alix earle never read a book": 24 tiles, ~8 on-topic; opened Dd6_dgaMC4w 10.7K likes / 171 com / 274 (30 Sep 2026), Df49zBuEwIB 777 likes / 24 com (18 Nov 2026, Page Six: she says she has read a book)
+- 2026-11-30 aw-lh-shorts keyword "adam w hannah stocking": 0 tiles ("No results"), 0 on-topic; opened none
+- 2026-11-30 aw-lh-shorts keyword "hannah stocking" (plain, after "adam w hannah stocking" empty): 24 tiles, own posts; opened Ddr2-4wkoR_ 62.3K likes / 222 com / 365 (24 Sep 2026, Special Forces on FOX), DgLv5iTyw03 74 / 33 (25 Nov 2026, own, likes hidden)
+- 2026-11-30 gta6-pc-longform keyword "gta 6 pc": 5 tiles (grid partly loaded); opened DgMcrQthTlp 28K likes / 29.7K shares (26 Nov), DgQxqgtTFFp 32K / 10.5K shares (27 Nov), DgRoaO8RCop 2.4K (28 Nov)
+- 2026-11-30 gta6-pc-longform keyword "#gta6pc": 20+ tiles; opened DgWJNRzz9LW 31 likes (30 Nov)
+- 2026-11-30 gta6-pc-longform keyword "gta 6 multiplayer pc": 24 tiles; opened DgRr1uRCJAs 7.7K likes (28 Nov), DgOujQki1UL 20.3K / 17.8K shares (27 Nov)
+- 2026-11-30 gta6-pc-longform keyword "gta 6 60 fps": 24 tiles, ~4 on-topic; opened DgVfUb1hiq5 12.6K likes / 4K shares (29 Nov)
+- 2026-11-30 gta6-pc-longform keyword "gta 6 leak": 24 tiles; opened DgTeC5JxDvB 31.3K likes / 5.9K shares (28 Nov)
+- 2026-11-30 gta6-pc-longform keyword "cyberleek": 24 tiles, mostly Oct posts; opened DgF7foqMa9d 38.8K likes / 28.6K shares (23 Nov)
+- 2026-11-30 gta6-pc-longform keyword "gta 6 dmca": 24 tiles; opened DgTRwcJJXwh 182 likes, DgScundhFfN 82 likes (28 Nov)
+- 2026-11-30 gta6-pc-longform keyword "arion kurtaj": 24 tiles; opened DgGhJw8EUTG 141.5K likes (23 Nov), DgFsQlzDQTG 7.3K (23 Nov)
+- 2026-11-30 gta6-pc-longform keyword "gta 6 hacker released": 24 tiles; opened DgIzUusATb5 3.3K (24 Nov), DgSVrlThXLU 17K (28 Nov)
+- 2026-11-30 gta6-pc-longform keyword "gta 6 claude": 24 tiles; opened DgR-UGUo-oY 652 likes (28 Nov)
+- 2026-11-30 gta6-pc-longform keyword "gta 6 pc virus": 24 tiles; opened DgQl99EJ-Kh 2.7K likes / 865 shares (27 Nov)
+- 2026-11-30 gta6-pc-longform keyword "rockstar pc port": 24 tiles; opened DgTXz7eN63f 21.8K likes / 15.1K shares (28 Nov)
+- 2026-11-30 gta6-pc-longform keyword "gta 6 hacker": 24 tiles; opened DgLcgifmB64 63 likes (25 Nov)
+- 2026-11-30 gta6-pc-longform keyword "gta 6 online pc": 24 tiles; opened DgTA3qvxGIP 23.2K likes / 5.5K shares (28 Nov), DgUx--cDLlM 7 likes (29 Nov)
+- 2026-11-30 gta6-pc-longform keyword "gta 6 pc 60fps": 24 tiles; opened DgOVw5ntSS9 1 like (26 Nov), DgUzo9BBy2A 1.9K likes / 2.2K shares (29 Nov)
+- 2026-11-30 gta6-pc-longform keyword "gta 6 leaked build": 24 tiles; opened DgQRkTgkZCr 55 likes (27 Nov), DgRdfXcCzw8 16K likes / 12.1K shares (28 Nov)
+- 2026-11-30 gta6-pc-longform keyword "gta 6 take two github": 0 tiles ("No results"); opened none
+- 2026-11-30 gta6-pc-longform keyword "gta 6 ai port": 24 tiles; opened DgKdlL6AVZz 7.5K likes (25 Nov), DgUABAbOWyt 51 likes (29 Nov)
+- 2026-11-30 gta6-pc-longform keyword "gta 6 pc download scam": 0 tiles ("No results"); opened none
+- 2026-11-30 gta6-pc-longform keyword "gta 6 rockstar pc players": 0 tiles ("No results"); opened none
+- 2026-11-30 aw-loved-hated keyword "loved or hated youtubers": 0 tiles ("No results"); opened none
+- 2026-11-30 aw-loved-hated keyword "faceless youtube channel": 24 tiles; opened DYcQtA0CIEq 30.4K likes / 32.3K shares (2026-05-17)
+- 2026-11-30 aw-loved-hated keyword "youtubers who never showed their face": 0 tiles ("No results"); opened none
+- 2026-11-30 aw-loved-hated keyword "technoblade": 0 tiles ("No results"); opened none
+- 2026-11-30 aw-loved-hated tag #technoblade: 24 tiles; opened DgT8aBaTDTX 478.6K likes / 43.9K shares (2026-11-29), DS5vBJGDXQP 6.8K? likes / ? shares (2026-01-01)
+- 2026-11-30 aw-loved-hated keyword "technoblade dream": 24 tiles; opened De9dgo0MVbH 820.8K likes / 117.7K shares (2026-10-26)
+- 2026-11-30 aw-loved-hated keyword "technoblade tribute": 24 tiles; opened DDHAbg6yY61 106.4K likes / 20.5K shares (2024-12-03)
+- 2026-11-30 aw-loved-hated keyword "dream face reveal": 24 tiles; opened DU_TCyGjStI 2M likes / 654.6K shares (2026-02-20)
+- 2026-11-30 aw-loved-hated keyword "dream minecraft": 24 tiles; opened Df72BKTvt_i 127.5K likes / 7.4K shares (2026-11-19)
+- 2026-11-30 aw-loved-hated keyword "5 minute crafts": 24 tiles; opened DXww34uojw- 262.7K likes / 6.1K shares (2026-04-30)
+- 2026-11-30 aw-loved-hated keyword "ann reardon": 24 tiles; opened DgHalKQhyWc 131 likes / 7 shares (2026-11-24)
+- 2026-11-30 aw-loved-hated keyword "kurzgesagt": 24 tiles; opened DAJLiEvsyLe 243.1K likes / 133 shares (2024-09-20)
+- 2026-11-30 aw-loved-hated keyword "youtube ai slop": 24 tiles; opened De5qQvLgPgX 117 likes / 2 shares (2026-10-25)
+- 2026-11-30 aw-loved-hated keyword "internet historian": 24 tiles; opened DgImjyNvxRO 20 likes / ? shares (2026-11-24, off-topic)
+- 2026-11-30 aw-loved-hated keyword "hbomberguy": 24 tiles; opened Df8AsCpyDxM 58.6K likes / 25K shares (2026-11-19)
+- 2026-11-30 aw-loved-hated keyword "lofi girl": 24 tiles; opened Dbgcbx7Co_m 294.3K likes / 46.3K shares (2026-08-01)
+- 2026-11-30 aw-loved-hated keyword "oversimplified": 24 tiles; opened DfAxrxZvMpV 128.1K likes / 16.1K shares (2026-10-27)
+- 2026-11-30 aw-loved-hated keyword "true crime case files": 0 tiles ("No results"); opened none
+- 2026-11-30 aw-loved-hated keyword "ai true crime": 24 tiles; opened DNWWelOiPRh 203 likes / ? shares (2025-08-14)
+- 2026-11-30 aw-loved-hated keyword "screen culture trailer": 24 tiles; opened DH5t2LEzGCk 2 likes / ? shares (2025-04-01)
+- 2026-11-30 aw-loved-hated keyword "fake trailer youtube": 24 tiles; opened DfxUeVePv_P 705 likes / 143 shares (2026-11-15)
+- 2026-11-30 aw-loved-hated keyword "cgp grey": 24 tiles; opened DQUHnBFkun_ 71 likes / ? shares (2025-10-27)

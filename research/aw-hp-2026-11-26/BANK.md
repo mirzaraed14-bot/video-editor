@@ -50,5 +50,7 @@
 | Evanna Lynch | Censor/sensitivity | her story runs through an eating disorder |
 | Robbie Coltrane / Maggie Smith / Richard Harris verdicts | First-party | deceased; print only |
 | Romione kiss as the pick | G4 | moved to card D: the 13.9M Short IS our join |
+| HBO-series original-cast verdict (13:20 test) | Shape / face | 9 searches s40-s48: only Radcliffe (25 Nov face; Yahoo 1.62M) and Oldman (rejected) speak to it on camera; Felton/Grint/Isaacs/Watson = edits/anecdotes; Margolyes = racism-row risk |
+| Proof only, not picks | - | Rickman "Did Not Know How To Play Snape" `f3pRVmGE--w` 6.45M (23 Sep): old #8 topic is hot, first-party still missing. "How Emma Watson ruined the HP scenes" `WIMzYaOlUs8` 8.60M (17 Nov): critique, not her verdict. Radcliffe long hair `YKcutjFIGfQ` 8.26M: self-roast trivia, G4 |
 
-Candidates logged: 7 live + 24 killed = **31**.
+Candidates logged: 7 live + 25 killed = **32**.

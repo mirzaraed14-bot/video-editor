@@ -1,0 +1,861 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "zLt6XkcnuYTy3te9a89h5R5X7TQ",
+  "nextPageToken": "Z2V0X3JhbmtlZF9zdHJlYW1zLS1Dc1FCQ0lBRUZSZTMwVGdhdVFFS3RBRUkyRjhRZ0FRWUJ5S3BBYnNGQW02N1NLMmdqa0doVG9HRzN4VXdEUTJFTFNuaWRmdUltQUMxNGlMZHNsRE03QWFUSWNuV1ZJX0xtT1l1T2N5Tk1ZaDBvcHNRVWN2c1pYU1R3MzJFY1JHc0FXaGo4eVZRMlZ3OThUaGlzWnpMMERRa2lnZ01yTkZqZ1psWm9VSmRZUEJCd1dNN0dHV2FmYm9xaDhYRmtUWFNpY0k5eUk0cmxvdGdCaFdQYVhIZGJLTVVZSlFqZDVoVEx0TTZ5TkwzRWRKeWpINkNDT0VXUFhjSzlDVWFTNG8zbFFrdHpnVVFHUklGQ0tnZ0dBQVNCUWlJSUJnQUVnVUlpU0FZQUJJRkNJY2dHQUFTQlFpR0lCZ0FFZ2NJaENBUUZSZ0JFZ1VJd0NBWUFCSUZDTHNnR0FBU0J3aUZJQkFaR0FGUUFGZ0I=",
+  "pageInfo": {
+    "totalResults": 25,
+    "resultsPerPage": 25
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "dDWtB30FYfTQ3_2kTKdONSUt3hU",
+      "id": "Ugx2X5ADCMJgWRz4mQN4AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "HoxekbGjCxhy2yiDriVHXmSB2pU",
+          "id": "Ugx2X5ADCMJgWRz4mQN4AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "Bro is just having fun",
+            "textOriginal": "Bro is just having fun",
+            "authorDisplayName": "@Thebsetgrenappel",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ULYwFAqPTYY6jq2BrsUA_gqfIg-kGTSS_e0ssjnHBuwBh6CFQJvqHnbHOO6cGMgCDP8BN99J=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Thebsetgrenappel",
+            "authorChannelId": {
+              "value": "UCPGc-54PNGc8vygPcZq6GHQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 6788,
+            "publishedAt": "2026-11-29T11:11:21Z",
+            "updatedAt": "2026-11-29T11:11:21Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 88,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "qQnOu_mA44eXc0dMrfvTasOGC0c",
+      "id": "UgyePey_-STKY-43L594AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "8xcHsqyS3lJLJzbII3LJF2k7otI",
+          "id": "UgyePey_-STKY-43L594AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "There&#39;s irredeemable, then there&#39;s nick",
+            "textOriginal": "There's irredeemable, then there's nick",
+            "authorDisplayName": "@Real_Chill77",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/M0YZJykVS42PCW55bxZOrze1xVkMh-uZFQplmRKZ9s2F6iu1ww1bJw31Vtq9PypmxY6326BZr0I=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Real_Chill77",
+            "authorChannelId": {
+              "value": "UC_5Pe7n3e4rdkMY06DtGCJA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 699,
+            "publishedAt": "2026-11-29T16:20:02Z",
+            "updatedAt": "2026-11-29T16:20:20Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "ZssjygIufxFFGdjyG4ostMK-5M0",
+      "id": "UgyX8kfS23-a5fLYEOV4AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "jhUu07eCdLdKyvCuU8SwN2j_xMM",
+          "id": "UgyX8kfS23-a5fLYEOV4AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "Nickeh30 is unironically the only streamer who is actually enjoying gta 6 without rushing it",
+            "textOriginal": "Nickeh30 is unironically the only streamer who is actually enjoying gta 6 without rushing it",
+            "authorDisplayName": "@X0maF1ux_1",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/T4aW5Y9JrACOZIG7iiUmrH8ETn2ZUID7rj4OeD5PofpJoOmS1yUjmSsPU0fBb3WKSfseCnf-bw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@X0maF1ux_1",
+            "authorChannelId": {
+              "value": "UCyos0GyXoEROj_CUtLBRQCA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 130,
+            "publishedAt": "2026-11-29T17:51:23Z",
+            "updatedAt": "2026-11-29T17:51:23Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "FPgSrHvkRDkiO7z9I784QbRivVw",
+      "id": "Ugy9-TM3KYETF5EJHqR4AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "1BrhkdQyIRTYMfLVJ_RgqG2wWhY",
+          "id": "Ugy9-TM3KYETF5EJHqR4AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "Beating the game in 5 days is heresy. The proper way to play is to do every single piece of side content in between missions, explore, customize your characters, your vehicles, your guns, murder NPCs and cops, rob 15 banks in a row, then 15 gang outposts, then look for collectibles and gold guns for 7 hours straight, then maybe do a mission or 2. Before repeating the process. The game is so good I’ve been savoring it. I’m not waiting another 13 years for GTA7 and being done with this in 5 days.",
+            "textOriginal": "Beating the game in 5 days is heresy. The proper way to play is to do every single piece of side content in between missions, explore, customize your characters, your vehicles, your guns, murder NPCs and cops, rob 15 banks in a row, then 15 gang outposts, then look for collectibles and gold guns for 7 hours straight, then maybe do a mission or 2. Before repeating the process. The game is so good I’ve been savoring it. I’m not waiting another 13 years for GTA7 and being done with this in 5 days.",
+            "authorDisplayName": "@Externity13",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/u9f_2OL9JlA-pkPqYjpO9J_F_BOzHJFORqykEjpHvXcHEjD3vi12USheYgcSWbkz4Je1yQGf2A=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Externity13",
+            "authorChannelId": {
+              "value": "UCbDO82omgpHtM9GIeM-pl8w"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 5923,
+            "publishedAt": "2026-11-29T14:24:49Z",
+            "updatedAt": "2026-11-29T14:25:45Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 106,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "vqbTJ4IvfPPEzALe2yy_meD3jsU",
+      "id": "UgxjVN8VKPq0a6H7by14AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "cmOY9WPuDDlzRzPf2_wnHVpjkxU",
+          "id": "UgxjVN8VKPq0a6H7by14AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "ngl his playthrou is the best of the streemers",
+            "textOriginal": "ngl his playthrou is the best of the streemers",
+            "authorDisplayName": "@aliagouus",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/523MqZvJ6Kvd6HMzCZ8pJNdb8JZQWzwP10_tLsNp8ZDym5uNmCvQtl_hLY52ZrrGOk1HS8uAeQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@aliagouus",
+            "authorChannelId": {
+              "value": "UC2PS_RvByXpaARSnYujw8aA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1119,
+            "publishedAt": "2026-11-29T12:44:55Z",
+            "updatedAt": "2026-11-29T12:44:55Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 9,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Sb08jY7hla_8lkjde4YEB3HTcCI",
+      "id": "UgwupMzIp6cEzhNt4Rp4AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "s4Pk6DFSHNbtRSGKWbYx-ixS7YU",
+          "id": "UgwupMzIp6cEzhNt4Rp4AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "WHO and i say WHO is taking 5-6 days to complete gta 6",
+            "textOriginal": "WHO and i say WHO is taking 5-6 days to complete gta 6",
+            "authorDisplayName": "@Edits8Junk",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/8LqEFWuOZ8NBvQKsHErw5hHpvEEFgubGOk744JcqTBfnyXYHdVGSUrIwMQe0zvJ6eD91i1Xc=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Edits8Junk",
+            "authorChannelId": {
+              "value": "UCWr7FHvwvQtS1JiqVHzXrEg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 3469,
+            "publishedAt": "2026-11-29T10:12:55Z",
+            "updatedAt": "2026-11-29T10:12:55Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 82,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "rk7rVe2NtDSwIylwj9mVZj_T8js",
+      "id": "Ugz6QiVC3-1CgklIyMt4AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "5xy43jA8Nu7sztY4TVBjoTPinkY",
+          "id": "Ugz6QiVC3-1CgklIyMt4AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "&quot;Family friendly&quot;",
+            "textOriginal": "\"Family friendly\"",
+            "authorDisplayName": "@MilanVu-k7q",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kIQd925lZn3kNvSQBuSIvxotU3QPyWJUGr6nl8J4Bbkl1bcFpzgHabStJf-LedxUFwQA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@MilanVu-k7q",
+            "authorChannelId": {
+              "value": "UC26VP7XbGjpNL7Wzrx9QYjA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 414,
+            "publishedAt": "2026-11-29T11:39:39Z",
+            "updatedAt": "2026-11-29T11:39:39Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 8,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "nB8Khm-U9wTe5-1UA0TLHiB0h6o",
+      "id": "UgzCamsCBf6RQpiyvo54AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "A5BCcJ1kPvb9CCcPnaJ72179N2I",
+          "id": "UgzCamsCBf6RQpiyvo54AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "Nickeh30 is not only playing the worst way possible... But he&#39;s playing as the devs intended, as in having his own form of fun with the game. He&#39;s played for 11 DAYS already, and I&#39;m not a game developer yet, but I&#39;d be ecstatic if someone played my game for 11 days straight",
+            "textOriginal": "Nickeh30 is not only playing the worst way possible... But he's playing as the devs intended, as in having his own form of fun with the game. He's played for 11 DAYS already, and I'm not a game developer yet, but I'd be ecstatic if someone played my game for 11 days straight",
+            "authorDisplayName": "@AgntKat",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/egunxhd1GGRUX9bnW7sAEdJlz6Wsm2AmImthsoPcr6C52dsYw2jRWtj7tK-OVvZLY2vPUi7UGA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@AgntKat",
+            "authorChannelId": {
+              "value": "UCIBXcR1kGWfkD7ZMc5M1xhA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 106,
+            "publishedAt": "2026-11-29T16:35:04Z",
+            "updatedAt": "2026-11-29T16:35:04Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 6,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "5aMdyri6ybdact2-YdqX1dBuzNA",
+      "id": "UgzJSgDi1Egj_zqnv_x4AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "oCbI8mFlVasb6BASQpP1kN6wvIM",
+          "id": "UgzJSgDi1Egj_zqnv_x4AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "It’s just a video game bruh but what he is doing is just wild this is the most creative ways to kill I have ever seen in any GTA game",
+            "textOriginal": "It’s just a video game bruh but what he is doing is just wild this is the most creative ways to kill I have ever seen in any GTA game",
+            "authorDisplayName": "@Unknown66-u8h",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/V1wS2oBepCI3BQlbUpi6zWG7AxiY3vnFI874OWN5m3H9cMbkoJM1kK3u0zAF5WaZlYYnCAHu=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Unknown66-u8h",
+            "authorChannelId": {
+              "value": "UCwtdDHPt4iQk1rfpeWGIEGw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 43,
+            "publishedAt": "2026-11-29T16:12:51Z",
+            "updatedAt": "2026-11-29T16:13:16Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "rCg5CnAo3O74SERbyAv0ZBQgT6E",
+      "id": "Ugx25v24xgdyW2HXIzl4AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "X0eWkVnfCq02fQMtxf4eLOHfa1I",
+          "id": "Ugx25v24xgdyW2HXIzl4AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "Not gonna lie its fun to see him enjoying the game and not rushing through",
+            "textOriginal": "Not gonna lie its fun to see him enjoying the game and not rushing through",
+            "authorDisplayName": "@Badikidonk3000",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/XOPftmEgnG1a3hReFfOH3M8DRVOrfUKk_kgHvl4djT3SQvmrpT_B8U0nEPs0Rt-kiyOUsTLagw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Badikidonk3000",
+            "authorChannelId": {
+              "value": "UCN39UTZALGmL6IYGjXDRkDQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 50,
+            "publishedAt": "2026-11-29T12:23:41Z",
+            "updatedAt": "2026-11-29T12:23:41Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "B2cAwVThPaXsdeo8Ac6j4VfT-FU",
+      "id": "UgzJhX29LAhnXd8joSZ4AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "0qjZB7gR0VGSL_a3evpgEaqZMd4",
+          "id": "UgzJhX29LAhnXd8joSZ4AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "Bro‘s gonna be done when online comes out/if you don’t understand GTA6 online",
+            "textOriginal": "Bro‘s gonna be done when online comes out/if you don’t understand GTA6 online",
+            "authorDisplayName": "@Nico-e3d",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/Swo8RCPDaFlYZ5Fmt2MCb1bm1N_YTVKuctVMKtnAEo-NcuPawTJK_v7mK4FINggOCNIyX29m=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Nico-e3d",
+            "authorChannelId": {
+              "value": "UCb5ju0kNZODEIpvJf1WO9gw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 225,
+            "publishedAt": "2026-11-29T03:48:41Z",
+            "updatedAt": "2026-11-29T14:23:20Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "pP-_KTBjf2SHvCpdY1ak47Gv3D8",
+      "id": "UgwrnlvUo72aRUx53DN4AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "NqchPnTwI87VpkVDe8HVW7Z4Yr8",
+          "id": "UgwrnlvUo72aRUx53DN4AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "The only streamer to play gta like god intended",
+            "textOriginal": "The only streamer to play gta like god intended",
+            "authorDisplayName": "@АлимНажев-г4л",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/uA-sxt3iRgL9XhCTQKKLawKTkvND1JOpyJDkiKL16MhsBsmnqMdV847ykwu4tJvqkAKYtxeO=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@%D0%90%D0%BB%D0%B8%D0%BC%D0%9D%D0%B0%D0%B6%D0%B5%D0%B2-%D0%B34%D0%BB",
+            "authorChannelId": {
+              "value": "UCs54bN8TKzrwB3bVj6T2PCg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 31,
+            "publishedAt": "2026-11-29T13:56:14Z",
+            "updatedAt": "2026-11-29T13:56:14Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "_lzi8DHey_AuUvZ1By53uxw24nI",
+      "id": "UgyLmSIq-mhaNKyjdWt4AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "DcDMcGReuHcaC1soBm6yfSPnQTI",
+          "id": "UgyLmSIq-mhaNKyjdWt4AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "Bro is having fun killing people 😂😂",
+            "textOriginal": "Bro is having fun killing people 😂😂",
+            "authorDisplayName": "@AlexanderGarcia-z1i",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lqULl_zl4kd2Kqu-NGfQAeRgktPwzB-Z0A1Snc5T96-MRs7PMnyyGHCmsAyOOuHNpt5Q=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@AlexanderGarcia-z1i",
+            "authorChannelId": {
+              "value": "UCBTQhxLcoJEYGQX9e-9uTtw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 15,
+            "publishedAt": "2026-11-29T14:51:13Z",
+            "updatedAt": "2026-11-29T14:51:13Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "XyAWp_eB81tyvISCNwFRwoGdrH0",
+      "id": "UgyD8b5ZNZkCCBBDPNN4AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "mHdKeRyKrJZzLN_hCjvGt89uNX4",
+          "id": "UgyD8b5ZNZkCCBBDPNN4AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "Let bro have his fun. This is his break from being family friendly",
+            "textOriginal": "Let bro have his fun. This is his break from being family friendly",
+            "authorDisplayName": "@poizonytgamingxx1504",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/SSk76J7Khm3I6cJcI_8YyOoh7C_qy7gn60bpBQjnnN_yRPJA9GMM_DkXhq4mJKnWU1OXCVbKkA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@poizonytgamingxx1504",
+            "authorChannelId": {
+              "value": "UC3KazeZ_Nsdw9pJfO8y6Rvw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 5,
+            "publishedAt": "2026-11-29T15:30:51Z",
+            "updatedAt": "2026-11-29T15:30:51Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "CWIvbQcxSGf6u740rzymDMlktro",
+      "id": "UgzpLQrFFRz-4ancCP14AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "goCfo8aL9Y_icv2ZFnK5bKelRR0",
+          "id": "UgzpLQrFFRz-4ancCP14AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "Nick has gained so many fans with his GTA play through it’s fuvkin hilarious dude 🤣🤦🏾\u200d♂️",
+            "textOriginal": "Nick has gained so many fans with his GTA play through it’s fuvkin hilarious dude 🤣🤦🏾\u200d♂️",
+            "authorDisplayName": "@prohibitjulian7481",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lHs8UjMBgBL5u9TPHi_N5gbpLLI5VloBmMICnTiyi8Zw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@prohibitjulian7481",
+            "authorChannelId": {
+              "value": "UC5gxHvqgtBCTIu97QqWMUpw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 4,
+            "publishedAt": "2026-11-29T15:17:51Z",
+            "updatedAt": "2026-11-29T15:17:51Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "gVvtdUit2HWUnlDcD23rtU8hdL4",
+      "id": "UgwX9N0BLvwic5aDEHl4AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "9kyjcwJzaLa30ylwxWKc8_8r1XY",
+          "id": "UgwX9N0BLvwic5aDEHl4AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "Bro’a real side showed through",
+            "textOriginal": "Bro’a real side showed through",
+            "authorDisplayName": "@Andrew-j6d1h",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/Ugp5CyMx7SQEP_ecP81JP9rO0FCieHqKFBWXqg24k1E_vlHQWvwpT4DtJjezfNEYtkTloOr1=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Andrew-j6d1h",
+            "authorChannelId": {
+              "value": "UCo6KOfQENH-fxCAOi7-BcOg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 26,
+            "publishedAt": "2026-11-29T01:34:25Z",
+            "updatedAt": "2026-11-29T01:34:25Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "pwjtPJo0ipbL-yxFv9scb3dAURg",
+      "id": "UgzCZSnvj-rFMbUUR814AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "xzecYXT3Xp55mdH0_4Bo9sCkrCg",
+          "id": "UgzCZSnvj-rFMbUUR814AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "When i scrolled his live was there...",
+            "textOriginal": "When i scrolled his live was there...",
+            "authorDisplayName": "@bernardo-t8b7k",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mxBs4LrloOMv852YWgHMVZ12TECxmjDmOTZopM_fuYdzzQiEY6D9zJPE7Vp0Tv__1lyA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@bernardo-t8b7k",
+            "authorChannelId": {
+              "value": "UCUpVfwrrgQOOwTzWzj9RuOw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 6,
+            "publishedAt": "2026-11-29T15:04:30Z",
+            "updatedAt": "2026-11-29T15:04:30Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "JL6U1PDWqqcN_hjQV5jD6OioIRs",
+      "id": "UgyfuWgb9YVIKkpG98B4AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "0hVBONsIJjX5-Vljw8Qm03s3Ngo",
+          "id": "UgyfuWgb9YVIKkpG98B4AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "The only bad ending happening in gta 6 is for the cops twin💔",
+            "textOriginal": "The only bad ending happening in gta 6 is for the cops twin💔",
+            "authorDisplayName": "@JohnToast-u3f",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ho_gL2gXft8ZurJVCW9djDN2cVKVJlew4M7OPWH71I64I_wC_A6HYVY-7JNdwNzCjhXUArb03w=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@JohnToast-u3f",
+            "authorChannelId": {
+              "value": "UCUrnGXIa6KNxZcH3VTrJ-zg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-11-30T02:25:13Z",
+            "updatedAt": "2026-11-30T02:25:13Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "2_A5W1pDmEyhdERGVrvZ8Ix3SRI",
+      "id": "UgzqdKyVjf2VgYUUD194AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "QmxaKgS1El0vpBWJu7ASpo_jRrg",
+          "id": "UgzqdKyVjf2VgYUUD194AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "I&#39;ve played for 11 hours and lucia still ain&#39;t out",
+            "textOriginal": "I've played for 11 hours and lucia still ain't out",
+            "authorDisplayName": "@A-fromRoomsandDoors",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/_mvSG-_Y_dClGCQMR25TVD1o_5mOUV94pk6b2MCFVoBEmifxIpcODcegUPaHkWLtSJPVYteE=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@A-fromRoomsandDoors",
+            "authorChannelId": {
+              "value": "UC9MqGHe-Vh5f_WN5UW5CwiA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 37,
+            "publishedAt": "2026-11-29T14:37:23Z",
+            "updatedAt": "2026-11-29T14:37:23Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 5,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "sbHcd7MogHfwqYVLGBXT4nhw4Jw",
+      "id": "UgwmTH-UgOJt2rxkT7B4AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "YXEXnCjdXgl8E3HLC8YeXDmUNaI",
+          "id": "UgwmTH-UgOJt2rxkT7B4AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "I kinda like it since Nick doesn&#39;t rush through the game and is having fun, personally i would&#39;ve completed the main story first then start the chaos",
+            "textOriginal": "I kinda like it since Nick doesn't rush through the game and is having fun, personally i would've completed the main story first then start the chaos",
+            "authorDisplayName": "@RainAmparan",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/tHMKJkSnJrpaG8uRTCJ_61uuHTPdJ0uqXwOQnWAKAyv76y-WUfV1WMNgGdSHIKKPwuufsfDncQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@RainAmparan",
+            "authorChannelId": {
+              "value": "UCk0RY7J_sxhirXikQHjULXQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-11-30T00:04:37Z",
+            "updatedAt": "2026-11-30T00:04:37Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "n8RWoD0Fc88UTYDAyIFPYEulPOk",
+      "id": "UgwSXfusNHZpZa0QVDN4AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "PlV8H8Vi_qaYvFkX6EPiamFT2Uw",
+          "id": "UgwSXfusNHZpZa0QVDN4AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "People being upset about ANYONE doing bad things in a GTA game is just wild. What does he think people did in GTA 5 as Trevor? He had rampage quest which was just you going insane and killing as many people as possible.",
+            "textOriginal": "People being upset about ANYONE doing bad things in a GTA game is just wild. What does he think people did in GTA 5 as Trevor? He had rampage quest which was just you going insane and killing as many people as possible.",
+            "authorDisplayName": "@PerSwaydeMe",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/PKylL26W_kVXTi-hoCyVfi5p0R7vVeEHWxr4pCzQ7eOKfpfc71HG02QTNdIQ82ZjnuKwTyyh=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@PerSwaydeMe",
+            "authorChannelId": {
+              "value": "UC09giWeanJEkcEBVMtfpEaA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 3,
+            "publishedAt": "2026-11-29T15:39:01Z",
+            "updatedAt": "2026-11-29T15:39:01Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "oKLsyTKR3ikrWP9Yo0ex_LsauUk",
+      "id": "UgyFjZR7cUtC5qE2yvt4AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "wKTBU9WqUALwi-wu0kalXlWq4uA",
+          "id": "UgyFjZR7cUtC5qE2yvt4AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "Beating a open world game in 5 days is peak bullshit",
+            "textOriginal": "Beating a open world game in 5 days is peak bullshit",
+            "authorDisplayName": "@elijah3521",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/DNnJo_Nrc-MRB30rtPLJXkyvu4ngIlnrmnQqgBKsBfylu28QMqtiNNjIfKrqkl0mC0XEgJcIngc=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@elijah3521",
+            "authorChannelId": {
+              "value": "UCdoZrQWe_0l9A_dmYckHULw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-11-29T22:06:58Z",
+            "updatedAt": "2026-11-29T22:06:58Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "3bD_NO4Ip7dXzkIu-qJGalb-Hjs",
+      "id": "UgxOD_UkCP6cBqGh2OR4AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "K6Fi3DkY793-hxF__0poGIbFX1Q",
+          "id": "UgxOD_UkCP6cBqGh2OR4AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "To be fair, getting irredeemable is actually pretty easy I got it on my first shootout with cops in chapter 1...granted I literally hunkered down in an Ammunation any that walked in front got the shotgun and those trying to be sneaky beaky got the Glock, memes aside it took maybe...30 minutes? Somewhere around there...don&#39;t ask me how many are dead...as far as I know Leondia Keys no longer has residents 😅",
+            "textOriginal": "To be fair, getting irredeemable is actually pretty easy I got it on my first shootout with cops in chapter 1...granted I literally hunkered down in an Ammunation any that walked in front got the shotgun and those trying to be sneaky beaky got the Glock, memes aside it took maybe...30 minutes? Somewhere around there...don't ask me how many are dead...as far as I know Leondia Keys no longer has residents 😅",
+            "authorDisplayName": "@tankiller9638",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lXOJZI8xheBhQIc3gRFm_7S06jEzRV7DChxSDKqwINew=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@tankiller9638",
+            "authorChannelId": {
+              "value": "UCbfORbD368oNs0LtA9P4q-w"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 3,
+            "publishedAt": "2026-11-29T13:33:44Z",
+            "updatedAt": "2026-11-29T13:33:44Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "xKIQeiokWe_3rq35UcYoTsjcNz0",
+      "id": "UgzIr5QMtCIwqIhjFVd4AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "LWKJjvX7mHFvytL_Bmw8UNUZihY",
+          "id": "UgzIr5QMtCIwqIhjFVd4AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "Both my characters reached irredeemable quite early on 😂",
+            "textOriginal": "Both my characters reached irredeemable quite early on 😂",
+            "authorDisplayName": "@jamesshackleton5860",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ugd9k1NAIrhBMAHumWqskRKDAAA5b47vMISppFiuX_E0iy_h7CeaVdGtP1Tsu145SX3O0AAftQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@jamesshackleton5860",
+            "authorChannelId": {
+              "value": "UCP3fhLDqUjVR3TQJPI4kwNw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 0,
+            "publishedAt": "2026-11-29T17:48:32Z",
+            "updatedAt": "2026-11-29T17:48:32Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "YeJ1HklCyNQVOJCdJ8jQiV45wuc",
+      "id": "Ugx6S714fLFnLhkI_J94AaABAg",
+      "snippet": {
+        "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+        "videoId": "KyrsKQAh2dE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "EtB58sUmEmhSgT4WpM7r-I-92z4",
+          "id": "Ugx6S714fLFnLhkI_J94AaABAg",
+          "snippet": {
+            "channelId": "UC4NIfE1myBrYGboCpQfItsw",
+            "videoId": "KyrsKQAh2dE",
+            "textDisplay": "i only do bad things when i end the story",
+            "textOriginal": "i only do bad things when i end the story",
+            "authorDisplayName": "@rdrgamer12304",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/DhaxhhZL-jT4UD5ThQeC31-2LMyT2SCPtAUCmYLfQU81NleZX2fw_hfjrrZ2KrCutjX9wWgQJw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@rdrgamer12304",
+            "authorChannelId": {
+              "value": "UCrFHHq39hLmb-ut-UW_LGvg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 3,
+            "publishedAt": "2026-11-29T11:24:50Z",
+            "updatedAt": "2026-11-29T11:24:50Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    }
+  ]
+}

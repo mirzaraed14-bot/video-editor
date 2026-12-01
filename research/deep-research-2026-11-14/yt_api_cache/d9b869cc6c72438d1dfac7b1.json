@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "U1BnMsuIb_0o6csU6k1Fh3-DMBs",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "fM81pdsFBk-abe_Y-JjIs1E_T04",
+      "id": "UC4PQqjGczpgmqbpicKjkwvw",
+      "snippet": {
+        "title": "Druski",
+        "description": "",
+        "customUrl": "@druski",
+        "publishedAt": "2020-03-17T08:29:24.30336Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ENauZYmetfwz5hsqW_gkgPSe9-cWmWkpkOFJD_QDA4xl5XyhG9Le9seOBQLgivOm7D6sMWwYzVk=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ENauZYmetfwz5hsqW_gkgPSe9-cWmWkpkOFJD_QDA4xl5XyhG9Le9seOBQLgivOm7D6sMWwYzVk=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ENauZYmetfwz5hsqW_gkgPSe9-cWmWkpkOFJD_QDA4xl5XyhG9Le9seOBQLgivOm7D6sMWwYzVk=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Druski",
+          "description": ""
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "1928996707",
+        "subscriberCount": "6200000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "1111"
+      }
+    }
+  ]
+}

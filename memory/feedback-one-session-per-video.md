@@ -30,3 +30,5 @@ alone.
 When he names another session ("ask that particular session"), find it with ListAgents, cite the evidence for the pick,
 and let the new session ask it. Log every dispatched job in the channel's job log (Afterhours: `JOBS.md`, see
 [[project-gta-documentary-channel]]; AffanWiz: `presets/youtube/affanwiz/JOBS.md`, see [[project-affanwiz-channel]]). Related: [[feedback-long-term-self-improving]], [[feedback-every-video-better-than-last]].
+
+**30 Nov 2026, Affan:** "why are you doing it under main brain start it under afterhour". Afterhours video jobs are started by the Afterhours Editor session, not by Main Brain; Main Brain routes the ask to it. (Video 47 was moved for this reason.)

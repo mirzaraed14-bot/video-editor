@@ -1,0 +1,48 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "pT01FI9xWlI6NUA4VVBHPsuws1U",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "YsugWkBUHyCydntrI1Gtwdafpn0",
+      "id": "UC6bVRuIHiROWGRWJCt39q2w",
+      "snippet": {
+        "title": "ScottyKFitness",
+        "description": "Sup little weirdos ",
+        "customUrl": "@scottykfitness",
+        "publishedAt": "2018-10-19T02:58:27Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/n8jvLi6nvylemfis4LXv_Jz-kpHm8JEOLMvL9SAMli4ExMA6p6pnZeWZwA9e9o8yib02Ekll=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/n8jvLi6nvylemfis4LXv_Jz-kpHm8JEOLMvL9SAMli4ExMA6p6pnZeWZwA9e9o8yib02Ekll=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/n8jvLi6nvylemfis4LXv_Jz-kpHm8JEOLMvL9SAMli4ExMA6p6pnZeWZwA9e9o8yib02Ekll=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "ScottyKFitness",
+          "description": "Sup little weirdos "
+        }
+      },
+      "statistics": {
+        "viewCount": "2151804",
+        "subscriberCount": "75200",
+        "hiddenSubscriberCount": false,
+        "videoCount": "166"
+      }
+    }
+  ]
+}

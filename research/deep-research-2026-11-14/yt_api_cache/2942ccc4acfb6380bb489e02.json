@@ -1,0 +1,55 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "niy_wyvxRJxSGg0gO-ptrHyZUbA",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "dfsP8qdxjH-QbSNC3gajalNCC1s",
+      "id": "UCucot-Zp428OwkyRm2I7v2Q",
+      "snippet": {
+        "title": "James Charles",
+        "description": "Blend, but don't blend in. 🎨🤍",
+        "customUrl": "@jamescharles",
+        "publishedAt": "2015-12-01T22:04:43Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/6WC8rRE_1ME7Sza7y-Z75g_wGahOKlyRevH2hOE9DNMrHM37ZYCmNGBnJpJWqhUpy0-c05xQcjk=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/6WC8rRE_1ME7Sza7y-Z75g_wGahOKlyRevH2hOE9DNMrHM37ZYCmNGBnJpJWqhUpy0-c05xQcjk=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/6WC8rRE_1ME7Sza7y-Z75g_wGahOKlyRevH2hOE9DNMrHM37ZYCmNGBnJpJWqhUpy0-c05xQcjk=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "James Charles",
+          "description": "Blend, but don't blend in. 🎨🤍"
+        },
+        "country": "US"
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUucot-Zp428OwkyRm2I7v2Q"
+        }
+      },
+      "statistics": {
+        "viewCount": "4855678095",
+        "subscriberCount": "23600000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "762"
+      }
+    }
+  ]
+}

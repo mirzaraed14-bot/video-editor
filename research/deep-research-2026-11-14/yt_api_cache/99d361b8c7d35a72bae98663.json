@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "9fqwp7knYHhtow_uzumH8vqx3Zo",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "uXrN2xNeud3MT3PlHlgCAFdDGG8",
+      "id": "UC2C_jShtL725hvbm1arSV9w",
+      "snippet": {
+        "title": "CGP Grey",
+        "description": "",
+        "customUrl": "@cgpgrey",
+        "publishedAt": "2010-08-12T20:12:29Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_nxrDGcxMGo8yKf2_Dw0eaGEWj39IAIdZQjAuz-_mBHjUI=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_nxrDGcxMGo8yKf2_Dw0eaGEWj39IAIdZQjAuz-_mBHjUI=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_nxrDGcxMGo8yKf2_Dw0eaGEWj39IAIdZQjAuz-_mBHjUI=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "CGP Grey",
+          "description": ""
+        },
+        "country": "GB"
+      },
+      "statistics": {
+        "viewCount": "1310665931",
+        "subscriberCount": "7050000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "195"
+      }
+    }
+  ]
+}

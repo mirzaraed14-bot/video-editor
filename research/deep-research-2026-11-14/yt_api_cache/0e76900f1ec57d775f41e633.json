@@ -1,0 +1,76 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "EncdASsy9DREjd8GCWZusmE7Kj0",
+  "pageInfo": {
+    "totalResults": 6,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "JMYM6Flc1hIbbYiuxJO_eS7jzsg",
+      "id": "UCn87B7whrjoojGod5mBMa9g",
+      "statistics": {
+        "viewCount": "477484",
+        "subscriberCount": "662",
+        "hiddenSubscriberCount": false,
+        "videoCount": "235"
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "etag": "W68pgprfx2wDh499H0NArbgFyt0",
+      "id": "UCAqAp1uh_5-tmEimhSqtoyw",
+      "statistics": {
+        "viewCount": "90370376",
+        "subscriberCount": "273000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "1045"
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "etag": "f7HzjW7P3RMVWU9lNRqahuEIUJ0",
+      "id": "UCDWIvJwLJsE4LG1Atne2blQ",
+      "statistics": {
+        "viewCount": "1390739005",
+        "subscriberCount": "5420000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "279"
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "etag": "dfpgNc2PxPVIvE8mwcc_OKYwzdw",
+      "id": "UC7eBNeDW1GQf2NJQ6G6gAxw",
+      "statistics": {
+        "viewCount": "3404674782",
+        "subscriberCount": "4600000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "11812"
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "etag": "cTBZT0P3dswP0_UboWDBDWkHiFQ",
+      "id": "UCt-61mlX5Sc2M_ylH5PrblQ",
+      "statistics": {
+        "viewCount": "244",
+        "subscriberCount": "1",
+        "hiddenSubscriberCount": false,
+        "videoCount": "1"
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "etag": "wyiZYHcPqkHXgHUm8-eddD4D3i8",
+      "id": "UCBmLJuZbbPA_sRmIl6I6RNA",
+      "statistics": {
+        "viewCount": "96457754",
+        "subscriberCount": "388000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "647"
+      }
+    }
+  ]
+}

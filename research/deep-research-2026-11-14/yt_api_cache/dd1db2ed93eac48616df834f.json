@@ -1,0 +1,60 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "AXXLLfqVEs5s5GrWp7hl65DYRdg",
+  "regionCode": "PK",
+  "pageInfo": {
+    "totalResults": 3,
+    "resultsPerPage": 1
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "ep1KRUo9yppN1687UuIE5XW41vQ",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "gXxoV8CzQ1Y"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-25T15:30:15Z",
+        "channelId": "UCOu6ICxp6oupO0OsYpFkoqA",
+        "title": "GTA 6 Mandy Actress: Hasan Piker Pushes Back on Asmongold",
+        "description": "Hasan Piker watches Asmongold react to the GTA 6 Mandy actress's social media. Asmon says AI will remove \"these people's ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/gXxoV8CzQ1Y/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/gXxoV8CzQ1Y/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/gXxoV8CzQ1Y/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/gXxoV8CzQ1Y/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/gXxoV8CzQ1Y/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/gXxoV8CzQ1Y/sardefault.jpg",
+            "width": 1080,
+            "height": 1920
+          }
+        },
+        "channelTitle": "BothSidesClips",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-25T15:30:15Z"
+      }
+    }
+  ]
+}

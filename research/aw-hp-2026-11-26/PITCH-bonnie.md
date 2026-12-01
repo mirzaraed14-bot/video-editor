@@ -1,3 +1,5 @@
+**APPROVED v2 for the raw build by Affan, 27 Nov ~04:20 PKT: "build raw in premiere". Build brief: `BUILD-BRIEF.md`.**
+
 # PITCH (AW Harry Potter, 26 Nov 2026, ~09:40 PKT): "Movie Ginny Wasn't Her Fault"
 
 **NO PICK at the bar: locked centre 60K (below 150K).** This is the best new-face option found after Affan rejected Oldman Part 2 ("nop find something else this is not good", 26 Nov ~08:55 PKT, directly in this session).
@@ -52,3 +54,20 @@ Source: `KqOW45wD2a8`. Video on disk: `src/KqOW45wD2a8_inyo_bonnie_3050.mp4` = 3
   - Bonnie sits between Radcliffe and Snape: a fear rather than a verdict, a smaller face, and no second voice. The topic proof (3.7M) lifts it; the owner's own Shorts of the sitting (≤58K) pull it down.
 - **5K pre-mortem:** viewers who saw the 898K Short swipe; she is not recognised in second 1.
 - **400K pre-mortem:** the Ginny fight is the biggest live comment war in HP Shorts, and her "we know it wasn't you" lands on both sides.
+
+## v2 (27 Nov ~04:10 PKT), after Affan: "might be good but need one more bit 22sec is too short"
+Variant C (1 → 3 → 4) plus TWO new bits from the same take: the host's question with her "executives" answer, and her own closing line. **~34 s cut (~38 s raw).** Camera checked at 1.5 s steps (`proof/sheet_bonnie_extra.png`): host on screen 1878.15-~1880.5, Bonnie on screen ~1881.5-1890.7 and 1922.5-1927.2.
+
+| # | On screen | Words | Word edges |
+|---|---|---|---|
+| 1 (hook) | Bonnie, label "BONNIE WRIGHT · GINNY WEASLEY" (host cutaway at ~1903.4-1906 → cover with a film shot of Ginny) | "Maybe my anxiety was about, like, oh, I'm going to be seen as, like, badly portraying this character…" | 1898.14-1903.78 |
+| 2 | Bonnie (cutaway ~1910.7-1912 → Ginny film shot) | "…rather than later realizing, well, I wasn't really given the opportunity to do that. So it wasn't really my… fault, exactly." | 1903.98-1911.29 (close the 0.9 s gap before "fault") |
+| 3 NEW (second voice) | **the host, on camera**: Michael Rosenbaum | "Did you have conversations with the producers about it?" | 1878.15-1880.23 |
+| 4 NEW | Bonnie, on camera | "I mean, not really. … There was just no room for much change in those scripts. … There was a million executives, like, going through them all." | 1880.99-1881.91 + 1883.13-1885.87 + 1887.01-1890.71 (drop "I just don't think you", "Do you know what I mean? It's like", and the 1 s gap after "like") |
+| 5 (payoff) | host on screen ~1919.6-1922 → film shot of Ginny | "When fans do share that kind of disappointment, they do it in a way that's like: we know it wasn't you, we just wanted more of you." | 1912.33-1921.75 |
+| 6 NEW (end) | Bonnie, on camera | "That's the same with every character. I mean, if only they could have been five-hour-long movies." | 1922.57-1927.22 (close the 1.2 s gap before "movies") |
+
+- **Why this bit:** it gives the one thing v1 lacked, a second voice asking the question fans ask, and her answer names who is to blame (the scripts, "a million executives"), so the "wasn't my fault" turn has a reason. The close is on her face, so the video no longer ends on the host's cutaway.
+- **Beat 2 of v1 ("chopped down from the book", 14.9 s) stays out**: it says the same thing as the new bit, 5 s longer. Swap it back in if he wants ~45 s.
+- **Re-lock (27 Nov ~04:10 PKT): centre 70K at day 7, range 20K-400K.** The second voice and the blame line add tension. Still a fear-then-excuse, not a harsh self-verdict, so still BELOW the 150K bar.
+- Video for 1878-1891 is on disk (`src/KqOW45wD2a8_inyo_bonnie_3050.mp4`); no new pull needed for v2.

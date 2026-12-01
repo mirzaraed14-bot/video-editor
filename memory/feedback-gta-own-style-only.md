@@ -29,3 +29,5 @@ new effects. Vine booms and other meme SFX are out on graphics. Log each new tre
 facecam LESSONS so the vocabulary grows.
 
 **Exception, 2026-11-23: face-cam REACTION / chill talk videos use the KSI+ style** (Affan: "our secondary editing style for these reaction videos... I want the style to be exactly in this channel style", https://www.youtube.com/@KSIplus). For that format only, KSI+'s measured editing wins over his own hand; scripted VO and his play videos keep the rules above. Spec: `presets/youtube/affan-afterhours/REACTION-STYLE.md`. Where KSI+ breaks a standing rule (meme SFX, same-camera punch-ins, voice-first mix) he decides, one line each; see [[feedback-premium-sfx]], [[feedback-no-same-camera-punch-ins]].
+
+**30 Nov: "properly learn the ksi+ style"; the GTA 41 intro graphics/editing were "not good at all"** (thin fire plate, a small title beside him instead of a full-width title behind him, a push that cropped the title). Never reuse that opener; build intros from REACTION-STYLE v2's § INTRO once written. When he calls a part bad, ask which layer (content / graphics / editing / sound).

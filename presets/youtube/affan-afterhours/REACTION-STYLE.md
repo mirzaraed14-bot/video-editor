@@ -5,6 +5,7 @@
 | | |
 |---|---|
 | State | **v1, buildable.** The WHAT below is measured. The Premiere HOW (§ 11) is mostly existing tools; three moves are NEW and get a scratch-sequence test before the first real job (§ 11, marked 🧪). |
+| **30 Nov update** | **§ 15 INTRO v2 (new, buildable) REPLACES § 5 and the opener row of ★ DEFAULT BUILD** (7-video frame study); the rest of this file is still v1 + FOUNDATION (the full v2 rewrite is still deferred). |
 | Scope | Affan Afterhours **face-cam reaction / talk videos** where he watches clips and reacts (first job: `gta6-npc-organic`, "reacting to GTA 6 NPC encounters"). Not scripted VO, not his play videos (`FUNNY-MOMENTS-STYLE.md`), not Onyx reactions. |
 | His words (23 Nov) | *"another editing style which is going to be our secondary editing style for these reaction videos, or these funny chill reaction videos where I'm just talking ... I want the style to be exactly in this channel style ... executed when I give you the recording inside of Premiere Pro."* (FEEDBACK.md 2026-11-23) |
 | Which style wins | For this format, **KSI+ wins over `CREATOR-HAND.md` / `HUMOR.md`** wherever they differ (memory `feedback-gta-own-style-only.md`, exception of 11-23). The few places KSI+ breaks a standing rule are in § 12 as his decisions; until he answers, build the § 12 DEFAULT. |
@@ -191,6 +192,7 @@ Only then start the real take. The edit session runs this check on the test file
 - **2026-11-25, GTA 41 take 2 REJECTED → v2 (read before any reaction build):** `X:/Claude Projects/GTA 6/research/ksiplus-style-2026-11-25/FOUNDATION.md` (Fable study of 7 KSI+ uploads) overturns 10 claims of this file (its § 17): clips ARE frozen and punched into, text gets a yellow highlighter, sub-booms on whips, face zooms are 1-frame steps on fixed levels, the box crop is HC 1000. Layout is chosen BY REFERENT, never by the reel's play state. The applied spec: `projects/gta6-npc-organic/take2/v2/BUILD-PLAN.md`; lessons: `LESSONS.md` 2026-11-25. This file gets the v2 rewrite after his verdict on the pilot.
 
 Log every review note of the first job here as *note → change → file*, and in `LESSONS.md`.
+- **2026-11-30: "properly learn the ksi+ style ... the previous reaction video intro editing you did was not good at all".** → The GTA 41 opener (plate, title size and placement, the push) falls well short of KSI+ (LESSONS 2026-11-30, the frame read). A study session rewrites this file as v2 with a buildable § INTRO; until then, do NOT reuse the GTA 41 opener build (`take2/v2/opener/`).
 - **GTA 41, 24 Nov: "my facecam should be on the left".** → The cam box moves to the TOP-LEFT (outer x20–366, y21–412, border, trim
   and AFTERHOURS unchanged); the laugh pulse anchors on its top-left corner. A 9:16 reel sits at x656–1264, so the box never covers the
   reel, its captions or a streamer's own face cam (checked on GTA 41's frames). Files: ★ DEFAULT BUILD (cam box, laugh pulse), § 11,
@@ -199,3 +201,47 @@ Log every review note of the first job here as *note → change → file*, and i
   desktop-only track (−91 dB while he talks; his HyperX showed on the OBS meter but was not routed to the recording). The voice is the
   camera's BUILT-IN mic (there was no DJI on this shoot), clean but very quiet and roomy; he re-records. Recording ask + pre-record gate (§ 13): route Mic/Aux to the recorded track (or a second track), and clap once on camera with the OBS
   window up at the start of every camera file (sync). Files: § 13 below, `lanes/premiere/lab-notes.md` 2026-11-24.
+
+
+## 15. INTRO v2 (30 Nov 2026, after "the into graphics and editing concepts ... was not good at all"): the buildable opener
+Written from a frame-by-frame study of ALL 7 local KSI+ openers (per-video reports with every number and frame: `projects/gta6-pc-didnt-wait/work/ksi-study/<id>/INTRO-<id>.md`; strip tool `work/ksi-study/strip.py`). This section REPLACES § 5 and the "opener" row of ★ DEFAULT BUILD. Labels: MEASURED = from named frames (60 fps frame numbers, 1920x1080 unless said), DESIGN = ours.
+
+### 15.1 What § 5 got wrong (MEASURED across the 7)
+1. KSI+ has no single opener. The TEMPLATE is `MgN` (13 Nov, 619K, newest): giant 3-line title, him in front, the whole composite pushed. `9TDE` (20 Nov): small title over him (cap 14 %), no composite push. `raht`: plate from f0, small tilted title on top, no matte. `nTFT` (Aug): plate and title are separate beats 2.4 s apart, title scales up from 30 %. `D0` (full-width FAILED/JOKES, no push, hard cut to a x1.75 crop). `k0` (title typed letter by letter, two cuts to wide, three pushes). `QIMJ`: see its file. Build MgN; the others are the pool for variety on later videos.
+2. "Cold open mid-sentence" is wrong: it starts on the FIRST syllable (MgN "Yo", f0, audio onset 0.04 s) punched in x1.58 and S-curve zooms OUT to base by f26 with motion blur.
+3. A stereo sub RISER (f24-58, peak -3 dBFS, cut dead at the first flame) precedes the explosion; v1 said "no sting".
+4. The plate is a DENSE OPAQUE photoreal explosion (fire + black smoke + glass cracks), normal-blend (93-98 % of the dark side replaced by fire), erupting from the bottom CORNERS, 129 f long (2.15 s), leaving UPWARD, with him matted IN FRONT; it is not a thin screen-blended cloud.
+5. The title is HUGE: MgN = 3 centred lines, 83.5 % of W x 87 % of H, caps 249 / 224 / 146 px (23 / 21 / 13.5 % of H), outside stroke 24 / 22 / 13 px, black fill; word entrance = per-letter grow from the baseline (2 f/letter, 15-19 f/word), starting 3-8 f BEFORE he says the word; gloss sweep on lines 1-2; NO SFX on the words.
+6. The push is TWO stock pushes of the WHOLE composite (cam + plate + title + matte): x1.00 -> 1.54 (35 f), 0.6 s hold, x1.505 -> 2.33 (35 f), S-curve (50 % at 6 f, 90 % at 19 f) with zoom blur, pivot at his ear (NOT frame centre); they START on stress words and LAND with him on the lens and the giant letters still filling behind his face. Then a HARD CUT to the wide (no title exit animation).
+7. After the cut to wide MgN holds 0.56 s of near-silence (he laughs silently), then a third push, then a 23 f whip into clip 1 at ~11 s with the box appearing 4 f after the swap and a sub-boom starting 6 f BEFORE the swap.
+
+### 15.2 The MgN template, layer by layer (the reference build; 1920x1080 @ 60, f from the first syllable)
+| f | cam | plate | title | sound |
+|---|---|---|---|---|
+| 0-26 | x1.55 -> 1.00 S-curve, zoom blur, pivot on the head | - | - | 2 f digital silence then voice |
+| 24-58 | wide, dead still | - | - | stereo sub riser (anti-phase), peak -3 dBFS, cut dead at f58-60 |
+| 52 | ONE-frame x1.088 jolt + blur, 28 f ease back | - | - | - |
+| 60-190 | - | erupts at the bottom corners f60, fills the room by f107, hold f107-149, leaves upward by f190 | - | explosion rumble ~16 dB under his voice, decaying to f190 |
+| 171-296 | - | - | line 1 sliver 8 f before the word, grow f173-187; line 2 sliver 4-6 f before, full f255; line 3 sliver 3-4 f before, full f296; gloss sweeps f253-283 / f305-333 | none |
+| 351-508 | push 1 f352-386 (x1.54), hold, push 2 f423-458 (x2.33), creep | pushes with the cam | pushes with the cam | none (faint swish only) |
+| 509 | HARD CUT to the wide | - | gone | 0.56 s near-silence f513-546 |
+| 547-585 | push 3 x1.03 -> 1.54 (38 f), starts on a hard step onto a blurred frame | - | - | - |
+| 652-672 | whip: 7 f blur ramp, swap f659, 13 f unblur | - | - | sub-boom from 6 f before the swap |
+
+### 15.3 THE BUILD FOR AFFAN AFTER A SPOKEN-LINE OPENER (DESIGN, advisor-checked 30 Nov)
+Rule 1, the title words are the words he SPEAKS in the first line, in spoken order (as video 41 did); a title he did not say is a placeholder. Rule 2, the plate is already on when the first title word lands (raht's timing, f6) because a short spoken line cannot wait for MgN's greeting. Rule 3, EVERY push start and landing is placed on frames where his eyes are on the lens: read ~10 fps frames of the line first and take the push starts from them, and the pivot from his measured head, never KSI's (1165, 225). Rule 4, skip the jolt, the riser and the silence beat when the line does not give room or a laugh; keep the hard cut to the wide as the joint where the EDL jumps. Rule 5, a static foreground mask keeps objects that sit in front of him (the mic + shock mount, the mug) in front of the type. Rule 6 (his SFX rule, a named departure from KSI+): a crisp low hit on each title word; the explosion on the plate; nothing on the pushes.
+Video 48 build (first line "So the GTA 6 PC drama is increasing day by day", 3.7 s; frames from cam 35.12 at 59.94): cold open x1.55 -> 1.0 f0-26; plate f6-f135 (dense by f35, peak f35-90, leaves upward by f130); title GTA 6 / PC / DRAMA, 3 centred lines, pink #FF2E9A / white / yellow #F4CD1B (Inter Black, black fill, outside stroke 24/22/13 px, line 3 smaller) starting f24 / f77 / f105 (his words land f32 / f82 / f109); single push x1.00 -> ~x1.9 over ~38 f from f136 (his eyes come back to the lens at 37.4 s; he looks down at the screen 36.5-37.4 s: NEVER land there), creep to ~x2.1 by f222; HARD CUT f224 to the wide on the end of "day by day" (the EDL joint to the next line); sound: explosion at f6, a soft low hit per title word, no riser (it cannot precede f0), whip sub-boom before the first post.
+Title text is a PLACEHOLDER from his spoken words; the YouTube title is the thumbnail session's call. Colours: the channel's 41 palette (he never named colours).
+
+### 15.4 Checks before any opener is locked (what 41 failed on)
+Frames of the line at ~10 fps for the eye line; the title placed on the REAL matte (41's `place_search.py` idea: compute each word's visible fraction at rest and at the end of the push; a 2-letter word like PC must still carry a line); the matte at full-res crops over pink; a frame grab of every push landing; the plate judged on a real camera frame (if it still reads as fog after 2-3 rounds: stop and ask for a Higgsfield plate, never iterate forever).
+### 15.5 Not settled
+Font identity (MgN is Montserrat-Black-like; Inter Black is the closest owned asset); the matte method of KSI+; whether a mono SFX hides under his voice (silent study); the plate source (procedural here, a stock explosion is the real thing).
+
+### 15.9 Build notes from the first full build (video 48 pilot, 30 Nov 2026)
+Rules the first build taught; each was a defect found on a rendered frame.
+1. Place the title lines by a measured visibility search against the matte (every word at least 85 % visible with him in front), never by eye.
+2. Any text inside a card is fitted by a loop (shrink until it fits), then its last word is checked on a frame.
+3. After every scene re-render run `work/opener/privacy_sweep.py` (OCR a frame every ~1.7 s); a blur is not done until the sweep is clean.
+4. A counter or number card shows the readout he is saying (pick the crop whose digits match his words), highlighted as each number is spoken, held 2-3 s.
+5. A re-render goes to a new path before it is placed again.

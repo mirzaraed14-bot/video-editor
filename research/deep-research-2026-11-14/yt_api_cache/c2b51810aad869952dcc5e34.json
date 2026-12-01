@@ -1,0 +1,862 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "LxApuVZI_Z4n3xFjvCMAyWxwNJQ",
+  "nextPageToken": "Z2V0X3JhbmtlZF9zdHJlYW1zLS1Dc0VCQ0lBRUZSZTMwVGdhdGdFS3NRRUkyRjhRZ0FRWUJ5S21BWnVINk1QeUJxY1NQTk90aXBCNkNBdkRFRnN4QkJBTnpiRzVQZ0ZrYkRTeTJwVHRncG00eEVNTV9JNmhrY3Y0QThBMXlBSEJsZDM2Q2t6MlVOTVozaElUOHYwZHRCQjBDTTlXY2VOem5CQU1wcVVuRHpRRHloTEhvSEJXSWtPQWtIbDVDZ1RJNXFabHRPeDRDUlp4dmN5d0FIUjNoOUZoOElzYUhXTXVSWExpNHlHMFNVSDlzRXZUc0hVSzNSUldVUV8wUlVkNEdmR25TRFRSdU8yUURoNEtFMVNpSFF3UUdSSUZDS2dnR0FBU0JRaUlJQmdBRWdVSWh5QVlBQklGQ0lrZ0dBQVNCUWlHSUJnQUVnY0loU0FRR1JnQkVnVUl3Q0FZQUJJRkNMc2dHQUJRQUZnQg==",
+  "pageInfo": {
+    "totalResults": 25,
+    "resultsPerPage": 25
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "YMw694ylvXjOHlVJgUS5eiPyXdU",
+      "id": "UgwSv3kKi1WkX6sVQRZ4AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Ros4k0qZjIYXm9Vw-uR-eVjV9C0",
+          "id": "UgwSv3kKi1WkX6sVQRZ4AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "It a fucking video game.",
+            "textOriginal": "It a fucking video game.",
+            "authorDisplayName": "@naimxd2497",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/_QexgSErCw1Fd-r1gJZY1DDe0ZHx3fZk2-mvBLEEYwOTbzpzW5lnMWwfFgyORY6W-c--CMtbNg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@naimxd2497",
+            "authorChannelId": {
+              "value": "UCS2wcmOp19ClhpIUexv_VRw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 787,
+            "publishedAt": "2026-11-28T18:34:20Z",
+            "updatedAt": "2026-11-28T18:34:20Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 10,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Hy7b9YiHFEDZFkYzgckFBJKYhA0",
+      "id": "Ugyc0VFQDjSyQSi2-YB4AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Zhe7Bjj5tWmc634DrUqMg3_DB9A",
+          "id": "Ugyc0VFQDjSyQSi2-YB4AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "I love this era of nick",
+            "textOriginal": "I love this era of nick",
+            "authorDisplayName": "@NA-Cheriè",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/Dbc-RcCzzuOF9xkdTR9zf5iOymAwTQ5xg-ALQlsFeztBG9kBh6Qn4FJsUiKsSXe_5CbS7KJSgg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@NA-Cheri%C3%A8",
+            "authorChannelId": {
+              "value": "UCjkDbGamuf7TAmRfJXTGR9A"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 340,
+            "publishedAt": "2026-11-28T23:00:32Z",
+            "updatedAt": "2026-11-28T23:00:32Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Awf86oN9uFnSnh6_jmhNhFbLxlY",
+      "id": "Ugxc6Y1Pi7kqT7FUZQt4AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "2nWl9Lhaa1sGKRqQ0bbQ3QZtn_g",
+          "id": "Ugxc6Y1Pi7kqT7FUZQt4AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "Fortnite was he’s prison",
+            "textOriginal": "Fortnite was he’s prison",
+            "authorDisplayName": "@IAteTheMuffin",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/P5OV6FCyOE0Kfk-wR7LpnYsWzmAAJ-r4lTnvdVTbQ6XRbfadXWRqrSeRAUD7ubVQGurqTh8-Lw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@IAteTheMuffin",
+            "authorChannelId": {
+              "value": "UCHUk4rlUTqU7Jc-lD959tSQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 372,
+            "publishedAt": "2026-11-28T22:38:43Z",
+            "updatedAt": "2026-11-28T22:38:43Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 10,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "SSOEVs37rSVNqukGvfLkD7oJlCA",
+      "id": "Ugy_xbOBOf14Oylgu7Z4AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "0mP7lgk9KFEJyDuHgPLibo5VlLY",
+          "id": "Ugy_xbOBOf14Oylgu7Z4AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "Nick only one playing the game the right way😂",
+            "textOriginal": "Nick only one playing the game the right way😂",
+            "authorDisplayName": "@lilputt305",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/_zbmi2I6MynD8riGnBt3MCmhtsQ5OhipZWezmznOUfxYMV8TIrKBO9EiNDDmlHGH2ugfWM2y=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@lilputt305",
+            "authorChannelId": {
+              "value": "UCS2H_PBHFo2e-jiQbSY49Kg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 869,
+            "publishedAt": "2026-11-28T22:20:01Z",
+            "updatedAt": "2026-11-28T22:20:01Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 20,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "lEhwYhk2BAvn2WE8Kp9Y2JzQNK0",
+      "id": "UgwPDHq1yhDbUeZ6jMh4AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "H5KPXvskWrC1upUYbamQcfGWKlk",
+          "id": "UgwPDHq1yhDbUeZ6jMh4AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "Clearly most people dont realise what 7 years of family friendly Fortnite streams does to your sanity.",
+            "textOriginal": "Clearly most people dont realise what 7 years of family friendly Fortnite streams does to your sanity.",
+            "authorDisplayName": "@poggingmilk9452",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/hii_Soq7BB8JY7aDNuFZiexUVi5sFQ6fWkkyNpB8JWm-e5vYs1xGCNsPKgSYeQNtJgWmhuAX=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@poggingmilk9452",
+            "authorChannelId": {
+              "value": "UCnj7O6VFfDTMqNkG7ib1tlg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 52,
+            "publishedAt": "2026-11-29T10:00:47Z",
+            "updatedAt": "2026-11-29T10:00:47Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "afxWlZXOW-xlKAGPxdqpT1UGctI",
+      "id": "UgxL_rYE5DzMH-ftHd14AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "gHiKN5pWGEXoUjoagBsqLp0DTF0",
+          "id": "UgxL_rYE5DzMH-ftHd14AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "Bro this women is 5 years away from 40",
+            "textOriginal": "Bro this women is 5 years away from 40",
+            "authorDisplayName": "@Hoolpi",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/aa9KE3tdGpjKo8gMYfHyFGqODMYxVC2YOG47DDxy4tN2aNjCkv5S5-1yY70n4KnR0yN0Q9ZQkA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Hoolpi",
+            "authorChannelId": {
+              "value": "UC-X7G4vVksTY2nA3p1HgVfQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 23,
+            "publishedAt": "2026-11-29T17:57:08Z",
+            "updatedAt": "2026-11-29T17:57:08Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "lVdDfJm_RwwUgBQZVdVmkgX8K6E",
+      "id": "Ugx6xB9hjFRTkZQLnTl4AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "-AcR4Oz0RcpkLohfkkpByZgVS-A",
+          "id": "Ugx6xB9hjFRTkZQLnTl4AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "I love watching him play he is so happy",
+            "textOriginal": "I love watching him play he is so happy",
+            "authorDisplayName": "@jorgeb3962",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mKvWvirpW4DC4aRyjnE17tCTiElbk5Q79ng9ivxs8=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@jorgeb3962",
+            "authorChannelId": {
+              "value": "UCF_SBCGSjdwjITar-hTp8Fg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 422,
+            "publishedAt": "2026-11-28T18:19:34Z",
+            "updatedAt": "2026-11-28T18:19:34Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 7,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "ZktCdzwa-pzfV9kSuX-yxeXbIMg",
+      "id": "Ugx5lIzhAIJBk4qwF1V4AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Be6XUB9A8ANRcWjwKokybIr8_44",
+          "id": "Ugx5lIzhAIJBk4qwF1V4AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "We’re complaining and moaning about how someone plays GRAND THEFT AUTO\nJesus",
+            "textOriginal": "We’re complaining and moaning about how someone plays GRAND THEFT AUTO\nJesus",
+            "authorDisplayName": "@Gabozwrld",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/XSqygsRJWoX88_P79RPAyyOQSPJKc-1qVJNmP4EgjK1y0N2vZBng1a01lGcMB-wRSSTAn4i6SA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Gabozwrld",
+            "authorChannelId": {
+              "value": "UCuqVso3upPj-D4mpiylE08w"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 266,
+            "publishedAt": "2026-11-28T19:41:39Z",
+            "updatedAt": "2026-11-28T19:41:39Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 7,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "2KpoDUUb9b1izqzBmx5cGwMkz-c",
+      "id": "UgwRS_TePPq1tXIVuPB4AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "rn2OVnmPHfKBPPPWsvWE4ig9D1M",
+          "id": "UgwRS_TePPq1tXIVuPB4AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "Valkyrae opens her mouth, I go to sleep.",
+            "textOriginal": "Valkyrae opens her mouth, I go to sleep.",
+            "authorDisplayName": "@05x-",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ErUjajNlEK_frXUTDjU5LjAU1E_Lv-N7CC_QuhY-lrCAas98pCSLjOufGoEQYx0PhPln8_Fn9Q=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@05x-",
+            "authorChannelId": {
+              "value": "UCdIbr6Thfi1doLhxB1f48Sw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 189,
+            "publishedAt": "2026-11-29T03:12:45Z",
+            "updatedAt": "2026-11-29T03:12:45Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 7,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "ed7n3SHBBGdA_qypbUOhoKfa8fU",
+      "id": "UgyKarfe1uz1RNhd4p94AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "iCT-SO0Zre2TbbZev36P_FQXvZk",
+          "id": "UgyKarfe1uz1RNhd4p94AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "Bros been holding it back for so long, let him have it. Evetually he’ll return to regular nickeh30.",
+            "textOriginal": "Bros been holding it back for so long, let him have it. Evetually he’ll return to regular nickeh30.",
+            "authorDisplayName": "@JonssuUEFN",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/vN8SBtyuKvue-YDNvZZyuzLhu5Vfq_YUB2q_mTvaqcpREoWw0u9oOE0RJWaUFjFGXm5loCRrcw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@JonssuUEFN",
+            "authorChannelId": {
+              "value": "UC0cgowM6rdfQKnDTSKv4v2Q"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 92,
+            "publishedAt": "2026-11-28T21:27:22Z",
+            "updatedAt": "2026-11-28T21:27:22Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "-8mG2Z2i3Ap4VQW98l9jE8JDBO4",
+      "id": "UgzH6BYjcRSuC19uZgd4AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "w4UzGLeDvw8nrb2jI4AqALUFoz8",
+          "id": "UgzH6BYjcRSuC19uZgd4AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "On a podcast with blankets 😭",
+            "textOriginal": "On a podcast with blankets 😭",
+            "authorDisplayName": "@retnuh-di4uk",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mFJtBwqtipbI8n9jD6eUj1kgb61C1LOvDNnMEGQK1tJkGVm5JMsves7uYeZFZLGyYHbg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@retnuh-di4uk",
+            "authorChannelId": {
+              "value": "UC9ea7x3_sp62Sp2u3sbkpCA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 150,
+            "publishedAt": "2026-11-28T20:29:24Z",
+            "updatedAt": "2026-11-28T20:29:24Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "pgHHQHN21XyzcxZZt-yZKMZd5Jw",
+      "id": "UgygSAWbcrqS4WcHycV4AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "rinCXiOb8LIZiUwFQq33Na0ZyDU",
+          "id": "UgygSAWbcrqS4WcHycV4AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "These egirls actually turned into wine moms complaining about videogames being too violent",
+            "textOriginal": "These egirls actually turned into wine moms complaining about videogames being too violent",
+            "authorDisplayName": "@monkeman5370",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kYOVtcReYDG-C_adRRzBfvqZrosJbBc3R1WT-RxKBqCg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@monkeman5370",
+            "authorChannelId": {
+              "value": "UC_rHDzcqsDIJUmqXxv-xsuQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 90,
+            "publishedAt": "2026-11-29T10:05:02Z",
+            "updatedAt": "2026-11-29T10:05:02Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 4,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "egseZDhxv5NzqwPPwTxn1ovPy-I",
+      "id": "Ugye8nySmdu-yEKQgVV4AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "3iTrX8k8cQILBJU8nLCfEg5WbyE",
+          "id": "Ugye8nySmdu-yEKQgVV4AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "shes a lil salty ppl are talking more about nick than her 😭",
+            "textOriginal": "shes a lil salty ppl are talking more about nick than her 😭",
+            "authorDisplayName": "@endingretrograde",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/Ln2_5nPyhapctzQhHPSHicpixrpB7ELOiw0mWTv2iExjru9U4K3UdLHNlU-lSU6mnumNtl-Mrg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@endingretrograde",
+            "authorChannelId": {
+              "value": "UCLUE24sdm4w34W-cIOnKPEg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 95,
+            "publishedAt": "2026-11-28T21:07:19Z",
+            "updatedAt": "2026-11-28T21:07:34Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "MQbno2STAs2P7pJzi8ZuhKNVLSY",
+      "id": "Ugzjn3ROwjA9njvopvF4AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "d8K5BF5UmZuzlePO_W2TZ8T2lBw",
+          "id": "Ugzjn3ROwjA9njvopvF4AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "Valkyrae and QTCinderella have an issue with Nick doing this in a game, but defend Hasan when he's shocked his dog, yanked his other dogs tail, admitted to going to a Diddy party and a brothel that was under investigation for child exploitation, among several other things in real life?",
+            "textOriginal": "Valkyrae and QTCinderella have an issue with Nick doing this in a game, but defend Hasan when he's shocked his dog, yanked his other dogs tail, admitted to going to a Diddy party and a brothel that was under investigation for child exploitation, among several other things in real life?",
+            "authorDisplayName": "@copper-dragons",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ZaLXtJEWmCNL9-4I4gh5eHhctS-GjSLD3fBBiegE2vbu_YWd2f_vFQQ0ktMNNwqRT9nZskkhKw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@copper-dragons",
+            "authorChannelId": {
+              "value": "UCMrNVKYy4jTex1RiMgucnqA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 215,
+            "publishedAt": "2026-11-29T14:12:37Z",
+            "updatedAt": "2026-11-29T14:12:37Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 6,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "kLLtqmFhs9CuuXCv7oKFPy6vwOE",
+      "id": "UgwBIjsCBoMVI_ys7Rh4AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "0PkyvKB4ruJAPW2wqchFFEmrEGw",
+          "id": "UgwBIjsCBoMVI_ys7Rh4AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "we should judge women for having fun like they do to us",
+            "textOriginal": "we should judge women for having fun like they do to us",
+            "authorDisplayName": "@gamingwithtoby",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/KpxLfe3l3Xvko8BY1Nq89ZBZl_olbtb0D4-5vRnUPwWG5heantJHrRFIj4F9C_-iND4J5TOndw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@gamingwithtoby",
+            "authorChannelId": {
+              "value": "UCTH4ARvgYYve9SXTJgKAJCQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 187,
+            "publishedAt": "2026-11-28T19:14:52Z",
+            "updatedAt": "2026-11-28T19:14:52Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 10,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "2yWJ3UkcUD7UFdMZYp-MJ_Ev4YA",
+      "id": "UgzMT_U3DLkkee2kjK54AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "9iKy7jis2bt1ffH17L5lBzKUO-g",
+          "id": "UgzMT_U3DLkkee2kjK54AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "Ppl been freaking out since gta 3",
+            "textOriginal": "Ppl been freaking out since gta 3",
+            "authorDisplayName": "@Chipskylark5069",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k18TQOefWzLa5SvdJmEE0dDZLfk4am4CaTqv-UUpCP4ll3lucs6Ttsxlbnh6UOy4Y8dw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Chipskylark5069",
+            "authorChannelId": {
+              "value": "UCbg11URQsGJUwHmebR6WPNg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 38,
+            "publishedAt": "2026-11-28T22:47:24Z",
+            "updatedAt": "2026-11-28T22:47:24Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "qPx_Dw-aKGlkB_5Q4DlKrCzRW3g",
+      "id": "UgxF2HW6bzd5JDn-aSt4AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "sQM2hglvY89gz_rUmmmsqeSQ4tY",
+          "id": "UgxF2HW6bzd5JDn-aSt4AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "She brought up that Nick was only attacking female NPCs. He wasn't btw so it's just her admitting she's sexist.",
+            "textOriginal": "She brought up that Nick was only attacking female NPCs. He wasn't btw so it's just her admitting she's sexist.",
+            "authorDisplayName": "@Aaron-ul7rj",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mbuFZmXDaJsZ3Etj7lXBkl5NQi0klJOQtlYsjyfNRoHSc=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Aaron-ul7rj",
+            "authorChannelId": {
+              "value": "UCz41UNwhz8uJnQB6lr-8ltA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 16,
+            "publishedAt": "2026-11-29T11:21:36Z",
+            "updatedAt": "2026-11-29T11:22:17Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "7wnthWgjgJhZZJowcwezss0qeKY",
+      "id": "Ugy4CsY2JdGWuXqju3t4AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "0eViIaPDj66Rdds8bp-YDmrzzAU",
+          "id": "Ugy4CsY2JdGWuXqju3t4AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "she'd be horrified by what i used to do in rdr2",
+            "textOriginal": "she'd be horrified by what i used to do in rdr2",
+            "authorDisplayName": "@youngjiggymf1704",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kStckIzIjwC_q4uKI_eZjHTK-s0jzI1IQ6z4xDcCSkm6M=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@youngjiggymf1704",
+            "authorChannelId": {
+              "value": "UC8Y5gU37O12Mj-Vaqwj-MDA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 71,
+            "publishedAt": "2026-11-28T21:16:01Z",
+            "updatedAt": "2026-11-28T21:16:01Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 5,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "oroCHM7C53Lw2mjQETPbOuniQK8",
+      "id": "Ugyu5Mj2LREZe-QL_0t4AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "3k-R9e7tQAgFHOfhWC5LLZ3_XBI",
+          "id": "Ugyu5Mj2LREZe-QL_0t4AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "valkyrae: but but but theres a genocide in gaza 😢😢",
+            "textOriginal": "valkyrae: but but but theres a genocide in gaza 😢😢",
+            "authorDisplayName": "@coolgoyim1133",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mTs0Pi6k1jmmhNj4nFC2H4hr_4pgsgjLRmGAxPdZqFVgY=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@coolgoyim1133",
+            "authorChannelId": {
+              "value": "UChCwU_ZYf04Bv5hn--UFegA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 11,
+            "publishedAt": "2026-11-29T12:29:31Z",
+            "updatedAt": "2026-11-29T12:29:31Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "jWvQ8ze5Du_F6U8jUpIb7r0qe-8",
+      "id": "UgxnpjPRVeVirGGjYEl4AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "BfzK9mWIJEvhfpqmph6apeTuJ_I",
+          "id": "UgxnpjPRVeVirGGjYEl4AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "\"I dont Know what's going on\" I mean he's not obligated to give anyone an explanation on how he wishes to play his game in his home",
+            "textOriginal": "\"I dont Know what's going on\" I mean he's not obligated to give anyone an explanation on how he wishes to play his game in his home",
+            "authorDisplayName": "@Gurbnaughty",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/xNaAmitdUvjq_Z-4Q2XLMqJogapcbdJyY-Yim6zQVicFAHY_ac0n0ymEHxm_hnl8I7511fhUbA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Gurbnaughty",
+            "authorChannelId": {
+              "value": "UCgwV_TTuaB6OkWGzdYGWYfQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 59,
+            "publishedAt": "2026-11-28T21:49:37Z",
+            "updatedAt": "2026-11-28T21:49:37Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "z3GMwQUm2iQJFkjmhnU4j3hMSv8",
+      "id": "UgwZDoms2b3E2wCKYrF4AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "58_rtt6om--tOVLc4WQZOq97X98",
+          "id": "UgwZDoms2b3E2wCKYrF4AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "This is genuinely the funniest pay-off to a bit ever. Years of larping as a family friendly streamer only to let the gloves off for GTA lol. He is the only person playing the game like it’s GTA.",
+            "textOriginal": "This is genuinely the funniest pay-off to a bit ever. Years of larping as a family friendly streamer only to let the gloves off for GTA lol. He is the only person playing the game like it’s GTA.",
+            "authorDisplayName": "@staticraichu7329",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nDC23vfMr1V4Fog8cqcgQbwAmn8gsf2qKC-_N5pkKQsi4=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@staticraichu7329",
+            "authorChannelId": {
+              "value": "UCfpdbRqNlBMDmz-OWYUZdNw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 11,
+            "publishedAt": "2026-11-29T16:09:25Z",
+            "updatedAt": "2026-11-29T16:09:25Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "4DSRa7Qz_chuyP4-ySLznsvLCNs",
+      "id": "Ugzxw5O9bS_9fv1zhmZ4AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "QbI0Q3OomkBF4NhFnD-1rgsKxgU",
+          "id": "Ugzxw5O9bS_9fv1zhmZ4AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "Nick when make family friendly content on GTA",
+            "textOriginal": "Nick when make family friendly content on GTA",
+            "authorDisplayName": "@mr.f1572",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/H_u8T5jj_r9QGrQ2uDPeb2tAaUf2h59QsaKS86cukMIS3IOVMmIRuH1LivaWVPQpPtQNm-AMCiA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@mr.f1572",
+            "authorChannelId": {
+              "value": "UCLOH6Iu6NiK3Xftz_fY18Cg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 5,
+            "publishedAt": "2026-11-29T20:41:23Z",
+            "updatedAt": "2026-11-29T20:41:23Z",
+            "imageUrl": "https://i.ytimg.com/c_exp/Ugzxw5O9bS_9fv1zhmZ4AaABAg/IMKLNHhyLFRHY_webp_animated_original_aspect_ratio.webp?sqp=CMW2s9gGGOCoAQ==&rs=AOn4CLBEjRjSVv0yDqlgbM5OL8R-7JG77g"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "crqOvPcxrIpmlsQuWvPS0SK4MeY",
+      "id": "UgzG9X7wRMOSa86OIcF4AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "n7DZnv_kZBYz33A_mb-RdYZvqXo",
+          "id": "UgzG9X7wRMOSa86OIcF4AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "This is what years of family friendly content does to a man.",
+            "textOriginal": "This is what years of family friendly content does to a man.",
+            "authorDisplayName": "@teamseshrenji7497",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nYEjIqiOqrCfq_GgOnIZHUhRPUa_5x6LFmIdtv92wvoZ94CJq8KFUMKoBn4ip691jSdQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@teamseshrenji7497",
+            "authorChannelId": {
+              "value": "UCadxu4iNrJf8S562g1p6u6g"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 10,
+            "publishedAt": "2026-11-29T06:37:52Z",
+            "updatedAt": "2026-11-29T06:37:52Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Z7nim1nDJYLWlKe4xoS_WjP9xOc",
+      "id": "UgwklHJ5_Nn5iaAgtJR4AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "U97XOFRPXSYF7Vb5BFhbsqhv6Ic",
+          "id": "UgwklHJ5_Nn5iaAgtJR4AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "i cant believe theres actually grown ass adults complaining about how another grown ass adult plays a grown ass videogame",
+            "textOriginal": "i cant believe theres actually grown ass adults complaining about how another grown ass adult plays a grown ass videogame",
+            "authorDisplayName": "@otisjoi",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l7BggK-l-6wmTkf-emPEofJgyYC3menOKkNXz4icOCFas=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@otisjoi",
+            "authorChannelId": {
+              "value": "UCSTwJZJezTDwY0Y0VrQgE0w"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 29,
+            "publishedAt": "2026-11-29T12:55:05Z",
+            "updatedAt": "2026-11-29T12:55:05Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Nh3gPdPfdOK86WWBwMbdXrkFyTM",
+      "id": "Ugz45Hm7jIYqtax9fyh4AaABAg",
+      "snippet": {
+        "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+        "videoId": "SYFt9X2_wLA",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "KWMnPaek1MnRsZibtynAHUzK8iw",
+          "id": "Ugz45Hm7jIYqtax9fyh4AaABAg",
+          "snippet": {
+            "channelId": "UCc6sO4LzWteOrNhy6GEwCnA",
+            "videoId": "SYFt9X2_wLA",
+            "textDisplay": "2:14 naah I wouldn't even do that 🤣 but he is playing GTA like it was meant to be played",
+            "textOriginal": "2:14 naah I wouldn't even do that 🤣 but he is playing GTA like it was meant to be played",
+            "authorDisplayName": "@a-non_e-mouse84",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/Qf6uDzgf5YTa7niLv-fXOcXF0JrA21UqeL_AvXINOoT9fbisMJLytsN3mhF2WOJjt5UW-_im=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@a-non_e-mouse84",
+            "authorChannelId": {
+              "value": "UCMFtNm9DaLvcn6VRuCMCIoQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 9,
+            "publishedAt": "2026-11-29T18:25:58Z",
+            "updatedAt": "2026-11-29T18:25:58Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    }
+  ]
+}

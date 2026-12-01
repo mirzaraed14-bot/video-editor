@@ -1,0 +1,60 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "3_OmXqJg2Kj9zLF2ZW6Zd6OZINY",
+  "regionCode": "PK",
+  "pageInfo": {
+    "totalResults": 74,
+    "resultsPerPage": 1
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "MET1zxyWK1SiZWAogufs7nGrg5o",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "9AHlVrioZwk"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-24T20:30:10Z",
+        "channelId": "UCO2tRrbS1r3h6bFcN-pecCw",
+        "title": "GTA 6 Created The Most Annoying Character Ever",
+        "description": "Is Lucia ruining the Grand Theft Auto experience? The Side Scrollers team reacts to massive GTA 6 leaks, the scrapped original ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/9AHlVrioZwk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/9AHlVrioZwk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/9AHlVrioZwk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/9AHlVrioZwk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/9AHlVrioZwk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/9AHlVrioZwk/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Side Scrollers",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-24T20:30:10Z"
+      }
+    }
+  ]
+}

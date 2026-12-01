@@ -1,12 +1,15 @@
 # Two Hot Takes (Morgan Absher) sample: BRIEF
 
-## ▶ BUILDER STATUS (Sonnet, 08:30): picture build running
-- Raw fixed by main (07:30): cut re-run on the fixed raw (work/cut/run_cut.sh + retime.py), 16 pieces, 67.97 s + 8-frame dip = 68.23 s (planned 63.5 s: SEQUENCE counted word times, the measured speech edges and kept pauses add ~4.5 s).
-- 4K base (work/raw-hq/tht-s5-hq.mkv) spliced frame-locked: yt/prep_hq.py -> yt/work/base_hq_ext.mp4 (MSE vs the 1080p cut 2.2 on 480x270).
-- Shots follow DIRECTION § 0b (s04 SPLIT, s08 A Ashby, s10 A Morgan + her label, s10b SPLIT, s11 from "to check for murderers"). 13 drawn scenes done (yt/scenes.py), cue sounds made (yt/sfx_make.py), spec = yt/build_spec.py.
-- Next: picture v1 -> grade tests per camera -> grade/sharpen -> overlay + mix -> QA -> finals. Rebuild: bash yt/run_all.sh <v> [picture|grade|overlay].
+## ▶ STATUS 2026-11-27 ~05:40 PKT: v3 tightened to 65.90 s (pauses only) + main QC done; see RUN.md ▶ STATUS.
 
-## ▶ STATUS 2026-11-26 ~07:00 PKT: APPROVED by Affan ("Yes, YouTube look" = SEQUENCE.md Option A, ~63.5 s, YouTube look only). Catalog pass + DIRECTION.md written by main; build next (Sonnet builder), then Opus QC.
+## (superseded) STATUS 2026-11-26 ~10:50 PKT: BUILT + main QC done; see RUN.md ▶ STATUS for the final, the flags and what main did not check.
+
+## ▶ BUILDER STATUS (Sonnet, 2026-11-27): v3 "Pauses only" = FINAL (65.90 s, 1975 frames); v2 (68.23 s, 2045 frames) kept as outputs/...sample-yt.v2.mp4
+- Affan: "Tighten it" -> "Pauses only": every pause over 0.28 s cut to 0.20 s (0.10 s beside each word); the hold before "for about two months" stays 0.30 s; no beat dropped. Cut 65.63 s + 0.27 s dip. Edge padding was already 0.02-0.06 s (no gain); no handover pauses in the splits.
+- Final = outputs/twohottakes-weird-party.sample-yt.final.mp4 (= v3), identical copy in X:\Claude Projects\Exports, new proof sheet. -12.1 LUFS, TP -1.8 dBFS, cue_check PASS (12 cues, phone -19.5 dB). Whole-cut slice ASR (plain + prompted) clean; head steady at the 4 locked joints (max 15 px); wide-split joints diff x1.1-1.3 (s10b one joint x2.9, head box moves 9 px).
+- v2 files kept: yt/spec.v2.json, work/cut/cuts.v2.json, outputs/...transcript.v2.json. Rebuild after a re-cut: bash yt/fullrun3.sh <v>; overlay only: bash yt/run_all.sh <v> overlay.
+
+## (superseded) STATUS 2026-11-26 ~07:00 PKT: APPROVED by Affan ("Yes, YouTube look" = SEQUENCE.md Option A, ~63.5 s, YouTube look only). Catalog pass + DIRECTION.md written by main; build next (Sonnet builder), then Opus QC.
 
 - Prospect: Two Hot Takes, host Morgan Absher, 1.03M subs (API 11-24), @TwoHotTakes, Reddit-story reaction show.
 - Yes 2026-11-24 21:07 UTC: "Totally fine as long as you tag two hot takes on whatever platforms you're posting on."

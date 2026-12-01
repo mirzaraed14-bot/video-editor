@@ -1,0 +1,97 @@
+{
+  "_": "Premium palette v2 (Affan 11-27: the swishes were 'cheap sounding and no variety'). Epidemic Sound sources from assets/sfx/onyx-reactions (batch 9's clean originals) and assets/sfx/epidemic. TONAL and physical sounds (glass, ping, paper, cloth, a card sliding, a soft low hit), no noise whooshes. 'offset' = seconds from the file start to its PEAK, which is aligned to the visual event. A different sound per role AND rotation inside a role, so no two neighbours repeat. Level = (ba.json audio.sfx_under_db, default 12) + role_delta_db under the voice peak of the section it plays in.",
+  "library": {
+    "glass_calm": {
+      "file": "v3x-glass-calm.wav",
+      "offset": 0.013,
+      "tail": 0.12
+    },
+    "glass_info": {
+      "file": "v3x-glass-info.wav",
+      "offset": 0.008,
+      "tail": 0.06
+    },
+    "ping": {
+      "file": "v3x-ping.wav",
+      "offset": 0.056,
+      "tail": 0.15
+    },
+    "card_turn": {
+      "file": "v3x-card-turn.wav",
+      "offset": 0.309,
+      "tail": 0.08
+    },
+    "fold": {
+      "file": "v3x-fold.wav",
+      "offset": 0.321,
+      "tail": 0.08
+    },
+    "page": {
+      "file": "v3x-page-1.wav",
+      "offset": 0.062,
+      "tail": 0.08
+    },
+    "card_slide": {
+      "file": "cd-card-slide.wav",
+      "offset": 0.093,
+      "tail": 0.12
+    },
+    "thunk": {
+      "file": "v3x-pop-lid.wav",
+      "offset": 0.035,
+      "tail": 0.08
+    },
+    "data": {
+      "file": "blip-data.wav",
+      "offset": 0.348,
+      "tail": 0.1
+    },
+    "soft_hit": {
+      "file": "hit-soft.wav",
+      "offset": 0.347,
+      "dur": 1.7,
+      "tail": 0.6
+    },
+    "lift": {
+      "file": "v3x-lift.wav",
+      "offset": 0.036,
+      "tail": 0.06
+    },
+    "pop_out": {
+      "file": "v3x-pop-out.wav",
+      "offset": 0.056,
+      "tail": 0.05
+    }
+  },
+  "roles": {
+    "works": [
+      "glass_calm",
+      "ping",
+      "glass_info"
+    ],
+    "further": [
+      "card_turn",
+      "fold",
+      "page"
+    ],
+    "slide": "card_slide",
+    "land": "thunk",
+    "title": "soft_hit",
+    "end": "glass_calm",
+    "tags": [
+      "lift",
+      "data",
+      "pop_out",
+      "ping"
+    ]
+  },
+  "role_delta_db": {
+    "works": 1,
+    "further": 1,
+    "slide": 0,
+    "land": 2,
+    "title": 3,
+    "end": 5,
+    "tag": 1
+  }
+}

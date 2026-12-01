@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 1fe6aac6-5cf4-4105-9f7c-ab604e212ebe
-  modified: 2026-10-31T09:10:34.580Z
+  modified: 2026-11-26T06:58:01.556Z
 ---
 
 On sensitive-topic films he wants "a lot more censoring": every word referring to **drugs, self-harm, suicide** ("things like that")
@@ -22,3 +22,7 @@ Short, he answered "do it like dr*g addict", then "Audible, caption only": capti
 the AW S*X / F*CK form, not "[bleep]"), the spoken word left audible; the label avoided the drug name (PROPOFOL EXPERT →
 ANESTHESIA EXPERT). **The 10-27 rule (audio AND captions) is otherwise unchanged.** On the next AW Short with such a word,
 ask once (caption-only is the likely answer), never assume it.
+
+**Afterhours GTA reactions (2026-11-26, GTA 41 full v2 review):** "censoring too strong you're supposed to censor words not full
+sentences" + "censor fuck". The bleep covers ONLY the offending word ("cocaine", "coke", "snort"), never the phrase or sentence around
+it. Every f-word (fuck / fucking / fucked) is bleeped too.

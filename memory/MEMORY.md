@@ -5,6 +5,7 @@
 - [GTA channel](project-gta-documentary-channel.md) — **GTA jobs start at presets/youtube/affan-afterhours/EDITOR.md**; log + resume in JOBS.md
 - [One session per video](feedback-one-session-per-video.md) — a recording path → the channel editor session → ONE fresh session per video
 - [GTA: hot beats only](feedback-gta-hot-beats-only.md) — only outlandish beats measured HOT; topic = a big question players still ask on day 2
+- [GTA ideas: curiosity first](feedback-gta-ideas-curiosity-first.md) — "oh I never thought of that, I want to see"; feasibility/not-done/stakes are checks after (11-28)
 - [GTA money guides: money per minute](feedback-gta-money-guide-format.md) — rank by $/min (HUD before/after + time); $1M in stages; streamers are proof, never the frame (11-25)
 - [GTA: his own style only](feedback-gta-own-style-only.md) — copy only his own edits (CREATOR-HAND.md); face-cam reaction/talk videos = KSI+ (REACTION-STYLE.md)
 - [Long-term self-improving workflow](feedback-long-term-self-improving.md) — nothing lives only in chat; LESSONS after every review
@@ -42,7 +43,7 @@
 - [Sequencing before the edit](feedback-sequencing-before-edit.md) — research incl. Instagram → sequence text → his OK → build
 - [Google Drive = G:](reference-google-drive.md) — Drive for desktop mounts as G:\My Drive; upload = copy there; nearly full
 - [Viral pick bar](feedback-viral-pick-bar.md) — a moment ends in a usable lesson or reversed belief (VIRAL-BAR.md)
-- [Model roles: Fable advises, Opus judges, Sonnet executes](feedback-use-fable-allowance.md) — NO Fable agents; Sonnet builds, Opus judges, Fable advises; check `advisorModel`
+- [Model roles: Fable advises, Opus judges, Sonnet executes](feedback-use-fable-allowance.md) — NO Fable agents; research = Opus + Fable advisor; edits = a NEW Sonnet session on his edit prompt (11-30); check `advisorModel`
 - [Usage costs, measured](reference-usage-costs.md) — weekly cap ≈ $2,150–2,450 (1 % ≈ $22); % per job type; Fable advisor call ≈ $5
 - [Usage budget](feedback-usage-budget.md) — hit 100 % right at the Monday 7 AM reset; the nightly pace report says spend or go lean
 - [AW shorts session start](reference-aw-shorts-session-start.md) — AW short passes start at presets/youtube-shorts/abundance-wisdom/SESSION-START.md
@@ -53,6 +54,7 @@
 - [No phone copies](feedback-no-phone-copies.md) — no phone encodes unless asked; masters to X:\Claude Projects\Exports\
 - [No price to silent prospects](feedback-no-price-to-silent-prospects.md) — one free specific offer; price only once they engage
 - [Onyx client criteria](feedback-onyx-client-criteria.md) — sit-down talk, 100K+, in-studio, weekly, weak Shorts; $1,000 for 30 Shorts
+- [Onyx: in-house team doesn't matter](feedback-onyx-team-doesnt-matter.md) — never skip or caveat a show for having a team; only money, weak views, legit studio (11-30)
 - [Fix only what he named](feedback-fix-only-what-he-named.md) — a note changes only what he named; a reference channel = only that dimension; never swap his grade
 - [Cover script reading](feedback-cover-phone-reading.md) — full-frame graphic over every script-reading span; prove lip sync
 - [Face cam max 4 s](feedback-face-cam-max-4s.md) — Shorts: face cam <= ~4 s without an overlay; rotation, zooms, tight pauses
@@ -71,7 +73,8 @@
 - [IG captions: whole line, subtle rise](feedback-captions-whole-line-subtle.md) — one ~4-word line, whole, very subtle eased rise; no word-by-word
 - [Onyx samples: 30 fps, no Topaz](feedback-onyx-samples-30fps-no-topaz.md) — prospect samples ship at native 30 fps, no Iris/Chronos; the QA'd render is the final
 - [Hook = claim only](feedback-hook-claim-only.md) — no credit lines under the 0-3 s hook; key word coloured; captions from frame 1
-- [Onyx reactions: lean + V3](feedback-onyx-reactions-v2-standard.md) — REACTIONS-LEAN.md: 1 Sonnet session, Opus cut + QC, target 0.8 %; sound = V3
+- [Onyx reactions: lean + V3](feedback-onyx-reactions-v2-standard.md) — RETIRED 11-27 (see no-face-cam); was REACTIONS-LEAN.md, sound = V3
+- [No face-cam reactions](feedback-no-face-cam-reactions.md) — Onyx 11-27: code-built BEFORE/AFTER review replaces his reaction; email S7
 - [Onyx sample = the permitted Short, enhanced](feedback-onyx-sample-is-the-permitted-short.md) — re-edit the exact permitted Short; enhance from the episode
 - [AW subscribe CTA](feedback-aw-subscribe-cta.md) — 2 subtle mid SUBSCRIBE prompts, END SCREEN off; kit abundance-wisdom/cta/, README § 12
 - [Bolt Motivation look](feedback-bolt-motivation-look.md) — AW template = projects/mj-son-step-outside/ + stacked splits & cutaways (README § 13)
@@ -98,6 +101,7 @@
 - [YouTube Data API keys](reference-youtube-data-api-key.md) — one key per job (GTA watcher, AW research); metadata only, no downloads
 - [News Shorts get GPU priority](feedback-news-shorts-gpu-priority.md) — time-sensitive Shorts outrank research on gpu.lock; never kill
 - [AffanWiz: borrowed faces, Skool members](feedback-affanwiz-borrowed-faces.md) — goal = Skool members; borrowed faces carry the point; stats-backed ideas
+- [AffanWiz ideas = viral variations](feedback-affanwiz-viral-variations.md) — DESK formats only (sit at his table); one change to an already-viral video (any niche, link + numbers), curiosity first; never self-generated; only video 4 of 23 Nov kept (11-28)
 - [Plain words only](feedback-plain-words-only.md) — Scott: plain everyday words, no coined terms
 - [Time words match the post date](feedback-time-words-match-post-date.md) — check every today/this week/this month line against the post date
 - [DOAC kit](reference-doac-kit.md) — projects/_client-scott-clary/_doac-kit (30 fps check, 60 fps final)
@@ -114,7 +118,7 @@
 - [Streamer face cams: label, don't blur](feedback-streamer-facecams-labelled.md) — keep streamer face cams with the name on; blur chat + viewer counts
 - [Wikimedia stills route](reference-wikimedia-stills-route.md) — pull via en.wikipedia Special:Redirect/file?width=N
 - [Scott IG = Scott's advice](feedback-scott-ig-advice-yt-stories.md) — IG = Scott giving advice on real video; funny stories = YouTube only
-- [GTA 6 launch strategy](project-gta6-launch-strategy.md) — his play = funny moments; What If, guides, 5 vs 6 = research-led faceless VO
+- [GTA 6 launch strategy](project-gta6-launch-strategy.md) — his play = funny moments + MrBeast-style challenge firsts (11-27); What If, guides, 5 vs 6 = research-led faceless VO
 - [GTA dialogue holds = real game audio](feedback-gta-dialogue-real-audio.md) — a quote hold plays the real line in sync, never a card over silence
 - [Verify before done, no late writes](feedback-verify-before-done-no-late-writes.md) — check delivered files BEFORE "done"; no writes to his sequence after a hand-off without his go
 - [Scott source picture quality](feedback-scott-source-picture-quality.md) — full-size quality check per span; never crop Zoom 16:9 to 9:16 + sharpen
@@ -122,3 +126,13 @@
 - [Instagram reading method](reference-instagram-reading-method.md) — DOM sections, not the private API; views from the reels tab; pace.sh per load
 - [Spoiler warning stays](feedback-spoiler-warning-stays.md) — his spoken spoiler warning stays whole at the open, face/card only (11-25)
 - [A/V sync gate](feedback-av-sync-gate.md) — lips, speech, captions in sync: full-decode cuts, captions from final-mix words, checked every version
+- [Winner = 500K+](feedback-winner-500k.md) — a Short under 500K is not a winner; pattern reads learn only from 500K+
+- [Replicate winners](feedback-replicate-winners.md) — tear a 500K+ winner down, then same arc / same topic new bits / new two-person arc
+- [Clean the hiss in samples](feedback-clean-hiss-in-samples.md) — denoise the voice (fixed-profile, zero lag), measure the final gap floor; never afftdn
+- [Onyx S7: review video only](feedback-onyx-s7-review-first.md) — first email = review link only; sample with music goes later if they ask (11-28)
+- [Paris face footage OK](feedback-paris-face-footage-ok.md) — Affan wants Paris at 14 SEEN saying her lines; audio-only is the fallback; never end a line before its last word (29 Nov)
+- [Numbers from files only](feedback-numbers-from-files-only.md) — every figure in a brief/chip/report is copied from a named file; Scott "50K average" was invented (11-30)
+- [Criteria aren't bulletproof](feedback-criteria-not-bulletproof.md) — never kill an idea only for failing our gates; rank by outside viral proof, gates = notes (11-30)
+- [@affancuts topics are his](feedback-affancuts-topics-are-his.md) — his craft opinions + ONE real example each; data-led topics rejected 6 of 7 (11-30)
+- [Criteria have holes](feedback-criteria-have-holes.md) — never drop an idea only for failing our gates; best candidates always; API out = keep going in Chrome (11-30)
+- [Reactions: every line, whole video](feedback-reaction-keep-his-lines-deliver-full.md) — GTA 48 (12-01): keep every line in his order, deliver the whole timeline (no pilot gate), labels only from his words

@@ -21,6 +21,9 @@ On 19 Nov 2026, about 2.5 hours into his first GTA 6 play, Affan set the launch 
   - "whatever it gathers the most we make a video on that".
   - It pings him only when a bucket holds enough for an 8+ min VO; it runs the max-effort gate and writes the script first. Otherwise it keeps working.
   - The session is "Slate GTA 6 voice-over videos: What If, guides, 5 vs 6".
+- **New lane, 27 Nov 2026: MrBeast-style challenges played by him in GTA 6** (his own PS5 play + face cam). He saw a "survive 24 hours in the most dangerous swamp" GTA 6 video reach ~1M.
+  - The ideas are our job. Each must be doable in single-player, never done in GTA before (he wants to be first) and MrBeast-size; his "how many ATMs" example was too small.
+  - Video 46 in JOBS.md. This is a third use of his play, next to funny moments and Shorts.
 - **State of the loop:** LAUNCH-MODE.md ▶ STATUS. His words: `X:\Claude Projects\GTA 6\FEEDBACK.md` 19 Nov.
 
 Related: [[project-gta-documentary-channel]], [[feedback-live-research-until-recording]], [[feedback-gta6-gameplay-first]], [[feedback-streamer-facecams-labelled]].

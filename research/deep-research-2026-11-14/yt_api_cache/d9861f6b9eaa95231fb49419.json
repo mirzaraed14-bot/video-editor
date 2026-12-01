@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "CeTu_RPZAvzPIhidPcn6KETIwb0",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "cVnt_hxDvHPGsSOTBARxI1Cedtk",
+      "id": "UCGwu0nbY2wSkW8N-cghnLpA",
+      "snippet": {
+        "title": "JaidenAnimations",
+        "description": "hi it's jaiden and bird\n\nchannel profile picture made by: me\nchannel banner art made by: https://twitter.com/motiCHIKUBI\n",
+        "customUrl": "@jaidenanimations",
+        "publishedAt": "2014-02-17T04:36:14Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/6uDu4HmbcorfDWch6L4FAzv-DFMOstOwhTks-5VUm-kY5puZ_oU4EeA1YOqEM_EDvCTj3UPUW68=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/6uDu4HmbcorfDWch6L4FAzv-DFMOstOwhTks-5VUm-kY5puZ_oU4EeA1YOqEM_EDvCTj3UPUW68=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/6uDu4HmbcorfDWch6L4FAzv-DFMOstOwhTks-5VUm-kY5puZ_oU4EeA1YOqEM_EDvCTj3UPUW68=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "JaidenAnimations",
+          "description": "hi it's jaiden and bird\n\nchannel profile picture made by: me\nchannel banner art made by: https://twitter.com/motiCHIKUBI\n"
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "3235270371",
+        "subscriberCount": "15300000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "255"
+      }
+    }
+  ]
+}
