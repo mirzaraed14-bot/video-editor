@@ -1,0 +1,691 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "YCBV5ly26FQYDxhIkFuce70cIGY",
+  "nextPageToken": "Z2V0X3JhbmtlZF9zdHJlYW1zLS1DcWNCQ0lBRUZSZTMwVGdhbkFFS2x3RUkyRjhRZ0FRWUJ5S01BYnVGM2NZZldtbjRYNWpxZUtDWUUyWnJVOXNOZUVXRGFYRW1GRklENnE0NUpTNGltVlRvV0RWRllOQWwwUlEtNnVFWGVERVR6QVREVG1OMXNNTEhpV1hVWTR4ZzNSVzVlOUktSmcwR09aakdvWWliYVQzTTdMUHZLd1ptSnJqN1ZqQjBZOXFUZUp3dHpJZ3pSdzB2aDZEa0hSWm9lVVlZeXlXbWJpX19GT1BPRjlSbGdsb0pPeFpGaHdnQkVCUVNCUWk3SUJnQUVnVUloaUFZQUJJRkNLZ2dHQUFTQlFpSUlCZ0FFZ1VJaVNBWUFCSUZDTUFnR0FBU0JRaUhJQmdBRWdjSWhTQVFGQmdCVUFCWUFR",
+  "pageInfo": {
+    "totalResults": 20,
+    "resultsPerPage": 20
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "ICGPv-NZNbC8RsjR-yS-Q7aw-Yk",
+      "id": "UgxqxCpiJMZI6qNOORh4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "JrjfUjzTrLk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "fVtnYeIwigBzQoU0PYs0AeJRZI0",
+          "id": "UgxqxCpiJMZI6qNOORh4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "JrjfUjzTrLk",
+            "textDisplay": "Micheal went through hell and still had the sheer willpower to become one of the best singers of all time. Mad respect.",
+            "textOriginal": "Micheal went through hell and still had the sheer willpower to become one of the best singers of all time. Mad respect.",
+            "authorDisplayName": "@Morruwan",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/Wn0-bQZ06aYyAmbfgo-GEZQVNkwjem6e3pgCo0eFVLMiNjWOokL89YHzst8lRV6I-3T9INULTg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Morruwan",
+            "authorChannelId": {
+              "value": "UC9UTsYLQkRs-Lo2m8EyyJEA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 4105,
+            "publishedAt": "2026-09-11T05:16:58Z",
+            "updatedAt": "2026-09-11T05:16:58Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 14,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "8h6DCmww2p1kum9B5BlRSSgAX_w",
+      "id": "UgySOA77jUHI5dy5_Xx4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "JrjfUjzTrLk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "co8H83Z3MBvpMZ7FFSunbYAQwZo",
+          "id": "UgySOA77jUHI5dy5_Xx4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "JrjfUjzTrLk",
+            "textDisplay": "He gave us his world - Sadly he wouldn't let us return the love this way",
+            "textOriginal": "He gave us his world - Sadly he wouldn't let us return the love this way",
+            "authorDisplayName": "@andreadeamon6419",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/Z0ajNSUPu-ckwr76a6e30XtRJqTeQfN0xp5mX2kDWU16IoKIb4AGt6Fb3GKvAHE1ClSMMXuGWQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@andreadeamon6419",
+            "authorChannelId": {
+              "value": "UCouEp6uG_oFFg9D-Pv7ZgKw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2680,
+            "publishedAt": "2026-09-05T23:15:09Z",
+            "updatedAt": "2026-09-05T23:15:09Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "ZGsTujLXLpsAyr8v0MJvvc-O2Uc",
+      "id": "UgyyMnT44jY7Lqv75KN4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "JrjfUjzTrLk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "drE5DaTAzuLNJnj3G_WCVvCOlUE",
+          "id": "UgyyMnT44jY7Lqv75KN4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "JrjfUjzTrLk",
+            "textDisplay": "And she did find a way to privately honour his birthday. This year, on the 29th of August, she released two new songs, one of which named ‘The Breeze’. At the end of the song, there is a recording of Michael saying “I love you Paris, I love you” and Paris responds in the recording with “I love you too daddy” and the song ends.",
+            "textOriginal": "And she did find a way to privately honour his birthday. This year, on the 29th of August, she released two new songs, one of which named ‘The Breeze’. At the end of the song, there is a recording of Michael saying “I love you Paris, I love you” and Paris responds in the recording with “I love you too daddy” and the song ends.",
+            "authorDisplayName": "@SunnySpider42",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/xY5WjEQDDGVnlCABhlakNudJOBoWTYZXCOlP0ys8GN2_n7j2dzJ1wnaj6NcvvEiVCGNGXauUHQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@SunnySpider42",
+            "authorChannelId": {
+              "value": "UCnEWfYarrhcnCsAZq9ElckA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 488,
+            "publishedAt": "2026-09-11T06:38:57Z",
+            "updatedAt": "2026-09-11T06:38:57Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "GqHN0voBNuT_dcZ9vyHhPCVMhOM",
+      "id": "UgzGCRXBm4SUmywoGY94AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "JrjfUjzTrLk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "LvXUVQ3kCqRNXlV6g91SAp_dvqo",
+          "id": "UgzGCRXBm4SUmywoGY94AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "JrjfUjzTrLk",
+            "textDisplay": "it's crazy that we live in a world where not celebrating something online means you hate a person or dislike them",
+            "textOriginal": "it's crazy that we live in a world where not celebrating something online means you hate a person or dislike them",
+            "authorDisplayName": "@mbthebookworm",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/49eLa-D0rEdyOX1eSBC7t10CiWVLyD57cO5FfBU-j9dmXK6qFqcMtQg3Go0pvSI-PPV6iPmOxw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@mbthebookworm",
+            "authorChannelId": {
+              "value": "UCgFh_m9aUEHx07z2e4nJGbg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 18,
+            "publishedAt": "2026-09-20T14:58:51Z",
+            "updatedAt": "2026-09-20T14:58:51Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "bIRce8G-jGvrR4PvBQsl85Q8Ghk",
+      "id": "UgyCRWxwYTkYS0M5w154AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "JrjfUjzTrLk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "dw-dTa9xyXrLFSTs3mhyrBc9mgY",
+          "id": "UgyCRWxwYTkYS0M5w154AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "JrjfUjzTrLk",
+            "textDisplay": "Paris is very respectful, she honores the way Michael did it, and that’s beautiful ❤\nFly high Michael, shine and shine on forever❤️🙏🏻",
+            "textOriginal": "Paris is very respectful, she honores the way Michael did it, and that’s beautiful ❤\nFly high Michael, shine and shine on forever❤️🙏🏻",
+            "authorDisplayName": "@AinTnobodysBusiness_28",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/9c_rU_E8vhVFkwbXP_xu-yB9foTwAHW1E8tr_MO6UEYKDJgWSeDS824btc_oNyzxE9qO2aarAg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@AinTnobodysBusiness_28",
+            "authorChannelId": {
+              "value": "UCMFX0mI0_8UcOVr1mZ5gk9g"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 349,
+            "publishedAt": "2026-09-08T18:07:54Z",
+            "updatedAt": "2026-09-08T18:07:54Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Q1BAJWLatZ98P5HVKr3vAXfyqGs",
+      "id": "UgwQZTLiBMNpcQrg7Bl4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "JrjfUjzTrLk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "21BDuhC7f9eNjeL5FUNOQzRsWms",
+          "id": "UgwQZTLiBMNpcQrg7Bl4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "JrjfUjzTrLk",
+            "textDisplay": "😢poor Michael Jackson",
+            "textOriginal": "😢poor Michael Jackson",
+            "authorDisplayName": "@cutekid-x1f",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/C1DMY8GdTcLV_Z7c-vDxfCxoW0pATx4OjfNCcgpPqdi3jJYKHhaOV_QlZ1MxezmEwzEQVLR_5AQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@cutekid-x1f",
+            "authorChannelId": {
+              "value": "UCAGnTMRZOMxtrG1kzbDB3Mg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 705,
+            "publishedAt": "2026-09-05T09:49:56Z",
+            "updatedAt": "2026-09-05T09:49:56Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 6,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "2i4UzN6jKTutsvuQbnEXVko3rtY",
+      "id": "UgxDJ2xJF37F205ay8J4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "JrjfUjzTrLk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "PNjFJrt42unqEo-UwRSQyLjm5lE",
+          "id": "UgxDJ2xJF37F205ay8J4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "JrjfUjzTrLk",
+            "textDisplay": "Im almost crying in the bus hearing what Paris and Michael are saying 😢",
+            "textOriginal": "Im almost crying in the bus hearing what Paris and Michael are saying 😢",
+            "authorDisplayName": "@KlaraKondrak",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_ksQQl2B9h3YStUGVnbkEBwQ17nquLWhFzYP0HbtW3Fg4xF0T91e_MyLGpXuaKOx1LlOQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@KlaraKondrak",
+            "authorChannelId": {
+              "value": "UCSvYZMR8VPCGlA6v4xPSIhA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 72,
+            "publishedAt": "2026-09-10T12:15:20Z",
+            "updatedAt": "2026-09-10T12:15:20Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "usoSAfqVtYeneeKntyl-cZxhpKk",
+      "id": "UgwlguJiaS7j_OQ-5up4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "JrjfUjzTrLk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "wKFdieAKwf2aMKbFWZ9aFFS2VaU",
+          "id": "UgwlguJiaS7j_OQ-5up4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "JrjfUjzTrLk",
+            "textDisplay": "That’s sad because Joe never actually allowed Christmas Halloween birthdays anything  60s 50s and 40s Black people were treated wrong so yeah(please don’t hate)",
+            "textOriginal": "That’s sad because Joe never actually allowed Christmas Halloween birthdays anything  60s 50s and 40s Black people were treated wrong so yeah(please don’t hate)",
+            "authorDisplayName": "@L_LAWLIETLOVER",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/BIkmnFsHc6B5t6SrEB0kQF8Rmn5gnp5vOcg9g156M8naQQlGDws75Qypb3x9d8t_u2c0czCh=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@L_LAWLIETLOVER",
+            "authorChannelId": {
+              "value": "UCUMfusted1x9NrbosMmj33w"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1008,
+            "publishedAt": "2026-09-06T01:19:09Z",
+            "updatedAt": "2026-09-06T01:19:09Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 34,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "rfxa-j5vt-dxjTngk-ke448hkbc",
+      "id": "UgwnKWhmBiqEuKF9DmV4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "JrjfUjzTrLk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "KU3cXseKKny-MzknTbgogq61u0k",
+          "id": "UgwnKWhmBiqEuKF9DmV4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "JrjfUjzTrLk",
+            "textDisplay": "Paris you are a great daughter. Keep celebrating your dad in your heart. We all support you. ❤",
+            "textOriginal": "Paris you are a great daughter. Keep celebrating your dad in your heart. We all support you. ❤",
+            "authorDisplayName": "@louisetheodorides7705",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lkHwfOCXJugk4xJUgitxtS4LERWhP0O4YNQ01Ppw7IkQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@louisetheodorides7705",
+            "authorChannelId": {
+              "value": "UCpLJof4Onq7Bx0B0lFzvgPg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 83,
+            "publishedAt": "2026-09-08T20:36:55Z",
+            "updatedAt": "2026-09-08T20:36:55Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Aegy22WUuKKvOqrKQjbguUI6U9c",
+      "id": "UgxdSHZqpewDZIhssy94AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "JrjfUjzTrLk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "q0Wk2tQquRYV0RoI9bGL4zR4WBg",
+          "id": "UgxdSHZqpewDZIhssy94AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "JrjfUjzTrLk",
+            "textDisplay": "I morally empathize MJ always. 😢",
+            "textOriginal": "I morally empathize MJ always. 😢",
+            "authorDisplayName": "@raymondmondelli3644",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l-WPruEngifbfolAJ9ooMYouWRIljSLSUdcbFXhpBKLR2w067aQRcH7LDc0zzrTdX9yg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@raymondmondelli3644",
+            "authorChannelId": {
+              "value": "UCmwwUwqRoPH_LWfemCG5Hew"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 79,
+            "publishedAt": "2026-09-06T02:03:39Z",
+            "updatedAt": "2026-09-06T02:03:39Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "NwI392LsitMSStueIHOvUeXxpZg",
+      "id": "UgyJQf5wZD23TuvHxt14AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "JrjfUjzTrLk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "cqgyWGIOns92rjPGtnIPHUoVR9c",
+          "id": "UgyJQf5wZD23TuvHxt14AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "JrjfUjzTrLk",
+            "textDisplay": "I feel bad  for mj",
+            "textOriginal": "I feel bad  for mj",
+            "authorDisplayName": "@maluara2424",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/y7j9zBIbcvN4wIQAmicm-oA4xIiQkosV3IFmPqwl18ecpG-Isvyt0fmxfmZqc-73mMyZU7z0_gA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@maluara2424",
+            "authorChannelId": {
+              "value": "UCr9TLS7La3cABPTc6l-4mYA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 102,
+            "publishedAt": "2026-09-05T17:17:32Z",
+            "updatedAt": "2026-09-05T17:17:32Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "UbMbzvAyvS44gf2KC1rYjQfHlLM",
+      "id": "UgwZxfas4WCiAhsCrUV4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "JrjfUjzTrLk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "RuriEbrRKG6G2e82fYVtBlpyKQM",
+          "id": "UgwZxfas4WCiAhsCrUV4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "JrjfUjzTrLk",
+            "textDisplay": "Guys, you cannot believe this, but I’m the biggest Michael Jackson fan in the world and when I saw this, it made me literally shed a tear, not lying on the biggest Michael Jackson fan in the world and if anyone disrespects Michael Jackson they’re done for by me love,Elle to everyone who loves Michael Jackson❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤",
+            "textOriginal": "Guys, you cannot believe this, but I’m the biggest Michael Jackson fan in the world and when I saw this, it made me literally shed a tear, not lying on the biggest Michael Jackson fan in the world and if anyone disrespects Michael Jackson they’re done for by me love,Elle to everyone who loves Michael Jackson❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤",
+            "authorDisplayName": "@AnthonyDeCotis-i4n",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lwipGrMtw03q9rRS3u-wAHkA12LD8UeCn7-UUk93gUoG_7iN7OhFsK3V58eudoVYMMPA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@AnthonyDeCotis-i4n",
+            "authorChannelId": {
+              "value": "UCuEUGhU-1BIq0UN7jiznCQA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 151,
+            "publishedAt": "2026-09-10T12:23:02Z",
+            "updatedAt": "2026-09-10T12:23:02Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 23,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "A8uPATjfjUKRER13c1GqWJhy1vE",
+      "id": "Ugwc_jhnXHZS2NkZR7V4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "JrjfUjzTrLk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "-_XGmoG0rE0-TEWbw2burowiE00",
+          "id": "Ugwc_jhnXHZS2NkZR7V4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "JrjfUjzTrLk",
+            "textDisplay": "Let that poor man rest in peace he's been gone for 17 years and he is forever missed and someone who deserved a childhood and to play outside like everyone else instead he got forced into being a performer that was not the life he wanted but it was something his father definitely did he may be long gone too but what he did was wrong he was forgiven but I wouldn't if that happened to me in that situation because it definitely did with my grandpa I don't even consider him that because he didn't even act like one",
+            "textOriginal": "Let that poor man rest in peace he's been gone for 17 years and he is forever missed and someone who deserved a childhood and to play outside like everyone else instead he got forced into being a performer that was not the life he wanted but it was something his father definitely did he may be long gone too but what he did was wrong he was forgiven but I wouldn't if that happened to me in that situation because it definitely did with my grandpa I don't even consider him that because he didn't even act like one",
+            "authorDisplayName": "@AmandaChurch-n7h",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/KEe7b2GMdfm65mPAubfnhyGsPC8RTY64KnUZTHHmr6XzFWwF0r_aYgm0qJ7NmC4gG0AgkYsA3g=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@AmandaChurch-n7h",
+            "authorChannelId": {
+              "value": "UCyExI1MWKf-ilIoDD5K2NTw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 25,
+            "publishedAt": "2026-09-06T06:38:48Z",
+            "updatedAt": "2026-09-06T06:38:48Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "hGTktqdcMWaBzpb44VhkQoaGkTU",
+      "id": "UgxZXtENqSxR2vyiEYt4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "JrjfUjzTrLk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "MA_Kg9_JUotIZYob7TUOvHXcG-o",
+          "id": "UgxZXtENqSxR2vyiEYt4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "JrjfUjzTrLk",
+            "textDisplay": "she loves him♥️ Even though she doesn’t post something ♥️♥️",
+            "textOriginal": "she loves him♥️ Even though she doesn’t post something ♥️♥️",
+            "authorDisplayName": "@shimmo2669",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lA7jr0LZvBQFLmBc7jijnVjyoazsJEdCveoYk4bFvSLqy3mJRIVzhAwp7IKIkTOUTl9A=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@shimmo2669",
+            "authorChannelId": {
+              "value": "UC-d5P4Y9ds6-Qad-Ul5GSjQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 30,
+            "publishedAt": "2026-09-06T06:06:54Z",
+            "updatedAt": "2026-09-06T06:06:54Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "muqBU3ju-DtahHzl2unW_8r73kA",
+      "id": "UgyZjsMPISzLTcEJXoh4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "JrjfUjzTrLk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Uiaq7EiMArSkuBWaJILRM5fHsE0",
+          "id": "UgyZjsMPISzLTcEJXoh4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "JrjfUjzTrLk",
+            "textDisplay": "Poor mj😢",
+            "textOriginal": "Poor mj😢",
+            "authorDisplayName": "@BreezeyVibe-ghj",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/q9QnO4dgfHiq7jHxpv_N-j5tE8CaWo4bDN-M5fMD_CxL84ZI4sB0tKKAXgC6O7ktJVD38oXlWWs=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@BreezeyVibe-ghj",
+            "authorChannelId": {
+              "value": "UCTDakl2HMpAK1a_sL9MwR5g"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 80,
+            "publishedAt": "2026-09-05T20:53:08Z",
+            "updatedAt": "2026-09-05T20:53:08Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "6jG3U8zU3dMhjSTjf9UpxoYd7I0",
+      "id": "Ugy90-mSf09TNnwFw1x4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "JrjfUjzTrLk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "nQdaq6m9gVeIzK28kJK5Z5nQC_o",
+          "id": "Ugy90-mSf09TNnwFw1x4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "JrjfUjzTrLk",
+            "textDisplay": "I remember seeing the story about a kid pointing out a picture of Michael Jackson and told his mom \"mommy! That's the man that sang to me before I came down to you\" 😭❤️",
+            "textOriginal": "I remember seeing the story about a kid pointing out a picture of Michael Jackson and told his mom \"mommy! That's the man that sang to me before I came down to you\" 😭❤️",
+            "authorDisplayName": "@guttingcupid",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/-8nwCvrjLqkVoAFgc5DuchKzr3RNbh9hGU0CebGk-lwoClIUWRTpamAJ4fNYNIr13ePoXjwXUQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@guttingcupid",
+            "authorChannelId": {
+              "value": "UCdr-U5FV4Viui1Qzpqa5KVA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 5,
+            "publishedAt": "2026-09-21T21:04:35Z",
+            "updatedAt": "2026-09-21T21:04:35Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "N8Yk3uZFvo29fCi3yjj81FKkhCA",
+      "id": "UgyZkJLmZ9L9hY82-oF4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "JrjfUjzTrLk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "McS8vX5lqZthLrCdzJLhtC514TE",
+          "id": "UgyZkJLmZ9L9hY82-oF4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "JrjfUjzTrLk",
+            "textDisplay": "At the end of the day we all have to respect him and his families wishes and if he doesn't want to remember his childhood then we have to respect his choices",
+            "textOriginal": "At the end of the day we all have to respect him and his families wishes and if he doesn't want to remember his childhood then we have to respect his choices",
+            "authorDisplayName": "@xXWahz4life95Xx",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/Uhe1Twejv6EY2DC5HbPDkwSz9M4nOjTnxPedmBHyDyx725rpw6vOOuzTOxsX0XckpF7b4r7IuBI=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@xXWahz4life95Xx",
+            "authorChannelId": {
+              "value": "UCIke9-hGNHQyFPdDAlgls0w"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 14,
+            "publishedAt": "2026-09-12T05:54:30Z",
+            "updatedAt": "2026-09-12T05:54:30Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "w8ToWr0OlDurFRzMeaiyM6AZ9P8",
+      "id": "Ugw7oegN4tMHxFlwz594AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "JrjfUjzTrLk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "hktmaO0OHW3NiUZcwxt-KdJ-NPU",
+          "id": "Ugw7oegN4tMHxFlwz594AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "JrjfUjzTrLk",
+            "textDisplay": "Michael Jackson 's dad is  so wicked 😢",
+            "textOriginal": "Michael Jackson 's dad is  so wicked 😢",
+            "authorDisplayName": "@CeciliaRabuthu-n1k",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k1Xp3OrktpqNwGhtbo6zA1N8xZfM2-ivxM7ptxl7Dd_E2Ehrne9RE1y1nc08gin6WZJg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@CeciliaRabuthu-n1k",
+            "authorChannelId": {
+              "value": "UCPDdF9B8ex8HNiijmZwvd_A"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 12,
+            "publishedAt": "2026-09-10T14:22:30Z",
+            "updatedAt": "2026-09-10T14:22:30Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "MM075ZaMlbcwP3ok320Dlyfu6FI",
+      "id": "Ugz02AjnwFwSO5-H_xN4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "JrjfUjzTrLk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "LuQpG6He7j_HUq0M-_PFdwWFtmg",
+          "id": "Ugz02AjnwFwSO5-H_xN4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "JrjfUjzTrLk",
+            "textDisplay": "Rip Michael his is my life hit this button if he is your life \n👇",
+            "textOriginal": "Rip Michael his is my life hit this button if he is your life \n👇",
+            "authorDisplayName": "@StormDitton",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mbdw79JGc5mlEFb4L_fDS_eNfnZ3cB5TODqlDQLt_5YWQ-7_FLklstw7UB2tMe0YfK6w=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@StormDitton",
+            "authorChannelId": {
+              "value": "UCXX00E98st-0z_13f8FLeRQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-10-30T23:29:48Z",
+            "updatedAt": "2026-10-30T23:30:46Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "mRIKHqKxlBCfWWK0t2DgLb6rvuM",
+      "id": "UgyToVGk8xqnYhjauDV4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "JrjfUjzTrLk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Z71bPQ7QAlQ4HXBOUBmggpkMHEQ",
+          "id": "UgyToVGk8xqnYhjauDV4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "JrjfUjzTrLk",
+            "textDisplay": "Poor Paris! She has gone through a lot! She shouldn’t get hate for not celebrating his birthday!😢",
+            "textOriginal": "Poor Paris! She has gone through a lot! She shouldn’t get hate for not celebrating his birthday!😢",
+            "authorDisplayName": "@EMMA-y6n1b",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/mE_u1tlg4Ko7lA9YhtQrkq_TaupsDnUhv_eYUCDVBgdGxYoiPMdskJT6qft16pqVbbZ1kjo-Cg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@EMMA-y6n1b",
+            "authorChannelId": {
+              "value": "UCTO8-LEFScyxo8P_Jg6-22g"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-11-02T07:07:10Z",
+            "updatedAt": "2026-11-02T07:07:10Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    }
+  ]
+}

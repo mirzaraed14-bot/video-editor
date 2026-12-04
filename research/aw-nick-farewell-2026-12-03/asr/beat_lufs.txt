@@ -1,0 +1,30 @@
+A1     nickvod_2946220229_v31040-31100.mp4                31066.27 -> 31068.05   I = -17.6 LUFS
+A2     nickvod_2946220229_v31225-31290.mp4                31258.33 -> 31260.91   I = -15.3 LUFS
+A3     nickvod_2946220229_v31225-31290.mp4                31281.22 -> 31282.44   I = -19.4 LUFS
+A4     nickvod_2946220229_v31820-31930.mp4                31834.43 -> 31837.63   I = -18.5 LUFS
+A5b    nickvod_2946220229_v31820-31930.mp4                31915.82 -> 31918.40   I = -19.8 LUFS
+A6     nickvod_2946220229_v32210-32320.mp4                32307.50 -> 32310.53   I = -22.0 LUFS
+A7     nickvod_2946220229_v32860-33321.mp4                32897.20 -> 32905.44   I = -15.1 LUFS
+A8a    nickvod_2946220229_v32860-33321.mp4                32929.06 -> 32932.92   I = -16.1 LUFS
+A8b    nickvod_2946220229_v32860-33321.mp4                32932.92 -> 32938.00   I = -19.6 LUFS
+A8c    nickvod_2946220229_v32860-33321.mp4                32949.42 -> 32956.31   I = -18.6 LUFS
+A8d    nickvod_2946220229_v32860-33321.mp4                32957.79 -> 32959.15   I = -20.3 LUFS
+A9     nickvod_2946220229_v32860-33321.mp4                33121.90 -> 33124.46   I = -25.6 LUFS
+A10    nickvod_2946220229_v32860-33321.mp4                33128.66 -> 33130.44   I = -18.8 LUFS
+A12    nickvod_2946220229_v32860-33321.mp4                33142.41 -> 33145.47   I = -20.2 LUFS
+A13    nickvod_2946220229_v32860-33321.mp4                33180.98 -> 33182.93   I = -20.8 LUFS
+A14    nickvod_2946220229_v32860-33321.mp4                33285.38 -> 33288.22   I = -19.4 LUFS
+J11b   Qi_Bn9NitAY.mp4                                       42.93 -> 44.36      I = -23.0 LUFS
+JoeD   9oT33G3dUB0.mp4                                       13.27 -> 18.97      I = -27.9 LUFS
+# v0.4 additions (3 Dec, silent -f null)
+V      _xI-AkEEhFc_s1390.mp4                                24.294 -> 29.515     I = -15.4 LUFS
+TGa    8jdUtLm5oPM.mp4                                       2.952 -> 4.563      I = -12.4 LUFS
+TGb    8jdUtLm5oPM.mp4                                       8.475 -> 9.635      I = -12.3 LUFS
+Nog    2E1eh9IrIKA.mp4                                      12.301 -> 16.704     I = -20.1 LUFS
+VPod   _xI-AkEEhFc_s1270.mp4                                27.875 -> 30.936     I = -13.2 LUFS
+Vp1 (TNN _s1390 116.518-118.893): -15.5 LUFS
+Vp2 (TNN _s1510 0.051-1.112): -14.4 LUFS
+ART (TNN _s1630 110.06-112.06, cold-read 3 L1 edges): -15.3 LUFS
+NogTNN (TNN _s1510 26.47-30.405, add-back): -13.3 LUFS
+Vp own VOD (v2944715192 1532.27-1537.30): -18.1 LUFS
+Vp continuous via TNN (_s1390 116.33-120 + _s1510 0-1.27, re-read R3): -15.0 LUFS

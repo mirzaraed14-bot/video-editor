@@ -112,6 +112,7 @@ replaying the stale EDL. Workaround: write the EDL from bash, or resolve the pat
   `--download-sections` worked (855 MB for 7:20). It has no audio; align it to the raw by PICTURE (64x36 grey-thumbnail MSE over a +-6 s search,
   `projects/twohottakes-weird-party/work/hq_align.py`), pad with `tpad=start=K`, re-stamp `setpts=N/(30000/1001)/TB` (its r_frame_rate reads
   29041/969 but it held frame lock at 8 checkpoints over 7 min), and mux the raw's own audio.
+- **2026-12-03: the HLS AUDIO ids carry a language suffix** (`233-6` / `234-6` was the original English on `kTnh0xZ2oUA`; `-0`..`-5` were auto-dubs, and which suffix is the original varies by video). A bare `-f ...+234` matches nothing and yt-dlp silently falls back to VIDEO ONLY (no error). Take the audio id from the video's info.json (the format whose language is the original) before the pull, and check the result has an audio stream (`ffprobe`). Found by the aw-nick-farewell session; the hub OK'd one audio-only paced pull (`-f 234-6`) to get its sound.
 
 ## 2026-11-26 · Onyx YT kit: one `select=` over an out-of-order EDL plays the segments in SOURCE order
 Building the 4K base pair (`base_hq`) for `projects/crewhasit-chappelle-dubai` with ONE `select='between(t,a,b)+between(t,c,d)+...'`
@@ -124,3 +125,65 @@ Two related traps from the same job:
   episode before applying the 2026-10-06 `first_pts=0` rule, which would have shifted that one by 1.9 s.
 - Cards that composite REAL camera frames (`mg-*` from the episode) skip the POP grade + sharpen, because the grade pass excludes
   `mg-*`. Grade their real frames inside the card build, or they read flatter than the face shots around them.
+
+## 2026-12-03 · @affancuts C1530 reel (`projects/_onyx-organic-2026-11/generic-topics-wont-go-viral`)
+- **polish-boundaries (POLISH_TAIL_MS=20 POLISH_LEAD_MS=15) moved pinned edges badly on a fast take** (`work/cut/cuts.polished.json` vs
+  `cuts.final.json`). Seconds, pin -> polished: an in walked back over a 0.1 s blob that was listed as out (19.03 -> 18.90); an out cut off a
+  final /z/ (34.25 -> 34.15); an out dropped the /t/ release before a continuous next piece (38.04 -> 37.96); an out kept a whole breath
+  (44.96 -> 45.12); an in clipped the first 40 ms of "And" (49.91 -> 49.95); an in held 70 ms of room tone before a word missing from
+  words.json (55.97 -> 55.905); an out cut inside "experiences" at the closure in the word (64.40 -> 63.61); an out followed a 2.2 s merged
+  word span into the next sentence (66.875 -> 68.245). Fix used: read each such edge on the 5 ms envelope + > 3 kHz band, set it by hand
+  after polish (job `work/cut/make_edl.py` EDGE_START / EDGE_END, `no_refine`), give two continuous takes ONE shared boundary, assert the
+  pinned limits on the snapped EDL. Gate: always diff the polished EDL against the pins before splicing.
+- **wav2vec2 caption check on a final mix:** digits ("3000") are not in the aligner's vocabulary and a soft "so" lands mid-/s/ (both read
+  late), vowel-initial words read 0.11-0.13 s late. Judge those on a spectrogram or an energy onset, and write the measured onsets into the
+  check's table; never move a caption to satisfy the aligner.
+- **A cover time typed as an offset from a cue can land on a blink.** Look at the cover at full size; if the eyes are shut, tile every frame
+  of the allowed window (face crop) and pick by eye.
+- **`workflows/graphics-qa.py` refuses the code-built 9:16 lane** (needs hf-graphics + a 16:9 frame): use a job-local layer check
+  (`ig/work/check/gfx_qa.py`: schedule vs anchor words, zones, contrast, caption holds).
+- **`yt_mix.py` dies with "Delay must be non negative number" on a cue that would start before 0:** give that cue a shorter pre-crest or
+  a later crest offset.
+- **cv2 is not in the system Python or the whisperx venv:** run picture scripts through `uv run --with opencv-python-headless
+  --with numpy --with pillow` (the job's `ig/run.sh`).
+- **A graphics gate sampled every 3rd frame, or run only on a 30 fps check, does not cover the 60 fps final.** C1530: two frames that exist only
+  at 60 (a card mid-fade, 11-12 px inside the window edge) failed the bounds check at 60 after a clean 30. Scan the graphics layer on EVERY
+  base frame at the check stage (draw the layer on black, then confirm the candidates on the full render), and run the final's gate with
+  `GFX_STEP=1` (about 17 min for 40 s; run it in the background).
+- **The head-steady check by face detector (YuNet box centre) jitters 10-20 px inside a continuous take** (its box changes height by 20-35 px).
+  Before calling a joint a jump (or clean), measure the pixels: median forward-backward Lucas-Kanade flow on the upper face, frame to frame
+  across the cut and the next frames (C1530 `ig/work/check/headflow.py`).
+
+## 2026-12-04 · From nick-final-day STOP 2 (written by the AW hub from `projects/nickeh30-final-day/HUB-NOTES.md`)
+- **Topaz Chronos duplicate-frame repair can RE-TIME picture.** `tvai_fi=model=chr-2:slowmo=1:rdt=0.01` on cams with held frames put some NEW frames 1-2 frames late (lips behind the audio) on 7 Nick clips. A whole-clip A/V check on a few sampled frames caught only 4 of them.
+  - Measure per frame with `projects/nickeh30-final-day/v1/build/tzlag.py` (`proof/tz_lag.tsv`).
+  - Ship a lagging clip without the repair (`topaz.py` NO_FI); it keeps the source's held frames.
+  - Chronos also returned the wrong frame count on 5 other clips.
+- **A caption sync table anchored on the aligner cannot see a LATE word.** Both measures looked within 0.12 s of the wav2vec2 start, so two captions passed at 0.2 s and 0.35 s late (a skipped vowel, a drawn-out "And").
+  - Use `captions/gap_scan.py`: it flags loud audio with no caption and draws a spectrogram at every caption start for a look.
+- **A wide-mask head check flips between the head and the background under a follow crop.** SIFT read -1.5 px and -7.9 px on identical frames.
+  - Use a glasses/eyes box with a fixed seed and a template cross-check (`v1/build/headface.py`). A template r under ~0.3 means a real head turn, which reframing cannot fix.
+- **A whoosh with a long lead-in lands late if only the lead is capped.** "Whoosh Short" peaks 1.37 s into the file and landed ~0.9 s after its cut. Trim the sample's head so the PEAK sits on the cut.
+- **make_plan holds each caption until the next one starts**, so lines linger 2-7 frames past picture cuts. Whether captions end on cuts is Affan's call (asked 4 Dec).
+- **The AW grade can paint LIPSTICK (cause: the grade, NOT Topaz).** The hub saw it on v4: Nick's lips came out saturated red with a red outline, and the source lips are natural.
+  - All 19 face shots failed against the camera, not only the four the hub saw.
+  - The cause was a per-channel PRE sharpen plus the look/LUT saturation.
+  - The v5 fix makes the PRE sharpen luma-only. Lip saturation went from 1.18-1.95x to 0.95-1.28x of the camera; redness a* from +26.8 to at most +4.7.
+  - Numbers: `projects/nickeh30-final-day/v1/proof/camera_aligned_v5.tsv`.
+  - Compare lip and skin hue against the mezz frame on every face shot before delivery (memory feedback-faces-never-flashed-out).
+  - Sharpen luma only (never per channel) on any face shot.
+
+## 2026-12-04 · From mj-last-tour STOP 2 (written by the AW hub from the build's report)
+- **ffmpeg `alimiter` delays the audio by its lookahead** (191 samples = 4 ms through the two-stage AW limiter). Add `latency=1` on BOTH stages.
+  - Fixed in `projects/mj-last-tour/build/mix.py`.
+  - The hub checked: `projects/caine-saw-her-on-tv/build/mix.py` and `projects/mj-son-step-outside/build/mix.py` (line 108) still lack it, and so do many older mixes.
+  - 4 ms is far below visible lip sync, so nothing shipped is re-rendered; add it when you fork a kit.
+- **Chronos blends into a white flash at a piece's END**, leaving one ghost frame on the cut. Hold the last clean frame (`LAST_CLEAN` in `stop2/compose.py`); a one-frame soft-frame scan finds it.
+- **24p home movies in a 25 fps container:** Chronos shows the picture 1-2 frames late.
+  - Fix it with a whole-frame per-span clock offset (`CLOCK` in `stop2/compose.py`), measured with `build/sync_check.py --win`.
+  - Never step backwards inside a shot.
+  - Same family as the Nick Chronos re-time (above): measure Chronos per frame.
+- **`build/glock.sh` keeps the forked job's owner tag in gpu.lock.** Change it when forking.
+- **Wait for memory or the GPU OUTSIDE the lock.** TaskStop can leave child processes behind, so check them and the lock before a re-run.
+
+- **(mj-last-tour, 4 Dec) `build/when_mem.sh` calls `build/memfree.py` by a RELATIVE path.** Run it from the job folder; from anywhere else it loops forever, and TaskStop left its bash child alive. Use an absolute path when forking it.

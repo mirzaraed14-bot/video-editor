@@ -1,0 +1,691 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "NOfaKAinCmt1WIhMeF70z1cs4hs",
+  "nextPageToken": "Z2V0X3JhbmtlZF9zdHJlYW1zLS1DcVVCQ0lBRUZSZTMwVGdhbWdFS2xRRUkyRjhRZ0FRWUJ5S0tBUnNScDBtVm5pSmp2angwN0l3eGNhUS15czhsME9JR3p3Mm94dEcxWl9rdTdTYkJUZGZUWGJpd2M4NXk0eElQLU5PYk41dmlXSVFBcm8tQlRkdWFlZ3VseU1RcHlEaGVja3BKQmxBOFNTVXdPbnhJV0s3bkExZjJ3WkN1SkY5bGFRdHVkbVlvMWtKZU93eXFOQ2RLeGJJSXpyTXctdVZUN2hBMlVtZVNDUzZXQjE2a3NnSGRycjVwTkJBVUVnVUl1eUFZQUJJRkNJY2dHQUFTQlFqQUlCZ0FFZ1VJaGlBWUFCSUZDSWtnR0FBU0J3aUZJQkFVR0FFU0JRaUlJQmdBRWdVSXFDQVlBRkFBV0FF",
+  "pageInfo": {
+    "totalResults": 20,
+    "resultsPerPage": 20
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Lwy32mLuR6-rfZe_wuXKpRrXw5s",
+      "id": "UgzgcdrD2wJ_RVgNs8l4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "LM3_gboKx1Q",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "RlCRCFJMRuVyVPE3JO3ctvLyy_E",
+          "id": "UgzgcdrD2wJ_RVgNs8l4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "LM3_gboKx1Q",
+            "textDisplay": "Conrad Murray is a liar and should have received life sentence.",
+            "textOriginal": "Conrad Murray is a liar and should have received life sentence.",
+            "authorDisplayName": "@garylwatkins9263",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nWD8sq2VYRNWudVNQwhr9vcZrvqV2hgM3QEx3c5Z4DDSU=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@garylwatkins9263",
+            "authorChannelId": {
+              "value": "UC1WPKE5yksWCD-DeY5N5e0Q"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2161,
+            "publishedAt": "2026-07-05T19:53:18Z",
+            "updatedAt": "2026-07-05T19:55:03Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 49,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "oc3ByYOfv7mMX8ojw-vv8uzvH2E",
+      "id": "UgzmtsSjKnvyv_xmdZl4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "LM3_gboKx1Q",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "bUdz_Stb26w3qYoBQt24_CjceYs",
+          "id": "UgzmtsSjKnvyv_xmdZl4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "LM3_gboKx1Q",
+            "textDisplay": "Murray was just trying to find his way out. I totally blame Murray for not calling 911 instantly",
+            "textOriginal": "Murray was just trying to find his way out. I totally blame Murray for not calling 911 instantly",
+            "authorDisplayName": "@BoyDarellHZBroskiesWoskies",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/Ewl4xMMz6rZly70aF0GQqK7BCcHxsVW_FKqW5KXjPyvsXpH81eYCjXUCkoMk-S0WeFnB-_5DwA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@BoyDarellHZBroskiesWoskies",
+            "authorChannelId": {
+              "value": "UCMa6FmV07vQK1sHwmVT9IpQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1134,
+            "publishedAt": "2026-07-05T19:27:59Z",
+            "updatedAt": "2026-07-05T19:27:59Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 7,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "4Yq0LzHT7xDoDw75MMDXQ49Bqk0",
+      "id": "Ugxn1ERWA-yA2sCNcV14AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "LM3_gboKx1Q",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "yb77PyzuXtIMVrQhQ7SoMMI4bCA",
+          "id": "Ugxn1ERWA-yA2sCNcV14AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "LM3_gboKx1Q",
+            "textDisplay": "That murderer should still  be in jail. I can’t stand the sight of his lying face.",
+            "textOriginal": "That murderer should still  be in jail. I can’t stand the sight of his lying face.",
+            "authorDisplayName": "@sunsetvioletnumber17",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/SNUgtGQv0G9AlC0sZgdLAveGLS2wIz03-TrPCmNMHp4Ojx5z6_MN8dgIx40Wd7BDwpNFUezKSQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@sunsetvioletnumber17",
+            "authorChannelId": {
+              "value": "UCDekyiw83bYKZQMJRsU6j1g"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 542,
+            "publishedAt": "2026-07-05T22:04:18Z",
+            "updatedAt": "2026-07-05T22:04:58Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 6,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "hmA6t3KlXLxeqatPmjtvQiiAB5Y",
+      "id": "Ugyi-3oehYtJzfoi6h94AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "LM3_gboKx1Q",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "OmwvDzt2aXrRHgQesrz9Gziytsg",
+          "id": "Ugyi-3oehYtJzfoi6h94AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "LM3_gboKx1Q",
+            "textDisplay": "Murray is talking BS he deserves life in prison I",
+            "textOriginal": "Murray is talking BS he deserves life in prison I",
+            "authorDisplayName": "@SafaKhan-b3w",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kSGfJDEc-ehaGCvwnyuNBr8kfhML-Yew76Nj8hUUSrrke4-fZIU5cLYjQMy1xZcxRHzA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@SafaKhan-b3w",
+            "authorChannelId": {
+              "value": "UCv1CmZtkKFTkbk33ku3F4rA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 396,
+            "publishedAt": "2026-07-05T19:55:52Z",
+            "updatedAt": "2026-07-05T19:55:52Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 4,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "6qr-BzeI0amjcuvDEh9RKkxLf_w",
+      "id": "UgwOD_4VGJ2mPzGMapN4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "LM3_gboKx1Q",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "5inIwmnV7Y4IewkiChLNLJJlW7k",
+          "id": "UgwOD_4VGJ2mPzGMapN4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "LM3_gboKx1Q",
+            "textDisplay": "He just wanted to sleep.......(He had insomnia and thought the medicine would help him to sleep",
+            "textOriginal": "He just wanted to sleep.......(He had insomnia and thought the medicine would help him to sleep",
+            "authorDisplayName": "@ellena.ellenita",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/SBPKxfHWCZWgoGMvMJSxeH5YBovF9KemiaS4hXZ8oJvnKpaR5da08cV7T9LEeyIk2mCr1g1I=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@ellena.ellenita",
+            "authorChannelId": {
+              "value": "UCuANKutO6VfiNZnWJhqbG_A"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 295,
+            "publishedAt": "2026-07-05T19:38:17Z",
+            "updatedAt": "2026-07-05T19:38:17Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 7,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Z1VKBuI1IuWMOebuzpOY1PhDHBo",
+      "id": "UgzbusD6EkaDVNFWHZl4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "LM3_gboKx1Q",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "LYMbIL3msg6W8Nsmr_64VwYe7BU",
+          "id": "UgzbusD6EkaDVNFWHZl4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "LM3_gboKx1Q",
+            "textDisplay": "He killed an angel and it wasn’t his time\n\nRip",
+            "textOriginal": "He killed an angel and it wasn’t his time\n\nRip",
+            "authorDisplayName": "@Flumefut",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ZWasaeSo4Fy11DY4iNISzQ9Nq3aGHTHTOMHP-9tB6LJk_uCTgTBFq4H0wvVvCE4Ko3u2GeLODg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Flumefut",
+            "authorChannelId": {
+              "value": "UC1UbNBTkGV-v0gYseYG4H2g"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 135,
+            "publishedAt": "2026-07-05T20:18:42Z",
+            "updatedAt": "2026-07-05T20:18:42Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 8,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "DG3BlLhAifsw2Ji_ZYT1iMyu83Q",
+      "id": "UgzaviGW_Zzj1fpQsWF4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "LM3_gboKx1Q",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "hLvJx4i5Ntq4LPMEZmhwK9isaN0",
+          "id": "UgzaviGW_Zzj1fpQsWF4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "LM3_gboKx1Q",
+            "textDisplay": "no actual way he got 4 years in prison it should be life",
+            "textOriginal": "no actual way he got 4 years in prison it should be life",
+            "authorDisplayName": "@InspiredBy-Kobe",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/E43d52P9K9YBIj5nM12Q8nvNk4kTRtWlnH_QXdjBRaErpURaQYExsY7pHENTYJusdQjHj0gT=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@InspiredBy-Kobe",
+            "authorChannelId": {
+              "value": "UCOtu-Bcckl3Lf2nMtRhoYOA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 42,
+            "publishedAt": "2026-07-05T21:31:19Z",
+            "updatedAt": "2026-07-05T21:31:19Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "aD1ekMo0DidM_MFlVp0obNCp74U",
+      "id": "UgxuD7wBuz_4rr1XIUF4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "LM3_gboKx1Q",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "B9Vx0Aq7yL3vV6WFxAbNz6wmMSU",
+          "id": "UgxuD7wBuz_4rr1XIUF4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "LM3_gboKx1Q",
+            "textDisplay": "Even if he was addicted WHO KEPT GIVING HIM THE DAMN DRUGS? WHO KEPT SUPPLYING HIM????",
+            "textOriginal": "Even if he was addicted WHO KEPT GIVING HIM THE DAMN DRUGS? WHO KEPT SUPPLYING HIM????",
+            "authorDisplayName": "@nathalieduverna6963",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/Tu_3p1eqeGAlhIh9EKiOBVqVmKq6IGoiF4GYN2Di_-PZWUH_0lQDRTdfyQRnfVsc5R5kcDAKpu0=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@nathalieduverna6963",
+            "authorChannelId": {
+              "value": "UC5imh7vIJfQsTpWaMXvW5Zg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 8,
+            "publishedAt": "2026-07-05T22:52:10Z",
+            "updatedAt": "2026-07-05T22:52:10Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "dEpat4rDUJq-oN3W_3l9KaDHwKk",
+      "id": "UgwuWeqMxJxu8vk_BG94AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "LM3_gboKx1Q",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "a6Fb-xtD3bxlrPReXL54BThA_x4",
+          "id": "UgwuWeqMxJxu8vk_BG94AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "LM3_gboKx1Q",
+            "textDisplay": "Micheal was NOT A DRUG ADDICT 😢😢😢😢",
+            "textOriginal": "Micheal was NOT A DRUG ADDICT 😢😢😢😢",
+            "authorDisplayName": "@stephineroach3280",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_llTtUOLRi8DlBSTDsadIEv2c3ulE2OXZgpK4HWfEk=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@stephineroach3280",
+            "authorChannelId": {
+              "value": "UCj7tMWAa_3ckTZwr1PR5WMg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 321,
+            "publishedAt": "2026-07-05T20:27:40Z",
+            "updatedAt": "2026-07-05T20:27:40Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 23,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "23O7_3jWoj-R_SqWAiKNWuIYYQk",
+      "id": "UgwrLGxtJk4UCUeTlEh4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "LM3_gboKx1Q",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "81F3LWrhhMN-eHx0yp2njspl7no",
+          "id": "UgwrLGxtJk4UCUeTlEh4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "LM3_gboKx1Q",
+            "textDisplay": "Lies 😡😡😡😡",
+            "textOriginal": "Lies 😡😡😡😡",
+            "authorDisplayName": "@rosalindainniss3047",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kaYf0NzZ39JvqMPt9csgld9j8ICGfBvHtR6ykXlq974Uxr=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@rosalindainniss3047",
+            "authorChannelId": {
+              "value": "UCBQSqWF2VH2L6FYz3eLvofA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 99,
+            "publishedAt": "2026-07-05T19:53:12Z",
+            "updatedAt": "2026-07-05T19:53:12Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "4yfIZ2evFf4ea2YJSmDqx27rx0s",
+      "id": "UgyMYNYhSO-33jkCEKx4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "LM3_gboKx1Q",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "w9j5FttI3hwKxJ-tC8cMl2B_eug",
+          "id": "UgyMYNYhSO-33jkCEKx4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "LM3_gboKx1Q",
+            "textDisplay": "He should be in jail for life. You can just see it in his eyes that this guy does not feel guilty. The Jackson’s should have killed this man years ago",
+            "textOriginal": "He should be in jail for life. You can just see it in his eyes that this guy does not feel guilty. The Jackson’s should have killed this man years ago",
+            "authorDisplayName": "@Zhu98",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/MxnQ8W3IVNVCrXx5A62fBloVwcNDcGew1-70ZIQZ2LNprIyWEPe9iZiLtz04841HMUFkQuZG=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Zhu98",
+            "authorChannelId": {
+              "value": "UCrZRArMy4Zwc2KcPnFRIvOg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 14,
+            "publishedAt": "2026-07-05T22:35:01Z",
+            "updatedAt": "2026-07-05T22:35:01Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "1xVF6OuJ_l3GBagkZgQoPVJxcvE",
+      "id": "UgyfbNRLbQYqxJSN8_h4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "LM3_gboKx1Q",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "h1bqHYhDtiSBfh3xstqANqRRRU4",
+          "id": "UgyfbNRLbQYqxJSN8_h4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "LM3_gboKx1Q",
+            "textDisplay": "interviewer at the start high asf lol",
+            "textOriginal": "interviewer at the start high asf lol",
+            "authorDisplayName": "@randomusername-v2w",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/I6jcJe-lLUhTdaUKYLvwvOdAYwv8KLs4VnYP6u3IeEmfmcV2d8Amyfvm0d28aO7TyZhTNxfJ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@randomusername-v2w",
+            "authorChannelId": {
+              "value": "UCk_dufLzr8t_AQITCft_oXA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 25,
+            "publishedAt": "2026-07-05T19:58:26Z",
+            "updatedAt": "2026-07-05T19:58:26Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "0OGJAq8jHhW1h34_qK8DvSRO82o",
+      "id": "UgyzNaEMQ6x0UHwPU0t4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "LM3_gboKx1Q",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "m2LZcybhqPZeS6OTQ1YzHzXs59k",
+          "id": "UgyzNaEMQ6x0UHwPU0t4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "LM3_gboKx1Q",
+            "textDisplay": "I say it was Murray, but he was paid by the higher ups (for example Sony😒)",
+            "textOriginal": "I say it was Murray, but he was paid by the higher ups (for example Sony😒)",
+            "authorDisplayName": "@MJ.loves.Orangejuice",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/5GvPLMbaA56lMffBWIT_wRUhhXzym2r9VhwFIJjkAo1gHCNJlBFGzbQ4gS6JAeaKbFRrivE5XuA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@MJ.loves.Orangejuice",
+            "authorChannelId": {
+              "value": "UCSUQNpKS5PmRAKXHpHZClBg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 68,
+            "publishedAt": "2026-07-05T19:46:29Z",
+            "updatedAt": "2026-07-06T12:17:35Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 4,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "bS0qP94PkK_N_aUkdfYTFzNR-hk",
+      "id": "UgzUSH9sUedaA-zAoVN4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "LM3_gboKx1Q",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "abBOBh8CAkobti-tdkd5YNAl9XU",
+          "id": "UgzUSH9sUedaA-zAoVN4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "LM3_gboKx1Q",
+            "textDisplay": "Murray is living probably a free life with no guilt, that man should've still been in prison",
+            "textOriginal": "Murray is living probably a free life with no guilt, that man should've still been in prison",
+            "authorDisplayName": "@xxscene_N1RVANA",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/6XEdVJMrr-wjX5-wgZrh2LYaRt6SDqjrJqidZzHTeKqM8Lnpx1y9c0UjC-hPixqYc9kPsgEf-Q=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@xxscene_N1RVANA",
+            "authorChannelId": {
+              "value": "UCFsHUZE4VhvR-7JdEPaEnFQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 3,
+            "publishedAt": "2026-07-06T16:30:13Z",
+            "updatedAt": "2026-07-06T16:30:13Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "UbL0Yp_15Hutmf2DpcV8L_i-Anw",
+      "id": "UgwcgWDkLKJAe8ErEnx4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "LM3_gboKx1Q",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "7I_3vyNjFcIvjnbDCoWr6Y2BT6g",
+          "id": "UgwcgWDkLKJAe8ErEnx4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "LM3_gboKx1Q",
+            "textDisplay": "It took him 81 FUKING minutes to call 911 and he is saying that Michael injected he’s self the propofol HE DINT WANTED TO DIE YOU MAKE HIM DIE 😢😠",
+            "textOriginal": "It took him 81 FUKING minutes to call 911 and he is saying that Michael injected he’s self the propofol HE DINT WANTED TO DIE YOU MAKE HIM DIE 😢😠",
+            "authorDisplayName": "@msclaudiogarcia4014",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/kcUCmRaJN3JTC8kwpuunSA6gkvvQs7wwjtLD22rhfA5BbE_WUqJVLY6umBbmI8UMAtyRWtZNRg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@msclaudiogarcia4014",
+            "authorChannelId": {
+              "value": "UCUsuSECMKgTsagFUBMEjlpg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 12,
+            "publishedAt": "2026-07-06T01:03:24Z",
+            "updatedAt": "2026-07-06T01:03:24Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "xyVlsqConofBHcrTyH6Kjoe5quM",
+      "id": "UgzoCdl05hWVgI4D8jJ4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "LM3_gboKx1Q",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "t-t0cIziM_VnOiR6jnmii7kyaNY",
+          "id": "UgzoCdl05hWVgI4D8jJ4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "LM3_gboKx1Q",
+            "textDisplay": "What kind of powerful creature let him out of a life sentencing",
+            "textOriginal": "What kind of powerful creature let him out of a life sentencing",
+            "authorDisplayName": "@Pistolgonas",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/kFhsI9hIHc2WEAkJQWVC7nY3zMdruSN9TY4-blwFuJpdgU4-UxTlWOPfP0oa43gdsIuthWricw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Pistolgonas",
+            "authorChannelId": {
+              "value": "UC-qNg-27eBPcKOsaFsHLA_Q"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 5,
+            "publishedAt": "2026-07-05T22:54:34Z",
+            "updatedAt": "2026-07-05T22:54:34Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "qyQnBRFA88K3QuDTZ-mUNYsVCrU",
+      "id": "Ugzn84mUz3Ag5z-MKv14AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "LM3_gboKx1Q",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "PQeEmrZSHDBO_kMqq6paIm0rMJs",
+          "id": "Ugzn84mUz3Ag5z-MKv14AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "LM3_gboKx1Q",
+            "textDisplay": "Conrad Murray, you should’ve went to jail for life",
+            "textOriginal": "Conrad Murray, you should’ve went to jail for life",
+            "authorDisplayName": "@waynbarber6438",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nPJ4joKBNG1QXoFUaaTix47BBZ4PIGkUGACXcHu1D3JB7O_rQyCsb15fk7nwY3T_gC1A=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@waynbarber6438",
+            "authorChannelId": {
+              "value": "UCd6BCBtHlPHeTFdriQf7CGA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 4,
+            "publishedAt": "2026-07-06T02:40:42Z",
+            "updatedAt": "2026-07-06T02:40:42Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "2VHBIEeFvK6NiHwJiwTfqMtGhhw",
+      "id": "UgxTsYCjOJL9doIaEvh4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "LM3_gboKx1Q",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "-vOB5mRegE0M55hzOJhX6MCQZ1c",
+          "id": "UgxTsYCjOJL9doIaEvh4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "LM3_gboKx1Q",
+            "textDisplay": "If u knew a person \nwas a drug addict you should’ve professionally as a doctor you should’ve stopped it right then in there ordered him for a rehab but instead like so many yes ppl you did exactly what he wanted instead of doing what was needed , that why his father didn’t want. Nobody but family around him y’all talk about Joe Jackson but he was right in the end. Family was the only people that had his best interest in at heart.",
+            "textOriginal": "If u knew a person \nwas a drug addict you should’ve professionally as a doctor you should’ve stopped it right then in there ordered him for a rehab but instead like so many yes ppl you did exactly what he wanted instead of doing what was needed , that why his father didn’t want. Nobody but family around him y’all talk about Joe Jackson but he was right in the end. Family was the only people that had his best interest in at heart.",
+            "authorDisplayName": "@laetrelloatz3843",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nXOvY9GU2bQ_FtHqfnR99T9b6dqo45kxf_ikGiaKwW6Q=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@laetrelloatz3843",
+            "authorChannelId": {
+              "value": "UCeJ_ATuGYDRUzRkUa4sWbiw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 23,
+            "publishedAt": "2026-07-05T21:07:44Z",
+            "updatedAt": "2026-07-05T21:07:44Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "P0SedWM8xY8FOwSny9qNsnbHnQ0",
+      "id": "UgznUILajSSV1rYWihV4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "LM3_gboKx1Q",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "zQGF_jLFYe1BucUsxIF6gpq3N6o",
+          "id": "UgznUILajSSV1rYWihV4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "LM3_gboKx1Q",
+            "textDisplay": "*Get this man on a polygraph and stop wasting time.*",
+            "textOriginal": "*Get this man on a polygraph and stop wasting time.*",
+            "authorDisplayName": "@thesilence1829",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/C-yB_uWMrK89SF15W6tGWdVquo3t4toSFP9V-_Krsx14p0aN0ccEXJvyng9H-NSAGMPhoa9xKg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@thesilence1829",
+            "authorChannelId": {
+              "value": "UC4h6W80oTw8EvX7VqznlO3A"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 3,
+            "publishedAt": "2026-07-06T04:56:12Z",
+            "updatedAt": "2026-07-06T04:56:12Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "c8g-tdz30RavkLzbjIJLfRbsydA",
+      "id": "UgyfbmimKv8WsaKKFsZ4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "LM3_gboKx1Q",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "G_lHZ6LjWnLWyNrSWkOBLHYlHcM",
+          "id": "UgyfbmimKv8WsaKKFsZ4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "LM3_gboKx1Q",
+            "textDisplay": "The thing is dr Murray was giving Michael all the drugs to help him fall asleep and none of them worked so then Michael asked him for propofol bc he got desperate and dr Murray knew he shouldn’t of used it but Michael begged and demanded so he gave it to him (bc he also got played a ton of money) and that’s why dr Murray hid all the bottles and the propofol in the IV bag…",
+            "textOriginal": "The thing is dr Murray was giving Michael all the drugs to help him fall asleep and none of them worked so then Michael asked him for propofol bc he got desperate and dr Murray knew he shouldn’t of used it but Michael begged and demanded so he gave it to him (bc he also got played a ton of money) and that’s why dr Murray hid all the bottles and the propofol in the IV bag…",
+            "authorDisplayName": "@mjangelৎ",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/IkR1UISafS5mZBLzO1tV7u7Q9wS40UGFhgNWYVbnWa45MrRJZETa0JAiVrFrLBrAeTGLF-Dxew=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@mjangel%E0%A7%8E",
+            "authorChannelId": {
+              "value": "UC8t_lliWQ_6YDfnNSMwt2PQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-07-06T01:34:49Z",
+            "updatedAt": "2026-07-06T01:35:53Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    }
+  ]
+}

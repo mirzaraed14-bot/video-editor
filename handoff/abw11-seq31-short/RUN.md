@@ -18,4 +18,4 @@ Maturity has nothing to do with age: it is how much control you have over your l
 5. Echo: `presets/instagram/affanwizu/dereverb_voice.py` (WPE taps 30 delay 2 + late-echo suppression floor -9 dB + level match) on the lossless A1 rebuild (`work/a1-lossless.wav`). Measured, not heard: room floor in quiet frames -64.6 → -70.5 dB, fastest decays -289 → -410 dB/s (≈ 40 % faster), quiet-frame bin jumps 3.94 → 4.18 dB and flatness unchanged (no warble). WPE alone (no suppression) was ~15 % and -2 dB.
 
 ## Flags for his ear
-44.09 "ghaur kare ke" (the verb is unclear: kar rahe / karenge / karaye) · 47.33 "bounded" (all listeners; not "grounded") · 6.05 "bade naujawan" (en heard "9-year-olds").
+1.59 "aa jaegi" (hi/en heard "aaj ki" / "today's") · 44.09 "ghaur kare ke" (the verb is unclear: kar rahe / karenge / karaye) · 47.33 "bounded" (all listeners; not "grounded") · 6.05 "bade naujawan" (probe: ur "bade naujawan", hi "budhe naujawan", en "young people").

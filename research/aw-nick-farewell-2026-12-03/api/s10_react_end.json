@@ -1,0 +1,56 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "50F-GoaJ-c3zRnJYRCwX6Dz8iu4",
+  "regionCode": "PK",
+  "pageInfo": {
+    "totalResults": 8,
+    "resultsPerPage": 1
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "v4E_hm8FmeVaeEbQf_GeBc7T8WA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "ebN6dNfz3RQ"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-02T17:00:01Z",
+        "channelId": "UCdhhOksgOeLgo7BF9E64vUQ",
+        "title": "NickEh30 Ends His GTA 6 Marathon: &#39;What a Run&#39; (3.6M Views) #Shorts",
+        "description": "NickEh30 just ended his GTA 6 marathon, and his goodbye clip passed 3.6 million views on X. He also checked his real GTA 6 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ebN6dNfz3RQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ebN6dNfz3RQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ebN6dNfz3RQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ebN6dNfz3RQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ebN6dNfz3RQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "GTAworldnow",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-02T17:00:01Z"
+      }
+    }
+  ]
+}
+

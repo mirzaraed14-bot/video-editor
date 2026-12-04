@@ -1,21 +1,21 @@
 {
   "kind": "youtube#commentThreadListResponse",
-  "etag": "sImCzcyWMl5ikmYJj2HpJwltQ1k",
+  "etag": "Am2T147GOtDM-Tlt5G5_wA4wWHY",
   "pageInfo": {
-    "totalResults": 3,
+    "totalResults": 4,
     "resultsPerPage": 100
   },
   "items": [
     {
       "kind": "youtube#commentThread",
-      "etag": "Hnj0fugHHbM0s4toh0BrJmkZOXQ",
+      "etag": "kF4yflwM8i9ZPLmxcBfz2UY-aII",
       "id": "UgwidDlfoFPYrEW9EcR4AaABAg",
       "snippet": {
         "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
         "videoId": "h7ze3Ckj830",
         "topLevelComment": {
           "kind": "youtube#comment",
-          "etag": "69LgTMuiIsSP9-FBpXJT65U9V68",
+          "etag": "O2l8hr17Hmv1ewSMNd_xXn0jeHE",
           "id": "UgwidDlfoFPYrEW9EcR4AaABAg",
           "snippet": {
             "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
@@ -30,7 +30,7 @@
             },
             "canRate": true,
             "viewerRating": "none",
-            "likeCount": 6,
+            "likeCount": 9,
             "publishedAt": "2026-11-13T20:55:29Z",
             "updatedAt": "2026-11-13T20:55:29Z"
           }
@@ -42,14 +42,48 @@
     },
     {
       "kind": "youtube#commentThread",
-      "etag": "1Hz67ooQK15v7mgImI30X_JUJvc",
+      "etag": "rniuH_1b0A7kQaHP97iyzYnEm5k",
+      "id": "UgyGy8ObPe9HIatdMNl4AaABAg",
+      "snippet": {
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "videoId": "h7ze3Ckj830",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "-9m-Z4ep4NvRunTfkduAKY6Q7lw",
+          "id": "UgyGy8ObPe9HIatdMNl4AaABAg",
+          "snippet": {
+            "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+            "videoId": "h7ze3Ckj830",
+            "textDisplay": "I like that Alan Rickman went to go watch his stage work just for the Love of the game",
+            "textOriginal": "I like that Alan Rickman went to go watch his stage work just for the Love of the game",
+            "authorDisplayName": "@codered66a",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mYufs03N9c5LqMSmzEzjrIVAhvX-4f9e4GkNXkYR4=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@codered66a",
+            "authorChannelId": {
+              "value": "UCHW8xLR_BjJSBJ7kYdKyDvw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 0,
+            "publishedAt": "2026-11-21T02:21:36Z",
+            "updatedAt": "2026-11-21T02:21:36Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "U8_5XCEiP-XTaOXMe2rB_FbFU1c",
       "id": "UgzfHvw4AqyPkw1dVLN4AaABAg",
       "snippet": {
         "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
         "videoId": "h7ze3Ckj830",
         "topLevelComment": {
           "kind": "youtube#comment",
-          "etag": "eJANfXZDLq4OQoy5qvkWGDe6gVY",
+          "etag": "o52a5m67K42J8K7cV2axgTjLkHI",
           "id": "UgzfHvw4AqyPkw1dVLN4AaABAg",
           "snippet": {
             "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
@@ -64,7 +98,7 @@
             },
             "canRate": true,
             "viewerRating": "none",
-            "likeCount": 1,
+            "likeCount": 2,
             "publishedAt": "2026-11-12T20:45:27Z",
             "updatedAt": "2026-11-12T20:45:27Z"
           }

@@ -1,0 +1,44 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "kL7eNKI-eprAXij73SeS_a-70gA",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 50
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "_zclU5qauLkThbGP19dGhVWXhEA",
+      "id": "UgwjgVnHMgFwA6jkdWh4AaABAg",
+      "snippet": {
+        "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
+        "videoId": "r1E20HeIvRc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "G--6CsgZcYG2RvClah6GgnUK84U",
+          "id": "UgwjgVnHMgFwA6jkdWh4AaABAg",
+          "snippet": {
+            "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
+            "videoId": "r1E20HeIvRc",
+            "textDisplay": "Buffett seems to have wisely set in place some features that will be helpful to Abel: Lowered expectations; promised hands off even from the board. Abel will still be under a lot of pressure to come up with a marquee transformative deal to stamp his own identity on Berkshire. I hope he does well.",
+            "textOriginal": "Buffett seems to have wisely set in place some features that will be helpful to Abel: Lowered expectations; promised hands off even from the board. Abel will still be under a lot of pressure to come up with a marquee transformative deal to stamp his own identity on Berkshire. I hope he does well.",
+            "authorDisplayName": "@clifftanch",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k0O8g5X8UjOQ5Ci0GZrzTJ3voLBn85u5lIYhl2PPo=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@clifftanch",
+            "authorChannelId": {
+              "value": "UCFOalY7gvr1klbNrVo4NyHQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2024-05-06T02:07:55Z",
+            "updatedAt": "2024-05-06T02:07:55Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    }
+  ]
+}

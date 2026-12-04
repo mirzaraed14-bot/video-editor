@@ -10,3 +10,4 @@ Cost: these jobs run inside one long caption session, so a per-job % is not mete
 | 2026-11-24 | ABW11 · Seq 23 | `abw11-seq23-short` | normal ("normal caps") | 87 | delivered |
 | 2026-11-26 | ABW11 · Seq 26 | `abw11-seq26-short` | normal ("caps", funny skit) | 39 | delivered |
 | 2026-12-01 | ABW11 · Seq 31 | `abw11-seq31-short` | normal ("caps", a talk) + no-echo voice WAV | 56 | delivered (WAV not placed: Seq 31 not active, bridge busy) |
+| 2026-12-04 | ABW11 · Seq 34 | `abw11-seq34-short` | normal ("caps", a talk); "suicide" captioned s*icide | 67 | delivered |

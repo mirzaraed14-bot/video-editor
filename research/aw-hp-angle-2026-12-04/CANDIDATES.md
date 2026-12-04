@@ -1,0 +1,9 @@
+# Candidates (4 Dec), one per replicate route. Angle under test: the actor's own grudge or verdict about a BELOVED CHARACTER'S DEATH, then a second person from inside that story.
+
+| # | Route | Working title | Arc (setup → turn → ending) | First-party leads | On disk? |
+|---|---|---|---|---|---|
+| C1 | (a) same arc, new face | Fred's Actor Read His Death | James Phelps (Fred) learned Fred dies from the book, on a train in Japan: "I just died, mate, leave me alone!" to a ticket inspector (Metro, reported) → "I feel like a really close friend has died" (Parade 2011, reported) → his twin Oliver (George) on filming over his brother's body, "emotionally drained" (reported) | print only so far (MuggleNet 1320420, Yahoo, Parade/MuggleNet 73477, Leaky 15898, RTE 2011, Empire DH2); the twins' own channel / podcast / panels likely hold it on camera: UNLOCATED | no |
+| C2 | (b) same topic, new bits | Sirius's Death Broke Harry | Radcliffe: Sirius's death was "definitely the hardest" to get over (BuzzFeed 2018, on camera, ~1:51, reported) → Oldman 2023 "They killed me off too early. I'm still upset" (our own 1M Short's words, 17 days old: tax, not proof) | BuzzFeed upload UNLOCATED; Oldman on disk | Oldman yes, Radcliffe no |
+| C3 | (c) new two-person arc | Gambon's Ferrari Take (Draco × Dumbledore) | Felton, HSC 26 Mar 2026 (RSS 1:22:02-1:23:58): "It's Draco killing Dumbledore. It's a big one" → fluffed the first three takes → Gambon (tea break, outside): "Do you have any idea how much they pay me per day to be here? If you keep effing it up at this rate, tomorrow I'll have a new Ferrari" → "next take, that's the one they used… What a legend" (Gambon died Sep 2023) | HSC 2026 video `pSWIM3Tc9y0` (YouTube cut 4,269 s; disk sections 0-780 and 1530-1980 do NOT contain it) | audio only (RSS) |
+
+Not repeated: Sirius Part 2 (rejected 26 Nov), Watson v1-v3, the Snape prank, Radcliffe's own-acting verdict, Bonnie/Ginny.

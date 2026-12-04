@@ -1,0 +1,44 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "1NScJBjBJsjHwB7RygtD-nzhpYM",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 50
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "xEDc5lOX47cFgsa8rIG0XXhKyic",
+      "id": "UgyRSd3QZ-NzWtn1YT14AaABAg",
+      "snippet": {
+        "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
+        "videoId": "j3qiDOL5V4M",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "SAa9wwcdUdmuIrrX96PYNCk2lkw",
+          "id": "UgyRSd3QZ-NzWtn1YT14AaABAg",
+          "snippet": {
+            "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
+            "videoId": "j3qiDOL5V4M",
+            "textDisplay": "1:22:51 for that one question about what Warren would do with Charlie with 1 more day",
+            "textOriginal": "1:22:51 for that one question about what Warren would do with Charlie with 1 more day",
+            "authorDisplayName": "@NateNismo",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/QzDKvcyXCIQHJMuqustPArR3K4mK2ustLQ8epDG_rE2DsunlBHP8rpJtdR5Dok7VMbU8SzJN5uI=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@NateNismo",
+            "authorChannelId": {
+              "value": "UClZdTB1JjwgYNFY1YFX7TzA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2025-04-18T09:17:40Z",
+            "updatedAt": "2025-04-18T09:17:53Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    }
+  ]
+}

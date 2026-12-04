@@ -1,0 +1,9 @@
+commit headroom 10632 MB
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/lv3/typgam.wav 104
+done asr/lv3/nogla.wav 324

@@ -3,6 +3,11 @@
 Format: *lesson → change made → file*. Newest first. A lesson that repeats becomes a rule in
 `deep-talks-style.md` / `roman-urdu.md` / `PLAYBOOK.md`.
 
+## 2026-12-04: a censor word in a caption-only lane; a repeated emphatic word (ABW11 Sequence 34)
+- **"suicide" in his own talk (the poisoned-apple example):** the standing rule censors drug / self-harm / suicide words in audio AND captions, but this lane never touches his audio. → captioned `s*icide` (the AW asterisk form, word still readable), audio left alone, and the bleep asked once in the hand-off. His answer sets this lane's rule.
+- **"allegedly allegedly" spoken slowly (1.65 s) FAILED HANGING as one cue.** Second time a drawn-out delivery tripped the gate (11-24 was a list). → a repeated emphatic word gets one cue per repeat (0.8 s each passes); no words were missing.
+- File: `projects/abw11-seq34-short/RUN.md`.
+
 ## 2026-12-01: "remove the echo from my mic" (ABW11 Sequence 31)
 - **Lesson:** an echo request on a caption job is a voice clean-up of HIS cut, and the in-Premiere route (DeReverb on every A1 clip, as on the GTA 41 job) needs QE, which works only on the ACTIVE sequence. His active sequence was another job's ("GTA 48 - PC Didn't Wait"), and we never switch it. Then the bridge stopped answering mid-job (heartbeat fresh, ping timeouts), so the file could not be placed either.
 - **Change:** `dereverb_voice.py` (WPE + gentle late-echo suppression, level-matched) runs offline on the lossless A1 rebuild that `sequence_reference.py` leaves in `%TMP%/seqref_<job>/audio.wav`; the WAV is sample-aligned to the sequence, so placement is A3 at 00:00 + mute A1. Judged by measurement, never by listening: room floor in quiet frames, fastest decay rate, quiet-frame bin jumps (warble). Seq 31: floor -6 dB, decays ~40 % faster, no warble.

@@ -7,7 +7,7 @@ files in `X:\Claude Projects\Abundance Wisdom\` (ENGINE, RESULTS, the newest HAN
 (`research/instagram-beat-mining/`).
 
 ## ▶ HUB DELIVERY GATE (every version, the WHOLE Short; sync added 25 Nov)
-1. **Style first:** the whole Short against the house kit (the Jafaar .mov, README § 13 and the job's BRIEF format rulings), never against its previous version. A build without the AW engine (Topaz, head lock, AE grade, glow bars, CapCut caption pass) fails on sight.
+1. **Style first:** the whole Short against the house kit (the Jafaar .mov, README § 13 and the job's BRIEF format rulings), never against its previous version. A build without the AW engine (Topaz, head lock, AE grade, glow bars, CapCut caption pass) fails on sight. **Check this list FIRST, before any measurement (2 Dec: the hub passed Buffett v1 on sync while it had no Topaz and no CapCut pass, and he had already rejected it). Also: README § 3 zoom depths, ease-out slides, nothing his walkthrough did not ask for.**
 2. **Sync (since 25 Nov, Travis v7):** every third-party clip's audio is cross-correlated against its source file decoded from the claimed in-point (full decode, never input-seek), and must be within 1 frame. The build ships a caption sync table: each caption's first frame vs the word start in the FINAL mix, measured twice, by wav2vec2 alignment and by the 10 ms energy rise in the voice stem (wav2vec2 can misplace a start: Kai's "oh" came out 1.1 s late). A gap over 0.1 s fails. A caption whose two measures disagree by more than 0.1 s is flagged and checked by eye against the mouth. The hub re-measures the 3 worst on the final.
 3. **His notes:** every row of the job's review BRIEF is checked by eye on the final, his main complaint first.
 4. **Tech:** sha256 at every path, ffprobe, ebur128, the YAVG stray-frame scan, a contact sheet, detail frames, and a PSNR diff against the previous version plus an audio md5.
@@ -26,6 +26,537 @@ Near-done jobs are NOT rebuilt for it; the style applies from their next step. T
 - snape-prank-build (`local_055879e1…`, building now);
 - the HP fork (`local_7f87fba7…`, Hagrid raw cut).
 Jermaine is still unbuilt, so its build takes this style.
+
+## ▶ 4 Dec (hub, ~15:00 PKT): 3 research sessions started on his ask (HP angle, MJ, IShowSpeed Aspire episode)
+- **His words** (typed in this hub chat): "deploy 3 research sessions one for harry potter and the harry potter sirius short is on 1m views now so definitely we can make harry potter work we just need to attack it from  the right angle one for MJ one for ishowspeed from this episode this is brand new https://www.youtube.com/watch?v=_Or7gHGYb9Q"
+- **Started** (Opus 5.5 + advisor, research + text sequence only, STOP before any build; fresh, shared checkout):
+  - `aw-hp-angle` `local_5861a948-faa6-4bc9-8ac0-cd96428948b7`, folder `research/aw-hp-angle-2026-12-04/`: why Oldman/Sirius (`avDFJMLKFxw`, 1,001,992 in the 2 Dec RESULTS block) won and Snape (~37K) / Radcliffe acting (118,483) / Bonnie did not; then one candidate per replicate route. Sirius Part 2 (rejected 26 Nov) and Watson v1-v3 are off the table.
+  - `aw-mj-dec4` `local_19fe7bdf-ec59-40c2-9c32-ce19cb5fe79c`, folder `research/aw-mj-2026-12-04/`: builds on the 2 Dec teardown (`research/aw-mj-viral-2026-12-02/`) and its backups; avoids LAST Tour, Stevie, Father's Cycle, Daughter Said THIS, the 28 Nov sequences, MJ vs Speed.
+  - `aw-speed-dec4` `local_38340b30-b380-4dc1-94eb-ed3e9826f7cf`, folder `research/aw-speed-2026-12-04/`: `_Or7gHGYb9Q` = Emma Grede's Aspire podcast, "What's Next for the World's Biggest Streamer? (IShowSpeed on Building a Media Empire at 21)", published 2026-12-03 13:58 UTC (hub API read, label aw-speed-dec4, 1 call). A story moment, not business advice. It may fetch the ONE official podcast audio file from the public RSS to transcribe while YouTube is blocked; picture waits for the flag. gpu.lock priority over the other two.
+- **API:** labels `aw-hp-angle` / `aw-mj-dec4` / `aw-speed-dec4` added to `research/deep-research-2026-11-14/yt_api.py`, cap 25 each (75 of the 95/day total).
+- **YouTube still BLOCKED** (`youtube.BLOCKED`, 3 Dec 13:34, aw-nick-farewell). The Speed episode's video needs Affan's own probe; on his "it worked" the hub renames the flag to `youtube.BLOCKED.cleared-<date>` and tells the three sessions.
+- **The hub gates each delivery** (gate line, numbers from files, his words, minors, the bar) before any build session starts.
+
+## ▶ 4 Dec (hub): MJ LAST Tour: Paris re-upscaled on his note; new file delivered, his reaction pending
+- **His note** (verified, typed in mj-last-tour-build at 03:40 UTC): "the paris jackson video looks terrible so pixelated i said enhance it but preserve some of the human quality".
+- **Re-delivered 09:13:** the same path, plus Exports and E: Final Renders, all three SHA-256 02a0f9f0…. The audio is identical; only her section changed. The old file is `renders/export_v1_blocky_paris.mov`.
+- **The hub's own look** (`proof/report/paris_before_after.jpg`, three moments): the blocks are gone and her face reads more natural but softer. The revert is "full sharpen on Paris".
+- A 1080p Part 2 of that interview would beat any upscale (Part 01 is on E: in 1080p); YouTube is still BLOCKED.
+- Logged: LESSONS (the upscale lesson + the pending recipe); lab-notes (the when_mem.sh relative-path bug).
+
+## ▶ 4 Dec (hub): MJ "LAST Tour 💔" STOP 2 GATE = PASS; ready for Affan's review
+- **His release (verified by the hub as typed in mj-last-tour-build, transcript 305ab860, 3 Dec 18:15:42 UTC):** the Tella `affans-video-1e4tb3wq` + "also ive done some trimming so look at that as well". The same Sonnet session built it, since he gave it there.
+- **File:** `projects/mj-last-tour/outputs/Michael Jackson's LAST Tour.mov`, 36.75 s, 2205 f at 60 fps, PCM, -14.0 LUFS. SHA-256 fe087a43… is identical in outputs, `X:\Claude Projects\Exports\` and `E:\Shorts\…\Final Renders\`.
+  - It was built outside Premiere from his 23:14 save (34/34 clips, re-read live 03:45). Nothing was written in Premiere.
+- **Hub checks PASS:**
+  - ffprobe and the hashes;
+  - BRIEF coverage of all 11 Tella notes;
+  - the hub's own look at `proof/qa/halfsecond.jpg` and `childcover.jpg`: crowd cover all adults (one partly hidden head can't be judged, as the build says), flash frames covered, ends on "DEAD", glow bars on every letterbox, no child, no promo frame.
+- **Flagged changes he did not ask for:**
+  - Katherine letterboxed (revert: "full frame");
+  - skin levelled before his grade (revert: "no levelling");
+  - home-movie lip sync corrected;
+  - one ghost frame held at 3.18.
+- **His calls:**
+  - CNN opens on the male host ~0.3 s ("hold the woman");
+  - the title;
+  - the O2 close-up looks painterly ("soften the close-up"; the hub recommends yes);
+  - "50 SHOWS" carries 0.57 s onto the lectern;
+  - the LONDON label runs through the dip.
+- **Not verified:**
+  - nothing heard by ear ("watch HIM perform", "really IT", "see you AGAIN", CNN's first word);
+  - not watched in a real-time player.
+- **Cost:** 58 → 60 % of the week. **Logged:** chat-only lab-notes (limiter latency in the caine and mj-son kits, Chronos flash ghost, 24p-in-25 clock, glock owner tag, waits outside the lock); LESSONS (3).
+
+## ▶ 4 Dec (hub): Nick Part 3 STOP 2 v5 GATE = PASS; ready for Affan's review
+- **File:** `outputs/aw-nickeh30-final-day-v5.mp4`, with an Exports copy (sha256 matches, 78030c4d…). 2234 f, 37.233 s; audio identical to v4; sync PASS 25/25. v4 is kept.
+- **Lip fix:**
+  - The cause was the grade (per-channel PRE sharpen + LUT saturation), not Topaz.
+  - The sharpen is now luma-only on all 19 face shots.
+  - Against the camera: lips 0.95-1.28x saturation (v4 1.18-1.95); redness a* at most +4.7 (v4 +26.8).
+- **The hub's own look** (`v5_gate.jpg`: source / v4 / v5 on 14b and 12b; v4 / v5 on 2, Va and 8d): the lipstick outline is gone and the lips read natural. Valkyrae is unchanged.
+- **Left for his eye:**
+  - 6 shots sit slightly over the build's own limits: lips 1.23-1.28 on 2, Va, 8d, Vpb; skin 1.35-1.41 on small shadowed patches of 7a2 and 8b;
+  - the 12b hue is 5° warmer than the camera (from the look LUT);
+  - Vpa is a little softer;
+  - colour was judged on stills only.
+- **Still not verified:** large-v3 word check NOT RUN (RAM); the by-ear items ("So" 1.87, "I" 35.27).
+- **His calls (unchanged from the v4 entry):** caption end-on-cuts, caption ON vs under the seam, beat 13 label/stats, the Valkyrae label over the slow-mo, bleep, 0.8x, the Day 1 pick.
+
+## ▶ 4 Dec (hub): Nick Part 3 STOP 2 v4 GATE = HOLD on one face defect; v5 ordered (red lipstick-like lips)
+- **Built:** `projects/nickeh30-final-day/outputs/aw-nickeh30-final-day-v4.mp4`, with an Exports copy (sha256 matches RUN.md, b89a9bab…). 37.233 s, 2234 f at 60 fps, -13.7 LUFS.
+  - It was built in code from HIS trimmed sequence: a read-only read-back by id, 25 clips. 6, 8c4, TG1 and TG2 are gone by his cut.
+  - The Tella read was 37.67 s; he trimmed more afterwards.
+- **Hub checks PASS:**
+  - ffprobe;
+  - `v1/proof/sync.tsv` 25/25 OK (audio lag 0);
+  - the hub's own look at `v1/proof/shots_1..4.jpg`: no child, no promo frame, no chat or viewer counts; the white and black frames are the house flash and dip transitions;
+  - letterbox and seam lines per his notes;
+  - Day 1 proved (`day1/prove_day1.json`, r = 1.000);
+  - the Vpb still replaced by 0.8x real video.
+- **Hub FAIL item, sent back:** Nick's lips render saturated red with a red outline on the green-screen shots (12b, 14b clearly; 8d, 2 mildly), and the source lips are natural (`lip_compare.jpg` in the hub scratchpad). Memory feedback-faces-never-flashed-out applies.
+  - The STOP 2 session (local_2730c6e8) traces the stage, fixes only those shots, measures lip/skin hue against the mezz on every face shot, and renders v5. v4 is the fallback.
+- **Not verified:**
+  - large-v3 word check NOT RUN (4.8 GB RAM free); the medium.en stand-in matched 122-123 of 129;
+  - by ear: the faint "So" at 1.87 and the short "I" at 35.27;
+  - 14a>14b is a real head turn between takes, so no lock is possible.
+- **Calls for Affan (RUN.md defaults):**
+  - captions linger 2-7 f past cuts (end on cuts?);
+  - caption base y1012 sits just UNDER the seam, while his 12 Oct rule says ON the line;
+  - no DAY 1 label or stats card on beat 13;
+  - the VALKYRAE · 29 NOV label over the Nick slow-mo;
+  - sh*t not bleeped;
+  - 0.8x;
+  - his Day 1 moment pick.
+- **Logged:** lanes/chat-only/lab-notes.md (5 tool findings + the lipstick check); LESSONS (3).
+
+## ▶ 3 Dec (hub): Nick Part 3 STOP 2 RELEASED by Affan; the final build runs in a NEW Sonnet session; STOP 1 stood down
+- **His words (verified by the hub as a human-queued message in the aw-nick-farewell transcript 13fbd373, 18:04:22 UTC):** "ive done some trimming in the sequence as well make sure to look at it also before you start the final build", sent with a 2:02 Tella review.
+- **Notes:** `projects/nickeh30-final-day/TELLA-1.md`, gated PASS by the hub. His notes:
+  - he trimmed `970b096f` by hand to 37.67 s, unsaved, opening on the truck split;
+  - one universal caption base between nose and lip;
+  - a white glow line at every split;
+  - letterbox on his named single-panel shots;
+  - a grade PER SHOT;
+  - the Vpb green-screen still → the real video at 0.8x, keeping Valkyrae's audio;
+  - beat 13 → a Day 1 first-stream split;
+  - the Short ends on the motto as he trimmed it.
+- **Build:** [Nick Final Day: STOP 2 final build](local_2730c6e8-4b77-4215-9702-ca1e4d8f4b4b), Sonnet, started by the research session from Affan's own turn (the 30 Nov rule). Step 1 is a READ-ONLY read-back of his trimmed sequence; his trims are decisions.
+- **Hub addendum sent to STOP 2:**
+  - head lock at the same-camera joins (STOP 1 measured up to 37 px), measured with SIFT or eyes, not the YuNet box;
+  - full-decode time bases (31224.968);
+  - 4 ms de-click ramps;
+  - overlay edges on V1 cuts;
+  - face cam at most 4 s;
+  - CTA never on the chin of a close-up;
+  - free RAM 2.8 GB at 23:10.
+- **STOP 1 stood down:** the swap question is overtaken (the final build is a new render, not a write into his sequence). [nick-final-day-build](local_6a4215d8-137b-4031-b650-00e6bd164c87) was told:
+  - no run_swap.py, no asr_when_free.sh or asr_diff.py;
+  - no writes to his sequence or to RUN.md.
+  - No waiter was running and no premiere.lock was held at the check.
+- **Still open for Affan:** Ctrl+S in ABW11, which holds his Nick trims AND the MJ raw cut, both unsaved; the MJ hook-talk call.
+
+## ▶ 3 Dec (hub): Nick Part 3 STOP 1 GATE = PASS with two items open; relayed to Affan
+- **Build stopped 17:39 PKT** (nothing waiting or running). Sequence `970b096f-14d3-445a-aab4-f8ec272c1b04`, 55.45 s, 24 clips, read back PASS at 16:36 (not re-read since). ABW11 unsaved; an auto-save from 16:39:35 postdates the placement.
+- **Hub checks:** READBACK.md verdict PASS; `proof/VERIFY_MEZZ.md` (all 24, audio lag 0); the hub's own look at `proof/sheet_05_V.jpg` (Valkyrae's face, then the buggy into the hikers and the penthouse throw over a dark blurred twin: adults, no gore, her face never with the kills); the build's sheets report no child, no promo frame, no burned caption.
+- **Open item 1, clicks:** the timeline holds v1 audio whose hard cuts step up to 5.8x the local signal (likely audible). Click-free v2 is proved (`VERIFY_V2.md`: every cut steps 0, video bit-identical) but NOT swapped; `run_swap.py --go` needs his yes and refuses without the word check; untested in Premiere.
+- **Open item 2, word check NOT RUN:** free RAM never reached 8 GB (peak 6.9 GB, 16:49-17:35) and the gta6-more-story ASR held both locks at 17:35, so `proof/joined_asr.json` is missing and the tight edges (2 in, 8a in, 12 out, 13 in, 14 out) are unchecked. It runs when Premiere is saved and closed (`bash premiere/asr_when_free.sh`, then `python -I premiere/asr_diff.py`).
+- **Calls for Affan:** the click swap (yes / not yet); the length (55.45 s; TG out → 52.58; also 8d out → 51.02); Valkyrae in (fallback 47.24 s listed). Gates to say again: anchor test not run; nothing heard; own VODs not found for V and TG; cold read 5's fixes not re-read. Lock 70K.
+
+## ▶ 3 Dec (hub): Nick Part 3 STOP 1 PLACED (55.45 s, unsaved); hub gate WAITS for the word check and the join numbers
+- **[nick-final-day-build](local_6a4215d8-137b-4031-b650-00e6bd164c87)** placed "Family Friendly Nick's Final Day - raw cut" in ABW11 at 16:36 PKT (id `970b096f-14d3-445a-aab4-f8ec272c1b04`): 24 clips V1/A1, 16 markers. Read-back PASS; `proof/VERIFY_MEZZ.md` audio lag 0 on all 24; his Sequence 35 + playhead identical. RUN: `projects/nickeh30-final-day/RUN.md`. ~0.7 % of the week.
+- **Research correction (the hub's gate missed it):** `v31225` starts at VOD **31224.968**, not 31225.963 (the research measured it with an input seek on an edit-listed mp4, r = 0.79; the build's full decode gives r = 1.000 + a mouth check). Beat 2 uses the true base. The hub's earlier entry repeated 31225.963. Lab-note by the build: section time bases come from a FULL decode.
+- **Length 55.45 s, not 52.56 s (+2.89; about 1.6 s past what § 8's edge moves allow):** 8c's pauses cut less (words run longer on the envelope), 14a's drawn "And" (+0.46), 7b's voiced "now" (+0.26), the rest 0.05-0.12 s edge moves. Whole words kept. The listed shorter cuts: TG out → 52.58 s; then 8d out → 51.02 s.
+- **Memory:** the warning reached the build after its window; free commit read 1.2-1.3 GB around it (Premiere ~29 GB, Photoshop ~6 GB), 3.6 GB at 16:43. Premiere responding; ABW11 still unsaved (file last written 15:52:58). The joined-A1 large-v3 word check waits for >= 7 GB free (`premiere/asr_when_free.sh`).
+- **Clicks (build update ~17:0x):** the placed v1 mezzanines step up to 5.8x the local signal at hard cuts (likely audible clicks). v2 = 4 ms ramps on every hard cut (not on the 4 sample-continuous splits): every cut steps 0, 24/24 PASS, video bit-identical. **Built, NOT swapped**: the sequence is handed off, so the swap waits for Affan's yes (memory feedback-verify-before-done-no-late-writes); `run_swap.py` then also needs the word check passed, free commit >= 3 GB and his idle.
+- **Same-camera head jumps (SIFT, px on 1080x1920):** 7a-7b 5, 8c1-8c2 24, 8c2-8c3 9, 8c3-8c4 26, 14a-14b 37; across beats 7b-8a 56, 8b-8c1 44 (weak fit), 8c4-8d 34. Head lock is a later stop.
+- **Word check:** still waiting (needs free commit 7 GB + free RAM 8 GB; ~3.8 / ~2.6 now); the waiter gives up ~17:35 PKT.
+- **Next:** Affan's yes on the click swap; the word check; then the hub gates STOP 1 and relays it.
+
+## ▶ 3 Dec (hub): MJ "LAST Tour 💔" STOP 1 raw cut GATE = PASS; relayed to Affan (sequence UNSAVED; Premiere short of memory)
+- **Placed by [mj-last-tour-build](local_c87afe9f-e48e-4826-b476-2cd97cc3fc30):** "Michael Jackson's LAST Tour - raw cut" in ABW11 (id `89aaf03e-9763-4c7d-b7f1-eb857c5537e7`), 48.0 s. V1/A1 9 clips, V2 2 (the J-cut holds), V3 2 CTA placeholders, 18 markers. RUN: `projects/mj-last-tour/RUN.md`. About 1 % of the week.
+- **Hub checks:** READBACK.md (by id: every start, end and in-point within 1 frame, V1 == A1, 48.0001 s); `premiere/verify_mezz.json` (audio lag 0 samples on all 9, corr >= 0.999; picture within half a source frame); the hub's own look at `proof/s5b_child_cover.jpg` + `cover_head_check.jpg` (the boy in red never shows; the cover crowd is adults, one head half-hidden by a black object, adult-sized) and `proof/beat_1-2.jpg` (hook: Michael only, the flash frames covered, two stray hands of someone off camera).
+- **Deviations (all measured, all in RUN):** word-end edges (Katherine out 28.93 / 41.84, London 48.90, CNN 113.955-119.02); a third PHM flash at ~311.2 covered; CTA 2 at y1582 (y1392 was Katherine's chin); 4 ms de-click ramps.
+- **By-ear item 0 (his call):** the hook holds two stretches of talk the research words missed: tl 2.7-3.9 ("What are you setting up, though?") and tl 5.9-7.5 ("The main thing I love about touring is that", Michael's mouth near-still: likely someone off camera). Kept because they sit inside the specced span. Whose "I know" it is is also open (his lips stay closed, tl 0.9-1.4).
+- **For STOP 2:** the hook is 17.7 s of one face in two angles, so it needs the face <= ~4 s treatment (push-ins, MG, captions) or a trim; the Paris label <= 3.0 s and Katherine's <= 2.9 s, or the CTAs move.
+- **Memory:** Premiere 28.8 GB, free commit 2.1 GB after placement, ABW11 unsaved and open from an Auto-Save path. Affan asked to press Ctrl+S. nick-final-day-build told to check free commit before its window (hold under 3 GB) and to poll OS idle only while waiting.
+- **Files:** 5 lessons into LESSONS.md (2026-12-03 MJ STOP 1); 2 lab-notes (`lanes/premiere/lab-notes.md`: quietgate status calls the bridge; memory before an import window).
+- **Gates to say again:** nothing heard; the cold read covered v1.2 before its last 9 fixes; the middle beats are unproven on IG; lock 115K (30K-650K, ~9 %).
+
+## ▶ 3 Dec (hub): TWO raw builds started on Affan's typed "build it raw": Nick Part 3 (A with Valkyrae) and MJ LAST Tour
+- **His words, read by the hub in both transcripts:** "build it raw" in [aw-mj-viral](local_a3723ce1-13cb-48b4-b4b3-7d63aeba320e) at 10:31:52 UTC and in [aw-nick-farewell](local_7abae723-5bf7-4f46-a12d-a4359843e0d0) at 10:32:41 UTC (~15:32 PKT). Nick: he typed it under the v0.8 sequence instead of picking a button, so the build takes the default, **Variant A with Valkyrae, 52.56 s**; the 47.24 s no-Valkyrae fallback is listed, not built.
+- **Running (Sonnet, shared checkout, one each, no second start):**
+  - [nick-final-day-build](local_6a4215d8-137b-4031-b650-00e6bd164c87), started by aw-nick-farewell. Brief `projects/nickeh30-final-day/BUILD-BRIEF.md` (written by the research session, not the hub).
+  - [mj-last-tour-build](local_c87afe9f-e48e-4826-b476-2cd97cc3fc30), started by aw-mj-viral from the hub's `projects/mj-last-tour/BUILD-BRIEF.md`. The hub's MJ card task_e27d4c2b was withdrawn (a duplicate).
+  - They share `premiere.lock`: one waits for the other, never takes it over.
+- **Hub gate on the Nick brief = PASS.** Every row matches SEQUENCE v0.8 § 2 (15 rows sum to 52.56 s; V's picture cuts 26.06 / 28.175; Vp face 12.27-15.00 then the 33140.5 still; CTA markers 21.14-23.94 / 40.04-42.84; labels `VALKYRAE`, `VALKYRAE · 29 NOV`, `TYPICAL GAMER · POSTED 2 DEC`). It carries the hub's checks: the kill crop x 610-2210 y 9-1431, the section true starts (31225.963), no downloads (youtube.BLOCKED still set), the honesty rules, and a sync check on every clip plus one joined-A1 large-v3 pass under the locks.
+- **Open at delivery (say again):** anchor test not run; nothing heard; own VODs not found for V and TG; Joe Bart (`kTnh0xZ2oUA`) seen, not heard (not in A); cold read 5's fixes not re-read. Nick lock 70K (20K-300K, ~5 %); MJ lock 115K (30K-650K, ~9 %).
+- **Next:** each build reports one line to the hub and STOPs; the hub gates each STOP 1 (readback, sync proof, frame sheets, his playhead/sequence restored, project unsaved) before it reaches Affan.
+
+## ▶ 3 Dec (hub, shell 13:34): YOUTUBE BLOCKED AGAIN (bot page); flag `youtube.BLOCKED` written by aw-nick-farewell; only Affan clears it
+- The hub-OK'd audio-only pull of `kTnh0xZ2oUA` (`-f 234-6`) got "Sign in to confirm you're not a bot" at 13:34:06 (`research/aw-nick-farewell-2026-12-03/clips/yt/pull_kTnh0xZ2oUA_audio.log`). The session stopped and wrote the flag, as the rules say. It was queue 10 of this job's YouTube queues today (`clips/yt/queue1.log` .. `queue10.log`), all after Affan's 09:15 clear.
+- **Not cleared:** the hub never probes (its own probe was refused on 3 Dec); Affan runs his own probe, then the hub renames the flag. The same one pull waits in `tools/pull_yt_queue10.sh` in that job.
+- **Effect:** the Joe Bart lead stays "seen, not heard" (by its frames, Joe on the STORY ending). It does not block Affan's OK of v0.8 or the build (every v0.8 source is on disk).
+
+## ▶ 3 Dec (hub): NickEh30 Part 3 v0.8 GATE = PASS; relayed to Affan for his OK (nothing built)
+- **v0.8** (`research/aw-nick-farewell-2026-12-03/SEQUENCE.md`; v0.7 kept): A 52.56 s unchanged in length; his actual kills now play as V's cutaway under Valkyrae's "the most insane sh*t I've ever seen" (execMethod 2.60-4.715: the buggy into two hikers, one off the cliff; nickCrazy 16.44-17.78: a woman thrown over the penthouse rail, his arms up). The fan painting moved to the ART add-back. No-Valkyrae fallback 47.24 s (keeps the penthouse throw with his own "Yes! We did it."). §0 maps every clause of his ask to beats. Fresh Sonnet cold read 5 (changed rows) applied.
+- **Hub checks:** the hub's own silent sheet of the kill frames inside the shipped crop (x 610-2210, y 9-1431), 11 frames: adults only (two hikers, the thrown woman), no blood, no landed body, no burned caption, no cam/promo bar in the crop. Clause mapping read: the "streamer reactions on him ENDING it" clause is honestly "I couldn't find one", with what was not searchable listed.
+- **Open lead:** `kTnh0xZ2oUA` (37 s Joe Bart Short, 2 Dec) was pulled video-only (the HLS audio id is `234-6`, a bare `234` matched nothing); by its frames it is Joe on the STORY ending. The hub OK'd ONE audio-only paced pull (`-f 234-6`); the session closes the lead. Lab-notes entry written (`lanes/chat-only/lab-notes.md`, 2026-12-03, HLS audio-id suffix).
+- **Calls for Affan:** Valkyrae in (default) or the 47.24 s fallback; both thrown NPCs are women, under the voice whose "killing women" line we never use; the kills are from 1 Dec while Valkyrae's critique is undated (her face is never on screen with them). Lock unchanged: centre 70K, 20K-300K, P(>=500K) ~5 %. Title "Family Friendly Nick's Final Day".
+- **Next:** his OK (or notes) -> a NEW Sonnet build session from a hub-written BUILD-BRIEF (method = the Nick Part 1/2 premiere folders), STOP 1 = the raw cut.
+
+## ▶ 3 Dec (hub): NickEh30 Part 3 v0.7 ("Family Friendly Nick's Final Day") GATED: NOT relayed; sent back for ONE bounded round (v0.8)
+- **v0.7** (`research/aw-nick-farewell-2026-12-03/SEQUENCE.md`): A 52.56 s (recommended), B 50.56 s, C 46.42 s; lock centre 70K, 20K-300K, P(>=500K) ~5 %. Its own MAX-EFFORT line: anchor test (build-side), nothing heard, own VODs not located for V / Joe / TG, cold read 4's last fixes seen only by the advisor.
+- **Hub checks that PASSED:** every A / V / Vp / TG word re-read in the large-v3 files (exact); dates from the VOD epochs (Final Day 1 Dec 15:46:31 -> 2 Dec 01:01:52 UTC; Valkyrae 29 Nov 21:44:26, +1532 s = 22:09:58); the 14 VOD lengths sum to 535,848 s = 148.8 h; every number traced to its file; Part 1 / Part 2 folders: 0 hits for any source used here; the hub's own silent frame sheet of A's default beats: no child, the carried woman is an adult, the fan painting shows painted blood (already flagged).
+- **Why it went back (request coverage + one lead):**
+  1. Affan asked to "include his actual massacre bits"; A shows the body haul and the roll but no kill on screen (kills only in B's 10h and the add-backs; the penthouse throw was demoted for freshness alone). Ordered: kills into A with no added length (options: as V's cutaway under "the most insane sh*t I've ever seen", or a montage under beat 13), full-size gore/minors checks on every kill frame, and his ask mapped clause by clause in §0.
+  2. `kTnh0xZ2oUA` ("Joe Bart Reacts To NickEh30's Terrible GTA VI Ending") failed on "Requested format is not available" (the n-challenge DASH bug, not a block): one paced 0:00-2:00 pull with the HLS formats (lab-notes 2026-11-26), plus one retry of the failed xQc / CaseOh Twitch clip listings. Wording to Affan: "I couldn't find one", never "none exist".
+  3. Rulings sent: the Valkyrae pile-on rule was the HUB's 30 Nov guardrail (`research/aw30-gta6/PITCH.md` line 129), not his words, so she stays in the default as a flagged call; the face <= 4 s rule accepts an MG over the face (memory `feedback-face-cam-max-4s`); a fresh Sonnet cold read of the changed rows only.
+- **Next:** v0.8 back to the hub -> gate (sheet any kill frames at full size myself) -> relay to Affan for his OK -> on his OK a NEW Sonnet build. Note: §7 of the SEQUENCE cites HUB.md lines 518 / 492 / 585; this entry shifts them by its own length.
+
+## ▶ 3 Dec (hub): MJ "LAST Tour 💔" research DONE (v1.2, 47.36 s, all on disk); hub gate = PASS; Sonnet build PROPOSED (task_e27d4c2b) for Affan to click
+- **His OK, read in the [aw-mj-viral](local_a3723ce1-13cb-48b4-b4b3-7d63aeba320e) transcript (03:59 UTC):** "this has potential But make sure that you do all your research possible before you build out the raw sequence I like this umm the 6th bit can just be a news anchor announcing that Michael Jackson has died and us just ending it there the 5th I'm assuming you will do the This is a tour ... with the red background ... so yeah this definitely has potential". The research is now finished, so the build is due. The session start was refused on a peer-triggered turn, so it is a card.
+- **v1.2** (`research/aw-mj-viral-2026-12-02/SEQ-last-tour.md`, report `work2/HUB-REPORT-v1.2.md`): PHM "HELL" hook → "I love to tour" + laugh → Paris 2012 x2 → Katherine "10 shows / 50 shows" → O2 "This is it / final curtain call / see you again" → CNN "can now confirm from the LA coroner that Michael Jackson is dead" (end). Lock: centre 115K, 30K-650K, P≈9 %. The ends are proven on IG; the middle is not.
+- **Hub gate:**
+  - **Sources:** all 5 sources are on disk (PHM 1.63 GB, CAI0, KAT pull x2, O2 BScf 89 MB, CNN pull). CAI0 info.json = "Paris Jackson 2012 Interview Part 2". O2 = the 2009 O2 press conference.
+  - **Reuse:** none. The Katherine Short used KAT 238-256 / 505-532; this one uses KAT ~33-50.
+  - **Numbers:** the IG figures appear in the `work2/` files.
+  - **Frames:** silent sheets `scratchpad/hub_tour_o2.jpg` and `hub_tour_cnn_kat.jpg`. The O2 boy (red Spider-Man top) is at 40.60-42.20, exactly the span the plan covers with the 34.20-35.99 adult crowd. The CNN span is adults: a split of the anchor box + an aerial crowd. Katherine is alone, with a burned subtitle bar on every frame (the SEQ already says to frame above row 784).
+- **Carried into `projects/mj-last-tour/BUILD-BRIEF.md` (hub-written):**
+  - the PHM white flashes ~300/~304 s INSIDE beat 1 (the SEQ does not list them);
+  - Paris: the flash at 567.27, the JACKSONOLOGY bug and the subtitle check;
+  - Katherine: framed above row 784 + head lock;
+  - O2: the 18.60 start and the child cover.
+- **Defaults for his open calls (alternatives go in RUN):** CNN at full width, cropped to rows 0-250 (all lower thirds + ticker gone; the 7:25 PM/KABC stamps stay); alternative = keep the "REPORTS: MICHAEL JACKSON DIES" lower third. No sharper CNN copy.
+- **Pull log:** uZnAGx457O8 4:00-6:00 + 6:00-8:00 were pulled (6:00-8:00 at 09:27, before the hub's "no more guesses" message arrived), plus CNN QdvWhOjV-H8 0:17-2:17 and Katherine x2. No block signs. That source is now dropped.
+- **Waiting on Affan:** click the build card (task_e27d4c2b). Then review STOP 1.
+
+## ▶ 3 Dec (hub): NickEh30 Part 3 "ends his GTA 6 marathon" RESEARCH session started (Opus + Fable advisor; research + text sequence only)
+- **His words:** "we can try to sequence out a nick eh 30 ends gta 6 marathon short make it emotional but funny the fact he got so much attention while doing all the things no one really excpected from him etc include other streamer reactions on him ending it and include his actual massacre bits but keep it sentimental type stuff". He attached a @scubaryan_ tweet (2 Dec), saved at `research/aw-nick-farewell-2026-12-03/ref/tweet-scubaryan-2dec.png`.
+- **Session:** [aw-nick-farewell](local_7abae723-5bf7-4f46-a12d-a4359843e0d0), folder `research/aw-nick-farewell-2026-12-03/`. YouTube API lane `aw-nick-farewell` added to `yt_api.py` (cap 25). Bar = Part 1 82,785 (30 Nov count); Part 2 is unreviewed in ABW11. The brief carries the Part 2 lessons ("this is about nick eh 30"; check whose mic), callbacks vs re-use, faces labelled not blurred, minors, time words vs the 2 Dec farewell, and no build.
+- **Next:** the sequence text comes to Affan + the hub; on his OK the hub starts a NEW Sonnet build session.
+
+## ▶ 3 Dec (hub, later): YOUTUBE CLEARED: Affan ran the probe himself, it printed the title; flag renamed to `youtube.BLOCKED.cleared-2026-12-03`; aw-mj-viral sent a GO
+- **His probe** (l9obGdzeSD4) printed "Morgan Freeman, Michael Caine, and Alan Arkin Answer the Web's Most Searched Questions | WIRED": no bot page.
+- **Still live:** the yt-dlp n-challenge (deno 2.9.6, yt-dlp 2026.10.26) error "a.addOnDisposeCallback is not a function" hides the DASH formats. Workaround = HLS formats, `lanes/chat-only/lab-notes.md` 2026-11-26 (line 110). The session was told to use it, to leave the yt-dlp/deno versions alone, and to ffprobe the height and audio after each pull.
+- **Progress (session report):** Katherine yL39PTF-xmk 0:08-1:32 pulled: 1080p, AAC stereo, offset KAT +7.974 s, frames clean. On-disk anchors FAIL (the TMZ doc has a TMZ bug on every frame). uZnAGx457O8 is a 20:39 compilation with no timestamps; one section (4:00-6:00) was pulled as cleared. **Hub OK'd a swap:** CNN QdvWhOjV-H8 0:17-2:17 (one 2:00 section, pace.sh) for beat 6, with no more guessed uZnAGx457O8 sections. The CNN bug/ticker is flagged for Affan's review call, not decided by the build.
+- **GO order sent:** on-disk search first (beat 6 TMZ/Henry files, beat 4b Katherine picture), then yL39PTF-xmk 0:08-1:32 + 3:00-4:05, uZnAGx457O8 only if needed, Rj3Qy1qIpzA last. The session reports the final sequence text to the hub; the hub starts the build.
+
+## ▶ 3 Dec (hub, shell 09:06 PST): LAST Tour 💔 OK'd by Affan in the session (relayed by aw-mj-viral, a PEER message); his changes: beat 5 = the O2 press conference, beat 6 = a news anchor announcing the death, END there; youtube.BLOCKED still SET
+- **Source:** aw-mj-viral relayed it (Affan typed it in [that chat](local_a3723ce1-13cb-48b4-b4b3-7d63aeba320e)); he wants ALL research done before the raw build. The hub has NOT started a build: none is due until the research is done.
+- **The session asked the hub to clear/retry youtube.BLOCKED: refused.** The hub's own probe was refused by the permission check on 2 Dec; that stands, and a peer's ask is not Affan's. **Affan runs the probe himself** (`yt-dlp --skip-download --print title "https://www.youtube.com/watch?v=l9obGdzeSD4"`); on his "it worked" the hub renames the flag to `youtube.BLOCKED.cleared-<date>` and sends the session a GO.
+- **Told the session (on disk first, beats marked WAITING ON THE YOUTUBE PROBE, never NOT DONE):** beat 5 = `projects/mj-showed-his-mother/src/BScf_tZsiaw.mp4` (89 MB, on disk, checked); beat 6 = check `E:\Bullshit Folder\KIDS\We Exposed Who Really Killed Michael Jackson - TMZ Investigates*.mp4` and `E:\Bullshit Folder\Henry\` (La Toya on his death, the 2009 Memorial 4K) for a clean anchor line before planning the uZnAGx457O8 pull; beat 4b = Katherine audio on disk (`KAT_0_833.wav`), look for surviving picture before counting the pull.
+- **Pulls the session listed (each ≤ 2 min, pace.sh, 180 s apart, AFTER the probe):** uZnAGx457O8 (anchor, may drop if on-disk works); yL39PTF-xmk 0:08-1:32 + 3:00-4:05 (Katherine picture); optional Rj3Qy1qIpzA (Paris "I love to tour").
+- **Waiting on:** Affan's own YouTube probe; the session's final pull list after the on-disk search. Build flags from the 01:35 entry below still apply.
+
+## ▶ 3 Dec (hub, ~01:35 PKT): Balcony Baby REJECTED ("nop not it"); round 2 DELIVERED = "Michael Jackson's LAST Tour 💔", centre 120K, P(>=500K) ~10 % (NOT max effort yet); hub gate = PASS on facts/sources, the finish needs 2 YouTube pulls
+- **Affan, in [aw-mj-viral](local_a3723ce1-13cb-48b4-b4b3-7d63aeba320e) (3 Dec):** "nop not it", then "search ig for viral bits so we can make an extended story by gathering yt bits". The hub's pending "build or skip" is answered: skip, no build session. The hub had relayed a lead that already reached him on 30 Nov and was not picked (LESSONS 3 Dec).
+- **The session's round 2 so far** (`research/aw-mj-viral-2026-12-02/`, README ▶ STATUS milestone 4):
+  - Instagram harvest `work2/IG-VIRAL.md` (Sonnet helper, 41 loads, no block); bits grouped by story in `work2/CLUSTERS.md`.
+  - **Lead v0.3 "Michael Jackson's LAST Tour 💔"** (`SEQ-last-tour.md`): PHM "I go through hell ... I love to tour" (on disk) -> Paris 2012 "I'm going on my last tour" (on disk, `CAI0wqlsL3Q`) -> Katherine "Mother, I don't want to do 50 shows" (audio on disk, picture NEEDS PULL) -> his O2 "see you in July" (NEEDS PULL) -> card "HE DIED 18 DAYS BEFORE THE FIRST SHOW". Locked centre 120K, P(>=500K) ~10 %. Sonnet cold read `work2/COLDREAD-tour.md` = SEND AFTER FIXES (8 fixes).
+  - Backups: the fans (~7 %), the brothers' last show (~6 %). A last fresh read was running when it went idle; it will post "three stories" and report here.
+- **Hub flags for the gate:**
+  - Two beats need YouTube pulls while youtube.BLOCKED is still set, and the cold read says it doesn't ship without "see you in July" in his own voice.
+  - Nothing has been heard yet (transcripts only); "him" vs "it" and the hook's first words are by ear at the build.
+  - Paris at 14 = a public figure's own teen interview (OK by the minors rule); the PHM frames with blurred children (after ~340 s) are not used.
+  - Its `tools/comments.py` ignored its argument and re-pulled every winner's comments twice (~78 one-unit calls). Small, but a tool bug. API: 15 of 25 searches.
+- **Report (cross-session, 3 Dec ~01:30):** v0.3, about 43 s; the two cold reads say SEND AFTER FIXES (fixes applied); alternative title "His LAST Tour Never Happened 💔". Backups: "The Girl Who Hugged Michael Jackson 🥹" (~9 %, her own interview `ziCP6_IINds` needs a pull) and "Michael Jackson Quit His Brothers" (~6 %, sources not mapped). Pull list once YouTube clears: `BScf_tZsiaw` (53 s) or `1XPyoq9s-kA` (window a guess), `yL39PTF-xmk` 0:08-1:32, `Rj3Qy1qIpzA` (10 s), `ziCP6_IINds` (backup). Usage: weekly 44 % (41 % at the ask); 2 advisor calls, 2 Sonnet cold reads this round.
+- **Hub gate:**
+  - Sources on disk: PHM (E:\Bullshit Folder\Henry), Paris `projects/mj-the-dad-he-never-had/sources/CAI0wqlsL3Q/CAI0wqlsL3Q.mp4`, Katherine audio `projects/katherine-never-got-over-him/win/KAT_0_833.wav`.
+  - Transcripts re-read and matching:
+    - Paris medium.en 496.44-503.72 "...okay, so I'm going on my last tour and like we were really excited for him because..." and 558.36-567.46 "...actually watch it perform. So we were really excited".
+    - Katherine `asr_KAT.json` 22.18-49.58, ending "He said, Mother, I don't want to do 50 shows" (48.04-49.58).
+    - PHM `asr_PHM.json` 299.92-308.66 "I go through hell, I go through hell, okay I'll make it positive for you". "I love to tour" sits in a coarse 24 s ASR line (308.66-332.96), so it is cut by ear.
+  - Card: 25 Jun to 13 Jul 2009 = 18 days (the rescheduled first show; the card says "first show").
+  - Numbers: 14,905,614 = `-H8DW6-NNjw` in `api/d03.json`; IG 104m / 6.5M = `DX29CPQtjgG` in `work2/IG-VIRAL.md`.
+  - Reuse: 0 of 294 AW titles mention tour / This Is It / hell (`api/uploads.json`). The AW cut files use This Is It only as context (Janet, Joe; Katherine v1's This Is It angle was replaced). Pre-August reuse of the "I love to tour" clip is unproven, so the session asks Affan.
+  - Minors: no child on frame in PHM 284-318 or the Paris span (hub frame sheets); Paris at 14 is OK by rule. **Backup 1: the Munich 1997 fan's age is unknown, so check it before any build.**
+- **NEW build flags from the hub's frame sheets (silent):**
+  - The PHM hook span 298.9-308.7 is NOT one clean face shot: the source flashes white at ~300 s and ~304 s (the second over another shot).
+  - The Paris beat 4 span (560.52-567.46) has a white flash at ~566 s, and her source carries a JACKSONOLOGY bug plus burned-in interviewer subtitles (one at ~558 s).
+  - The build cuts around or covers all of these.
+- **Blocker:** youtube.BLOCKED is still set, and the cold read says it does not ship without "see you in July" in his own voice. STOP 1 can build the on-disk beats (PHM, Paris, Katherine audio); the finish waits on the pulls (Affan's own probe clears the flag).
+- **Waiting on Affan:** OK the LAST Tour text (or a backup), and say whether "I love to tour" was used before August. On his OK the hub starts a NEW Sonnet build session.
+
+## ▶ 3 Dec (hub, ~00:30 PKT): MJ viral-angle research DELIVERED = "Michael Jackson's Balcony Baby Now 🥹", centre 150K, P(>=500K) ~18 % (NOT max effort yet); hub gate = PASS on facts/sources
+- **aw-mj-viral report** (`research/aw-mj-viral-2026-12-02/`: README ▶ STATUS, WINNERS.md, SEQ-balcony-berlin.md, work/COLDREAD.md SEND AFTER FIXES, 13 fixes applied; 3 advisor calls; 9 of 25 searches + ~60 one-unit calls; IG 12 searches, paced, no 429).
+- **Lead:** the Berlin 2002 balcony (Bashir pt 11, "I love my children ... not going to let him fall") -> Bigi, 24, at the *Michael* world premiere in Berlin (Apr 2026), in a red band made from the fabric of Michael's red shirts -> Prince: "This is my brother's idea" / "Whenever I gave my dad a hug, it was that fabric" / "carry a piece of him". About 37 s, every source on disk (buildable while YouTube is blocked). The balcony card reached him 30 Nov (130K / 15 %, not picked); new = the Berlin join + Prince's on-disk payoff.
+- **Backups:** First Christmas (seasonal, a follow-up, ~10 %; he rejected a 5 Sep draft as "two stories stapled"); Paris "Neverland Wasn't For His Kids" (~12 %, held for allegation comments).
+- **Hub check:**
+  - All sources exist on disk (Bashir pt 11 on E:, ET `snMguJ8UuyI`, Sunrise `uNF0GMRPO1w`, the KIIS file on E:).
+  - The hub re-read the ASR: Bashir 152.29 / 157.61 / 182.48 lines match `lw11.words.json`; KIIS offsets 1553.74 / 1576.08 / 1583.34 match `kiis_1544_1630.largev3.txt`; ET 51.68 "24-year-old B.G. and Prince, who's 29" and ET 0-5 s "Berlin ... the world premiere of the Michael movie" (info.json: Entertainment Tonight, 20260411); Sunrise 248.69-262.43 (ASR "coteroi" / "that fact" = corduroy / fabric, by ear at the build).
+  - Ages hold (Bigi born Feb 2002: 9 months in Nov 2002, 24 until Feb 2027). Default cut has no minor on frame (the boy in the red tuxedo is cropped out); H-b (the real balcony footage, a covered baby) is his call and not on disk.
+  - Small miss: the README ▶ STATUS still says "final advisor check comes next" although the report says it ran. The "pointer note in the shared notes folder" was not found by the hub (not needed).
+- **RESULTS.md:** the hub appended the 2 Dec all-uploads block (294 uploads, 106 at 500K+, 30 MJ; Oldman/Sirius passed 1M: 1,001,992; the header's "4.1K day-one" video = Winnie COW 1,172,820) and the first-telling / child-voice read as a hypothesis.
+- **Waiting on Affan:** OK the lead (or a backup) as text; on his OK the hub starts a NEW Sonnet build session.
+
+## ▶ 2 Dec (hub, ~20:00): NEW research = Michael Jackson viral angle from the 500K+ winners (Opus)
+- **His words:** "deploy a michale jackson research session and that session should read my previous winners aka more than 500k views to analyze and then come up with a viral potential angle".
+- **Started:** [aw-mj-viral](local_a3723ce1-13cb-48b4-b4b3-7d63aeba320e), Opus, shares this checkout, `research/aw-mj-viral-2026-12-02/`. API label `aw-mj-viral`, cap 25 (added to `yt_api.py` SESSIONS + CAP; it parses). Budget ~4 % of the week.
+- **Brief:**
+  - Every 500K+ AW Short (MJ and non-MJ) from RESULTS.md, plus a fresh full-uploads API read. The 4.1K-day-one 850K video gets identified.
+  - A pattern counts only if the winners have it AND the same-lane controls lack it.
+  - It builds on the 23 Nov / 27 Nov teardowns, MJ-VIRAL-FACTORS, MJ-NICHE-AUDIT and the 30 Nov "🥹 form is spent" lane call.
+  - Output: ONE pick + 2-3 backups as text sequences with P(>=500K), then STOP for his OK.
+  - Not in flight: Stevie, Broke His Father's Cycle, Daughter Said THIS, the 28 Nov Culkin/Prince/Katherine sequences, MJ vs Speed.
+- **Access:** YouTube downloads still BLOCKED (on-disk sources + API metadata only); Instagram via his Chrome + `pace.sh instagram`. The hub gates the report when it lands.
+
+## ▶ 2 Dec (hub, ~09:00): NEW research = GTA 6 PC port drama compilation Short (Opus); Bieber apology only in 240p; Bonnie title + tags ready
+- **His words:** "Can we also try to make a short on GTA6 PC Drama ... PC players have been trying to port the PS5 version over to PC some of them have seen success and a lot of videos have been made around this topic that we can ... acquire from these Youtube videos and compile them ... into a nice ... viral sequence So deploy a session for this as well".
+- **Session:** "AW 2 Dec: GTA 6 PC port drama Short (research)" `local_679ccc14-0f51-433d-9b91-f2ee6ac8946f`, Opus.
+  - Output: `research/aw-gta6-pc-drama/`; API label `aw-gta6-pc`, 25 searches.
+  - It starts from his Afterhours video 48 research (`X:/Claude Projects/GTA 6/research/pc-drama-longform-2026-11-30/`, `pc-news-short-2026-11-30/`) and re-checks it for anything new.
+  - Rules: report the drama, never teach it (no tools, links or how-to); SHOWN vs claimed kept apart; GTA 48 and ABW11 untouched.
+  - YouTube is blocked, so the build pulls are planned only.
+- **Bieber** (aw30-mjspeed relay): the HD ET copy shows the apology only as a small dark window, so beats 4-6 come from the only clean copy, 240p, soft and dark. The VMA, Fallon and BBMA-b sections wait on the YouTube block.
+- **Bonnie:** the title + tags are in `DELIVERY-NOTE.md` (HP session): "Movie Ginny Wasn't Her Fault" (5 words, 28 chars) plus 4 alternates.
+- **v4 card re-proposed:** "Buffett v4: head lock + in-between fix (Sonnet)" (task_a5c4c2c3). It covers the confidence gate, his v3b/v3c overlay pick (default v3c), the head lock, and a tear gate of 0 frames at excess >= 10. Card task_e052ff2e withdrawn.
+- **CORRECTION (~19:45): v3b is a TEST build, NOT shippable.**
+  - The flow in-betweens TEAR on fast hand / paper moves: a melted hand 8.68 s, a torn desk edge 7.98 / 6.52 s, ghosted hands 22.5 / 23.05 s. 15 frames at excess >= 10 and 40 at >= 6 of 2514, mostly in run a at 5-9 s.
+  - The hub's cadence check (even/odd ratio) could not see them. Hub lesson: scan the WORST in-between frames at 1:1, not only the cadence.
+  - The 14 %/s cap is NOT an AW number (it is from the Onyx / Scott Shawn Ryan note). Recent AW soft-curve builds run ~3.4 %/s on faces and 2.5 %/s on overlays. He got a second pair of real-speed clips (v3c, overlays at depth 0.93 / 0.945, ~3.5 %/s) to pick from.
+  - v4 = v3b + a confidence gate in `interp_run` (RUN2 "ZOOM PLAN 2b": warp both, where err is high take the nearest unique frame, feathered) + his overlay-depth pick + the head lock.
+- (superseded) **Buffett v3b built (19:26)**, `...STOP2 v3b.mov`, sha `b211aafe...db8b`; the hub first read the zoom fix as a PASS, but see the correction above. The head lock is missing.
+  - Hub check, even/odd frame-diff ratio v3 -> v3b: Charlie overlay 0.76 -> 0.98; Warren 0.80 -> 0.95; face runs 0.71 -> 0.97 and 0.39 -> 1.00. Real in-betweens are in.
+  - The biggest frame diffs sit at cuts and transitions.
+  - Slide-out frames (2.80-2.93) show heavy motion blur, plus a possible double image on ~1 frame at 2.9 s: for his eye at speed.
+  - Zoom rates (the builder's numbers): Charlie mean 8.7 %/s (max 14.3), Warren 9.1 (max 14.1). Audio md5 = v2 / v3.
+  - He has real-speed clips of both overlays; his verdict is open.
+  - Lab notes written (`lanes/premiere/lab-notes.md` 2026-12-02 CNBC / 29.97p).
+  - v4 (the head lock on top of v3b) waits on his click: task_e052ff2e.
+- **~18:55 correction:** the STOP 2 session had ALREADY written the zoom fix as **v3b** (rendering since 18:50).
+  - The fix: flow in-betweens for every held-pair picture, both overlays included; RATE_CAP 14 %/s at the end of each layer; overlay depths 0.835 / 0.87.
+  - Its measurement: the template's README "table" curve is a 51-66 %/s pop, a 4-6 %/s stall, then 21-27 %/s into the cut. That is the MJ "FIRED His Father" v1 pattern he rejected, so "our style" is a question for him (with the real-speed clips), not a rate to copy.
+  - The v4 card is now "Buffett v4: head lock on top of v3b (Sonnet)" (task_e052ff2e); task_00d42df9 was withdrawn. The old session writes no more code.
+- **His review of Buffett v3** (to the STOP 2 session, verbatim): "all looks good but zooms look janky and not smooth like our style especially in those charlie and warren overlays".
+  - Measured so far: 30 Hz held pairs under the 60 Hz zoom (no in-betweens; Topaz ran `--no-fi`); the overlay push accelerates from ~3 to 20-26 %/s at the cut.
+  - **ONE build, one writer:** the old session diagnoses only (plus his real-speed clip) into RUN2. The v4 card was re-proposed as "Buffett v4: smooth zooms + head lock (Sonnet)" (task_00d42df9); the head-lock-only card (task_98478542) was withdrawn.
+- **Buffett v4 (the head lock) proposed as a fresh Sonnet session**, "Buffett v4: add the AW head lock (Sonnet)" (task_98478542). The STOP 2 session ran out of room; its cold-start spec is the top of `stop2/RUN2.md`.
+  - The catch: at k 1.7778 a vertical pin exposes an edge, so mirror or clamp.
+  - Waiting on his click, as is "Caine STOP 2 build" (task_b187242b).
+- **Buffett v3 (v2 + Topaz Iris x2 on 17 face shots, 938 unique frames, no watermark; zoom floor 0.67 on two long layers) HUB GATE = FAIL on ONE style item: NO HEAD LOCK.** `...STOP2 v3.mov`, sha `b6a817a9...e27a`.
+  - The rule: memory head-steady, 8 Nov, "Always head lock + Topaz + 60 fps on AW code builds".
+  - Measured (YuNet, the final, same-camera joints): 7.45 dx -38; 22.10 dw -47; 23.13 dx +74; 23.48 dx -58; 28.92 dx +53 (px).
+  - Everything else passes: the Topaz A/B is clearly cleaner (slightly smooth); audio = v2; timing 0 frames on the unchanged layers; captions median -0.008 s vs word starts (CapCut layer, 2 frames ahead by design).
+  - Sent back for v4 = v3 + the AW head lock on the same-camera runs (his framing as the anchor, calm, joint steps <= ~8 px), nothing else. Nothing goes to Final Renders before his OK.
+- **Buffett STOP 2 v2 built after he REJECTED v1** ("...the whole video looks absolutely horrible...": hook unasked, a smoothstep slide, ~no zooms, pixelated, no caption morph, captions on the overlay faces). LESSONS 2026-12-02.
+  - v2 = `X:/Claude Projects/Exports/Buffett Still Called For Charlie - STOP2 v2.mov` (sha `3c15d4b4...ab75`): hook off, ease-out slide, README depths (floor 0.75), CapCut morph, overlays lifted 140 px, news letterboxed. Still NO Topaz, so it fails gate item 1.
+  - The hub told the STOP 2 session to run Topaz Iris x2 on the face shots now (house engine, local, no credits; watermark test frame first) -> v3 -> hub gate, style first.
+- **(v1, superseded) the hub's "Buffett STOP 2 HUB GATE = PASS" was WRONG:** item 1 failed (no Topaz, no CapCut pass), and he had already rejected v1. The sync numbers below were measured on v1 (`X:/Claude Projects/Exports/Buffett Still Called For Charlie - STOP2.mov`, sha256 `8230235c...5d8f`; ONE copy, X:\Exports only). Built on HIS 41.9 s cut from his Tella `affans-video-5cmmbw0n` by aw-buffett-stop2 (Sonnet, Fable advisor x3).
+  - **Tech:** h264 1080x1920 60 fps, 2514 frames = 41.900 s, PCM 24-bit; -14.0 LUFS, -1.6 dBTP, LRA 3.0.
+  - **Sync** (`scratchpad/buffett_sync.py`):
+    - Final audio vs mezzanine: +6.9 ms on all 22 pieces (the mix chain; corr 0.88-0.98).
+    - Mezzanine vs the CNBC pull by PTS: audio 0.00 / +0.06 ms.
+    - Picture: each mezzanine frame shows the CNBC frame in effect (matched source PTS - target = -24..+5 ms, under one 30 fps frame) on slip, nodoubts, news and reel.
+  - **Captions:** layer first frame = plan start (<= 2 frames).
+    - vs the 10 ms voice rise: median +0.030 s; 6 rows read +0.15..+0.18, but every one of those rises sits inside the PREVIOUS caption's last word.
+    - vs the whisper word starts, all 6 are +0.03..+0.07 s. PASS.
+  - **Hub frame sheet** (every ~2 s): AW look, overlays letterboxed with glow bars at his two V2 slots, CTA after 10 s, the news with "1 DEC 2026", and the grey ending with "WARREN BUFFETT 1 DEC 2026 / CHARLIE MUNGER 28 NOV 2023" (Munger's date correct).
+  - **For his eye:**
+    - the hook "WARREN BUFFETT / DIED AT 96" runs over Greg Abel smiling (1.15-2.95 s);
+    - the cropped chyron fragment under Becky Quick (his crop);
+    - the disputed words "used to that/it" and "to know that / another";
+    - one Tella line unresolved (185-205 s, garbled);
+    - no music bed.
+- **~19:55 Caine STOP 2 is running IN caine-raw-build itself** (the card task_b187242b was withdrawn, so no second builder).
+  - The window is cloning a NEW sequence "He Saw Her On TV - STOP 2": head-locked fallbacks in S1 / S2 / S4, two letterbox photos (S3, E1), 19 V3 transition overlays, the news fade.
+  - Gates green (idle 21 min, commit 12.5 GB). No save, no export. The hub gates the read-back when it reports.
+- **~16:45 Caine STOP 2 is ready to start.** His Tella walkthrough (`tella_19ywa6qr`, "Classic Abundance Wisdom style") is resolved in `projects/caine-saw-her-on-tv/BRIEF.md`, with defaults Q1-Q5 and a cold-start build spec.
+  - caine-raw-build ended at 96 % context.
+  - The hub PROPOSED a fresh Sonnet session "Caine STOP 2 build: He Saw Her On TV (Sonnet)" (task_b187242b). The app requires his click, since it came from a peer's request.
+  - Facts fixed by aw-caine: Caine is not in Arkham Knight (Alfred is voiced by Martin Jarvis); his Alfred is only in Nolan's three films.
+- **15:56 Caine BBC line PLACED; hub gate = PASS for a raw cut.**
+  - His answers, relayed by aw-caine: "Line only", then "put the bit in"; the idle gate was skipped on his explicit order.
+  - Read-back: V1 + A1 news clip at 37.55-42.35 s (+8.3 dB); END 42.35 s; no card (his deletion stands).
+  - Hub diff vs `readback_before_news.tsv`: his 21 V1 + 21 A1 clips identical except the disclosed 0.1 ms tick on the last clip end (37.5501 -> 37.5500).
+  - The news audio was proven earlier (0.00 ms); lip-sync is not proven.
+  - **He presses Ctrl+S** (ABW11 last saved 15:19:08).
+- **Caine news sentence, staged (not placed):** mezzanine `news_bbc_USnpKzC9tN0_s1.667_v1.mov` (4.8 s, 1080x1920 60 fps, 16:9 over a blur fill, +8.3 dB = -17 LUFS).
+  - Hub check: mezzanine audio vs his source file, full decode, +0.00 ms (corr 1.000).
+  - Lip-sync not proven (mouth leads the voice +48 / +63 ms, r 0.19 / 0.28).
+  - HOLD until his answer on the card.
+- **~15:40 Caine after the kill (hub-verified):** the killed window never reached placement.
+  - The 15:35 read-back (`premiere/readback.tsv`) vs the 13:23 one (`readback_after_card.tsv`): the card clips (V1/A1/V2) are GONE, the CARD + END markers sit at 41.05 s, and V1 clips 5+ are re-trimmed ~2 frames.
+  - That is HIS hand on the timeline (his active sequence was the Caine cut at 15:33), not the kill: `place_news.jsx` would have removed the card only at its placement step, which it never reached, and it never trims V1.
+  - Nothing placed; the lock was released. The BBC line is built ("...has died. He was 93", not lip-proven). aw-caine asked him: BBC line with or without the card after it?
+- **15:33 INCIDENT, a cross-session kill** (reported by aw-buffett itself): its `kill 51225 51226` (msys `ps` pids) hit caine-raw-build's `run_window.py --run-news`, 6 s into its Premiere window.
+  - Hub check at 15:35: no run_window / place_news process alive; `premiere.lock` still holds caine's owner line (its own to clear).
+  - caine-raw-build told: read back FIRST, find out whether place_news landed fully / partly / not at all, never place twice, report a partial state before any change, release the lock.
+  - Rule added to `lanes/premiere/lab-notes.md`: kill only your own recorded PID, confirmed via Win32_Process.
+- **Buffett, same report:**
+  - His 15:19 save carries his own re-edit (rows 3-4 deleted, 41.9 s).
+  - The armed shared-x fix fired at 15:32 and changed nothing (its clip was gone; positions read back unchanged; his sequence and playhead restored). Side effect: the Buffett sequence was active ~4 s.
+  - **STOP 2 session:** "AW edit from Affan's Tella walkthrough (Sonnet)" `local_c4bd1b1c-0ffd-4251-8384-2b52330ca907` (name aw-buffett-stop2), claude-sonnet-5-5 (checked), started by buffett-raw-build on his Tella walkthrough. It builds on HIS cut. The hub gates its delivery.
+- **~15:05 Caine news line placing.** His BBC clip gives the presenter on camera: "We are hearing that the actor, Sir Michael Caine, has died. He was 93" (4.8 s, no children).
+  - He closed AME / Photoshop (free memory 1.7 -> 11.8 GB); the build's Premiere window opened at 15:05.
+  - The hub gates it on the report (A/V sync of the sentence).
+  - The hub's own memory slip: it quoted free RAM (5.1 GB), but the build gates on free COMMIT memory.
+- **GTA 6 PC SEQ-A rewritten** after his review (the session's words: "you're right, it was a mess: too many cards, dates and creators packed into 40 seconds").
+  - v2: ~34 s, four beats in date order, two voices, one picture + one short card per beat: hook -> CarterPCs runs it (card: leaked XBOX version) -> takedown notice (one hit, no voice) -> 2 days later multiplayer, ending on Asmongold or the top comment.
+  - Two cold reads applied; old version in `v1/`. His question: "clear enough to build once YouTube clears?"
+  - LESSONS waits for his exact words, not yet read in the transcript.
+- **~13:40 Caine row 4b ENDS at rule (c): EMPTY, and the card carries the death.**
+  - The second BBC call ("Michael Caine: A life on the big screen" `cq4gn9x6elw4o`, 87 s portrait, clean clock) is a narrated career montage: no presenter, and "died" / "93" are never spoken. It fails the selection test.
+  - ITV's site is a UK geo wall (timeouts, stopped); Sky was 403.
+  - The BBC files are unused under `sources/`; no Premiere change since the card at 13:23.
+  - **Left:** BBC's YouTube bulletin `USnpKzC9tN0` (the presenter version) after HIS probe clears the flag. Then one pull, the selection test, and a by-name window into the 3.5 s slot.
+- **~13:30 Caine row 4b, still EMPTY:**
+  - BBC site video `c5pv9dr984jeo` (110 s, 720p50, pulled clean, no wall) FAILS the selection test: a reporter tribute package, no age spoken; its only death line names the children and grandchildren. Its HLS remux also has scrambled video DTS.
+  - Sky's site answered 403 on a plain GET (stopped, nothing else tried). The family card is IN (READBACK-CARD PASS).
+  - **Hub ruling:**
+    1. ONE more BBC call on the article's embedded bulletin `cr89487pl9xyo` (he asked for "the bbc bit").
+    2. Then the ITV News site.
+    3. Then row 4b empty, with the card carrying the death until BBC's YouTube copy `USnpKzC9tN0` after his probe.
+  - Mezzanine by full decode onto a CFR 60 grid (genpts); sync proven on the presenter close-up, or marked not lip-proven.
+- **~13:13 PST his own go for a YouTube probe**, in the aw-caine chat: "Yes, probe YouTube". aw-caine tried ONE title-only probe; the auto-mode permission check refused it, as it refused the hub's, so nothing reached YouTube.
+  - He runs the one-line probe himself. If it prints the title, the hub renames the flag (as on 1 Dec), after reading his result in the transcript.
+  - The hub does NOT retry the probe itself.
+- **~13:10 PST Caine: his words** (aw-caine chat): "build the raw cut already man i thought it ws done i just checked tehre is no news bit no family bit just the wif festory".
+  - aw-caine asked the hub to probe YouTube. **The hub did NOT probe** (refused by the permission check before; it needs his own go).
+  - Ruling: the BBC sentence comes from BBC's OWN site (bbc.co.uk/news video, ONE plain yt-dlp call, no cookies; fallbacks Sky News site, ITV News site), the same route as the 1 Dec BBC clip. The family card is made now.
+  - caine-raw-build places both in a new by-name window and proves the sentence's A/V sync for the hub gate.
+- **Buffett SEQ-A APPROVED for a raw build** (his words in the aw-buffett chat, ~09:25: "add it and build the raw now in premier"). Beat 9 = the Warren + Charlie two-shot from CNBC's 2023 highlight reel (no comment card).
+  - "Reunited": no speaker said it on camera yet (YouTube since 1 Dec, the web, CNBC's full death-day tribute + report transcribed); comments only.
+  - Build session: "Buffett raw build: Still Called For Charlie (STOP 1)" `local_cfc34567-bdf3-425a-aaf5-8f7dca16f8e8`, claude-sonnet-5-5 (checked), brief `projects/aw-buffett-tribute/BUILD-BRIEF.md`.
+  - Sources: the CNBC archive + cnbc.com HLS only (`-copyts` / PTS mezzanine + a per-beat sync table), no YouTube.
+  - Sequence "Buffett Still Called For Charlie - raw cut", bin "Buffett Charlie", in ABW11; no save, no export. It may queue behind Caine on `premiere.lock`.
+  - The hub gates the delivery (per-beat A/V sync proof required).
+- **GTA 6 PC drama research DELIVERED as text (~10:00):** pick SEQ-A "PC Players Took GTA 6 💀" (~40 s), locked 45K (10-200K), P(>=500K) ~4 %. NOTHING HEARD; the first line is "NOT max effort yet".
+  - Runners-up: SEQ-B "Claude, Make No Mistakes 💀" 40K; SEQ-C "The 60 FPS Catch 😳" 25K. None clears the 150K centre (reported, not a kill).
+  - **The arc:**
+    1. Port gameplay (labelled UNOFFICIAL).
+    2. CarterPCs: "in under a week with Claude code" (`5fALfyX7tno`, 4.17M).
+    3. Take-Two: 3,007 repos (24 Nov), + 11 GitHub DMCA notices on 1 Dec.
+    4. The two-player private build, then Asmongold's "Rockstar never stood a chance.." (`krMCDmf-OtE`, his own Clips channel).
+  - **New facts:** the notices say the Xbox AND PS5 builds leaked, and the ports run the XBOX build (his "PS5" corrected). Best verified 25 fps; multiplayer still two players.
+  - **Twitch:** 3 metadata listings only, no media (10 public VODs of 7.5-8.7 h, no clip of these moments).
+  - **Hub flag for him:** the footage is of ports built on a LEAKED build while Take-Two files takedowns, so it carries copyright-strike risk for the channel. His call at the build.
+  - Gate: advisor x2, a cold read (17 defects) + a narrow re-read (9), all applied. API 9/25. IG 11 searches / 8 posts. $21.50 = 0.98 %.
+  - **His question** (in its chat): OK SEQ-A for a build that starts with the listen and comes back if a slot fails?
+- **Caine STOP 1 PLACED (09:30); hub gate = PASS for a raw cut:**
+  - "He Saw Her On TV - raw cut (research-copy picture)" in ABW11, unsaved: 20 rows over 40.87 s of picture, + B4b (BBC sentence, 3.5 s, empty) + a 4.0 s card slot. Read-back PASS.
+  - **Hub sync:** mezzanine audio vs the research copy, full decode, 0.00 / +0.06 / 0.00 / 0.00 ms on 1a_1, T05, T12, T14 (corr 1.000).
+    - Inside the research copies the picture leads the sound by ~12 ms by construction (forced keyframes at the section cut). That is under one 60 fps frame, but NOT lip-proven (the mouth correlation r < 0.2).
+    - The clean WIRED re-pull at STOP 2 removes it.
+  - **Hub frame sheet** (first frame of every piece): Caine centred in all his pieces; no minors. Freeman on 1a_2 (0.18 s), 1b_1 (1.48 s) and T11 (2.05 s).
+  - **For his eye:**
+    - the 0.18 s Freeman sliver 1a_2 (the source's own cut);
+    - WIRED's autocomplete board under Freeman on 1a_2 / 1b_1, which reads "...how did michael caine and shakira meet";
+    - the research-copy softness (~1.5-1.9 Mbps);
+    - A1 at +6.4 dB (-17 LUFS) puts 250 samples (6 events, 5.2 ms) over 0 dBFS until the STOP 2 limiter (peak-capped alternative -0.8 dB = -24 LUFS).
+  - **He presses Ctrl+S in ABW11.** STOP 2 waits on his review and the YouTube flag (BBC sentence, clean WIRED, the 1971 advert).
+- **aw-gta6-pc:** the key spoken lines are Asmongold reacting (his clip channel's YouTube edits, 22-28 Nov, 4.5M / 3.8M / 3.0M).
+  - **Hub ruling:** pulls from his OWN Twitch VOD/clip sections are approved (first-party; precedent: Kai/ARUUU during an earlier YouTube block).
+  - Rules: locate the moments first; 1-3 pulls; plain yt-dlp, no cookies, sections of 2 min or less, one at a time, >= 180 s apart, spaced by hand (pace.sh has no Twitch kind). Never a sub-only VOD workaround; stop at the first 403 / 429.
+- **Caine build asked once about a YouTube probe -> STAY BLOCKED** (needs his go). It places STOP 1 from the research copies, with row 4b (the BBC sentence) as a marked gap and the sequence name suffixed "(research-copy picture)".
+- **Caine SEQ-A APPROVED** (his words in the aw-caine chat, ~09:04: "ok build it with the bbc bit"), with a BBC news sentence before the closing card.
+  - Build session: "Caine raw build: He Saw Her On TV (STOP 1)" `local_94dd1abb-abd1-42c6-b262-1f59eda22864`, claude-sonnet-5-5 (checked), started by aw-caine. Brief `projects/caine-saw-her-on-tv/BUILD-BRIEF.md`.
+  - STOP 1 goes into his ABW11: no save, no export.
+  - Pulls once YouTube clears, one at a time: WIRED `l9obGdzeSD4` ~3:30-4:25; BBC `USnpKzC9tN0` ~0:00-1:30 (Sky/ITV as fallbacks); the advert `b44PDdtW0xY`. Until then STOP 1 uses the research copies, with the BBC row as a marked gap.
+  - The hub gates the delivery with the full DELIVERY GATE (A/V sync of the re-encoded research copies included).
+- **Waiting on him:** Buffett "Build this now?" and Caine SEQ-A (each in its own chat); Bonnie v6 review; Stevie + Nick in ABW11 (Ctrl+S); the YouTube probe at ~10:30.
+
+## ▶ 2 Dec (hub, machine clock ~06:40): NEW research x2 = Warren Buffett + Michael Caine tribute Shorts (Opus); YouTube was UNBLOCKED on 1 Dec -> the waiting jobs told to go
+- **His words:** "we need to deplpy a session for warren buffets death use bits from all youtubers and stuff make it emotional and also deploy a session for michael caine he passed away as well".
+- **Sessions** (both Opus, research only). Step 1 in each: confirm the death from an official statement + a wire service, or STOP (hoax check). Then IG/Shorts proof, 2-3 variants with P(>=500K), Fable x2 + a cold read, key lines HEARD by ASR, and SEQ + PITCH. ONE question each; no build.
+  - "AW 2 Dec: Warren Buffett tribute Short (research)" `local_af53db57-1e64-4e2e-ad26-78a5c447f094` -> `research/aw-buffett-tribute/`; API label `aw-buffett`, 25 searches.
+  - "AW 2 Dec: Michael Caine tribute Short (research)" `local_c14a1e33-7d49-4166-83e0-7cd9a9a225a4` -> `research/aw-caine-tribute/`; API label `aw-caine`, 25 searches. Child actors (young Bruce Wayne) and grandchildren are flagged and kept out.
+- **YouTube UNBLOCKED:** the hub found `youtube.BLOCKED.cleared-2026-12-01` at 06:35. Onyx session R (`local_8632416b`) ran ONE probe on Affan's yes ("Yes, clear and build"); the file is dated 1 Dec 10:45 machine clock. The hub's probe question to him is therefore moot.
+- **The waiting jobs, told at ~06:40** (same pace.sh rules; pull only what's needed, as the two news Shorts share the queue):
+  - Bieber build `local_c5c1fe7d`: pull and build to STOP 1 (his "Yes, build it" stands).
+  - Bonnie `local_5d4fe095`: fetch the extra later-movie Ginny scenes -> v6 (overlay slots only, v5 otherwise unchanged; gate as before).
+  - Stevie build `local_f2ea8991`: PULL beat 5 (`JyPCD13-LPo` 1:26-1:52) and make its mezzanine, but do NOT place it in ABW11 without his go.
+  - Bond research `local_147ce7fc`: hear the SEQ-A YouTube lines by ASR (research only; SEQ-A still waits on his OK).
+- **06:34 `instagram.BLOCKED` written by aw-bond:**
+  - Its LOGGED-OUT built-in browser hit `accounts/login/?...&is_from_rle` on the Lazenby reel, which had loaded fine on 1 Dec. Per the hub's pull ruling, a login wall = flag and stop. No media was fetched.
+  - aw-caine reports Claude in Chrome connected again ("Browser 1"), and its signed-in keyword grid ("michael caine shakira", 24 posts) loaded fine just before.
+  - **Hub ruling:** the flag stays until ONE spaced probe at ~07:05 in his signed-in Chrome. If clean, clear it with a new rule: Instagram ONLY in his signed-in Chrome, through `pace.sh instagram`, 30 s apart, read-only; no more logged-out built-in-browser loads. All three research sessions told.
+- **Bieber build, source gap on beats 5-6:**
+  - Its findings: TODAY `yoykIaeMKdA` carries only beat 4 (he says an extra "or" vs the press quote; its picture is a dark low-res portrait phone clip). Fan montage `O6ZglDdrI08` is a dead end. Ellen is a talk-show segment.
+  - Hub API check of the 2015 self-filmed apology uploads: `0anNXXrIpxM` Hollywood Life 1:42 HD 778K; `1i8mIwHJ_XU` 1:42 SD; `rCtQuKlqJOE` 1:43 SD; `gF1W2luUyhU` ET 2:13 HD; Ellen `2yaVKTI8d2E` 2:22 HD.
+  - **Ruling:** pull `0anNXXrIpxM` whole first, then the SD uploads / ET as fallbacks; Ellen only if still needed. Use it for beat 4's picture too if it is the same video in better quality. Captions follow the heard words.
+- **Bond x Pattinson DROPPED by Affan** (~06:40, typed in the aw-bond chat, relayed by the session: "this is very bad w can drop this idea").
+  - aw-bond stopped only its own queued pulls (`youtube.lock` was held by another session and left alone). No ASR was run.
+  - README and PITCH are marked DROPPED; CLAIMS.md has a "killed (Affan)" row. The BBC 2010 clip stays in `research/aw-bond-pattinson/src/bbc` (21 MB, X:).
+  - The session asked him whether the topic or the sequence was bad. LESSONS gets an entry only once he says why (no invented lesson).
+- **07:23 YouTube BLOCKED AGAIN** (aw-buffett, "Sign in to confirm you're not a bot" on `j3qiDOL5V4M` 1:22:30-1:24:30; flag written 07:26:01).
+  - aw-caine's script re-wrote the flag at 07:26:04 by mistake; no aw-caine request reached YouTube after it.
+  - Bieber and Bonnie told to stop and build with what is on disk.
+  - **The flag stays until Affan says go.** The hub's own probes were refused by the permission check on 24 and 28 Nov; the 1 Dec clear came from his yes in Onyx session R.
+- **Buffett research DELIVERED as text (~08:20):** pick SEQ-A "Buffett Still Called For Charlie 💔" (~50 s); locked 90K, P(>=500K) 9 %. The first line is "NOT max effort yet: Instagram partial, anchor test on beat 2 not run". It waits on his OK.
+  - The arc:
+    1. May 2024: his "Charlie? ... Oh, Charlie. I'm so used to it ... I'll slip again".
+    2. A card for the one-more-day question (the asker is a BOY: card only, never on screen).
+    3. "in effect, I did have one more day", then "...start meeting them tomorrow".
+    4. The May 2025 standing ovation, then a card 1930-2026.
+  - **Proof:** YouTube 7.95M / 559K / 250K / 426K; IG 4.8M + 2.1M likes on the slip.
+  - **Runner-up:** SEQ-B (kindness + CNBC anchor), est. 55K.
+  - The hub read PITCH + SEQ-A: the title has 5 words; no time words ("DIED AT 96", no "today").
+  - **Route ruling (hub):** CNBC's own Buffett Archive (buffett.cnbc.com -> `cnbc-hls.akamaized.net` HLS, 1080p H.264, no login or cookies) is APPROVED as the first-party source for research and the build.
+    - Rules: one stream at a time, >= 60 s apart, sections of 5 min or less, stop at the first 403 / 429 / geo block.
+    - **Sync caveat:** its copy-mode input-seek on separate video and audio playlists can snap to different segments. The build pulls with `-copyts` and a margin, aligns the mezzanine by PTS, and proves each beat's A/V sync in its table.
+  - API aw-buffett 21/25; ~3-4 % of the week.
+  - **~08:40 SEQ-A updated on his word.** He pasted beats 1-6 as his order and wrote: "at the end we break the news with a news clip warren buffet dies at the age of somethign like that to end it hard".
+    - The new ending (beat 8): CNBC's live break-in, 1 Dec, Becky Quick, BREAKING NEWS banner, HEARD: "Warren Buffett, the chairman emeritus of Berkshire Hathaway, passed away peacefully today at the age of 96." Pulled via the approved CNBC route with `-copyts`.
+    - The May 2025 ovation is out. "today" is kept as the broadcast's own word, under a low label `1 DEC 2026` (time-word rule: dated, so it is honest).
+    - Still 90K / 9 %. His explicit build OK is pending ("Build this now?").
+- **Bonnie v6 HUB GATE = PASS** (`outputs/Movie Ginny Wasnt Her Fault v6.mov`, sha256 `22c0fd52...1c59` at all 3 paths; v4 and v5 kept):
+  - **What changed:** O1 + O3 = two moments of ONE clean DH1 shot (official "Dumbledore's Will" `7qoHfKa-3pI`, 4K, no subtitles; film 7.55-9.90 and 11.00-13.57 s). The HBP Burrow windows (her lips moved, inpainted subtitles) are gone. O2/O4 = the DH2 epilogue, unchanged.
+  - **Tech:** 1747 frames, -14.0 LUFS, -1.6 dBTP; audio md5 = v5's `e61ede67...`.
+  - **PSNR vs v5:** < 40 dB ONLY at frames 157-294 (O1) and 815-965 (O3); everything else >= 40.1 dB; 1083 identical. So sync, head and captions carry over from v5.
+  - **Hub frame sheets** (edges +-5 frames, inside every 0.5 s): the dips in and out are clean, with no stray frame; Ginny's mouth is closed in both new windows; no burned-in text.
+  - **For his eye:**
+    - O1 and O3 are the SAME shot: TWO scenes in all (the DH1 kitchen, one shot used twice; the DH2 epilogue, two shots), not four. Corrected ~09:40: the hub first wrote "three"; the Bonnie editor's count is right.
+    - Harry is in the right third of the band for O3's second half (~14.1-16.1 s); Ginny stays the lead.
+    - No Topaz on the 4K DH1 shots.
+- **Caine research DELIVERED as text (~08:00):** pick SEQ-A "He Saw Her On TV 💔"; locked centre 150K, P(>=500K) ~15 %. The first line to him is "NOT max effort yet". It waits on his OK.
+  - `research/aw-caine-tribute/`; the hub read PITCH + SEQ-A. Title = 5 words.
+  - SEQ-A ~44 s:
+    - The WIRED 2017 `l9obGdzeSD4` coffee-advert telling, heard: the hook 3:34.9-3:48.1, then one take 3:50.4-4:22.0 ending "And we've never left each other since. And that's how I met my wife."
+    - The closing card quotes the family statement with "..." so "this morning" never shows; then "Sir Michael Caine 1933 - 2026".
+    - Hook card: HE FELL IN LOVE / WITH A COFFEE ADVERT.
+    - Minors: none pictured; the 1973-74 baby photos and grandchild shots are avoided.
+  - **Proof:** the story has 10 YouTube Shorts over 1M (32.8M top; one is a 1.7M re-cut of this very WIRED telling, a seen-it risk named). IG death-day Shorts on the same story: Juggernaut 53.1K likes / 5.6K shares in 6 h.
+  - **Runner-up:** SEQ-B (Alfred, films only, unheard), 60K, ~5 %.
+  - **Open:** the 1971 advert `b44PDdtW0xY` is unpulled; WIRED needs a clean re-pull (the research copies were re-encoded at the cuts); 60 Minutes AU unheard; no on-camera co-star tribute exists (Bale: none); no clean Jonathan Ross 2016 source. YouTube-blocked items become build-time pulls.
+  - Gate: Fable x2, Sonnet cold read x2. API aw-caine 23/25. ~4 % of the week.
+  - Its lesson (flag over-write) went into `pace.sh`'s header + lab-notes.
+- **aw-caine progress (~07:40):**
+  - The SEQ-A spine is in hand and HEARD: WIRED 2017 `l9obGdzeSD4` (official, 1080p), the whole coffee-advert story, ending "...and we've never left each other since."
+  - Not pulled because of the block (build-time pulls): the 1971 Maxwell House advert `b44PDdtW0xY`, the 60 Minutes AU chapters, the TDKR cafe scene (Movieclips).
+  - The Instagram pass is done in his Chrome (4 grids, 7 posts, no wall). It delivers to him after the Fable final and a cold read.
+  - The flag file keeps aw-buffett's original line, restored by aw-caine after its mistaken overwrite.
+- **Cause found and fixed in `pace.sh` (~07:35):**
+  - The race: a waiter that had read a DEAD owner could `rm -rf` a lock another waiter had just taken over, so two pulls ran at once (aw-buffett 06:53:39). 30 min later came the bot page.
+  - The fix: the take-over runs under a `.takeover` mutex and re-reads the owner inside it (a stale mutex is removed after 60 s).
+  - Swapped atomically (`os.replace`), so running instances keep the old file; backup `pace.sh.bak-20261202`. `bash -n` OK.
+  - Test (5 racing waiters on a stale lock, a temp copy): max concurrency 1, lock cleaned.
+- **07:05 `instagram.BLOCKED` CLEARED by the hub** -> `instagram.BLOCKED.cleared-2026-12-02`.
+  - The probe: ONE load in his SIGNED-IN Chrome, 31 min after the wall. `instagram.com/007/` loaded normally (profile header + 4 posts, no login form, no challenge). Tab closed.
+  - **New rule:** Instagram ONLY in his signed-in Chrome, through `pace.sh instagram`, 30 s apart, read-only, in its own tab. NO logged-out built-in-browser loads.
+  - aw-buffett and aw-caine told.
+- **Warren Buffett death CONFIRMED** (aw-buffett): Berkshire Hathaway release `dec0126.pdf`, 1 Dec 2026, aged 96, "passed away peacefully"; AP + Reuters. No cause or place stated.
+- **Michael Caine death CONFIRMED** (aw-caine): family statement and agent Toni Howard, AP + Reuters. He died peacefully at his London home on the morning of Tue 1 Dec 2026, aged 93, with Shakira, his children and grandchildren there. No cause given.
+- **~06:50 Stevie beat 5 media READY, NOT placed:**
+  - One clean `pace.sh` section `JyPCD13-LPo` 1:20-2:10 (AV1/Opus) -> mezzanine `projects/stevie-never-saw-michael/seq_src/rh_jypcd13lpo_s80.000.mov` (H.264 1440x1080 60 fps + PCM).
+  - Hub check: the mezzanine audio vs the raw section, full decode, is 0.00 ms at 5 / 20 / 40 s (corr 1.000). The mezzanine video runs 0.5 s past the audio at the END only (both streams start at 0), so it is harmless for the 1:26-1:52 window.
+  - The build notes both hands on his face at RH 1:53-1:54, then singing again from 1:55.
+  - Placement waits for his go / STOP 2. (Its RUN.md says "the hub cleared" the flag: it was Onyx session R, on his yes.)
+
+## ▶ 1 Dec (hub, machine clock ~09:55): Bond research DELIVERED as text: pick SEQ-A "Pattinson Thought He'd Be BAD 🥹" (lock 90K, P(>=500K) ~7 %); NOT max effort yet; waits on his OK + the YouTube probe
+- **Files:** `research/aw-bond-pattinson/` (README facts + proof, PITCH, SEQ-A/B/C, meta/). Hub read PITCH + SEQ-A. The first line states "NOT max effort yet"; the title has 5 words.
+- **SEQ-A arc** = the Oldman winner's arc (a self-verdict, then a second voice reverses it warmly; `projects/oldman-good-sirius/RUN.md:171-174`):
+  1. BBC red carpet, *Remember Me*, Mar 2010, Pattinson at 23: "If I did it right now, probably pretty bad! Pretty embarrassing." (press wording, unheard).
+  2. Brosnan played his movie dad (Peacock `NiiN9oM-utY`).
+  3. The official reveal, teaser `K3elJwmxsRA` (16 Nov 2026).
+  4. Brosnan's IG letter `Df5ranBsSWb` (18 Nov, 1.2M likes), TEXT only: Instagram labels its image "AI content".
+  5. Lazenby's IG reel `Df0S9uxgjDh` (16 Nov): "Robert, welcome to the most exclusive club in the world." (press wording, reel not watched).
+- **Runners-up:**
+  - A2: Craig's "Don't be sh*t" button, 80K. A 2021 Radio 1 line (`VvyFCtEQPZU`); it must never read as a 2026 reaction.
+  - SEQ-C: Fiennes on SiriusXM, 75K, outside his "former Bonds" ask.
+  - SEQ-B: the movie dad, ending voiceless, 55K.
+  - D: "every living Bond", killed.
+- **Facts for the files:**
+  - Media Pulse's "Brosnan prophecy" does NOT hold: its own commenters place the line on the Twilight sequels, and the only telling is an SD fan re-upload.
+  - Craig has no 2026 reaction. Dalton has no quote. Hello!'s "Connery voiced support" is wrong.
+- **Open (NOT max effort):**
+  - Nothing heard or downloaded.
+  - Instagram: only 2 loads; the Chrome extension then disconnected.
+  - ITN's premiere tellings not heard.
+  - Beat 1 is probably SD, so the anchor test is due at the build.
+- **Buildable today: NO.** Beats 2-3 wait on `youtube.BLOCKED`.
+- **Hub ruling on the non-YouTube pulls, for the build brief:**
+  - BBC beat 1: the ORIGINAL from `bbc.co.uk/news/videos/c6x29yql2yj0o` with plain yt-dlp (no cookies, proxies or client switching), one call. On a block or geo wall, stop and fall back to the @bbcnews IG reel `Dfz8pN0GWhz`, checking it for 2026 text.
+  - Instagram reels (Lazenby; the BBC fallback): `pace.sh instagram` before each page load, the media fetched without cookies, as the Speed photos were (LESSONS ~1790). A login wall or challenge sets `instagram.BLOCKED` and stops.
+- **~10:30 update (the session):**
+  - He asked "pitch me with a text sequence full", and the full SEQ-A text went to him. His OK is still pending.
+  - Instagram, 3 paced loads in the app's BUILT-IN browser, logged out: Claude in Chrome shows no connected browser, from the session AND from the hub (`list_connected_browsers` = [] at ~10:35), although he said Chrome is back.
+    - Lazenby reel `Df0S9uxgjDh`: 26,135 likes, 18.97 s, original audio, Lazenby SEEN to camera at home (576x1024 logged out).
+    - @007 `DfzoK8nTJqI`: 4.5M likes.
+  - The keyword search redirected to login in the logged-out pane. No flag was written, and the hub agrees: that is Instagram's logged-out rule, not a throttle on his account.
+  - Still open: the keyword grids (they need his signed-in Chrome) and everything by ear.
+- **Cost / API:** ~3 % of the week; `aw-bond` 19/25 searches. Fable advisor x2, a Sonnet cold read (7 defects fixed).
+- **His tabs:** the session's Instagram tab may still be open in his Chrome (it could not close it after the disconnect). He closes it, together with tab 606173701.
 
 ## ▶ 1 Dec (hub, machine clock ~08:50): NEW research = former Bonds on Robert Pattinson (Opus session started on his link)
 - **His words:** "https://www.youtube.com/watch?v=a7R_RN7bnKc&t=129s we can try out to make a short on former james bond actors on robert pattionson".

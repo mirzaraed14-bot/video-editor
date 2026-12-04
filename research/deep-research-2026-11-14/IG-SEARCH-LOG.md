@@ -1319,3 +1319,120 @@ Correction to the follow-up rows above: the stamps "17:2x", "17:3x" and "17:4x" 
 - 2026-11-30 aw-loved-hated keyword "screen culture trailer": 24 tiles; opened DH5t2LEzGCk 2 likes / ? shares (2025-04-01)
 - 2026-11-30 aw-loved-hated keyword "fake trailer youtube": 24 tiles; opened DfxUeVePv_P 705 likes / 143 shares (2026-11-15)
 - 2026-11-30 aw-loved-hated keyword "cgp grey": 24 tiles; opened DQUHnBFkun_ 71 likes / ? shares (2025-10-27)
+- 2026-12-01 aw-bond post /p/Df5ranBsSWb/ (@piercebrosnanofficial, 2026-11-18, photo labelled 'AI content', the 'Dear Robert' letter): 1.2M likes / 10.3K comments / 16K
+- 2026-12-01 aw-bond reel /reel/Dfz8pN0GWhz/ (@bbcnews, 2026-11-16, 2010 Remember Me red carpet: Pattinson asked about Bond): 180K likes / 1,286 comments / 2,384 reposts / 41.5K shares
+- 2026-12-01 aw-bond reel /reel/Df0S9uxgjDh/ (@georgelazenbyofficial + andersfrejdhmanagement, 2026-11-16 21:18 UTC, 18.97 s, 'Original audio', caption 'I hear they've announced the new James Bond......'; Lazenby SEEN to camera at home, blue cap; served 576x1024 to a logged-out built-in browser): 26,135 likes / 528 comments (Claude in Chrome down; read in the app's built-in browser, not signed in)
+- 2026-12-01 aw-bond keyword "pattinson bond": built-in browser (not signed in) redirected to the login page; NOT a block on his account, no flag written; keyword grids need his signed-in Chrome
+- 2026-12-01 aw-bond post /p/DfzoK8nTJqI/ (@007 with amazonmgmstudios, amazonnews, amazonmgmstudiosuk + 3, 2026-11-16 15:00 UTC, photo 'Robert Pattinson is James Bond'): 4.5M likes / 68.6K comments (built-in browser, not signed in)
+- 2026-12-02 aw-bond reel /reel/Df0S9uxgjDh/ (logged-out built-in browser, media fetch try): redirected to login with is_from_rle -> instagram.BLOCKED written, stopped
+| Wed 2 Dec ~06:35 | aw-caine | kw: michael caine shakira | grid loaded (his signed-in Chrome), 24 posts, no wall | Dec-1 love-story posts present (History Facts & Stories Dga7c6SA9kk, Historyfeels DgalZTCJAy0), older ones (popculture DQrynuHDGH7) |
+| Wed 2 Dec ~07:08 | aw-caine | kw: michael caine | grid loaded, 62 posts (mostly Dec-1 tributes) | read: DgagedjMc8i hibamedjahdi (Red Sea fest meeting) 22.7K likes / 242 comments / 311 reposts / 284 shares; Dgal2EVHMU7 cinephile.club (The Weather Man 2005 clip) 53.9K / 144 / 6.6K / 11.1K; DgatYsRStZ4 popcut.official (role montage) counts hidden |
+| Wed 2 Dec ~07:10 | aw-caine | post DgayNdjBowS (_thejuggernaut) | read | "RIP Michael Caine, who found his wife in a coffee ad", 1 Dec 19:58 UTC, 33.7 s reel: 53.1K likes / 521 / 1.4K reposts / 5.6K shares |
+| Wed 2 Dec ~07:11 | aw-caine | post Dga7c6SA9kk (howhistorylooks) | read | love-story photo post, 1 Dec: likes hidden; 782 / 1.6K shown |
+| Wed 2 Dec ~07:12 | aw-caine | kw: michael caine alfred | "No results" | none |
+| Wed 2 Dec ~07:16 | aw-caine | kw: michael caine wife | grid loaded, 48 posts | love-story posts across 2016-2026 |
+| Wed 2 Dec ~07:17 | aw-caine | post Dgaix_PhImD (eviemagazine) | read | love story + alcohol + "stand by his side", 1 Dec, 93.8 s reel: 25.4K / 186 / 831 / 3.5K shares |
+| Wed 2 Dec ~07:18 | aw-caine | post DgagRl_OfTC (cineatomy) | read | "Rest in Peace… how he met his wife of almost 54 years", 1 Dec, 63.3 s reel: 10.4K / 156 / 542 / 3.1K shares |
+| Wed 2 Dec ~07:19 | aw-caine | post DQrynuHDGH7 (popculturebreak) | read | love-story photo post, 5 Nov 2025: 113K likes / 591 / 546 |
+| Wed 2 Dec ~07:50 | aw-buffett | kw: warren buffett charlie munger | grid loaded, 24 posts | first-meeting-without-Charlie reels at the top; ~half are 1 Dec death-day posts |
+| Wed 2 Dec ~07:51 | aw-buffett | post C_0xJ3oOsT1 (historyphotographed) | read | the 2024 "Charlie" slip, 12 Sep 2024: 2.1M likes / 2.1K comments / 124 reposts / 5.6K shares |
+| Wed 2 Dec ~07:52 | aw-buffett | post DGN4tXAoT73 (welfclub) | read | "The First Berkshire Meeting Without Charlie Munger…", 26 Feb 2025: 4.8M likes / 3.9K / 2K / 6.6K shares |
+| Wed 2 Dec ~07:53 | aw-buffett | post DgbMHJBI56z (showkaseofficial) | read | death-day Buffett + Munger post, 1 Dec 23:45 UTC, 3 h old: 221 / 3 / 13 / 35 |
+| Wed 2 Dec ~07:54 | aw-buffett | kw: buffett one more day with charlie | "No results" (0 links) | none |
+| Wed 2 Dec ~07:55 | aw-buffett | kw: warren buffett last day of your life | grid loaded, 24 posts | mostly 1 Dec death-day posts |
+| Wed 2 Dec ~07:55 | aw-buffett | post DJR4gCJzSFt (_soniashenoy) | read | quotes the "last day of your life ... meet with them as often as you can" line, 5 May 2025: 1.7K / 20 / 1 / 772 shares |
+| Wed 2 Dec ~07:56 | aw-buffett | kw: warren buffett standing ovation | grid loaded, 24 posts | May 2025 ovation reels at the top |
+| Wed 2 Dec ~07:57 | aw-buffett | post DJTPPWQO7Cp (archegoscapital) | read | the May 2025 standing ovation, 8 May 2025: 12.7K / 159 / 8 / 2.5K shares |
+| Wed 2 Dec 09:05-09:25 | aw-gta6-pc | kw: asmongold gta 6 pc | grid 24 | top DgG83WSDEeQ troy_vault18 "Asmongold REACTS to GTA 6 Booting Up on PC" 24 Nov: 2.2K / 83 / 35 / 1.8K shares |
+| Wed 2 Dec 09:05-09:25 | aw-gta6-pc | kw: gta 6 pc port | grid 24 | known: nerpahyt DgOcN0jp9I0, nixstahh DgMcrQthTlp, whistrey_ DgRdfXcCzw8; read ubcom.exe DgSrU-MA2M0 28 Nov 8.3K / 309 / 196 / 5K and DgX3ZeoAOQ2 30 Nov 8.8K / 390 / 211 / 4.5K (how-to account) |
+| Wed 2 Dec 09:05-09:25 | aw-gta6-pc | kw: claude make no mistakes gta 6 | grid 24, off-topic | DgVLA7_sBPl tuckedpipe 2 likes (noise); the meme lives in YouTube comments, not IG |
+| Wed 2 Dec 09:05-09:25 | aw-gta6-pc | kw: gta 6 running on pc | grid 24 | top nerpahyt DgOcN0jp9I0 (80.6K, 30 Nov pass); read benyamintech1 DgDikklxJWO 22 Nov 213 / 18 / 13 / 268 ("60 FPS on RTX 3060" claim) |
+| Wed 2 Dec 09:05-09:25 | aw-gta6-pc | kw: asmongold rockstar | grid 24 | top fma0001 DgVpJmoxjKL 29 Nov (Asmongold on the GTA lifestyle, not PC): 56.6K / 764 / 1.6K / 29.3K shares |
+| Wed 2 Dec 09:05-09:25 | aw-gta6-pc | kw: gta 6 pc takedown | No results | - |
+| Wed 2 Dec 09:05-09:25 | aw-gta6-pc | kw: carterpcs gta 6 | grid 24 | top carterpcs_ DgCLKnvDNAL "Does GTA 6 REALLY play best on PS5" 22 Nov: 43.9K / 1.4K / 903 / 2.7K shares (his Claude reel DgUToNJOIEU 42.6K, per CLAUDE-FACTS 30 Nov) |
+| Wed 2 Dec 09:05-09:25 | aw-gta6-pc | kw: gta 6 pc before gta 6 pc | No results | - |
+| Wed 2 Dec 09:05-09:25 | aw-gta6-pc | kw: asmongold gta 6 leak | grid 3 | top thegaminglore DgZ9RXdktTd 1 Dec (Asmongold billboard easter egg, not PC): 3.4K / 111 / 82 |
+| Wed 2 Dec ~09:35 | aw-gta6-pc | kw: carterpcs claude | No results | - |
+| Wed 2 Dec ~09:35 | aw-gta6-pc | kw: gta 6 running on pc in under a week | No results | - |
+| Wed 2 Dec ~PKT | aw-mj-viral | kw: michael jackson christmas | grid 12 | top brandontalksss DSsm9NUjyfX "Michael Jackson's FIRST CHRISTMAS" (Liz Taylor clip) 25 Dec 2025: 425.9K / 8.2K / 17.1K / 81.4K |
+| Wed 2 Dec ~PKT | aw-mj-viral | kw: michael jackson first christmas | grid 12 | top thesmoothcriminal1 DQ65YgLjJsQ "Michael celebrates his first Christmas" 11 Nov 2025: 62.1K / 1.7K / 2.2K / 18.7K |
+| Wed 2 Dec ~PKT | aw-mj-viral | kw: michael jackson elizabeth taylor christmas | grid 12 | top retrodreamings DSpohlajUE_ "first ever Christmas with Elizabeth Taylor at Neverland (1993)" 24 Dec 2025: 3.5K / 57 / 151 / 598 |
+| Wed 2 Dec ~PKT | aw-mj-viral | kw: michael jackson christmas kids | grid 12 | top mj_beth DSbTlnuDLnH "Christmas with His Children (2008)" 19 Dec 2025: 813 / 19 / 63 / 91 |
+| Wed 2 Dec ~PKT | aw-mj-viral | kw: michael jackson jehovah witness | grid 10 | top goldenerastories DBy43TJOcJJ "left the Jehovah's Witnesses in 1987" 31 Oct 2024: 7.3K / 304 / 9 |
+| Wed 2 Dec ~PKT | aw-mj-viral | kw: michael jackson balcony baby | grid 10 | top dedicatedtohistory DOWC3UaALu6 "Berlin balcony Nov 2002" 8 Sep 2025: 769K / 817 / 8.9K / 49.5K |
+| Wed 2 Dec ~PKT | aw-mj-viral | kw: bigi jackson | grid 10 | top beingblackislit DZEcomeK4A_ "Bigi asked if he always knew his father was famous" 2 Jun 2026: 27.7K / 749 / 857 / 2.9K |
+| Wed 2 Dec ~PKT | aw-mj-viral | kw: paris jackson memorial speech | No results | - |
+| Wed 2 Dec ~PKT | aw-mj-viral | kw: paris jackson speech daddy best father | No results | - |
+| Wed 2 Dec ~PKT | aw-mj-viral | kw: michael jackson princess diana | No results | - |
+| Wed 2 Dec ~PKT | aw-mj-viral | kw: michael jackson never celebrated birthdays | No results | - |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | page: brandontalksss/reels | loaded, 15 tiles | DQzzTbZiXbY 1.9m, DQt-Ec6jb5E 279k, rest <60k |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | page: michaelsbilliejeannn/reels | loaded, 15 tiles | max 11.3k, nothing 500K+ |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | page: michaeljacksonunseen/reels | loaded, 15 tiles | max 21.3k, nothing 500K+ |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | page: thesmoothcriminal1/reels | loaded, 9 tiles | DRM-tzzDELB 874k, DQ65YgLjJsQ 573k, DRFXDtBDCFx 562k |
+| Thu 3 Dec ~PKT | gta6-story-dlc | kw: gta 6 dlc | grid 24+ | top pubity DgZtY9PjSSk "GTA 6 could reportedly get single-player DLC (Schreier/Bloomberg)" 1 Dec: 53.1K / 743 / 300; also rosstheesquirrel DgX29SNSUGa 30 Nov 18.5K / 946 / 483 / 10.3K |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | page: dedicatedtohistory/reels | loaded, 15 tiles | max 38.6k, nothing 500K+ |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | page: historyoverdosed/reels | loaded, 15 tiles | max 147k, nothing 500K+ |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | page: lover_of_aestheticss/reels | loaded, 15 tiles | DbU0oxBN0AH 1m, DakEl-btN1H 1.3m, Dacbv0etmdY 6.6m |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | page: mjjlegacy___/reels | loaded, 15 tiles | max 15.9k |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | page: _.billie.jean.babe._/reels | loaded, 15 tiles | DXQV7OwAD1Q 6.8m, DYSSkdhALdj 3.4m, DWHkI4cDykE 3.4m |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | page: michaeljacksonism/reels | loaded, 15 tiles | Dekxamhh9NA 843k, DdP_4Q_SJVQ 743k (known) |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | post: DXQV7OwAD1Q | loaded | 716.8K likes, 51.6K reposts, 26.9K shares; death-in-sleep text reel |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | post: DYSSkdhALdj | loaded | 96.2K likes, 21.3K shares; MJ + Lisa Marie honeymoon text reel |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | post: DWHkI4cDykE | loaded | 314.3K likes, 15K shares; Paris Jackson 'I love to tour' |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | post: DRM-tzzDELB | loaded | 109.2K likes, 25.3K shares; MJ visits sick children in hospital |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | post: DQ65YgLjJsQ | loaded | 62.1K likes, 18.7K shares; first Christmas home video (same moment as DSsm9NUjyfX) |
+| Thu 3 Dec ~00:46 | gta6-eggs-lore | kw: gta 6 scooter brothers | grid 24 (no alt text) | thearena DgQPdiXMkXG 27 Nov 86.5K / 192 / 1.6K / 26.1K shares (IV->V->6 Scooter Brothers chain); xgenezyz DgN3Fk7NZL0 26 Nov 50 / 4 / 3 / 7 |
+| Thu 3 Dec ~00:46 | gta6-eggs-lore | kw: gta 6 michael boat | grid 24 | vicecitytv.clips Df9QAREo94b 20 Nov 2.4K / 4 / 63 / 1.9K shares; leonida_files.6 DgR6D5sgXB2 28 Nov 2 likes |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | post: DRFXDtBDCFx | loaded | 48.4K likes, 4.3K shares; MJ reading to Prince and Paris |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | post: DakEl-btN1H | loaded | 78.2K likes, 18.3K shares; MJ closed-supermarket shopping 2003 Florida |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | post: DbU0oxBN0AH | loaded | 46.6K likes, 2.4K shares; Victory Tour 'one last time' |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | post: DQzzTbZiXbY | loaded | 166.2K likes, 28.8K shares; Jaafar singing MJ (movie fan reel, not a life moment) |
+| Thu 3 Dec ~00:50 | gta6-eggs-lore | kw: gta 6 trevor radio | No results | - |
+| Thu 3 Dec ~00:50 | gta6-eggs-lore | kw: gta 6 trevor | grid 24 | langstonsaint Df7_6zYzyXQ 19 Nov "TREVOR YOU GOT MAIL" 1M / 5.4K / 39.4K / 357.2K shares; xercistgaming Df7rrsuKP9k 19 Nov "Is Trevor from GTA 5 the Mayor in GTA 6?" 177 / 2 / 5 / 396 |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | kw: michael jackson emotional | No results | - |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | tag: michaeljacksonrareinterview | redirected to keyword search | No results |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | kw: michael jackson kids | grid loaded, 18 post codes | no view counts; opening 2 for poster handle |
+| Thu 3 Dec ~00:53 | gta6-eggs-lore | kw: gta 6 tommy vercetti | grid 24, mostly noise | metibeta DgHtZoCt_9z Tom and Jerry (off-topic) 26.1K / 248; nomiz_games DgM42proKaT 26 Nov "Tommy Vercetti's in Gta6?" 4 likes / 2 comments |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | post: DZEcomeK4A_ (from kw kids) | loaded | poster beingblackislit (general page, not MJ-dedicated); 27.7K likes, Bigi interview |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | kw: michael jackson crying | grid loaded, 12 codes | no view counts; opening first for poster |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | post: DY0xbM5pUSv (from kw crying) | loaded | poster jase.mj.12; 87.4K likes; Tokyo 2006 MTV Legend award speech |
+| Thu 3 Dec ~00:57 | gta6-eggs-lore | kw: gta 6 easter egg tower | grid 24 | zonexbez Df5PUSciJGE 18 Nov "REAL easter egg at the top of a huge tower" 94 / 931 (2-number readout); gtaunfiltered4 Df7thq8s65e 19 Nov literal egg nest on tower 40 / 4 / 1 / 2 |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | page: jase.mj.12/reels | loaded, 15 tiles, 424k followers | DX29CPQtjgG 104m (pinned), DgNYGnSulkJ 156k, DgTmcleOmkl 130k |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | post: DX29CPQtjgG | loaded | 6.5M likes, 446.3K shares; Munich 1997 You Are Not Alone fan hug, 104m views |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | kw: michael jackson heartbreaking | No results | - |
+| Thu 3 Dec ~01:00 | gta6-eggs-lore | kw: gta 6 niko bellic | grid 24 | anmolll_singhhh16 Df-Rtuao3Gn 20 Nov #nikobellic (IV theme audio) 62.1K / 659 / 2K / 13.2K shares; pigi.la Df-GIYRiGM7 20 Nov (no caption) 160.9K / 1.4K / 8.8K / 59.1K |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | kw: michael jackson humble | grid loaded, 12 codes | opening first for poster |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | post: DaQVtKys9IR (from kw humble) | loaded | poster gratia.vision (general page); 214.1K likes, 49.3K reposts; MTV interview clip |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | post: DYQVbXMTjfD | loaded | sundaymagazines; 278.1K likes, 182.1K shares; accusation-doc reaction, sensitive |
+| Thu 3 Dec ~01:03 | gta6-eggs-lore | kw: gta 6 scarface | grid 24 | sixmostwanted DgKegNVNuti 25 Nov Scarface room Sunlite Motel 45.4K / 152 / 1.7K / 33.6K shares; envyzeus7 DgbQQLah8gN 2 Dec Scarface look "little friend" 14.2K / 93 / 297 / 6.6K |
+| Thu 3 Dec ~01:03 | gta6-eggs-lore | kw: gta 6 bigfoot | reused 19 Nov rows above (not re-run) | Df41mx5IeYH frizzeyes 351.5K / 3.8K / 3.8K / 184.6K shares; Df47B2exCJ2 spectrexgaming 38.3K / 577 / 814 / 19K |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | post: DYczvBtI6nsP | Sorry, page isn't available | code likely mistyped (12 chars), not a block |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | post: DfNU7syh047 | loaded | 64K likes, 5K shares; Earth Song Brit Awards 1996 / Jarvis Cocker |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | kw: michael jackson interview rare | grid loaded, 12 codes | opening first for poster |
+| Thu 3 Dec ~01:06 | gta6-eggs-lore | kw: gta 6 ufo | grid 24 | gatorkeys_ Df-OictqB4R 20 Nov UFO encounter 3.9K / 27 / 85 / 821; livestreamtv_ DgCSKy_MF6e 22 Nov Kai Cenat alien abduction 761 / 10 / 36 / 56 |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | post: DYED7xGI_FR (from kw rare) | loaded | poster thejacksons (official); 473.7K likes, 47.1K shares; 1976 Hayvenhurst interview |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | page: thejacksons/reels | loaded, 15 tiles, 1.1m followers | Dej6e1qs53V 13.2m, Dd9aF_7IJhl 5m, DeNZwq7y4OZ 1.2m, DdW5HqmpCe0 1m, DePeYFuoC05 949k |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | post: Dej6e1qs53V | loaded | 401.5K likes; Motown 25 I'll Be There MJ + Jermaine, 13.2m views |
+| Thu 3 Dec ~01:10 | gta6-eggs-lore | kw: gta 6 san andreas house | grid 24 | insidehistory DgGXNY5hqHV 23 Nov SA photo house (Lil' Probe'Inn) 7.7K / 38 / 92 / 1.4K shares; isoocreates DgXLqKMIMxL 30 Nov "This GTA 6 House Was Hidden Since 2021" 37 / 2 / 3 (links YouTube LVtyKYDqB-I) |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | post: Dd9aF_7IJhl | loaded | 333.6K likes; Thriller zombie spooky-season, 5m views |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | post: DeNZwq7y4OZ | loaded | 57.3K likes; J5 I Want You Back Ed Sullivan 1969, 1.2m views |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | post: DdW5HqmpCe0 | loaded | 48.5K likes; J5 ABC child MJ, 1m views |
+| Thu 3 Dec ~01:13 | gta6-eggs-lore | kw: gta 6 jimmy de santa | grid 24 | braedencarterrr DgGsM9jqfYy 24 Nov "Jimmy De Santa is in GTA 6" 21K / 34 / 1K / 928 shares; stableronaldo DgBirTStFCs 22 Nov "JIMMY IS IN GTA 6" 269K / 561 / 15.2K / 30.3K (probably a different Jimmy) |
+| Thu 3 Dec ~PKT | aw-mj-viral-ig2 | post: DePeYFuoC05 | loaded | 59.4K likes; J5 Seattle children's hospital 1973, 949k views |
+| Thu 3 Dec ~01:16 | gta6-eggs-lore | kw: gta 6 easter eggs gta 5 | grid 24 | fboy Df8jk4bR98l 20 Nov true-crime podcast references Michael/Franklin/Trevor 86.4K / 354 / 3.6K / 27.6K shares; cultrgio DgEUXowBZaX 23 Nov paint-colours M/F/T egg 15.1K / 51 / 2K / 1.9K; thearena DgQPdiXMkXG also on grid |
+| Thu 3 Dec ~01:20 | gta6-eggs-lore | kw: gta 6 portal | grid 24 | misleadingyt DgFfpbMTSAU 23 Nov "SECRET portal back to old Vice City" 107.6K / 788 / 2.9K / 55.1K shares; james.anderson_clipping DgGqdI1IRaD 24 Nov NickEH30 portal to GTA 1 18.8K / 604 / 257 / 2.9K; retrogamelandia DgX_99tszyn PS Portal noise 11 likes |
+| Thu 3 Dec ~01:23 | gta6-eggs-lore | kw: gta 6 vice city 2002 | grid 24 | vice_ayush Df7hjSizu4N 19 Nov "SAME ROAD, DIFFERENT ERA" Vice City vs VI 328.6K / 921 / 4.4K / 76K shares; aryangupta005 DgAReR3P9gE 21 Nov 76.2K / 264 / 1.9K / 18.1K; houseofgta6 DeNpJgplb6S 8 Oct 31.2K / 122 |
+| Thu 3 Dec ~01:25 | gta6-eggs-lore | kw: gta 6 podcast | grid 24, all noise for the Final Act egg | thefellasinsta DgIfLBroBk7 16K / 196 / 169 / 2.2K (podcast promo); theyvegrownnowwhatpod Dgc9MuZIYVh 2.5K; realandyfrisellafan DgJBp2dKqhB 780; none about the in-game podcast egg (best remains fboy Df8jk4bR98l 86.4K / 27.6K shares) |
+| Thu 3 Dec ~01:28 | gta6-eggs-lore | kw: gta 6 skunk ape (re-run) | grid 24 | lunity DgXqgjNh8d7 30 Nov 1.1K / 38 / 11 / 80; 8eetris Df-9i1QxXK0 21 Nov "I Hunted BIGFOOT in GTA 6" 4.4K / 15 / 129 / 2.5K; re-measured frizzeyes Df41mx5IeYH 18 Nov 521.1K / 5.9K / 5.3K / 276.3K shares (was 351.5K on 19 Nov) |
+| Thu 3 Dec ~aw-mj-tour | aw-mj-tour-ig | kw: michael jackson died / dead / passed away | grid 3 / 3 / 24 | mostly 25 Jun 2026 anniversary reels; helljeanne DaANsF7xDY9 250.5K / 1.9K / 30.5K / 41.2K shares (coffin, "at 2:26 pm pacific"); ademjackson777 DZ_0c7FSqVw 110.7K / 1.3K / 9.8K / 15.3K (anchor + LAFD compilation); pubity DaAvJkFDXwp carousel 305K |
+| Thu 3 Dec ~aw-mj-tour | aw-mj-tour-ig | kw: michael jackson death news / news anchor / breaking news / cnn / reporter / newscast / news / 2009 news | No results x8 | 3+ word and news-phrased keyword queries return No results; no clean anchor reel found |
+| Thu 3 Dec ~aw-mj-tour | aw-mj-tour-ig | tag: #michaeljacksondeath, #june252009, #michaeljacksonnews | grid 24 each | themjdaughter DU6oKNACfhu 654.1K / 6.3K / 68.2K / 172.9K (accusation-related sad-death text, flag); mjjlegacy___ DaAY7L4tFy5 7.5K "world reacts" Congress footage; #michaeljacksonnews = movie noise |
+| Thu 3 Dec ~aw-mj-tour | aw-mj-tour-ig | kw: michael jackson this is it / final curtain call | grid 24 / 24 | laggermj DZrEn6Itxui 1.9K Human Nature rehearsal; "final curtain call" = theatre noise |
+| Thu 3 Dec ~aw-mj-tour | aw-mj-tour-ig | kw: michael jackson 50 shows | grid 24 | howsongsweremade DMy3JwZMvxG 58.2K / 718 / 675 / 2.4K shares (Earth Song, 10 to 50 shows arc); michaeljackson_ar DZu3LyLyAo9 20.7K (Katherine: 10 shows to 50); jase.mj.12 DaB4m4ONGxm 14.2K ("See you in July") |
+| Thu 3 Dec ~aw-mj-tour | aw-mj-tour-ig | kw: paris jackson last tour / dad; katherine jackson 50 shows | No results / grid 24 / No results | mostlyhumour DcxAGqtIEwB 181.3K / 627 / 4K / 14.2K shares (Paris on Zane Lowe, off-beat) |
+| Thu 3 Dec ~aw-nick | aw-nick-farewell | kw: nickeh30 / tag nickeh30 / nickeh30 gta / nick eh 30 / family friendly gta | grid 24 / 24 / 5 / 5 / 5 | 3 Dec: best posts lacy.himself DgXB3y7h1Pq 352.7K / 1.1K / 9.6K / 66.9K; alicia.meriana DgbsoClMNtL elevator 347.1K / 2K / 7.8K / 290.1K (comment 61,178 likes "vice city butcher"); redeye_clipx DgajbEHvnr8 133.7K; clix DgZHQSuubF2 85.3K |
+| Thu 3 Dec ~aw-nick | aw-nick-farewell | kw: nickeh30 ending / nickeh30 final | No results x2 | multi-word nickeh30 queries fail |
+| Thu 3 Dec ~aw-nick | aw-nick-farewell | kw: jynxzi nickeh30 / nickeh30 fortnite / vice city reaper / nickeh30 truck | grid 24 each | mostly noise; clipadoo.insta DgWv822vjYX truck full of bodies counts hidden |
+| Thu 3 Dec ~aw-nick | aw-nick-farewell | post: Dgc55HDBC7Q / Dgbp43QNjqb (farewell reels) | loaded | brgaming 74.3K / 678 / 972 / 12.6K "End of an era"; livestreamtv_ 69K / 664 / 1.1K / 18.7K "officially ended his marathon" |
+| Thu 3 Dec ~aw-nick | aw-nick-farewell | x: nickeh30 gta / final day / reacts / @scubaryan_ | loaded x4 | scubaryan_ 2 Dec farewell 435 / 2970 / 101287 likes / 6.33M views; Kick_Champ stats card 523 civilians killed; JoeG40 worst ending 3.84M views |
+| Thu 3 Dec ~aw-nick | aw-nick-farewell | tiktok: nickeh30 gta 6 final | server error | no results shown, no CAPTCHA, one try only |

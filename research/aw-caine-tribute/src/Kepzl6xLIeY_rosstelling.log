@@ -1,0 +1,94 @@
+[youtube] Extracting URL: https://www.youtube.com/watch?v=Kepzl6xLIeY
+[youtube] Kepzl6xLIeY: Downloading webpage
+[youtube] Kepzl6xLIeY: Downloading tv samsung player API JSON
+[youtube] Kepzl6xLIeY: Downloading visionos player API JSON
+[youtube] Kepzl6xLIeY: Downloading player e7620c75-main
+[youtube] [jsc:deno] Solving JS challenges using deno
+WARNING: [youtube] [jsc] Error solving 2 challenge requests using "deno" provider: Error running deno process (returncode: 1): [0m[1m[31merror[0m: Uncaught (in promise) TypeError: a.addOnDisposeCallback is not a function
+    at [0m[1m[3mObject.g.Q[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/aw-caine-tribute/src/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m4230[0m:[0m[33m7[0m)
+    at new [0m[1m[3mfD[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/aw-caine-tribute/src/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m20763[0m:[0m[33m7[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/aw-caine-tribute/src/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m93252[0m:[0m[33m13[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/aw-caine-tribute/src/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m131098[0m:[0m[33m3[0m)
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/aw-caine-tribute/src/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6289[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/aw-caine-tribute/src/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6295[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/aw-caine-tribute/src/[0m[0m[36m$deno$stdin.js[0m:[0m[33m59[0m:[0m[33m36[0m.
+         requests = [JsChallengeRequest(type=<JsChallengeType.N: 'n'>, input=NChallengeInput(player_url='https://www.youtube.com/s/player/e7620c75/player_ias.vflset/en_US/base.js', challenges=['mXpf70xWU1TsP1CV', 'XvzrpEWmh9pJmMTJ']), video_id='Kepzl6xLIeY'), JsChallengeRequest(type=<JsChallengeType.SIG: 'sig'>, input=SigChallengeInput(player_url='https://www.youtube.com/s/player/e7620c75/player_ias.vflset/en_US/base.js', challenges=['\x00\x01\x02\x03\x04\x05\x06\x07\x08\t\n\x0b\x0c\r\x0e\x0f\x10\x11\x12\x13\x14\x15\x16\x17\x18\x19\x1a\x1b\x1c\x1d\x1e\x1f !"#$%&\'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghij', '\x00\x01\x02\x03\x04\x05\x06\x07\x08\t\n\x0b\x0c\r\x0e\x0f\x10\x11\x12\x13\x14\x15\x16\x17\x18\x19\x1a\x1b\x1c\x1d\x1e\x1f !"#$%&\'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdef']), video_id='Kepzl6xLIeY')]
+         Please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+WARNING: [youtube] Kepzl6xLIeY: Signature solving failed: Some formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
+WARNING: [youtube] Kepzl6xLIeY: n challenge solving failed: Some formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
+[youtube] Kepzl6xLIeY: Downloading m3u8 information
+[info] Kepzl6xLIeY: Downloading 1 format(s): 135+140
+[info] Kepzl6xLIeY: Downloading 1 time ranges: 0.0-59.0
+[info] Writing '%(height)s %(fps)s %(vcodec)s %(acodec)s %(title)s' to: Kepzl6xLIeY_rosstelling.info.txt
+[download] Destination: Kepzl6xLIeY_rosstelling.mp4
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'https://rr1---sn-jtcxg-3ipy.googlevideo.com/videoplayback?expire=1796198452&ei=1HsPa__PKpbYmLAPkqON0A8&ip=103.244.175.64&id=o-ANHW9EjHYqLmGmdDXkmUO6w2RX11R_bmgkAKpu5OSO9r&itag=135&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=402&met=1796176852%2C&mh=wD&mm=18%2C29&mn=sn-jtcxg-3ipy%2Csn-ajhju5-5o&ms=aub%2Crdu&mv=m&mvi=1&pl=25&rms=aub%2Caub&pcm2=yes&initcwndbps=775000&bui=AZFAFb_dzwrAtMbPOfDk7k8y7RvuUehG25u3ZG9OzSE8IiJGKceCcaE_ud9qeU-1GLvAKBRaKH9q7MMi&spc=nfZ8ZpQWJDFT6p0NyOthjyP_UQPbASQBtkG8fSkbQcrX8aFnbVIg-WgGoYg7&vprv=1&svpuc=1&mime=video%2Fmp4&rqh=1&gir=yes&clen=3653273&dur=57.916&lmt=1750846397118577&mt=1796176188&fvip=4&epbp=1&keepalive=yes&fexp=51565116&c=VISIONOS&txp=440C234&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRgIhALxKBKyWaGwYDu8YkNR-v6xUoGyjDoMygCaYotjftXtVAiEA-fKccoTkJe_xDT54Qw_gfV7sljNCGfcj3wo9DEN_ln8%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRAIgAwA5s04oEuLLzvuf63YwJoW54NX_WzNlN-CSMZ80RS0CIFeC35twgzFeN6Dxgl7ReMerXbdsbPBCFMJGKbF_8gO5':
+  Metadata:
+    major_brand     : dash
+    minor_version   : 0
+    compatible_brands: iso6avc1mp41
+    creation_time   : 2025-06-25T10:08:11.000000Z
+  Duration: 00:00:57.92, start: 0.000000, bitrate: 504 kb/s
+  Stream #0:0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 480x854 [SAR 1:1 DAR 240:427], 491 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+    Metadata:
+      creation_time   : 2025-06-25T10:08:11.000000Z
+      handler_name    : ISO Media file produced by Google Inc.
+Input #1, mov,mp4,m4a,3gp,3g2,mj2, from 'https://rr1---sn-jtcxg-3ipy.googlevideo.com/videoplayback?expire=1796198452&ei=1HsPa__PKpbYmLAPkqON0A8&ip=103.244.175.64&id=o-ANHW9EjHYqLmGmdDXkmUO6w2RX11R_bmgkAKpu5OSO9r&itag=140&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=402&met=1796176852%2C&mh=wD&mm=18%2C29&mn=sn-jtcxg-3ipy%2Csn-ajhju5-5o&ms=aub%2Crdu&mv=m&mvi=1&pl=25&rms=aub%2Caub&pcm2=yes&initcwndbps=775000&bui=AZFAFb_dzwrAtMbPOfDk7k8y7RvuUehG25u3ZG9OzSE8IiJGKceCcaE_ud9qeU-1GLvAKBRaKH9q7MMi&spc=nfZ8ZpQWJDFT6p0NyOthjyP_UQPbASQBtkG8fSkbQcrX8aFnbVIg-WgGoYg7&vprv=1&svpuc=1&mime=audio%2Fmp4&rqh=1&gir=yes&clen=939566&dur=57.980&lmt=1750844682874422&mt=1796176188&fvip=4&epbp=1&keepalive=yes&fexp=51565116&c=VISIONOS&txp=4402234&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRgIhAOc2UG25vN7ldnapG4KzVBUR_zlXHCr_JPx4PJ1OYZgIAiEAzJDUtCNQWDv4HHpEWvrv-btspNuU50qcOY1TDIgRgAs%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRAIgAwA5s04oEuLLzvuf63YwJoW54NX_WzNlN-CSMZ80RS0CIFeC35twgzFeN6Dxgl7ReMerXbdsbPBCFMJGKbF_8gO5':
+  Metadata:
+    major_brand     : dash
+    minor_version   : 0
+    compatible_brands: iso6mp41
+    creation_time   : 2025-06-25T09:44:26.000000Z
+    encoder         : Google
+  Duration: 00:00:57.98, start: 0.000000, bitrate: 129 kb/s
+  Stream #1:0[0x1](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 128 kb/s (default)
+    Metadata:
+      creation_time   : 2025-06-25T09:44:26.000000Z
+      handler_name    : ISO Media file produced by Google Inc.
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
+  Stream #1:0 -> #0:1 (aac (native) -> aac (native))
+Press [q] to stop, [?] for help
+[libx264 @ 00000185d37b49c0] using SAR=1/1
+[libx264 @ 00000185d37b49c0] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
+[libx264 @ 00000185d37b49c0] profile High, level 3.0, 4:2:0, 8-bit
+[libx264 @ 00000185d37b49c0] 264 - core 165 r3223 0480cb0 - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=27 lookahead_threads=4 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=24 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=23.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to 'file:Kepzl6xLIeY_rosstelling.mp4.part':
+  Metadata:
+    major_brand     : dash
+    minor_version   : 0
+    compatible_brands: iso6avc1mp41
+    encoder         : Lavf63.1.101
+  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 480x854 [SAR 1:1 DAR 240:427], q=2-31, 24 fps, 12288 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.101 libx264
+      creation_time   : 2025-06-25T10:08:11.000000Z
+      handler_name    : ISO Media file produced by Google Inc.
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+  Stream #0:1(und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 128 kb/s (default)
+    Metadata:
+      encoder         : Lavc63.1.101 aac
+      creation_time   : 2025-06-25T09:44:26.000000Z
+      handler_name    : ISO Media file produced by Google Inc.
+frame=  344 fps=0.0 q=28.0 size=    1280KiB time=00:00:14.25 bitrate= 735.9kbits/s speed=28.2x elapsed=0:00:00.50    frame=  825 fps=799 q=28.0 size=    3328KiB time=00:00:34.33 bitrate= 794.1kbits/s speed=33.2x elapsed=0:00:01.03    frame= 1266 fps=820 q=28.0 size=    5120KiB time=00:00:52.66 bitrate= 796.4kbits/s speed=34.1x elapsed=0:00:01.54    [out#0/mp4 @ 00000185d5a06880] video:4754KiB audio:923KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.783221%
+frame= 1390 fps=825 q=-1.0 Lsize=    5722KiB time=00:00:57.98 bitrate= 808.4kbits/s speed=34.4x elapsed=0:00:01.68    
+[libx264 @ 00000185d37b49c0] frame I:15    Avg QP:18.35  size: 30465
+[libx264 @ 00000185d37b49c0] frame P:435   Avg QP:21.63  size:  7147
+[libx264 @ 00000185d37b49c0] frame B:940   Avg QP:25.64  size:  1384
+[libx264 @ 00000185d37b49c0] consecutive B-frames:  3.1% 15.7% 13.6% 67.6%
+[libx264 @ 00000185d37b49c0] mb I  I16..4: 20.4% 45.4% 34.2%
+[libx264 @ 00000185d37b49c0] mb P  I16..4:  4.1%  8.8%  2.0%  P16..4: 32.2% 11.5%  5.0%  0.0%  0.0%    skip:36.3%
+[libx264 @ 00000185d37b49c0] mb B  I16..4:  0.3%  0.5%  0.1%  B16..8: 29.8%  3.3%  0.5%  direct: 0.6%  skip:64.8%  L0:42.4% L1:51.1% BI: 6.5%
+[libx264 @ 00000185d37b49c0] 8x8 transform intra:56.5% inter:60.2%
+[libx264 @ 00000185d37b49c0] coded y,uvDC,uvAC intra: 45.4% 49.3% 12.1% inter: 6.5% 5.6% 0.4%
+[libx264 @ 00000185d37b49c0] i16 v,h,dc,p: 25% 20% 12% 44%
+[libx264 @ 00000185d37b49c0] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 30% 20% 20%  4%  5%  6%  5%  5%  5%
+[libx264 @ 00000185d37b49c0] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 27% 20% 13%  5%  9%  8%  7%  6%  5%
+[libx264 @ 00000185d37b49c0] i8c dc,h,v,p: 50% 20% 20% 10%
+[libx264 @ 00000185d37b49c0] Weighted P-Frames: Y:0.5% UV:0.5%
+[libx264 @ 00000185d37b49c0] ref P L0: 63.2% 17.1% 14.5%  5.2%  0.0%
+[libx264 @ 00000185d37b49c0] ref B L0: 88.0% 10.4%  1.6%
+[libx264 @ 00000185d37b49c0] ref B L1: 97.1%  2.9%
+[libx264 @ 00000185d37b49c0] kb/s:672.34
+[aac @ 00000185d5d8bb80] Qavg: 683.620
+[download] 100% of    5.59MiB in 00:00:02 at 2.39MiB/s

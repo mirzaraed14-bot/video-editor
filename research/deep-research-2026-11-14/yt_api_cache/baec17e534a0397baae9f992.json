@@ -1,0 +1,861 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "ixFxFuzXyZKpE4Ufq2oab1kaNdw",
+  "nextPageToken": "Z2V0X3JhbmtlZF9zdHJlYW1zLS1Dc0lCQ0lBRUZSZTMwVGdhdHdFS3NnRUkyRjhRZ0FRWUJ5S25BZHRGVWdyeklNakx5azBIM0NMVEZLdGRWaVd3QUFNU2dmcXoybWkwQ05qVXU5NkZJc1FhaVpYZEJsQVBLb0JzOE5zSmd4UlpsSWF3Q0RaYTB1VHM0LWc4ZmpReEFQYThGdWNXOVpxWU5LUHNLaUFKeG5Nd2pLUUI3Vk5MeXVJYUZGRWwtb2gyMElCM1NFQy1xWWNFLWxPREN4S0I1ajFLc1FOLVRHV0NRaUg4c0lvd2w1ZzdSQkFqRXgzdThOdFF5QkNrSWpCTWI5U0ljb0J4TmR1eEhTbWpZdlZxbVJJUEVCa1NCd2lGSUJBT0dBRVNCUWpBSUJnQUVnVUloaUFZQUJJRkNJZ2dHQUFTQlFpb0lCZ0FFZ1VJaVNBWUFCSUhDSWNnRUFFWUFCSUhDSVFnRUJrWUFSSUZDTHNnR0FCUUFGZ0I=",
+  "pageInfo": {
+    "totalResults": 25,
+    "resultsPerPage": 25
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "WWwFuE4utuMLs50dqrEtjciwCd8",
+      "id": "Ugz0GURmHq9ZHgPN0hd4AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "p-YJ2P20sXiLOwMlM4LO6vqvRjc",
+          "id": "Ugz0GURmHq9ZHgPN0hd4AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "Who even voted trevor as a mayor 🥀😭✌️",
+            "textOriginal": "Who even voted trevor as a mayor 🥀😭✌️",
+            "authorDisplayName": "@Pollos1009",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/tMFFb17LsraJftVuVlDuY5Hbyi9aXnC_x3N_pYgCWB9yNN_a3fl3Eb2-fxvHJyWSsiwSKNB7=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Pollos1009",
+            "authorChannelId": {
+              "value": "UClHsjzD8ONw5qzdfK5ADsSw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 24279,
+            "publishedAt": "2026-11-19T12:27:40Z",
+            "updatedAt": "2026-11-19T12:27:40Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 190,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "rcW7PXhOaeGHJE3G_GWmmy8U0kQ",
+      "id": "Ugwo6zX3pMWAjYEPIHF4AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Sgvi5EFl4nFRXgqE2c_1UFqYsEA",
+          "id": "Ugwo6zX3pMWAjYEPIHF4AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "Well, ending C is officially canon, all the boys survived then.",
+            "textOriginal": "Well, ending C is officially canon, all the boys survived then.",
+            "authorDisplayName": "@dakotasherman632",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mv2QGOZvXkZiv3HfQgSguQ9y8s9MITA5a6BFLF6UU=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@dakotasherman632",
+            "authorChannelId": {
+              "value": "UCljkgIqlVkLhmb7MC2YqOig"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 25467,
+            "publishedAt": "2026-11-19T12:44:22Z",
+            "updatedAt": "2026-11-19T12:44:22Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 146,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Q20d0vnqRFiU6SmlBZvPOzghqSA",
+      "id": "Ugzii8qGFJly94Hz94J4AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "z90eAhrdWP9pEVrwZ7y4Y_E7lr0",
+          "id": "Ugzii8qGFJly94Hz94J4AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "Trevor got into witness protection and became mayor is my new head Canon for now.",
+            "textOriginal": "Trevor got into witness protection and became mayor is my new head Canon for now.",
+            "authorDisplayName": "@Preston_TG",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/sWE5L-v8etNN8roGhE8kf1G8pXf5ssLc7QIjhKXFBH91BQS_qcscNfeFwMtJLiIZ6EFFsnEn=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Preston_TG",
+            "authorChannelId": {
+              "value": "UCMPkgfUHXi5_3Ss36y79OTw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1178,
+            "publishedAt": "2026-11-19T16:31:08Z",
+            "updatedAt": "2026-11-19T16:31:08Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 10,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "hhiNCzeUugzTP_hBOZ4614l-loY",
+      "id": "UgworSs8H94G9fohcXV4AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "kJAk8_2cS70GtvOOJN-m5wNgBNE",
+          "id": "UgworSs8H94G9fohcXV4AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "He sounds like a civilized gentleman",
+            "textOriginal": "He sounds like a civilized gentleman",
+            "authorDisplayName": "@manchild1224",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/4rRuhrp9e2R1WbHCWf-wu1fnIuVnW3Kzu-yWQUZW-bTYp95SGBjewqcc5w7tI8AVvOClwTav=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@manchild1224",
+            "authorChannelId": {
+              "value": "UC74ixTRVrnpFesTM1ggTTPg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1044,
+            "publishedAt": "2026-11-19T12:44:29Z",
+            "updatedAt": "2026-11-19T12:44:29Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "49jqd_OTIbejun4dzSXrePuwcEk",
+      "id": "Ugy4m-k_K-Hpa67XmH94AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "eI4L2g9cFfIrCBCKkyBa7Ajj2b8",
+          "id": "Ugy4m-k_K-Hpa67XmH94AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "I can't believe it how Trevor is became as a Mayor of Vice City",
+            "textOriginal": "I can't believe it how Trevor is became as a Mayor of Vice City",
+            "authorDisplayName": "@amirbuser2005",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kB8WwOONLNljH6JvWh6WrHOiWUsuYlrfTPRwieYfCLnBSyNG6YEg8M-JeWf0OPTox_3Zs=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@amirbuser2005",
+            "authorChannelId": {
+              "value": "UCxOYjULjom5NkpZXMho6gdg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 7958,
+            "publishedAt": "2026-11-19T12:26:36Z",
+            "updatedAt": "2026-11-19T12:26:36Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 39,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "mfDV7wwCKosR8tjSuCTOeyQnNMI",
+      "id": "Ugwz9-JVuoKHHMMgv0t4AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "HnwWVVASIas63Qjr2Ni2nwCJSHY",
+          "id": "Ugwz9-JVuoKHHMMgv0t4AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "0:33 TREVOR HE'S BACK🙌😈. Steve Ogg, thank you for Cameo",
+            "textOriginal": "0:33 TREVOR HE'S BACK🙌😈. Steve Ogg, thank you for Cameo",
+            "authorDisplayName": "@AaronSalvatore.",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/lpeX67kf0XF7OOSfuuqzR7K_hGb8Lgg8h-sM1pW9txu2DxxF21O7BRjCGOeHrcdlSbtH2f0sIw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@AaronSalvatore.",
+            "authorChannelId": {
+              "value": "UCB2xBfKUh7EKfReK5B_o9Ow"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 4043,
+            "publishedAt": "2026-11-19T12:43:15Z",
+            "updatedAt": "2026-11-19T12:43:15Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 20,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "p8J4XmBo5tEihcKpQd4kP_bqvnM",
+      "id": "UgyIalTqR6kF8S0oV_B4AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "G16q-gSROgy_w9EGlvTR_3XeutQ",
+          "id": "UgyIalTqR6kF8S0oV_B4AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "Definitely SOUNDS like Steven ogg. Lmaooo",
+            "textOriginal": "Definitely SOUNDS like Steven ogg. Lmaooo",
+            "authorDisplayName": "@UnCreativeDeconstructionism",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/O6fUzJjLWAVAZckfytcloYuvigN-johixoMXvNaL81Qo1qTsKCvicrrqBTUSTK2ha0eWxBZInw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@UnCreativeDeconstructionism",
+            "authorChannelId": {
+              "value": "UC9FFjyVXf2Wa-BKem-1qRiA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 7328,
+            "publishedAt": "2026-11-19T12:07:39Z",
+            "updatedAt": "2026-11-19T17:48:29Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 72,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Epvrbs451agex2hiSAlG4UzjGGA",
+      "id": "Ugzl7eBGJ59cBF5OPJ54AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "0f1lo0vEDQkfI1skm2yyIOBq-NA",
+          "id": "Ugzl7eBGJ59cBF5OPJ54AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "I guess Trevor got himself a new identity as a mayor.",
+            "textOriginal": "I guess Trevor got himself a new identity as a mayor.",
+            "authorDisplayName": "@theneounknown1343",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kLYuaeQrYdla8X5mo7xZmUXFEc_onFvYtfMTdfpJC-NQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@theneounknown1343",
+            "authorChannelId": {
+              "value": "UC-ShYrEu7WZm4L_Ue9bc4SA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 499,
+            "publishedAt": "2026-11-19T13:44:28Z",
+            "updatedAt": "2026-11-19T13:44:28Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 3,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "ilSpRrDYHZaJQn89nN0ZMo6m0yg",
+      "id": "UgwR7QBDDL4gBqQgWsB4AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "mR4t57wiZDaE4Y5caw3zmlOTHNA",
+          "id": "UgwR7QBDDL4gBqQgWsB4AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "So ending C is the canon",
+            "textOriginal": "So ending C is the canon",
+            "authorDisplayName": "@templedrive2",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/VfGeTOd2VNQsp5zmkOR0ydY1ug4DEl9jXtjEg-jRZ5G6sc_VZotLCDbRcnPR4iYqsAfT3dHwoB8=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@templedrive2",
+            "authorChannelId": {
+              "value": "UC6kojeL8Vf3g9DrxKc8j_oQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 11805,
+            "publishedAt": "2026-11-19T12:07:23Z",
+            "updatedAt": "2026-11-19T12:07:23Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 102,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "ROX2PfaJ7pRLuifP5QAbi3f9WAI",
+      "id": "Ugz5lkXeUEGgwVKe6E14AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "0GjHgQ5r-d-FtGRfuDFH7fKmUM0",
+          "id": "Ugz5lkXeUEGgwVKe6E14AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "Steven Ogg is now the John Ratzenberger of Rockstar Games",
+            "textOriginal": "Steven Ogg is now the John Ratzenberger of Rockstar Games",
+            "authorDisplayName": "@av.makoraph",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/KVRKPugzv0_rJq0_n5FPGwTebPdRWyHxL-pyBj9eX2gK4jqDOQh0_PsS8TZ8GTThQAz2nx-U7w=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@av.makoraph",
+            "authorChannelId": {
+              "value": "UC8hiNwBJQReezbybUWUgxig"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 607,
+            "publishedAt": "2026-11-19T13:07:04Z",
+            "updatedAt": "2026-11-19T13:07:04Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 9,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "xm4WTN99jJhJmaSM18vP7Ga2Q80",
+      "id": "UgzC5Gkp_V_es9GNhGZ4AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "kSk_qly9pbdEh57puxfabk5reQk",
+          "id": "UgzC5Gkp_V_es9GNhGZ4AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "Trevor is definitely Alive",
+            "textOriginal": "Trevor is definitely Alive",
+            "authorDisplayName": "@kingcallumjessislipwinners9388",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/fyA3hjFoukrhhhMc_CLws9_IisVh4zirfsk7mI_cd6G0S33prIA9cdjBUOyACFWnx0VXa7zFyw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@kingcallumjessislipwinners9388",
+            "authorChannelId": {
+              "value": "UCVEbcXR3vISrDC-8FNgL3Wg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 6495,
+            "publishedAt": "2026-11-19T12:10:46Z",
+            "updatedAt": "2026-11-19T12:10:46Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 22,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "OQuBWAbYD6yn4Cso5PPV407D_IA",
+      "id": "Ugz8L1ozp-ogCEDSVVt4AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "fLXu4qL9Xvv6r0qexJPqXPeLOig",
+          "id": "Ugz8L1ozp-ogCEDSVVt4AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "How hearing Big smoke on radio when you're doing the casino part in GTA San Andreas felt like:",
+            "textOriginal": "How hearing Big smoke on radio when you're doing the casino part in GTA San Andreas felt like:",
+            "authorDisplayName": "@uttu2562",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/hzLCf7Pp2niKx8mrvDNV0RwhhBKO-N7dTwxgx74BK7Y6hKVgrk8VpBFufREEc7WH4QY3PkFANw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@uttu2562",
+            "authorChannelId": {
+              "value": "UCw4ygCTAin1Xs63nUmQuwRw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 54,
+            "publishedAt": "2026-11-19T16:02:12Z",
+            "updatedAt": "2026-11-19T16:02:12Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "SXQ05JSgv5hJVG98Z1ZN_6W2xcU",
+      "id": "Ugx_QJ5WRi95uY15-o94AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "8zHjepPuqmsrunuGMvMvHYIGNJ4",
+          "id": "Ugx_QJ5WRi95uY15-o94AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "Fun easter egg. But I like how this also implies that Trevor may have also forged new identity and become mayor at some point after GTA V. Can you imagine Trevor as mayor..... 😅😅",
+            "textOriginal": "Fun easter egg. But I like how this also implies that Trevor may have also forged new identity and become mayor at some point after GTA V. Can you imagine Trevor as mayor..... 😅😅",
+            "authorDisplayName": "@shariqhasan6220",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/TxiD2PjwXwDCtJrgnj6N4RotmjsDRSH1TNlwoPVitwLkJ0FcS2z-aJ2XbHMinarD7j41RW_G=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@shariqhasan6220",
+            "authorChannelId": {
+              "value": "UCOmlOx5JEFIhPKFFM4MTzHA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1064,
+            "publishedAt": "2026-11-19T12:09:59Z",
+            "updatedAt": "2026-11-19T12:09:59Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 11,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "qVOFAiybeW4niNq4ItSsxek2a-I",
+      "id": "Ugzlol9nzqk2cshRr1J4AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "39vm79KCUaESFoRUKVCbCNR08Ik",
+          "id": "Ugzlol9nzqk2cshRr1J4AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "That \"YOOO\" was from the soul",
+            "textOriginal": "That \"YOOO\" was from the soul",
+            "authorDisplayName": "@harriscatbob8656",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lTjD4m_QgS8ntZmZniqkogbSJv-MtSJSaLfdvrr3ysNoU=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@harriscatbob8656",
+            "authorChannelId": {
+              "value": "UCsDO0vPgC-IUeFkx4DLeUDw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 28,
+            "publishedAt": "2026-11-20T05:39:45Z",
+            "updatedAt": "2026-11-20T05:39:45Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "FncCuwkxYXyG-YAwJrV9LL6-SIo",
+      "id": "Ugz-KNdRN3_0irFB_Vp4AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "PAlFrWNkiKOzzSTpvzO-J0RBCS4",
+          "id": "Ugz-KNdRN3_0irFB_Vp4AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "Could be Steven Ogg, but that's not Trevor he's voicing. It's some Mayor.",
+            "textOriginal": "Could be Steven Ogg, but that's not Trevor he's voicing. It's some Mayor.",
+            "authorDisplayName": "@fedorahmormont1310",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kWunRTxN62bno9cmlQMbnPox3TTLhaueBuOdcVtLBP6w=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@fedorahmormont1310",
+            "authorChannelId": {
+              "value": "UCBE1Xg5sw6odk4cnzR7s0nw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2295,
+            "publishedAt": "2026-11-19T12:12:28Z",
+            "updatedAt": "2026-11-19T12:12:28Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 36,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "s2uONb_MQVBJrAKcLwOzJF2o_M4",
+      "id": "Ugxzf_AcRPz4qNOuk0Z4AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "T7AK5d8-Buh9gH7KPtLBY1jslWg",
+          "id": "Ugxzf_AcRPz4qNOuk0Z4AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "This Trevor sounds like he read Crime and Punishment",
+            "textOriginal": "This Trevor sounds like he read Crime and Punishment",
+            "authorDisplayName": "@withersoldier9897",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/isQfwjO8HU0R_xAh84ecACMIJuY3Wuv423k9_Kj4Av8KqruiFHPEKnGIr8HUlZ8uEyz4MAi3BLQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@withersoldier9897",
+            "authorChannelId": {
+              "value": "UCyg_Z9I2Ct9eaFZ3S39ncMA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 86,
+            "publishedAt": "2026-11-19T14:08:55Z",
+            "updatedAt": "2026-11-19T14:08:55Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Wh8lo0D3nGJqUQV7W_b7pCX2lNI",
+      "id": "UgwY7JsE2sR65PC9m8t4AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "IGu2Glk_wRI2qEZRChjArzBT28U",
+          "id": "UgwY7JsE2sR65PC9m8t4AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "Thank god Franklin defaulted his ending too ending C",
+            "textOriginal": "Thank god Franklin defaulted his ending too ending C",
+            "authorDisplayName": "@Thekingyt5",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/riWltyFRbeGU8i5lETDFYmoPgjNWeTTPLA6FKp2rHeZyhVJtdW0Du6RANbXri8bgemKTZJja=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Thekingyt5",
+            "authorChannelId": {
+              "value": "UC-_tBmQfCzpRAIHGEJqDmcA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 280,
+            "publishedAt": "2026-11-19T12:51:25Z",
+            "updatedAt": "2026-11-19T12:51:25Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 3,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "KAQUcwTY4I0YMmd4NeCH5lOhqfU",
+      "id": "UgwKVphYOVbc38AWGE14AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "o3fGQ82tXD6ZD-umBJsX9GF1oEo",
+          "id": "UgwKVphYOVbc38AWGE14AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "Imagine if Trevor managed to become mayor by intimidating Madrazzo for a favour lol.",
+            "textOriginal": "Imagine if Trevor managed to become mayor by intimidating Madrazzo for a favour lol.",
+            "authorDisplayName": "@datemasamune2904",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kWMcexAT6BD2FpaznEa3wBwgQLohBUhW-PuKQELV2kWg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@datemasamune2904",
+            "authorChannelId": {
+              "value": "UCdP8tJLLMuMOoJosmG2SrVQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 116,
+            "publishedAt": "2026-11-19T13:58:52Z",
+            "updatedAt": "2026-11-19T13:58:52Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "i08I1tqjXNFdzgsX5larM9KEZ1M",
+      "id": "Ugwxr-qSP3R_nLpbAgV4AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Eow3XYu3vJVryIP7DEJsBqJ1Q48",
+          "id": "Ugwxr-qSP3R_nLpbAgV4AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "its either steven or a good impression, just like that guy in rdr 2 epilogue",
+            "textOriginal": "its either steven or a good impression, just like that guy in rdr 2 epilogue",
+            "authorDisplayName": "@Laritis07",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/je9xnU2Rrl6t3E0f1lXqTuVTK5DRonsbUG-OpYi0QrVE9FvJg6nqZ1Xmnn0otFoeCfXEmncZ9A=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Laritis07",
+            "authorChannelId": {
+              "value": "UCTThpkYPxTVfDIVvDWHSo7w"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 456,
+            "publishedAt": "2026-11-19T12:01:51Z",
+            "updatedAt": "2026-11-19T12:01:51Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 12,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Zk3nop_aeQ1AmuEl9z3NzzgQw3Q",
+      "id": "UgzFtSyjlXasn5DD2RN4AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "retdfm-9vzWlBMCxh0TTl8DyxgM",
+          "id": "UgzFtSyjlXasn5DD2RN4AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "Looks like Madrazzo's wife fixed Trevor, thats why he retire in GTA online gave his friend take the bussiness",
+            "textOriginal": "Looks like Madrazzo's wife fixed Trevor, thats why he retire in GTA online gave his friend take the bussiness",
+            "authorDisplayName": "@Lukozzz234",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/6dPl9tq3iCM8jJvVpjX6n8DrK_MGq3XAG-FEf_9PnaiktT4DJKcKGhx3eaTxSN2pyJpjnVaa=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Lukozzz234",
+            "authorChannelId": {
+              "value": "UCLC86JHqnVUZiWEsr1UAWzA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 69,
+            "publishedAt": "2026-11-19T13:45:26Z",
+            "updatedAt": "2026-11-19T13:45:26Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "1oraChD_qo-aWjCq5P5cBPqtYsE",
+      "id": "UgybGbMFrN3VbD7Jyh14AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "pcOb8lGZymNgyUPXRPxtjTPaRVc",
+          "id": "UgybGbMFrN3VbD7Jyh14AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "HE’S ALIVE!!!!",
+            "textOriginal": "HE’S ALIVE!!!!",
+            "authorDisplayName": "@VoOne_The_Creator",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/HQNCyxW5SbXiIleDfzRrOpFX_LUFyNlbeGF5ZNVS9rgcObmqeQ1GY5KqXR2I23t4eJeLAFWP=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@VoOne_The_Creator",
+            "authorChannelId": {
+              "value": "UCl4u2Olt_6Yv3Z-ZZMTYIyA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 371,
+            "publishedAt": "2026-11-19T11:45:22Z",
+            "updatedAt": "2026-11-19T11:45:22Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 3,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "T5UnqA0KMcrQnS7RtR-6yBvVx0s",
+      "id": "UgzmUFMu2tnJXhe4x3R4AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "P5MAKmuz5p1ZzfHDjYXtuCFHj8w",
+          "id": "UgzmUFMu2tnJXhe4x3R4AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "It makes sense being him mayor in Florida. Because its fitting for him living there.",
+            "textOriginal": "It makes sense being him mayor in Florida. Because its fitting for him living there.",
+            "authorDisplayName": "@SeriousDragonify",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lBrbreHqtcOQDt_P1YFs4R3bM3jMS-uFO2He7jW3IOuA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@SeriousDragonify",
+            "authorChannelId": {
+              "value": "UCS8kCC9rJHPE-4Jp16aVmwg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 17,
+            "publishedAt": "2026-11-19T15:19:30Z",
+            "updatedAt": "2026-11-19T15:19:30Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "hejlg-TA5Mk3SE7plYimgyJS8j4",
+      "id": "Ugzdo5uUQtMeHGFYPeN4AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "HmMRfBcsujh_cEacxIXRiv6g-P0",
+          "id": "Ugzdo5uUQtMeHGFYPeN4AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "Is this really Steven Ogg? Remember him saying he is not interested in GTA 6 lol 😂",
+            "textOriginal": "Is this really Steven Ogg? Remember him saying he is not interested in GTA 6 lol 😂",
+            "authorDisplayName": "@backlandjbreaker24",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ZsgEKs6aNf_-Z-Xju1YADkpjZjt7nM3I3Bv8gpa93gnS4X4S6VDuacFPftBuIUU2Aki6f3IANqE=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@backlandjbreaker24",
+            "authorChannelId": {
+              "value": "UCzwISMGu5nFz_3t84lmUQww"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 376,
+            "publishedAt": "2026-11-19T11:53:05Z",
+            "updatedAt": "2026-11-19T11:53:05Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 20,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "1ZnsM9Q6Df-PXoPX9hkptj4kFqw",
+      "id": "UgyIawiCX08XOX4Z_8F4AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "oaMJvKnBGvMSXVC0Qgi5jygblh0",
+          "id": "UgyIawiCX08XOX4Z_8F4AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "it´s probably the same guy who voiced Laramie in RDR2,people also taught he was played by Steven Ogg",
+            "textOriginal": "it´s probably the same guy who voiced Laramie in RDR2,people also taught he was played by Steven Ogg",
+            "authorDisplayName": "@mr.andrew7820",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/LP_It5Apf1349SyqqawxFXL15uYPH8RcDaoA4Xi6vEi_ouvZaYtKvwruQMjMj23vUZZFleRNKw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@mr.andrew7820",
+            "authorChannelId": {
+              "value": "UCl33Zyb29Vt2CXmqA_byj-w"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 9,
+            "publishedAt": "2026-11-19T14:58:47Z",
+            "updatedAt": "2026-11-19T14:58:47Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "w9Ygm5oRUB9FncHqDj0lRslLt7k",
+      "id": "Ugw3cnkFlsBPtl_WluB4AaABAg",
+      "snippet": {
+        "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+        "videoId": "1a1xzIdZdA8",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "DiPu4x4Nz9a16-D2Gz_0td0T1f0",
+          "id": "Ugw3cnkFlsBPtl_WluB4AaABAg",
+          "snippet": {
+            "channelId": "UC8JyoMq5xPYjlM0VZ2zftZA",
+            "videoId": "1a1xzIdZdA8",
+            "textDisplay": "dude ur loud ass voice jumpscared me 😂😂😂",
+            "textOriginal": "dude ur loud ass voice jumpscared me 😂😂😂",
+            "authorDisplayName": "@DBS_WATER",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/8kU_1H-o5vv2J7Fkw2dppwhYyAHWzi7iGoUABfTCtR6L5i3tyd2t2t1pT9BcF70Emuf04XmQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@DBS_WATER",
+            "authorChannelId": {
+              "value": "UCbeMz8xd5C8RmDYy2KQKyag"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 45,
+            "publishedAt": "2026-11-19T12:32:42Z",
+            "updatedAt": "2026-11-19T12:32:42Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "1p17dJbIYhqtEx6VTQZi1KgX9R8",
+  "regionCode": "PK",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 1
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "atzJdHXZrBMOAfeINo7LQeFV-Ss",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "qtA5qac87AY"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-02T03:52:47Z",
+        "channelId": "UC0Xr4QYAHiJC9ffUpd1kJZA",
+        "title": "He Died Worth $150 Billion… But Lived in a $31,500 House 🕯️#RIP #shorts #OracleOfOmaha",
+        "description": "Warren Buffett, the Oracle of Omaha, passed away on Dec 1, 2026 at 96. He bought his first stock at 11, made 99% of his wealth ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/qtA5qac87AY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/qtA5qac87AY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/qtA5qac87AY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/qtA5qac87AY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/qtA5qac87AY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/qtA5qac87AY/sardefault.jpg",
+            "width": 1080,
+            "height": 1920
+          }
+        },
+        "channelTitle": "Munish Sharma",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-02T03:52:47Z"
+      }
+    }
+  ]
+}

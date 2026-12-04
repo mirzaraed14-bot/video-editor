@@ -1,0 +1,31 @@
+2026-12-03 09:48:24 VOD 2946220229 Audio_Only section 8:25:00-9:15:21 rc=0
+2026-12-03 09:54:55 clip MushyRamshackleWaterFunRun rc=0
+2026-12-03 09:55:21 clip BumblingHardSnakeBigBrother rc=0  PACE SLIP: 26 s after the previous pull (not 180 s); no error
+2026-12-03 10:02:25 yt-dlp -q --no-warnings -f 1080p60/720p60/best --download-sections *32860-33321 -o nickvod_2946220229_v32860-33321.mp4 https://www.twitch.tv/videos/2946220229
+2026-12-03 10:03:45 rc=0
+2026-12-03 10:06:45 yt-dlp -q --no-warnings -f 1080p60/720p60/best --download-sections *31040-31100 -o nickvod_2946220229_v31040-31100.mp4 https://www.twitch.tv/videos/2946220229
+2026-12-03 10:07:03 rc=0
+2026-12-03 10:10:04 yt-dlp -q --no-warnings -f 1080p60/720p60/best --download-sections *31820-31930 -o nickvod_2946220229_v31820-31930.mp4 https://www.twitch.tv/videos/2946220229
+2026-12-03 10:10:27 rc=0
+2026-12-03 10:13:27 yt-dlp -q --no-warnings -f 1080p60/720p60/best --download-sections *32210-32320 -o nickvod_2946220229_v32210-32320.mp4 https://www.twitch.tv/videos/2946220229
+2026-12-03 10:13:54 rc=0
+2026-12-03 10:16:54 yt-dlp -q --no-warnings -o nick_tw_ggGranny_3454637627.mp4 --write-info-json https://www.twitch.tv/nickeh30/clip/SaltySleepyArugulaHotPokket-Lqltxkd1iZTAVJXP
+2026-12-03 10:17:03 rc=0
+2026-12-03 10:20:03 yt-dlp -q --no-warnings -o nick_tw_execMethod_2607255472.mp4 --write-info-json https://www.twitch.tv/nickeh30/clip/RockyArtsySkirretPeteZarollTie-HdDMGMUKX43uNkCS
+2026-12-03 10:20:12 rc=0
+2026-12-03 10:23:12 yt-dlp -q --no-warnings -o nick_tw_nickCrazy_1730676914.mp4 --write-info-json https://www.twitch.tv/nickeh30/clip/BeautifulEnergeticBottleKappaRoss--Ga9p90VSOmJyxhr
+2026-12-03 10:23:20 rc=0
+2026-12-03 10:26:20 yt-dlp --flat-playlist --print %(id)s|%(title)s|%(duration)s|%(view_count)s|%(timestamp)s https://www.twitch.tv/nickeh30/videos?filter=archives&sort=time
+2026-12-03 10:26:22 rc=0
+2026-12-03 10:29:22 yt-dlp -q --no-warnings -f 1080p60/720p60/best --download-sections *31225-31290 -o nickvod_2946220229_v31225-31290.mp4 https://www.twitch.tv/videos/2946220229
+2026-12-03 10:29:40 rc=0
+2026-12-03 10:49:34 yt-dlp -q --no-warnings --skip-download --print %(id)s|%(timestamp)s|%(upload_date)s|%(duration)s|%(title)s https://www.twitch.tv/videos/2946220229
+2026-12-03 10:49:37 rc=0
+2026-12-03 12:12:46 yt-dlp -q --no-warnings --skip-download --print %(id)s|%(uploader)s|%(timestamp)s|%(upload_date)s|%(duration)s|%(title)s https://www.twitch.tv/videos/2944715192
+2026-12-03 12:12:49 rc=0
+2026-12-03 12:15:49 yt-dlp -q --no-warnings -f 1080p60/720p60/best --download-sections *1520-1580 -o valkvod_2944715192_v1520-1580.mp4 https://www.twitch.tv/videos/2944715192
+2026-12-03 12:16:06 rc=0
+2026-12-03 13:06:36 yt-dlp --no-warnings --flat-playlist --print %(id)s|%(title)s|%(duration)s|%(view_count)s|%(timestamp)s|%(url)s https://www.twitch.tv/xqc/clips?filter=clips&range=7d
+2026-12-03 13:06:50 rc=0
+2026-12-03 13:09:50 yt-dlp --no-warnings --flat-playlist --print %(id)s|%(title)s|%(duration)s|%(view_count)s|%(timestamp)s|%(url)s https://www.twitch.tv/caseoh_/clips?filter=clips&range=7d
+2026-12-03 13:09:59 rc=0

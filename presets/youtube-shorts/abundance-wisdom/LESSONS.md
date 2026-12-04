@@ -4,6 +4,22 @@ One entry per thing a job taught. Newest first. Numbers belong in [README.md](RE
 procedure in [PLAYBOOK.md](PLAYBOOK.md).
 
 
+## 2026-12-02 · Buffett "Buffett Still Called For Charlie" STOP 2 v1 REJECTED by Affan (lesson → change made → file)
+His words (to the STOP 2 session, verbatim excerpt): "Why did you include the bit where ... the text at the beginning warren Buffett dies at 96 who the **** asked ... the position keyframe left to right ... looks absolutely horrible ... there are pretty much no zooms the video is all pixelated there's so much noise in it and there is no morphing of between the captions ... it goes fast at the beginning and then it slows down really nice and easy ... the Charlie and Warren overlay is placed so that the captions are on top of them ... these are beginner mistakes ... you have the whole damn MD file plethora of content".
+- **A STOP 2 built from his walkthrough carries ONLY what he asked for, plus the house kit.** The hub's hook card "WARREN BUFFETT / DIED AT 96" was not in his Tella, and the build kept it → v2 removed it and its SFX cue → `stop2/build/make_timeline.py` (`HOOK` off). Rule: hub brief items his walkthrough does not mention are LEFT OUT and asked about in the note, never built → the hub's STOP 2 briefs.
+- **A position slide is EASE-OUT: fast in the first frames, then a long soft settle.** v1 used smoothstep (slow-fast-slow, peak mid-move) → v2 `_eo(u, p=3)` with the scale keyed with the position, gated on the export by `qa_p1.py` (peak <= 3 frames after the start, never rises after) → `stop2/build/stage_a.py`, `qa_p1.py`.
+- **Zooms follow README § 3 depths, never a gentle cap.** v1 capped every push at ~9 % (copied from Bonnie) → v2 depth table, floor 0.75, face pivot → `make_timeline.py` (`depth_for`, `DEPTH_FLOOR`).
+- **The CapCut caption morph pass is part of every AW Short.** v1 skipped it ("no morphing between the captions") → v2 runs `captions/capcut_pass.py` → `stop2/captions/`.
+- **Pixelation = Topaz Iris x2 on the face shots: house engine, not an optional extra.** CNBC 1080p shown at 178-237 % is soft and noisy. v1 and v2 skipped Topaz: the STOP 2 brief said "no Topaz unless he says so"; that was the brief's own rule, not his. Change: the hub told v3 to run it (local Topaz, no credits; a watermark test frame first) → HUB.md DELIVERY GATE item 1 already lists Topaz.
+- **Captions never sit on an overlay's faces.** v1 had the captions over Charlie and Warren → v2 lifts both overlays 140 px, so the mouths sit above the caption line → `make_timeline.py` `OV_LIFT`.
+- **Hub lesson: gate item 1 (STYLE) comes first and fails on sight.** The hub passed v1 on sync, captions and a frame sheet, while it had no Topaz and no CapCut pass, both named in DELIVERY GATE item 1. He had already rejected it. Change: the hub checks the engine list (Topaz, head lock, AE grade, glow bars, CapCut pass, README zoom depths, ease-out slides) BEFORE any measurement, and a missing item = FAIL → HUB.md § HUB DELIVERY GATE.
+
+## 2026-12-02 · Bonnie "Movie Ginny Wasn't Her Fault" hub request → v6 (lesson → change made → file)
+- An official YouTube SHORT of a film scene has burned-in subtitles, and the subtitle IS the line the actor speaks: inpainting it hides the text but her lips still move under Bonnie's voice → use the official FULL SCENE upload (no subtitles, 4K AV1 available) instead → `projects/bonnie-ginny-not-her-fault/dl_v6.sh` (`7qoHfKa-3pI`, 0-110 s).
+- Check a "silent" window's mouth on a 0.4 s sheet before choosing it: the first DH1 window I picked (film 20.10 s) had her lips moving, the second (42.30 s) had Harry's face filling half the band → rejected, the later part of the first shot used → `build/overlay_pick.py` SPEC comments.
+- Face-size consistency across overlays: `k='auto'` sets the scale from the YuNet median face height to a fixed 580 px in the band, so a 4K source and a 1080p Iris x2 source look equally tight.
+- The Christmas at the Burrow full scene (HBP) keeps Ginny small and in the dark until its last seconds: not a source for a tight overlay.
+
 ## 2026-12-01 · Bonnie "Movie Ginny Wasn't Her Fault" hub delivery gate → v5 (lesson → change made → file)
 - Two captions started > 0.1 s after the voice (#3 "be seen as", #21 "much change in"): the −4-frame plan shift was a median, not per caption → moved those two boundaries 5 and 6 frames earlier (first visible 133 → 128, 890 → 884 in the CapCut layer) → `projects/bonnie-ginny-not-her-fault/captions/shift_v5.py`. Check the CapCut layer's FIRST VISIBLE frame (ink-count drop) per caption, not the plan start (it is plan + 6 frames).
 - The caption pop curve depends on the caption's duration → moving one boundary re-animates both neighbours slightly; the PSNR diff shows visible change only 2.10-2.30 s and 14.70-15.02 s. A v5 re-run needs only the caption layer, the finish chunks that contain it and the export (stage A untouched).
@@ -1980,3 +1996,62 @@ Source: `projects/travis-ch1-reactions/BRIEF-v7-REVIEW.md` (16 notes, resolved a
 - **We locked BEST Dad at ≈120K (pitch) and 150-300K (his cut); it did 607K.** Both locks marked it down for "~25 s of our own 5.1M", by the PITCH-CHECKLIST § 3 entry tax, which conflicts with G4 (prior virality is PROOF). It was 67 % reused words from our own 651K and 5.1M and held 0.93x of the 651K. → § 3 now treats our own words 3+ months old as proof when the payoff is new, and re-locks after his cut (`PITCH-CHECKLIST.md` § 3, `research/aw-mj-2026-11-27/TEARDOWN-v2.md` § 3).
 - **His cut made the winner:** -37 %, two beats dropped, and the child-Paris ending added, which is the line the top comments quote. → No lock was ever made on his ending; § 3 now asks for one (`PITCH-CHECKLIST.md`).
 - **"Wound then warmth" alone doesn't win** (Told His Sister has it, 120K). The sharper form, "the victim breaks the cycle and the next generation testifies", has n = 1. → Kept as a hypothesis in TEARDOWN-v2 § 5, not as a rule.
+
+## 2026-12-03 · MJ viral angle: the Balcony Baby lead REJECTED ("nop not it") (lesson -> change made -> file)
+- **Affan rejected "Michael Jackson's Balcony Baby Now 🥹" (locked 150K / ~18 %) with "nop not it", no reason.** The same balcony pick had already reached him on 30 Nov (130K / 15 %, `research/aw30-mjspeed/emo/PITCH-balcony.md`) and was not picked. The research session led with it again and the hub relayed it, saying only "what's new is the Berlin join". No reason was given, so it stays data, not a rule. -> Before relaying a lead, the hub checks it against the pitches he already passed on; one he passed on goes in as a backup at most, never the lead (`HUB.md` 3 Dec).
+- **His redirect went straight to his own method:** "search ig for viral bits so we can make an extended story by gathering yt bits". The 500K+ winners teardown (`WINNERS.md`) gave the base rates; the pick he wants comes from Instagram-proven bits stitched into one longer story. -> aw-mj-viral round 2 runs it (`research/aw-mj-viral-2026-12-02/work2/`; memory `project-instagram-beat-mining`).
+
+## 2026-12-03 · News anchors: cut on whole sentences (lesson -> change made -> file)
+- **A tight cut inside an anchor's sentence can turn "X is reporting" into a confirmation.** aw-mj-viral v1.1 cut Fox's Shepard Smith mid-sentence ("...are now reporting Michael Jackson has died..." runs into "Fox News cannot..."), so the cut said more than Fox did. Change: anchor beats are cut on whole sentences, and only a line that itself says "confirm" is used as a confirmation; v1.2 uses CNN's own "CNN can now confirm from the LA coroner..." (`research/aw-mj-viral-2026-12-02/SEQ-last-tour.md`; `HUB.md` 3 Dec).
+
+## 2026-12-03 · "He Saw Her On TV" v1: the AW grade flashed the faces out on a white studio backdrop (lesson -> change made -> file)
+- **Affan: the video looks good, the colour grading does not: Caine's face "is so white that is literally blending in with the background"; and in the Morgan Freeman shots "show his black skin not whiten it out"; faces should look "nice and organic".** Measured on the delivered files (`projects/caine-saw-her-on-tv/renders/grade_v2_check.txt`): under the AE stack the backdrop beside Caine's head was 8-37 levels DARKER than their skin and up to 52 % of the sampled skin was clipped; Freeman's cheek rose from Y 127 / 140 (source) to 149 / 168. Feeding the stack deeper input (gamma 1.5, sat 1.08, test stills) turned both faces red. -> v2 TRIED a skin-selective grade instead of the AE stack on the interview shots only (`build/finish.py` `grade_skin`, timeline `skin_grade`, values in `build/make_timeline.py` SKIN): backdrop 31-47 levels lighter than Caine's skin, 0 % clipped, Freeman 118 / 137. Photos and BBC news keep the AE stack. **His verdict on v2 is pending: not a rule yet.**
+- **Measurement for the next AW Short with bright faces or a white backdrop:** before delivery, run backdrop-minus-skin on the face shots (`build/verify_grade_v2.py` shows how); a negative number means the face is blending in, so fix it or say so.
+
+## 2026-12-03 · A streamer's own VOD can be found through a small clip (lesson -> change made -> file)
+- **Lesson:** a third-party reaction video (Nogla & Terroriser) carried Valkyrae's "I did talk to Nick... so chill and cool" line with no date. A YouTube search turned up a 367-view clip (`LuuxVeP1vR4`) whose description linked her own Twitch VOD at `?t=0h25m31s`. That gave the first-party 1080p60 source AND the exact date (29 Nov, ~22:10 UTC, during the run), which decided where the beat could sit in the Short.
+- **Change made:** when a streamer line is only found inside someone else's video, search for small clips of that line and read their descriptions for a `twitch.tv/videos/<id>?t=` link before settling for the locator.
+- **File:** `research/aw-nick-farewell-2026-12-03/SEQUENCE.md` (Vp row, v0.7); `tw/vod_2944715192_meta.txt`.
+
+## 2026-12-03 · MJ LAST Tour STOP 1: five build lessons (lesson -> change made -> file)
+- **Same-camera joins are measured on eye landmarks or SIFT, never the face box.** The YuNet face box misreads a tight close-up (Katherine at 250 %): the first "head lock" steered by it made a ~65 px jump. SIFT and eye landmarks agreed within 9 px and the final join measured 1 px / 4 px. -> Change: every head-lock or join check uses eyes/SIFT. -> File: `projects/mj-last-tour/premiere/match.py`, `eyes.py`, `proof/head_joins_eyes.jpg`.
+- **Run a whole-cut large-v3 pass on the joined audio BEFORE placing.** The research word files for the PHM hook (299.02-308.74) missed two stretches of talk inside the specced span (tl 2.7-3.9 "What are you setting up, though?", tl 5.9-7.5 "The main thing I love about touring is that", likely off camera). -> Change: research gates run large-v3 on the exact specced span (not only a wider window) before a hook is written as "words", and builds run the joined pass before the placement window. -> File: `projects/mj-last-tour/asr/joined.json`, RUN.md by-ear item 0.
+- **Source white flashes leave tails, and one can sit on a source camera change.** The brief named two PHM flashes; the build found a third at ~311.2 on the camera change, and checking corner luma (not only the centre) caught the tails. -> Change: flash hunts read per-frame luma in the corners over the whole span, and cover each flash plus its tail. -> File: `projects/mj-last-tour/proof/s1_flash_luma.json`, `s1_flash_covers.png`.
+- **Butt-joined mezzanine audio needs ~4 ms de-click ramps** at every kept clip edge (one MJ join clicked without them). Rolling an edge into a handle brings the dip with it: re-render instead. -> File: `projects/mj-last-tour/premiere/` mezz build, RUN.md § Audio.
+- **A SUBSCRIBE pill at y1392 lands on the chin of a 250 % close-up.** CTA 2 moved to y1582 over Katherine. -> Change: check each CTA's y against the face box of the shot under it before placing (README § 12 band still applies). -> File: `projects/mj-last-tour/premiere/cta_ph.py`.
+
+## 2026-12-04 · Nick Final Day STOP 2 (v4): hub gate lessons
+- **His hand-trimmed sequence is the edit.** The Tella showed 37.67 s, but the read-back said 37.233 s (he trimmed more afterwards). TELLA-1 guessed a reorder from one frame; the read-back showed none. -> Change: STOP 2 always starts with a read-only read-back by sequence id, and frame-read guesses are only cross-checks. -> File: `projects/nickeh30-final-day/premiere/READBACK-his-trim.md`.
+- **Topaz can damage two things the sync gate is blind to.**
+  - Chronos re-timed frames: 7 clips ran 1-2 f late; a sampled A/V check saw 4.
+  - The GRADE (per-channel pre-sharpen + LUT saturation, not Topaz) painted red, lipstick-like lips on all 19 face shots in v4; the hub caught it, and v5 makes the sharpen luma-only.
+  -> Change: a per-frame Topaz lag check, plus a lip/skin hue compare against the mezz on every face shot, before "built". -> File: `projects/nickeh30-final-day/v1/proof/tz_lag.tsv`; the hub's `lip_compare.jpg` (scratchpad).
+- **Two of his caption rules meet on a split Short.** The 12 Oct rule puts captions ON the split line; his Part 1/3 Tellas put ONE base between Nick's nose and lip. The v4 base y1012 sits just under the seam, not on it. -> Asked him (RUN.md defaults item 4). Log his answer here.
+
+## 2026-12-04 · MJ LAST Tour STOP 2: hub gate lessons
+- **The AE grade turns faces orange-red unless skin is levelled BEFORE it.** Katherine's cheek R/G was 2.21 against 1.74 at source.
+  - The build measured late, although the faces-organic rule makes it a first-stills default.
+  - `sat_level` desaturates the source's WHOLE picture, not only the skin.
+  - Same lesson as Nick v4 (lipstick from per-channel sharpen): every face is compared with its source on the first stills, before any render.
+  -> File: `projects/mj-last-tour/proof/report/skin_before_after.jpg`.
+- **Close-ups: check caption-over-face on the finish stills.** A letterbox from a WIDER crop of the source (Katherine, above her burned subtitle bar) reads better than synthetic pads.
+  - It was a reframe he did not ask for, so it is flagged, with "full frame" as the revert.
+  -> File: `projects/mj-last-tour/proof/report/katherine_before_after.jpg`.
+- **The finish pass can make a 1-shot close-up painterly** (O2 30.95-31.68, over-sharp skin and lips). The hub recommends easing the sharpen on close-ups by default; his call this time.
+  -> File: `projects/mj-last-tour/proof/report/o2_closeup_skin_fullsize.png`.
+
+## 2026-12-04 · MJ LAST Tour: the Paris 480p upscale, his two rejections
+- **His words** (typed in mj-last-tour-build; the hub verified them in the transcript):
+  - STOP 1, full Iris x4: her face looked "mashed up AI-ish".
+  - STOP 2, Proteus + raw source texture + grain: "the paris jackson video looks terrible so pixelated i said enhance it but preserve some of the human quality" (4 Dec 03:40 UTC).
+- **Lesson:** judge an upscale A/B AFTER the real grade, sharpen AND zoom, on more than one frame and in motion. On a ~280 kb/s 480p source:
+  - blending raw source texture back in re-adds the compression blocks;
+  - Sharpen 40 and grain enlarge them.
+- **Recipe now delivered, NOT yet confirmed by him:**
+  - Proteus (compression .9) base + 35 % luma detail from a gentle Iris on a de-blocked copy;
+  - chroma from Proteus, because full Iris moved her eye colour toward brown;
+  - on her shots only: PRE sharpen 0 and Sharpen 40 at half; grain .008 after the grade.
+  - Fine-detail shimmer fell to 44 % of the first export. It is clean but softer; Artemis read painterly.
+  -> Log his reaction here. If he likes it, it becomes the AW default for <=480p interview sources.
+  -> File: `projects/mj-last-tour/stop2/paris_v2_*.py`, `proof/report/paris_before_after*.{jpg,png,mp4}`.
+- **A better source beats any upscale:** `E:\Bullshit Folder\Henry\` holds Part 01 of that Paris interview in 1080p, but her lines are in Part 2, which the job has only at 480p. A 1080p Part 2 is worth one search when YouTube is clear.

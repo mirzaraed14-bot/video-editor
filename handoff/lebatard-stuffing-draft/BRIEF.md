@@ -1,0 +1,48 @@
+# BRIEF: The Dan Le Batard Show sample, Stan Van Gundy drafts STUFFING 2nd (Onyx, YouTube look)
+
+## ▶ STATUS 2026-12-02 ~09:45 machine-local time (main Sonnet 5.5 session): DONE, both files built and QC'd; NOT sent (the Onyx Editor session sends S7). Waiting only on Affan's review.
+- **Sample (final = build v5):** `outputs/lebatard-stuffing-draft.sample-yt.final.mp4`, copy `X:\Claude Projects\Exports\lebatard-stuffing-draft.yt.final.mp4` (md5 5b63b52fa2454c85d4daefcfdacf8364, both identical), 39.94 s, 1197 frames, 1080x1920 native 29.97, -12.1 LUFS / -1.7 dBTP, no music. Proof sheet `outputs/...sample-yt.proof-sheet.jpg`; v1-v4 kept in `outputs/`.
+- **Review (BEFORE/AFTER):** `review-ba/lebatard-stuffing-draft.review-ba.mp4`, copies `X:\Claude Projects\Exports\lebatard-stuffing-draft.review-ba.mp4` and `outputs/` (md5 b7b803ff21bb3e91811e864a446323d4, all identical), 70.3 s 1920x1080. qc_ba.py ALL PASS, frame sheet looked at. Their half plays [0,19.7] + [31.1,37.5] of their 102 s Short.
+- **QC:** builder's own checks (`work/qa/`), my own (sync, frames at every cut, loudness, joint envelope, Instagram), ONE Opus cold read of v3 (2 real defects + 1 judgement call, all fixed in v4; the white-to-colour caption wipe and the 0.62 s laugh pause were dismissed as kit design / under the 0.65 s gate), then v5 = overlay-only caption pin (picture and audio otherwise identical to v4, decoded audio md5 equal). Fable advisor called twice (sequence lock, before done).
+- **Departures from the approved SEQUENCE v3 (state them to Affan):** 39.9 s instead of 42.8 s; the host line "Oh, bad pick." is NOT in the cut (not provable: slice ASR of the section and of the podcast read "my better age"; their own burned caption at that moment reads "MIGHT'VE BEEN A REACH"), so P2 ends on "stuffing." + a 0.43 s beat; P4 starts on "can get turkey" (the 'I' is a 70 ms blip that left a tick when cut mid-way, so it is out; caption CAN GET); the caption reads "NOW I PICKED" (slice ASR "picked", WhisperX "pick").
+- **Known, accepted:** overlapping voices at 4-8.7 s (the captions follow the main voice; a second voice says "turkey's off" / "you can't pick a Wemby after Wemby goes" underneath); Stan's webcam is a soft 2.2x upscale of 1.8 Mbps; the cap guy is soft at ~3.2x; the last shot is 1.03 s on the Jordan button.
+- **Photos need attribution if posted (Wikimedia):** 2021 roast turkey (CC BY-SA 4.0), Mashed Potatoes 8211829871 (CC BY 2.0), Stuffing for Thanksgiving Dinner (CC BY-SA 4.0), Thanksgiving dinner plate (CC BY 2.0); file names in the Photos table below.
+- **Instagram:** checked 12-02, same level as YouTube (see Platform pick item 3); YouTube look stands. Predictions are LOCKED in `onyx-shorts-engine/RESULTS.md` (row 2026-12-02). Cost row in `presets/youtube-shorts/onyx-samples/JOBS.md` (2.28 % = $50.07).
+- **Kit notes (not edited, for LESSONS):** yt_build runs ig_capy unless `fixed_y` is set and ig_capy clamps the caption line to `watermark_y` minus 90; yt_overlay does not ship the IBM Plex fonts (embedded as data URIs here); grade-picture applies its DOC look to FIT photos; yt_mix `under` is relative to the global voice peak while the cue gate is relative to the local voice; yt_faces gives false boxes on shot edge frames; commons.wikimedia.org does not resolve here, en.wikipedia.org does; yt_captions.py cut-snap compares `k / fps <= first_word` in floats, so a first word that starts exactly on the cut frame fails the test by 1e-5 s and the chunk starts 2 frames early (fix: pin a 5th `start_f` item in the chunk list); the Opus read also flagged board text under 48 px: the kit's default board CSS is 46 px, raise it in the job's overlay.
+
+## The prospect
+- The Dan Le Batard Show with Stugotz (Meadowlark Media), `@lebatardshow`, UCAIZ314ffmfM4PynCR8vElw, 264,000 subs, US, 10,273 videos (API, 2026-12-01).
+- The yes: Dan Le Batard himself, 2026-11-30 13:17 UTC, "Yes" (dlb@meadowlark-media.com), no conditions.
+- Money: YES. DraftKings deal reported at $50M over 3 years (renewed 2025); the show airs on the DraftKings Network, so a DraftKings bug is in their picture (we never use it).
+- Studio desk, hosts in person. **Stan Van Gundy is REMOTE: a home webcam in front of a curtain** (seen on frames). The studio program switches between 3 sets (a red DraftKings set, a blue "HAPPY SANGUIVIN" desk, a white-shelf camera) and a burned-in banner runs along the bottom of the whole 16:9 frame ("HAPPY SANGUIVIN · THE DAN LE BATARD SHOW · LOCAL HOUR", ~120 px at 1080p): the 9:16 crop must stop above it.
+
+## The permitted Short (resolved through the Data API, no page load)
+- `qTtYmc7glWw`, "Stan Van Gundy SHOCKS the Dan Le Batard Show by drafting STUFFING 2nd in the Thanksgiving draft", posted 2026-11-25 16:30 UTC, **102 s**, 1080x1920, 29.97 fps, 7,588 views / 261 likes / 27 comments on 2026-12-01 (6 days old).
+- Same hour, same segment: `nbIisd0VOBg` (165 s, "Stan Van Gundy on the dominance of Luka Doncic and Victor Wembanyama", 6,042 views) and `4_umKXHMUtI` (the 22:41 interview, 13,563 views). The full episode = the **11-25 "Local Hour"** (podcast title "Thanksgiving Draft (feat. Stan Van Gundy) | Local Hour", 44:35 in the feed, 45:41 as downloaded) = the first hour of the live show `sro97VY3U44` (3 h 6 min, 42,950 views).
+
+## Platform pick (PLAYBOOK § 0): YouTube look
+1. The permission email named a YouTube Short.
+2. YouTube feed measured with the API (`research/uploads.json`, 600 uploads 2026-08-17 to 2026-11-30): 306 clips of 180 s or less, 86 in the last 30 days; median of the 69 clips 7-30 days old = **7,180 views = 2.72 % of subs** (3.28 % over 60 days); 17 clips over 15 % of subs (16 aged 7+ days); the permitted Short at 7,588 is **1.06x that median**, a typical clip, not a hit. (The brief's 1.36 % came from another cut of the data; mine is the page's real <=180 s clips and is stated with its n.)
+3. Instagram feed: **CHECKED 2026-12-02 (one read-only load of the Reels tab in Claude in Chrome; the earlier 3 tries had no connection)**: `@lebatardshow` = 259K followers, 17,143 posts; the 15 latest reels show 2,884 / 6,684 / 15.3K / 7,183 / 4,703 / 6,081 / 27.1K / 49.3K / 7,830 / 20.7K / 4,183 / 21.5K / 6,230 / 16.7K / 30.3K views: median 7,830 (3.0 % of followers), best 49.3K. That is the same level as YouTube (median 7,180 on 264K subs), so Instagram is NOT the stronger platform and the YouTube pick stands. Caveats: grid counts as displayed, newest 15 only, no per-reel dates read, the grid may start with pinned reels.
+
+## Sources (download log; paths relative to this job)
+| File | From | Size | Use |
+|---|---|---|---|
+| `reference/qTtYmc7glWw.mkv` | the permitted Short (Data API id, `pace.sh youtube`, avc1 1080x1920) | 24.3 MB | BEFORE half of the review; teardown |
+| `research/ep/localhour.mp3` | the show's podcast feed (Megaphone RSS `feeds.megaphone.fm/ESP2298543312`, item "Thanksgiving Draft (feat. Stan Van Gundy) \| Local Hour"), NOT YouTube | 54.9 MB | full episode transcript (large-v3, `research/localhour.txt`) |
+| `raw/lebatard-ep.mkv` (orig `work/raw-orig/4_umKXHMUtI.sec.mkv`) | YouTube `4_umKXHMUtI` (the 22:41 Stan interview), section 7:30-18:00, 1920x1080 29.97 H.264, the best offered (1.8 Mbps, soft) | 133 MB | the build source; audio padded to start at pts 0 (it started at 1.465 s) |
+Clock: the Short is ONE continuous 102 s lift of the section (25.4-127.4 s file clock): its audio xcorr into the section is 25.43 s (0.44) and all 26 of its cuts land on the section's program cuts at one offset, 25.403 s (picture), so picture and sound in `raw/lebatard-ep.mkv` are in sync within a frame. The podcast feed is a trimmed mix: file second = feed second - 1903.2 before the 4 s pause at ~33 s, about -1899.95 after it, about -1898.5 near the end; use the section's own transcript for every time.
+
+## What their Short does and does not do (measured: `review-ba/analysis/analysis-facts.json`)
+- 102 s, 26 cuts (mean shot 3.78 s), -23.9 LUFS / -6.0 dBTP (about 10 LU quieter than a normal Short), ends on a finished line.
+- It opens on the host's setup, so the pick ("I'm taking the stuffing") lands at 34 s, a third of the way in. No on-screen text says who Stan is or what the draft is. The crosstalk at 35-60 s is hard to follow at phone speed. It stops before the episode's best lines (the "stuffing every day" button and the Michael Jordan comparison, podcast 2046-2062).
+
+## Build log: photos, facts, edges (2026-12-02)
+| Use | File (en.wikipedia.org/wiki/File:...) | Licence | Size used |
+|---|---|---|---|
+| S1 hook (FIT) | `2021 roast turkey.jpg` | CC BY-SA 4.0 | 3840x2560 render of 6000x4000 |
+| S6 (B, bowl crop) | `Mashed Potatoes (8211829871).jpg` | CC BY 2.0 | 3744x5616, crop 2808x4992 |
+| S7 (B) + S9 macro crop | `Stuffing for Thanksgiving Dinner.jpg` | CC BY-SA 4.0 | 1920x2560 render of 3024x4032 (macro = a 1000x1778 crop) |
+| S8 (FIT, 0.57 s) | `Thanksgiving dinner plate.jpg` | CC BY 2.0 | 3264x2448 |
+All four fetched with curl via `https://en.wikipedia.org/wiki/Special:Redirect/file/<name>` (commons.wikimedia.org does not resolve from this box); each viewed at 1:1 inside the final: in focus, no watermark, no text, no people. 1984 NBA DRAFT card (1 Olajuwon, 2 Bowie, 3 Jordan, "SOURCE: WIKIPEDIA"): https://en.wikipedia.org/wiki/1984_NBA_draft. The board rows come from the audio (turkey 30 s, stuffing 59.6 s, mashed 92.2 s of the section).
+Edges (frame-grid, source clock of `raw/lebatard-ep.mkv`): P1 30.0967-32.0987 | P2 51.9853-60.2931 | P3 91.3913-97.0970 | P4 109.8470-116.5190 | P5 139.5093-141.5783 | P6 148.2859-163.4967. Banner crop: the picture base is the cut cropped to the top 948 rows (the banner starts at row 955), so no crop can reach it.

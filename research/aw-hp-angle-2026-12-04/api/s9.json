@@ -1,0 +1,56 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "2XkzPIgudiWl-1mXKnHIFZLwT9c",
+  "regionCode": "PK",
+  "pageInfo": {
+    "totalResults": 12,
+    "resultsPerPage": 1
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "f6X2CPvQPPDozrXTk4cPHixsDQU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "xp3BCa9DMqg"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-29T05:30:29Z",
+        "channelId": "UC_3gSmiM9bPAgFLqaHyCW5A",
+        "title": "ハリー役が一番立ち直れなかった別れの理由",
+        "description": "ハリー役のダニエル･ラドクリフさんが、一番立ち直れなかったと答えた登場人物の死とは。 この動画は、ラドクリフさんが ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/xp3BCa9DMqg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/xp3BCa9DMqg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/xp3BCa9DMqg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/xp3BCa9DMqg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/xp3BCa9DMqg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "1分のコツ",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-29T05:30:29Z"
+      }
+    }
+  ]
+}
+

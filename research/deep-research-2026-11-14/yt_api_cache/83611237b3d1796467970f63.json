@@ -1,0 +1,78 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "wqkAsl30R8u06Oax1Rg7YWGxc9g",
+  "pageInfo": {
+    "totalResults": 2,
+    "resultsPerPage": 50
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Rm16rWSYm7J7PCCVJh4ujXyjj0w",
+      "id": "UgyzbZcWZKBsvHinIyt4AaABAg",
+      "snippet": {
+        "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
+        "videoId": "1LWBphTImy4",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "h7GMxXBgfrXMC3QDoxZFSRhPQIg",
+          "id": "UgyzbZcWZKBsvHinIyt4AaABAg",
+          "snippet": {
+            "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
+            "videoId": "1LWBphTImy4",
+            "textDisplay": "There will not be another Warren Buffett.",
+            "textOriginal": "There will not be another Warren Buffett.",
+            "authorDisplayName": "@sanketpatil_26",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/j6NxkeCIZiLWzqknJ9r2DgVvSB1LnvbALeLVh3whgAWC_FhIfAcb_prgZyoRfthOsJEES1CUsWQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@sanketpatil_26",
+            "authorChannelId": {
+              "value": "UCMhwqVlUMw4tfi-EWD4TiDA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 7,
+            "publishedAt": "2025-05-04T05:38:18Z",
+            "updatedAt": "2025-05-04T05:38:18Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "_4j3P17CHwkW4tvSwyKODPZRavA",
+      "id": "UgwB5EkVhsYe8mbKchd4AaABAg",
+      "snippet": {
+        "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
+        "videoId": "1LWBphTImy4",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "497oyFlmfnrJhfjxBY42mUks_Gk",
+          "id": "UgwB5EkVhsYe8mbKchd4AaABAg",
+          "snippet": {
+            "channelId": "UCrp_UI8XtuYfpiqluWLD7Lw",
+            "videoId": "1LWBphTImy4",
+            "textDisplay": "The Gold Standard. \n\nHoward Homan Buffett (August 13, 1903 – April 30, 1964) was an American businessman, investor, and politician. \n\nHe was a four-term Republican United States Representative for the state of Nebraska. \n\nHe was the father of Warren Buffett, the billionaire businessman and investor.",
+            "textOriginal": "The Gold Standard. \n\nHoward Homan Buffett (August 13, 1903 – April 30, 1964) was an American businessman, investor, and politician. \n\nHe was a four-term Republican United States Representative for the state of Nebraska. \n\nHe was the father of Warren Buffett, the billionaire businessman and investor.",
+            "authorDisplayName": "@ExodusOneMidwifeInstitute1940",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/IKOHeJ-6W-xMOhW5uw2n2b1XYeU68mlXL3Q7rtsFWBGt02y3TFmYfMO3gvmr9hLg67MbJ75p_w=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@ExodusOneMidwifeInstitute1940",
+            "authorChannelId": {
+              "value": "UCm9Mc00LP6XMAP_OrbsanFA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2025-05-04T02:33:57Z",
+            "updatedAt": "2025-05-04T02:33:57Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    }
+  ]
+}

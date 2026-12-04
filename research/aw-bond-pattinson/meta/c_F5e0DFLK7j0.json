@@ -1,0 +1,45 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "MUUNxEI05SheTJYvKn_zlFQo3Bs",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 50
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "T7pMxMeJA4t7eBw5rpQw6eN2gi8",
+      "id": "UgxXJrhSw8fkrYkJe514AaABAg",
+      "snippet": {
+        "channelId": "UCuH2yunGJVekp_ASsRaViJA",
+        "videoId": "F5e0DFLK7j0",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "ql9uA4s3qF-V2FR_GJQRpqwieuY",
+          "id": "UgxXJrhSw8fkrYkJe514AaABAg",
+          "snippet": {
+            "channelId": "UCuH2yunGJVekp_ASsRaViJA",
+            "videoId": "F5e0DFLK7j0",
+            "textDisplay": "🎉🎉🎉",
+            "textOriginal": "🎉🎉🎉",
+            "authorDisplayName": "@hugodosanjos5732",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nGnsbSOFsMqW61V5uz7PvDhcPLyZ3TOnP1uhS8l5w=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@hugodosanjos5732",
+            "authorChannelId": {
+              "value": "UCQCjxQd-9wZO7d9ht7iJ6ow"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 0,
+            "publishedAt": "2026-11-19T18:16:47Z",
+            "updatedAt": "2026-11-19T18:16:47Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    }
+  ]
+}
+

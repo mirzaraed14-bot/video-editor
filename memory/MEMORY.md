@@ -136,3 +136,6 @@
 - [@affancuts topics are his](feedback-affancuts-topics-are-his.md) — his craft opinions + ONE real example each; data-led topics rejected 6 of 7 (11-30)
 - [Criteria have holes](feedback-criteria-have-holes.md) — never drop an idea only for failing our gates; best candidates always; API out = keep going in Chrome (11-30)
 - [Reactions: every line, whole video](feedback-reaction-keep-his-lines-deliver-full.md) — GTA 48 (12-01): keep every line in his order, deliver the whole timeline (no pilot gate), labels only from his words
+- [Tight cuts, retakes, zooms, music](feedback-tight-cuts-retakes-zooms-music.md) — 12-01: cut his failed retakes, 20/15 ms pads, ~10 hard-cut zooms/min, music OUT under every zoom
+- [GTA speculation: "reportedly" is enough](feedback-gta-speculation-reportedly.md) — theory videos: rumour beats in, on screen too, said "reportedly"; no hard fact-check on them (12-03)
+- [Faces never flashed out](feedback-faces-never-flashed-out.md) — no preset washes a face or whitens dark skin; skin organic, apart from the backdrop (12-03)
