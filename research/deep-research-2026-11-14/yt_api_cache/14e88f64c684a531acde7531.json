@@ -1,0 +1,55 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "-Tn3Moi_FtnO7kO_sbX8qNxEQdc",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "C_P-__Be9QqiNxpVBILZfNsgsBk",
+      "id": "UCy2vByAZhHucf8wV1Lr8hKw",
+      "snippet": {
+        "title": "BoltMotivation",
+        "description": "Send me a story you want made. If I make it, I’ll credit you in the comments.📌\n\n\n",
+        "customUrl": "@boltmotivationyt",
+        "publishedAt": "2023-06-03T12:46:26.690448Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/DNhLAAIU-OecjQmlbaHc4B0D3mZUmBB8H_bZBSvUgRRq3IwTVSqDLetShCTmDd4ME38aY63wYg=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/DNhLAAIU-OecjQmlbaHc4B0D3mZUmBB8H_bZBSvUgRRq3IwTVSqDLetShCTmDd4ME38aY63wYg=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/DNhLAAIU-OecjQmlbaHc4B0D3mZUmBB8H_bZBSvUgRRq3IwTVSqDLetShCTmDd4ME38aY63wYg=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "BoltMotivation",
+          "description": "Send me a story you want made. If I make it, I’ll credit you in the comments.📌\n\n\n"
+        },
+        "country": "CA"
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUy2vByAZhHucf8wV1Lr8hKw"
+        }
+      },
+      "statistics": {
+        "viewCount": "5600315749",
+        "subscriberCount": "3220000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "845"
+      }
+    }
+  ]
+}

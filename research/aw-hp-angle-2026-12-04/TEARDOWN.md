@@ -6,7 +6,7 @@ Numbers: `api/v_hp4.json` (YouTube Data API, 4 Dec ~15:01 PKT). Comments: `api/c
 ## 1. The four HP Shorts
 | | Oldman `avDFJMLKFxw` | Radcliffe HATED `p8fIsS5PhJ4` | Snape prank `h7ze3Ckj830` | Bonnie `DwYbWNWRewY` |
 |---|---|---|---|---|
-| Views (4 Dec) | **1,069,159** | 141,006 | 37,267 | 36,801 (**TOO EARLY**: 3.4 days; RESULTS.md rule = no reads before day 7) |
+| Views (4 Dec) | **1,069,159** | 141,006 | 37,267 | 36,801 (**TOO EARLY**: ~3.2 days; RESULTS.md rule = no reads before day 7) |
 | Likes / comments | 32,355 / 388 | 2,818 / 20 | 1,260 / 9 | 626 / 12 |
 | Hook | his own verdict: "I think my work is… mediocre" | his own verdict: "now I cringe watching myself when I was 18 or 19" | "this guy hates me" (a belief everyone knows is false) | she defends movie Ginny ("wasn't her fault") |
 | The character | **Sirius: beloved, and his death is a fan wound** | Harry: beloved, no wound | Snape (scary teacher story) | Ginny: polarising |

@@ -1,0 +1,29 @@
+{
+  "kind": "youtube#playlistItemListResponse",
+  "etag": "GcrQGYBaYcLyjstOHCr8aRjK22E",
+  "items": [
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "IyBNmPpyZmkyMdlzRqXHSP-1nQY",
+      "id": "VVV5QjVzc3JPbEhhWE1NQ2gzS2VHVUl3Lk9MaUJmUzNIX2dj",
+      "contentDetails": {
+        "videoId": "OLiBfS3H_gc",
+        "videoPublishedAt": "2009-05-04T19:42:55Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "Pm3Pd19VI5TniDbbuJPdLL6HXeI",
+      "id": "VVV5QjVzc3JPbEhhWE1NQ2gzS2VHVUl3LllNckQ2VXBjRE9j",
+      "contentDetails": {
+        "videoId": "YMrD6UpcDOc",
+        "videoPublishedAt": "2009-04-26T12:50:06Z"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 2,
+    "resultsPerPage": 50
+  }
+}
+

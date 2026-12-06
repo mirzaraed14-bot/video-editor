@@ -1,0 +1,61 @@
+# BRIEF: gypsytales-jalin-secret-is-love (Onyx sample, a YES)
+
+## ▶ STATUS: resume here (2026-12-05, hub)
+- **Sequence APPROVED** by Affan on 2026-12-05. Build chip offered by the hub (not started yet). Phase A (no network) is next.
+- Final footage NOT on disk: YouTube is blocked until Affan clears it. The hub pulls it later and writes `raw/PULLED.txt`.
+- Read `projects/_onyx-batch-2026-12-05/BUILD-COMMON.md` first, then `SEQUENCE.md`.
+
+## Who and what
+- **Show:** Gypsy Tales, Chapter 427, "Jalin Turner QUIT the UFC... Here's Why He's Coming BACK!" (`j6e7umYbh80`). The host
+  said YES.
+- **Their Short (permitted):** `nVjeT0iZt9M`, "Anderson Silva Told Jalin Turner the SECRET to Fighting!" (1:29, 1,697 views). It is
+  2:09:38-2:12:25 of the episode: produced, with green captions, fight footage and a tale-of-the-tape card. It ends flat.
+- **Ours:** the same Silva story, plus the loop the episode closes 32 minutes later. He walked away because the love was gone, and now
+  it's back. About 40 s (37.3 s of speech plus about 3 s of fight hold).
+  - **SEQUENCE.md = section 4, MAIN table only.** H2/O2 and L1+ are NOT approved.
+
+## Look
+- **The YouTube look (default):** `presets/youtube-shorts/onyx-samples-youtube/`. Read its README, PLAYBOOK and
+  CLIENT-SHORT-RECIPE, and the docstrings in `kit/yt_*.py`.
+- **Why:** PLAYBOOK § 0 rule 1. Their Instagram reels median is 35.0K. Affan can override with one word.
+
+## Inputs (copied from `research/onyx-samples-1204/gypsy-tales/`)
+- `source/j6e7umYbh80.mkv`: the whole episode, audio only.
+- `source/words.json`: WhisperX large-v3, 4 MB.
+- `proxy/j6e7umYbh80.7830.mp4`: 854x480 at **23.976**, episode 2:10:30-2:12:00. Measure its offset by xcorr.
+- `proxy/j6e7umYbh80.9830.mp4`: 854x480 at 23.976, episode 2:43:50-2:44:40.
+- **NO proxy picture exists for beat 2** (2:09:42.51-43.95, the fight inset).
+  - Their Short covers it (`reference/nVjeT0iZt9M.mp4`, 608x1080 at 23.976, transcript `reference/nVjeT0iZt9M.words.json`).
+  - Plan the inset from their Short's frames. The final pull covers it.
+- **Final footage, from the hub:** three short sections: 2:09:38-2:09:50, 2:10:56-2:11:56 and 2:43:56-2:44:29.
+- **Three raw files, so three T0s** (BUILD-COMMON § 3.2): one T0 per file, or one concatenated raw with a written time map.
+  Check `splice.sh`'s header before you pick. In Phase A the audio comes straight from `source/` (episode time).
+
+## Job-specific checks
+- **Speakers:** JALIN (Monster cap, glasses, headphones) and the HOST (long hair, beard).
+  - The host's lines are beat 3 "Who else was on that card?" and beat 4 "Bro, Anderson Silva tells you the secret is love. You
+    listen."
+  - His mouth was seen moving in 4 frames, 2:11:38.0-2:11:40.2.
+- **Beat 2 (the fight inset):**
+  - The episode's own fight inset, made big, with about a 3 s hold.
+  - Measure the inset's real size in the 4K/1080 raw. If scaling it up would make it soft, play it at native size or under, as a
+    sharp panel over a blurred copy (Affan: no upscaling of faces).
+  - Check its edge frames for UFC promo graphics.
+  - Third-party rule: no silence over 2 s inside it.
+- **Beat 3:** four pieces, joined at the word edges SEQUENCE.md gives. Caption "Anderson Silva" (the ASR heard "at silver").
+- **Graphics:**
+  - label **ADESANYA VS SILVA**;
+  - hook card **ANDERSON SILVA TOLD HIM ONE THING**;
+  - caption key **LOVE**;
+  - tag **HE WALKED AWAY** on beat 7.
+  - Names only on screen: no year and no event number.
+- **The button:**
+  - "back" ends at 2:44:26.55 and the next word starts at 2:44:26.93. Cut inside that 0.38 s gap.
+  - **Fallback**, only if his pitch measurably runs on: end on "So then I had to step away." with NOW THE LOVE IS BACK as type on
+    the last hold.
+- **Frame rate:** the final is native 23.976 (probe `raw/`).
+
+## Outputs
+- `outputs/gypsytales-jalin-secret-is-love.sample-yt.final.mp4`
+- `X:\Claude Projects\Exports\gypsytales-jalin-secret-is-love.yt.final.mp4`
+- the BEFORE/AFTER review: `X:\Claude Projects\Exports\gypsytales-jalin-secret-is-love.review-ba.mp4`

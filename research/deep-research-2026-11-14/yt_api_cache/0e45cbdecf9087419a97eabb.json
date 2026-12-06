@@ -1,0 +1,691 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "paskoJPu2BthDAYWCmtjQS2w-2w",
+  "nextPageToken": "Z2V0X3JhbmtlZF9zdHJlYW1zLS1DcWNCQ0lBRUZSZTMwVGdhbkFFS2x3RUkyRjhRZ0FRWUJ5S01BWHQtbE9vdHVKYVNJYlRmWUFtTF9scHQ3MEhza2tpZHotYlVLLTdGM0xuQ3lCMWh0QVNGemd2WktRZ0ptYy1qVHR1aFdzZmw5M1Q4SHRZTFBRNHlSRU1iRlc0dEx3dVRPVzBwcW9rRW15a3lGUWVUYkt6ZGptZ0JnUm1qbkZGTzA5dk9VNE5XTDBaMHB4NllOaUZiSXJxaTF5QlZqSWtOZUNwRWt0TUNiMm94MUN6cms2REZ0MUJwRUFnUEVCUVNCUWpBSUJnQUVnVUlpU0FZQUJJRkNJZ2dHQUFTQlFpb0lCZ0FFZ1VJaGlBWUFCSUhDSVVnRUJRWUFSSUZDSWNnR0FBU0JRaTdJQmdBVUFCWUFR",
+  "pageInfo": {
+    "totalResults": 20,
+    "resultsPerPage": 20
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "xW3vcfI-gdnHlvyPjrUmKfm8VCo",
+      "id": "Ugw291wMd1Zs_pVplE54AaABAg",
+      "snippet": {
+        "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+        "videoId": "Cr24l7LmD90",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "NVkh0Hoitm__muxVwOuPCEisJDI",
+          "id": "Ugw291wMd1Zs_pVplE54AaABAg",
+          "snippet": {
+            "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+            "videoId": "Cr24l7LmD90",
+            "textDisplay": "Michael Jackson is a hero for paying for the liver transplant!",
+            "textOriginal": "Michael Jackson is a hero for paying for the liver transplant!",
+            "authorDisplayName": "@HeyItsYaMarillHere",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/rVcEaOrxg53NwyGgZMXuCpwtoYvVYpY7L3czQm3lxmo-DPBG2IpaNYhAPfMh2EZ4E7A6QcWZ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@HeyItsYaMarillHere",
+            "authorChannelId": {
+              "value": "UCsaV-BH7fEty335dypzSWyA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 20,
+            "publishedAt": "2026-07-07T05:07:47Z",
+            "updatedAt": "2026-07-07T05:07:47Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "ROBuhP5I7t3_sHoI-mNPNZGV4JM",
+      "id": "UgzE2dJDZ-c5zRgjrOl4AaABAg",
+      "snippet": {
+        "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+        "videoId": "Cr24l7LmD90",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "u7Oliacpfd2E-ckwJmedNJ5U-Aw",
+          "id": "UgzE2dJDZ-c5zRgjrOl4AaABAg",
+          "snippet": {
+            "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+            "videoId": "Cr24l7LmD90",
+            "textDisplay": "He passed away because of a disease he had called: kindness",
+            "textOriginal": "He passed away because of a disease he had called: kindness",
+            "authorDisplayName": "@LiziAleksidze-p3l",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lNx2w2xRVTEXkjaqi8jYPBHG9ZmuQtISt0VCGbwYeaLCPb8U2juNvbLKDYTyD2IccN2Q=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@LiziAleksidze-p3l",
+            "authorChannelId": {
+              "value": "UCpNROhe4kLoi6t5dg2ST51Q"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 6,
+            "publishedAt": "2026-07-18T10:12:33Z",
+            "updatedAt": "2026-07-18T10:12:33Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "MdGCdvmMAsJJurcaEzKemBQp1sE",
+      "id": "UgwD9kAlvzy7EE8PW_d4AaABAg",
+      "snippet": {
+        "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+        "videoId": "Cr24l7LmD90",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "_09TBOzw1772lecPNf1FaDi3t6k",
+          "id": "UgwD9kAlvzy7EE8PW_d4AaABAg",
+          "snippet": {
+            "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+            "videoId": "Cr24l7LmD90",
+            "textDisplay": "I love mj but most of you know him as the famous singer the king of pop but I know him as the man who never gave up went through alot and still always went back up on the stage remember when his hair caught on fire he went back on stage when he got wipped by a belt he went back on stage he wasn&#39;t a siger he was a legend",
+            "textOriginal": "I love mj but most of you know him as the famous singer the king of pop but I know him as the man who never gave up went through alot and still always went back up on the stage remember when his hair caught on fire he went back on stage when he got wipped by a belt he went back on stage he wasn't a siger he was a legend",
+            "authorDisplayName": "@shelleyduffy3628",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kWYEMo05ArcLv89WFPRW7PXi3CTA7OhDPmZLbt4Zs=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@shelleyduffy3628",
+            "authorChannelId": {
+              "value": "UCIVrGTAyQ8HtNDKteJoDCkw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 24,
+            "publishedAt": "2026-07-07T10:04:31Z",
+            "updatedAt": "2026-07-07T10:04:31Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "CMjDoiGXwfRan86guGhIN6Bxl8A",
+      "id": "UgyEk567ncuykIQWOql4AaABAg",
+      "snippet": {
+        "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+        "videoId": "Cr24l7LmD90",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "uVzSSv5UfbzdKj3VMSLOZRnEl9w",
+          "id": "UgyEk567ncuykIQWOql4AaABAg",
+          "snippet": {
+            "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+            "videoId": "Cr24l7LmD90",
+            "textDisplay": "This is why Michael Jackson was the King of Pop And also He is a good person He wants the Earth to be okay And hope that nobody gets sick🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏",
+            "textOriginal": "This is why Michael Jackson was the King of Pop And also He is a good person He wants the Earth to be okay And hope that nobody gets sick🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏",
+            "authorDisplayName": "@SandraPinho-v7z",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_n-ipYGNyWfz12ONyTS5rSab8KjOyO2zchxWqeHFrPUeLIIa2HS4OmlreGaAFKDd_6j1g=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@SandraPinho-v7z",
+            "authorChannelId": {
+              "value": "UCHMKmiVOjKsW38qCuv05ihw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 30,
+            "publishedAt": "2026-07-04T20:47:19Z",
+            "updatedAt": "2026-07-04T20:47:19Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "FRLrHpuadRxK8WOeWsfcoebSXZA",
+      "id": "Ugz_3qU0mRt-0T1wLyl4AaABAg",
+      "snippet": {
+        "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+        "videoId": "Cr24l7LmD90",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "PSDCL_ceu9qbc_vD1jK0f7CwNGk",
+          "id": "Ugz_3qU0mRt-0T1wLyl4AaABAg",
+          "snippet": {
+            "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+            "videoId": "Cr24l7LmD90",
+            "textDisplay": "Michael Jackson is the one and only king ever I miss him 😢 😢😢😢 who else misses him 😢",
+            "textOriginal": "Michael Jackson is the one and only king ever I miss him 😢 😢😢😢 who else misses him 😢",
+            "authorDisplayName": "@nicbnathw",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kdXNYpTUQk4e2dGuU9l85gEiRI-HesUtSWa2emdmJp48Q=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@nicbnathw",
+            "authorChannelId": {
+              "value": "UCmUaFzWFiLgG2qrRx52kvXQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 82,
+            "publishedAt": "2026-07-04T23:22:57Z",
+            "updatedAt": "2026-07-04T23:22:57Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 7,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "nCTR1IP-BigoEWRMvDHOuQJrkDE",
+      "id": "UgyzuoeS7PFax0MJE8F4AaABAg",
+      "snippet": {
+        "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+        "videoId": "Cr24l7LmD90",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "aQiN7PHOswuFinQ6P_FU8dXCjrs",
+          "id": "UgyzuoeS7PFax0MJE8F4AaABAg",
+          "snippet": {
+            "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+            "videoId": "Cr24l7LmD90",
+            "textDisplay": "Who loved michael jackson\u003cbr\u003e👇",
+            "textOriginal": "Who loved michael jackson\n👇",
+            "authorDisplayName": "@AliAbuKhadra-j8s",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k489dbUjVHiavMXCVBLGMHjuZ1MbGhFgMATRJyE25ZAk1KhQl3s6Hf7REnBDXFhbKjBA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@AliAbuKhadra-j8s",
+            "authorChannelId": {
+              "value": "UCslhnI2hPncCPp01AeyQ8WA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 242,
+            "publishedAt": "2026-07-04T17:52:59Z",
+            "updatedAt": "2026-07-06T23:06:03Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 20,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "ArMfYgw7PncvxNc0LyvKapR7Eqs",
+      "id": "Ugz9C03rB_1fnt3PYdt4AaABAg",
+      "snippet": {
+        "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+        "videoId": "Cr24l7LmD90",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "AaMPqmJUATPG2o5v88YUG2McV24",
+          "id": "Ugz9C03rB_1fnt3PYdt4AaABAg",
+          "snippet": {
+            "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+            "videoId": "Cr24l7LmD90",
+            "textDisplay": "Mj was such a kind soul",
+            "textOriginal": "Mj was such a kind soul",
+            "authorDisplayName": "@LadyAnCerbana",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/LQ60lV1Ev226jpJ7rGhXJ0ZLn-oMOiRZOi-9HXqLuPjCUzJDjJiELLeNjDQHBpHVzyxqxPjmKWU=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@LadyAnCerbana",
+            "authorChannelId": {
+              "value": "UCbl7vz0Gxq7LWm6JHjLu9aQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 13,
+            "publishedAt": "2026-07-04T23:00:44Z",
+            "updatedAt": "2026-07-04T23:00:44Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "1BkgNP8v344-IxxhtqBdJZ5pHOc",
+      "id": "UgyaMd_--RB_T7s7dPJ4AaABAg",
+      "snippet": {
+        "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+        "videoId": "Cr24l7LmD90",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "AvOXGIV8KbDnIPNwrg_kTyGvAw4",
+          "id": "UgyaMd_--RB_T7s7dPJ4AaABAg",
+          "snippet": {
+            "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+            "videoId": "Cr24l7LmD90",
+            "textDisplay": "&quot;This is a piece of Kindness ✨&quot;",
+            "textOriginal": "\"This is a piece of Kindness ✨\"",
+            "authorDisplayName": "@Besteditzj",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/9oC7DuE63HM3AqzHz6YFTzy2mgxzK3FWht3YKd5wjDE8gNVepDa4klH7yFxOmEoNgNfuVf7EMg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Besteditzj",
+            "authorChannelId": {
+              "value": "UCqjfBHFE3wgJKp5WFrJwYrg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 43,
+            "publishedAt": "2026-07-04T17:50:12Z",
+            "updatedAt": "2026-07-04T18:07:53Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "VsQ1VvAkqaqB0w4p6KuUMvBtEpc",
+      "id": "Ugxn1jS_0BMppTmpMc14AaABAg",
+      "snippet": {
+        "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+        "videoId": "Cr24l7LmD90",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "AnduTKze0ui-Hz6P94dnx6NjTuk",
+          "id": "Ugxn1jS_0BMppTmpMc14AaABAg",
+          "snippet": {
+            "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+            "videoId": "Cr24l7LmD90",
+            "textDisplay": "\u003cb\u003eA Smooth Savior\u003c/b\u003e",
+            "textOriginal": "*A Smooth Savior*",
+            "authorDisplayName": "@tubers9447",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/d3lyCERJAiA39PY6qYmrs4Nem1wylrmZLVctsM99YxZ-E96m4Xqh5Yx6cB4HCeVjsgmZRyjU-iY=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@tubers9447",
+            "authorChannelId": {
+              "value": "UCQWwSibVJSMcDe7i3yKbXxQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 4,
+            "publishedAt": "2026-07-06T02:28:46Z",
+            "updatedAt": "2026-07-06T02:28:46Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "CnJS5rWwLCzMEdQ-rDYksL2qCm0",
+      "id": "UgygpRQ-M9F8K1gCFYp4AaABAg",
+      "snippet": {
+        "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+        "videoId": "Cr24l7LmD90",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "4yTXNuLKut8gWMONVUyJmZtgAcM",
+          "id": "UgygpRQ-M9F8K1gCFYp4AaABAg",
+          "snippet": {
+            "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+            "videoId": "Cr24l7LmD90",
+            "textDisplay": "I love Michael Jackson and I wish he never died because he had such a kind soul and he was so kind❤❤",
+            "textOriginal": "I love Michael Jackson and I wish he never died because he had such a kind soul and he was so kind❤❤",
+            "authorDisplayName": "@KirstieGaitan",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ZMo5zYUCAiPyAo0uP4xcc4elNPkM9LCZ5RIfaqCLIVgG1vGVwXMOnmdATBHmelnTcpPm7JDIjz8=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@KirstieGaitan",
+            "authorChannelId": {
+              "value": "UCYjpbMvp6e2vKMoz-HIEykQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-07-05T20:28:31Z",
+            "updatedAt": "2026-07-05T20:28:31Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "8BmIv__CKeLM8I4rnv1ITNRMij8",
+      "id": "UgwxK0jAcKxZlRsPVbp4AaABAg",
+      "snippet": {
+        "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+        "videoId": "Cr24l7LmD90",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "wbzui533nmRGt5zbMzC8EW9BjmA",
+          "id": "UgwxK0jAcKxZlRsPVbp4AaABAg",
+          "snippet": {
+            "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+            "videoId": "Cr24l7LmD90",
+            "textDisplay": "Its so sad that he died 😢😢😢",
+            "textOriginal": "Its so sad that he died 😢😢😢",
+            "authorDisplayName": "@AnnaLatysheva-g9c",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/4ELA_ykjD2mTYH1_1uc6krqPNDl0jGfR68fQBBDMQRFBqagPX2Zqffh9II9tEudX80WFnAUY=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@AnnaLatysheva-g9c",
+            "authorChannelId": {
+              "value": "UCBp23XVzp1u8qUSLKI0eoyQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 16,
+            "publishedAt": "2026-07-04T21:55:29Z",
+            "updatedAt": "2026-07-04T21:55:29Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "7OKkUVLyIjhA4JCHmxfYYhcJmTc",
+      "id": "UgyB40p-fwlHIKcCMH14AaABAg",
+      "snippet": {
+        "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+        "videoId": "Cr24l7LmD90",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "NSshxaBcbCr73KiarxoPvPiUr9s",
+          "id": "UgyB40p-fwlHIKcCMH14AaABAg",
+          "snippet": {
+            "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+            "videoId": "Cr24l7LmD90",
+            "textDisplay": "Michael Jackson was kind person  we all felt really bad for him . My biggest wish is Michael Jackson come back on earth . Michael Jackson is smiling from heaven now . Michael Jackson will always miss you love you. I am heart broken now because you are gone . Bye bye Michael Jackson.😢😢💔💔💔",
+            "textOriginal": "Michael Jackson was kind person  we all felt really bad for him . My biggest wish is Michael Jackson come back on earth . Michael Jackson is smiling from heaven now . Michael Jackson will always miss you love you. I am heart broken now because you are gone . Bye bye Michael Jackson.😢😢💔💔💔",
+            "authorDisplayName": "@abhaykumar-ez8vx",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ElAloqilOFr_faIMUbHWI2llZZeFf0a-__1n8TFE2CbKu6ny2Sc1NDdO3J1s1OmKq1-dHtYb=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@abhaykumar-ez8vx",
+            "authorChannelId": {
+              "value": "UCKDrkKxd508pBNrowfG1PEg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-07-10T08:15:09Z",
+            "updatedAt": "2026-07-10T08:15:09Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "r654xIM84GqkiOyf7z4tgc6YfuM",
+      "id": "UgxRt7b5_1J8PnIiVWp4AaABAg",
+      "snippet": {
+        "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+        "videoId": "Cr24l7LmD90",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "n4CDn1S1UwFI4i4N81y28aVVzd8",
+          "id": "UgxRt7b5_1J8PnIiVWp4AaABAg",
+          "snippet": {
+            "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+            "videoId": "Cr24l7LmD90",
+            "textDisplay": "I LOVE MICHAEL JACKSON ❤❤❤❤❤❤❤",
+            "textOriginal": "I LOVE MICHAEL JACKSON ❤❤❤❤❤❤❤",
+            "authorDisplayName": "@DianaRosas-e3z",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kjND8U1TiPEw_nk7wHVRzjEfaU_vW2mZ6uU0PTBL6yiuvUWRvQQNsfIOn_RS_2JkLdcA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@DianaRosas-e3z",
+            "authorChannelId": {
+              "value": "UCBuJoKVAFIfFgrFNnDuS7lw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-08-30T19:41:17Z",
+            "updatedAt": "2026-08-30T19:41:17Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "TadsjyV5KsX0VrRxWgvK72jypYE",
+      "id": "Ugx-6ob1yytBZkNZO4p4AaABAg",
+      "snippet": {
+        "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+        "videoId": "Cr24l7LmD90",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "7id5i7MI2rQJp6TwPce9p1ZvhTQ",
+          "id": "Ugx-6ob1yytBZkNZO4p4AaABAg",
+          "snippet": {
+            "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+            "videoId": "Cr24l7LmD90",
+            "textDisplay": "Kindness directly proportional to heaven root",
+            "textOriginal": "Kindness directly proportional to heaven root",
+            "authorDisplayName": "@shoryaguptavii-a3977",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kfUq71rNSa17z41nWh6VV5UmMeOb0-ZupwoDW0TrJ3GYE=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@shoryaguptavii-a3977",
+            "authorChannelId": {
+              "value": "UC3t2iwJWnQ1xcM3q8Wj5Yrg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 5,
+            "publishedAt": "2026-07-04T18:17:41Z",
+            "updatedAt": "2026-07-04T18:17:41Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "4W4Z3ag7A9Ym5jpTs66W1oeTvzE",
+      "id": "UgyOMYUNdK32VbSOsup4AaABAg",
+      "snippet": {
+        "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+        "videoId": "Cr24l7LmD90",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Wq38pdeYx6nYPXZvghoUVSvZbLs",
+          "id": "UgyOMYUNdK32VbSOsup4AaABAg",
+          "snippet": {
+            "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+            "videoId": "Cr24l7LmD90",
+            "textDisplay": "Iam mj biggest fan always i will never forget you",
+            "textOriginal": "Iam mj biggest fan always i will never forget you",
+            "authorDisplayName": "@TroyLenz-q1n",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/QB71RQ-soljeVQ9iPiNYhh3fT1DW0uB2YI9xb10DQBGtTQaUNQfut_oTLb2YFkWLRQDHF47G=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@TroyLenz-q1n",
+            "authorChannelId": {
+              "value": "UCJ9A5aGiV_rjDFM2IjwDruQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 4,
+            "publishedAt": "2026-07-04T23:20:53Z",
+            "updatedAt": "2026-07-04T23:20:53Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "md2QwGf_L_aqGjpiCtL5UQJsRAM",
+      "id": "Ugys9ETkTRprqsVULQV4AaABAg",
+      "snippet": {
+        "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+        "videoId": "Cr24l7LmD90",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Rh29qTetohmcw0WsJgjULRTs2tw",
+          "id": "Ugys9ETkTRprqsVULQV4AaABAg",
+          "snippet": {
+            "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+            "videoId": "Cr24l7LmD90",
+            "textDisplay": "R.I.P Micheal Jackson king!!!😢😢😢😢",
+            "textOriginal": "R.I.P Micheal Jackson king!!!😢😢😢😢",
+            "authorDisplayName": "@GabrieliusMaskolenko",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lb3v9XwJbntfxcXRhXe3Kn04BiPPObyHdMcDCLvkT1UflNBWVMXbiCh4qWga8o50d-Wg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@GabrieliusMaskolenko",
+            "authorChannelId": {
+              "value": "UClnXZ2h4qa-a0wuwsF3Ry2g"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 4,
+            "publishedAt": "2026-07-05T09:05:40Z",
+            "updatedAt": "2026-07-05T09:05:40Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "e2M9wXKykPbNkk3CgQoQMXtguiM",
+      "id": "UgxVx4I4XaHDG-Hmxn14AaABAg",
+      "snippet": {
+        "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+        "videoId": "Cr24l7LmD90",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "0FBqE3sn9S289fVQo5Lc9Pe_gO4",
+          "id": "UgxVx4I4XaHDG-Hmxn14AaABAg",
+          "snippet": {
+            "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+            "videoId": "Cr24l7LmD90",
+            "textDisplay": "You see it MJ will be fine for you ok and MJ love you forever and ever All❤️💋🤗🙏🥹",
+            "textOriginal": "You see it MJ will be fine for you ok and MJ love you forever and ever All❤️💋🤗🙏🥹",
+            "authorDisplayName": "@ZurtashSit",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/UZQoXedyCtdUGOisvH6EJHRsveKN91pg2J2mUDBqFuxc7i99OG00OteMzGfjD0dR6UDTz_iKDg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@ZurtashSit",
+            "authorChannelId": {
+              "value": "UC4-x_EXro7C8pAGdzk7NIig"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-07-07T02:01:43Z",
+            "updatedAt": "2026-07-07T02:01:43Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Pigl0ruawFbsp4txQlH4R9nzP1Y",
+      "id": "Ugwt-ZcQpfrslJjwDw54AaABAg",
+      "snippet": {
+        "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+        "videoId": "Cr24l7LmD90",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "PhWgL2TiTl5Zu4ULDodLb3j_8w0",
+          "id": "Ugwt-ZcQpfrslJjwDw54AaABAg",
+          "snippet": {
+            "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+            "videoId": "Cr24l7LmD90",
+            "textDisplay": "michael jackson was such i kind man RIP king of pop",
+            "textOriginal": "michael jackson was such i kind man RIP king of pop",
+            "authorDisplayName": "@Tranq1v",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/xkU2Zz40jfiC5EhEq2DxDBRwXRARIjiwy1vhzC6EkoyYLmXEmvphvtbk5GnYIDa9VUenCmy3=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Tranq1v",
+            "authorChannelId": {
+              "value": "UCgJD7gAtwk6I-oqknkfZXOw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-07-17T15:36:41Z",
+            "updatedAt": "2026-07-17T15:36:41Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "-owfrze6UuSlnRV8xaaMrxC3weA",
+      "id": "Ugw_B_vOfXKdZdfg6t94AaABAg",
+      "snippet": {
+        "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+        "videoId": "Cr24l7LmD90",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "KEavCaxbQVxVXVF3UUDPiOJMxlg",
+          "id": "Ugw_B_vOfXKdZdfg6t94AaABAg",
+          "snippet": {
+            "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+            "videoId": "Cr24l7LmD90",
+            "textDisplay": "Michael was too kind for this world💖",
+            "textOriginal": "Michael was too kind for this world💖",
+            "authorDisplayName": "@jjules1126",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nrOhmcwKpNHQfnZ9av4vJo0uQxuy0IfvtWiV-Qetw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@jjules1126",
+            "authorChannelId": {
+              "value": "UCCGI2KdXeAfChUamdVPz-lg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 4,
+            "publishedAt": "2026-07-05T12:55:14Z",
+            "updatedAt": "2026-07-05T12:55:14Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "BuyjdfYxx4jhV5SLAt4yYEdVFVM",
+      "id": "UgxEmZtjru0gDCAPrbd4AaABAg",
+      "snippet": {
+        "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+        "videoId": "Cr24l7LmD90",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "YD0IQEo8zJLKWfX5g5fybGnF5Ew",
+          "id": "UgxEmZtjru0gDCAPrbd4AaABAg",
+          "snippet": {
+            "channelId": "UCsDpzsxAwPej0RZqDDdrq9g",
+            "videoId": "Cr24l7LmD90",
+            "textDisplay": "It&#39;s because Michel Jackson is the kindest peoples in the world he live kids!",
+            "textOriginal": "It's because Michel Jackson is the kindest peoples in the world he live kids!",
+            "authorDisplayName": "@ReinalizaTiam",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lkDhfR4IQoQOti0IosPsSAEqhLLgtyGqmMmRGIpKBIdhtOTK_iy1Z_GU0MKBc9sh8dlA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@ReinalizaTiam",
+            "authorChannelId": {
+              "value": "UCivcSgGAc95q2tyLd8FACtg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-07-14T11:12:05Z",
+            "updatedAt": "2026-07-14T11:12:05Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    }
+  ]
+}

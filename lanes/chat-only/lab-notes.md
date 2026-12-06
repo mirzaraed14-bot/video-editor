@@ -187,3 +187,16 @@ Two related traps from the same job:
 - **Wait for memory or the GPU OUTSIDE the lock.** TaskStop can leave child processes behind, so check them and the lock before a re-run.
 
 - **(mj-last-tour, 4 Dec) `build/when_mem.sh` calls `build/memfree.py` by a RELATIVE path.** Run it from the job folder; from anywhere else it loops forever, and TaskStop left its bash child alive. Use an absolute path when forking it.
+
+## 2026-12-04 · @affancuts C1531 reel (`projects/_onyx-organic-2026-11/hook-retention-payoff-explained`)
+- **The C1530 head tracker's pin sat off his face at jump cuts.** It pins the YuNet face-box centre; on this take his lips stepped up to 45.6 window px at a cut (13 of 21 joints over 10 px; `ig/work/check/pairs_before.log`).
+  - **`qa.py`'s face-box head test PASSED the faulty file**: it measures the same box the tracker pins, so it is not proof.
+  - Judge joints on pixels: `ig/work/check/headflow.py` (optical flow on the delivered file) and lips + eyes (MediaPipe) on the build's own frames either side of each cut.
+  - Fix: `ig/gen/part_pin.py`, a per-joint correction, half to each side, cosine fade over 45 base frames. What is left (up to ~12 px) is his head turning between takes.
+- **Where his head sits low, the 1080p frame ends inside the window and `crop()`'s feather takes away the rounded bottom** (this take: 37 base frames, up to 65 px; C1530 had none).
+  - Fix: `ig/gen/part_crop.py`. On those runs only, repeat the last row downward, blur and darken it. A run ends where the feather no longer reaches the window, or at a cut, so nothing pops.
+  - A mirrored fill ghosted the mic mount; don't mirror. The build log's "BOTTOM edge: N" count still reads the same after the fix.
+
+## 2026-12-05 · @affancuts C1531 reel, 60 fps final
+- **A QA pass window counted in FRAMES changes meaning at 60 fps.** The job's `ig/work/check/sync_seen.py` allows 0 to +1 frames (set at 30 fps), so the final printed CHECK on 4-5 captions that were on screen sooner than on the approved 30 fps check. Judge it in milliseconds, and give the 60 fps QA new log names so the check's stay.
+- **The Browser pane does not play a local mp4 from `file://`** (a still snapshot only). To play a delivered file here: a small localhost server with byte ranges, started with `preview_start` from a temporary `.claude/launch.json` entry; remove both afterwards.

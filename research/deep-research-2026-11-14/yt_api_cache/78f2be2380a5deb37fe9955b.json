@@ -1,0 +1,66 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "v4RXIIZSMY-W9g8ofVE_t93elXQ",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "HflfQWU3Gl6smnwHbxBL6RRWb48",
+      "id": "UCxwQAQ2j6sIoHYHFMF2CI_A",
+      "snippet": {
+        "title": "Score 81",
+        "description": "\n\n\n\n\n\n",
+        "customUrl": "@score_81",
+        "publishedAt": "2020-12-22T05:21:10.354342Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/TBnxMzE1Rx6h73LdV_v1BbSAD38SKHgaD9GsbOmfpYmbHoTH6AiWrdgnmiYm3g4d8aDVl5PF=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/TBnxMzE1Rx6h73LdV_v1BbSAD38SKHgaD9GsbOmfpYmbHoTH6AiWrdgnmiYm3g4d8aDVl5PF=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/TBnxMzE1Rx6h73LdV_v1BbSAD38SKHgaD9GsbOmfpYmbHoTH6AiWrdgnmiYm3g4d8aDVl5PF=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Score 81",
+          "description": "\n\n\n\n\n\n"
+        },
+        "country": "US"
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUxwQAQ2j6sIoHYHFMF2CI_A"
+        }
+      },
+      "statistics": {
+        "viewCount": "340746711",
+        "subscriberCount": "323000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "390"
+      },
+      "brandingSettings": {
+        "channel": {
+          "title": "Score 81",
+          "description": "\n\n\n\n\n\n",
+          "keywords": "\"MVP 81\" nba basketball \"kobe bryant\" \"stephen curry\" \"kyrie irving\" \"lebron james\" \"luka doncic\" \"nba moments\" \"golden hoops\" dime kingswish \"gd highlights\" giannis lakers \"los angeles lakers\" \"golden state warriors\" \"splash brother\" \"uncle drew\" \"nba crossover\" \"1 in a million moments\" tnt abc",
+          "country": "US"
+        },
+        "image": {
+          "bannerExternalUrl": "https://yt3.googleusercontent.com/qJ-7sYYWnft9O5eksI92bcVST9lUu1lz3hJR9BdEcvtQ4_6SblS7r7PTkbPe9AQRXzoC8hOAqg"
+        }
+      }
+    }
+  ]
+}

@@ -1,10 +1,29 @@
 # AW IShowSpeed × Aspire (Emma Grede), research + sequence only, 4 Dec 2026
 
 ## ▶ STATUS: resume here (rewritten at every milestone)
-- **4 Dec ~15:10 PKT:** audio fetched (below), ASR queued under `.asr-lock` + `gpu.lock` (`tools/asr_run.sh`, WhisperX
-  medium.en on GPU, log `asr/asr_run.log`). It was waiting behind the @affanwizu seq34 large-v3 CPU job (`projects/abw11-seq34-short/work/redecode.py`,
-  started 14:53, last window). Next: read the transcript by chapter, outside proof (API + Instagram), sequence.
-- No build, no Premiere, no YouTube download (flag `projects/_onyx-batch2-2026-10/.locks/youtube.BLOCKED` is up, 3 Dec).
+- **4 Dec ~16:45 PKT (machine clock): DONE (research + sequence), hub gate PASS as text. STOP, no build.** The deliverable is `SEQUENCES.md`.
+- **NO PICK at the 500K bar.** The LEAD is the best candidate (P(≥500K) ≈ 10 %).
+- **The picks:**
+  - LEAD "Speed Bought Mom A HOUSE 🥹" (~27.1 s; $20 paycheck → her house → "she made my career" → "I bought my mom a house"),
+    centre 120K, P(≥500K) ≈ 10 %;
+  - BACKUP 1 "Six Figures At 15 🤯", 100K;
+  - BACKUP 2 "Speed Can't Buy Gum 💔", 90K.
+- **Pulled 15:52-16:06 via pace.sh, no block:**
+  - files: `yt/P1_1505-1635.mkv`, `yt/P2_4320-4510.mkv`, `yt/P4_2030-2225.mkv`;
+  - format: 2160p VP9 + original en-US AAC (`625+234-4`);
+  - no minors on frame;
+  - beats re-timed in FILE time (the podcast and video edits differ; the offset drifts inside P1 and P2);
+  - every edge was then moved into a pause measured on the file's own loudness (ASR word edges clipped onsets and tails by 20-130 ms).
+- **Hub gate (4 Dec):** PASS as a text sequence. Its fixes are applied: NO PICK at 500K, the beat-4 re-order stated, the music bed measured.
+- **Swap test** (advisor #2): BACKUP 2 fails it on both counts (not subdued on frame; no held judgment in the comments). The LEAD stays.
+- **Still open** (the NOT-max list at the top of SEQUENCES.md): nothing has been heard by ear (no music bed: measured silently, pauses 55-85 dB under the voice); the LEAD
+  has no Instagram proof; P3 and P5 are not pulled (no default needs them).
+- **API (label aw-speed-dec4, from `yt_api_log.jsonl`):** 6 searches + 7 videos (incl. the hub's 1) + 4 commentThreads = 17 of 25 calls
+  (~611 units).
+- **Other reads:** 3 WebSearches. YouTube: 1 `-J` + 3 section pulls.
+- **Instagram:** `IG-LOG.md`, 15 loads, no block.
+- **ASR:** 5 runs, all under both locks, all released.
+- **Advisor:** #1 and #2 done, both applied. A Sonnet cold read found 11 defects, all fixed.
 
 ## The episode
 - YouTube `_Or7gHGYb9Q`, "What's Next for the World's Biggest Streamer? (IShowSpeed on Building a Media Empire at 21)",

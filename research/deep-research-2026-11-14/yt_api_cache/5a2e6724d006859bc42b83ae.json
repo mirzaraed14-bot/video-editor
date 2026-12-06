@@ -1,0 +1,60 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "4OKZmmARJ2MOhSwsb3YcLPRuqto",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "Z9I-LSYfBN_9WC0kq1v9a0XyuXs",
+      "id": "UCsDpzsxAwPej0RZqDDdrq9g",
+      "snippet": {
+        "title": "Wholesome Wendy",
+        "description": "The Most Wholesome Animations On The Internet.\n\n\nContact/Collabs: sebvdl@svdlebusiness.com\n",
+        "customUrl": "@wholesomewendy",
+        "publishedAt": "2025-04-27T20:54:38.902852Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/gt_ngSMBxkKlyFnbDlNa9vIEykZL48Wl2jbKfOEKoS6b1359MKIA4oqVcVRRmwBGHYN2fszkunE=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/gt_ngSMBxkKlyFnbDlNa9vIEykZL48Wl2jbKfOEKoS6b1359MKIA4oqVcVRRmwBGHYN2fszkunE=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/gt_ngSMBxkKlyFnbDlNa9vIEykZL48Wl2jbKfOEKoS6b1359MKIA4oqVcVRRmwBGHYN2fszkunE=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Wholesome Wendy",
+          "description": "The Most Wholesome Animations On The Internet.\n\n\nContact/Collabs: sebvdl@svdlebusiness.com\n"
+        }
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUsDpzsxAwPej0RZqDDdrq9g"
+        }
+      },
+      "statistics": {
+        "viewCount": "3814258645",
+        "subscriberCount": "2120000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "492"
+      },
+      "brandingSettings": {
+        "channel": {
+          "title": "Wholesome Wendy",
+          "description": "The Most Wholesome Animations On The Internet.\n\n\nContact/Collabs: sebvdl@svdlebusiness.com\n"
+        }
+      }
+    }
+  ]
+}

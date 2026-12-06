@@ -1,0 +1,30 @@
+# qa.txt (demos/tools/qa.py), 5 Dec 2026
+## 1. clean re-render vs shipped v2, face shots, top 1080x800 (dB PSNR)
+  5.0 s  47.285901
+  8.9 s  48.806219
+ 10.5 s  47.425400
+ 13.0 s  50.611494
+ 24.0 s  49.336707
+ 28.0 s  47.651591
+## 2. AFTER frame 10 vs BEFORE frame 9 / 10 / 11, bottom 1080x700 (dB PSNR; the best = same frame)
+lens     #9 34.565375  #10 45.180300  #11 33.767315
+isolate  #9 41.506523  #10 48.184052  #11 38.227843
+receipt  #9 36.676398  #10 48.130390  #11 37.383963
+reveal   #9 36.294706  #10 46.002701  #11 35.781639
+depth    #9 34.940714  #10 50.144291  #11 35.059989
+guess    #9 36.294706  #10 46.002701  #11 35.781639
+## 3. loudness (ebur128): integrated LUFS / sample peak dBFS
+receipt  before -14.4 / -3.1   after -14.3 / -3.1
+lens     before -14.8 / -3.5   after -14.7 / -3.2
+depth    before -14.2 / -3.1   after -14.2 / -3.1
+isolate  before -15.0 / -1.8   after -15.0 / -1.8
+guess    before -14.2 / -2.3   after -14.1 / -2.4
+reveal   before -14.2 / -2.3   after -14.1 / -2.4
+reel     -14.5 / -1.8
+## 4. added SFX: 50 ms RMS of (AFTER - BEFORE) at each cue vs the voice's loudest 50 ms within +-1 s
+receipt  lag -305 samples | cue 4.53: -26.8 dBFS, voice -8.6 dBFS, 18.2 dB under | cue 5.80: -30.3 dBFS, voice -8.6 dBFS, 21.7 dB under
+lens     lag -305 samples | cue 10.08: -26.2 dBFS, voice -9.5 dBFS, 16.6 dB under
+depth    no added sound
+isolate  lag -305 samples | cue 23.45: -30.4 dBFS, voice -10.3 dBFS, 20.1 dB under
+guess    lag -305 samples | cue 27.62: -30.1 dBFS, voice -9.2 dBFS, 20.9 dB under | cue 28.80: -26.7 dBFS, voice -9.0 dBFS, 17.7 dB under
+reveal   lag -305 samples | cue 27.62: -30.1 dBFS, voice -9.2 dBFS, 20.9 dB under | cue 28.80: -26.7 dBFS, voice -9.0 dBFS, 17.7 dB under

@@ -1,0 +1,70 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "0qMG9G0_N0S_XRoKD0rYoM5rnTI",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "NVOfXJpDqtzB7u5_NTxzTDh3JlM",
+      "id": "UtHjZ8IKcow",
+      "contentDetails": {
+        "duration": "PT20S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "2206887",
+        "likeCount": "22837",
+        "favoriteCount": "0",
+        "commentCount": "269"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "wYaRr3P9nFM0uCDkOLoZ3mvbs74",
+      "id": "Hr_FfnnVPe8",
+      "contentDetails": {
+        "duration": "PT21S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "56988",
+        "likeCount": "1443",
+        "favoriteCount": "0",
+        "commentCount": "14"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "5PVsUG5M9IhvhvX9d--gOGQvRsM",
+      "id": "5kzSnQmLWXM",
+      "contentDetails": {
+        "duration": "PT6M13S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "true",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "739861",
+        "likeCount": "16926",
+        "favoriteCount": "0",
+        "commentCount": "952"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 3,
+    "resultsPerPage": 3
+  }
+}

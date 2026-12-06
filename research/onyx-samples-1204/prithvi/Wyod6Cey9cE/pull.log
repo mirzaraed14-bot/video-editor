@@ -1,0 +1,22 @@
+[youtube] Extracting URL: Wyod6Cey9cE
+[youtube] Wyod6Cey9cE: Downloading webpage
+[youtube] Wyod6Cey9cE: Downloading tv samsung player API JSON
+[youtube] Wyod6Cey9cE: Downloading visionos player API JSON
+[youtube] Wyod6Cey9cE: Downloading player 05692067-main
+[youtube] [jsc:deno] Solving JS challenges using deno
+WARNING: [youtube] [jsc] Error solving n challenge request using "deno" provider: Error running deno process (returncode: 1): [0m[1m[31merror[0m: Uncaught (in promise) TypeError: a.addOnDisposeCallback is not a function
+    at [0m[1m[3mObject.g.W[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1204/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m4393[0m:[0m[33m7[0m)
+    at new [0m[1m[3miD[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1204/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m21071[0m:[0m[33m7[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1204/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m93565[0m:[0m[33m13[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1204/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m131474[0m:[0m[33m3[0m)
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1204/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6289[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1204/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6295[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1204/[0m[0m[36m$deno$stdin.js[0m:[0m[33m59[0m:[0m[33m36[0m.
+         input = NChallengeInput(player_url='https://www.youtube.com/s/player/05692067/player_ias.vflset/en_US/base.js', challenges=['QNTqvj4neUScHrBNVY', 'O28NK5Kdj2keANd-lQ'])
+         Please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+WARNING: [youtube] Wyod6Cey9cE: n challenge solving failed: Some formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
+[youtube] Wyod6Cey9cE: Downloading m3u8 information
+[info] Wyod6Cey9cE: Downloading 1 format(s): 251-20
+[info] Writing video metadata as JSON to: X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1204\prithvi\Wyod6Cey9cE\raw\Wyod6Cey9cE.info.json
+[download] Destination: X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1204\prithvi\Wyod6Cey9cE\raw\Wyod6Cey9cE.webm
+[download]   0.0% of    6.59MiB at  392.98KiB/s ETA 00:17[download]   0.0% of    6.59MiB at  758.92KiB/s ETA 00:08[download]   0.1% of    6.59MiB at    1.24MiB/s ETA 00:05[download]   0.2% of    6.59MiB at    2.06MiB/s ETA 00:03[download]   0.5% of    6.59MiB at    3.19MiB/s ETA 00:02[download]   0.9% of    6.59MiB at    5.64MiB/s ETA 00:01[download]   1.9% of    6.59MiB at    8.28MiB/s ETA 00:00[download]   3.8% of    6.59MiB at    9.04MiB/s ETA 00:00[download]   7.6% of    6.59MiB at   10.07MiB/s ETA 00:00[download]  15.2% of    6.59MiB at   10.45MiB/s ETA 00:00[download]  30.3% of    6.59MiB at   10.54MiB/s ETA 00:00[download]  60.7% of    6.59MiB at   10.82MiB/s ETA 00:00[download] 100.0% of    6.59MiB at   10.89MiB/s ETA 00:00[download] 100% of    6.59MiB in 00:00:00 at 8.06MiB/s   

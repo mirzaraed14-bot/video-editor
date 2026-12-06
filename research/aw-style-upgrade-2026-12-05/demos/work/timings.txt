@@ -1,0 +1,15 @@
+# timings.txt: wall-clock seconds, 5 Dec 2026 ~15:25, this PC (~2 GB RAM free, Premiere + Photoshop open), each run under lock.sh gpu.
+# aw_layers.py runs are STAND-ALONE span renders (decode clean picture + draw the layer + F.captions + x264 encode), so they are upper bounds for what a layer adds inside finish.py.
+# still_depth = one photo split into planes; matte = MediaPipe person matte of a 2.7 s span (162 frames) at 60 fps.
+lens rc=0 secs=15.2 frames=180
+reveal rc=0 secs=13.3 frames=189
+receipt rc=0 secs=38.1 frames=336
+depth rc=0 secs=22.5 frames=123
+isolate rc=0 secs=11.2 frames=156
+still_depth rc=0 secs=3.9
+matte(2.7s) rc=0 secs=21.4
+guess rc=0 secs=85.9 frames=189
+guess (inside the lock) secs=81.5
+reveal re-run (inside the lock, same moment) secs=15.2
+receipt re-render, 28 px rise (inside the lock) secs=52 frames=336
+reel rebuild (CPU ffmpeg, no lock) secs=99

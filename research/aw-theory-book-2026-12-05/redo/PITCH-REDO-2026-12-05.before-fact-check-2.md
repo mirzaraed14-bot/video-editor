@@ -1,0 +1,316 @@
+# REDO v2, 5 Dec 2026: Speed's mall line joined to Michael Jackson's closed mall (TEXT ONLY, NOT BUILT)
+
+For Affan. Written by aw-theory-book after his 5 Dec words: "something really clever something including multiple bits some
+bits should be viral already on Instagram so we sit them together attach some other story".
+
+**MAX EFFORT DONE: I have done my max effort as far as I possibly can. I went all the way, and these are the best video
+ideas I could find, referenced against other viral bits, other channels' Shorts and your own winners and losers.**
+Counts: Instagram for this idea 29 search, tag and reels-tab loads and 35 reels read with numbers (this session's first
+pass today: 21 searches, 32 posts). YouTube: 15 searches today, 3 or more saved phrasings on every beat, 63 view counts
+refreshed. 26 other channels' uploads on file. 41 candidates logged. Both sources on disk, two machine readings of each.
+4 advisor calls. 18 viewer-style cold reads and 2 files-only fact checks.
+
+**NO PICK at the 500K bar.** My locked number for this idea is about 100K. It is the best candidate I found and it is built
+the way you described: bits already proven, sat together, with another story attached. It is here for your call.
+
+Not done, with the reason:
+1. **No line has been heard by ear.** This session works in silence by your rule. It is the first step of the build (the
+   checklist says "heard by ear before building"). Every place the two machine readings differ is listed below.
+2. **The sound under Michael's voice on beats 4 and 5 is not settled.** The spectrograms read as the film's music; nobody
+   has heard it. If it is music, it fails your clean-voice rule until it is lifted off (call 5).
+3. **Emma Grede's line comparing Speed to Michael Jackson, in this same interview, is found but not seen or heard.** It
+   turned up in tonight's last search and is not on disk (YouTube downloads are blocked until your probe clears them). It
+   is parked, not part of this sequence. See "Found tonight, parked: Emma's line".
+4. **Chris Tucker's telling of the mall trip** (5,670,014 on one upload) is not on disk either, for the same reason.
+
+## What was done this time
+- Started from bits, not from other channels' titles. Every bit on file for Michael Jackson, IShowSpeed and the Harry Potter
+  actors was merged into one table per avatar with its proof, whether the footage is on disk and whether we already used it
+  (`redo/BANK-mj.md` 228 rows, `redo/BANK-speed.md` 45 rows, `redo/BANK-hp.md` 37 rows).
+- Your verdicts since 10 Nov were collected first, in your words (`redo/VERDICTS.md`, 53 ideas), so nothing you rejected
+  comes back.
+- 41 candidates logged (`redo/CANDIDATES.md`): 33 killed with the reason, 8 kept (this lead, the second, the runner-up, two
+  already waiting with you, three parked).
+- Instagram, read in your Chrome, no block. For this idea, counted from the logs: 27 search, tag and reels-tab loads and 30
+  reels with numbers (`redo/PROOF-mall.md` B.0), plus 7 loads tonight (1 search, 1 reels tab, 5 reels opened;
+  `redo/IG-SPEED-MJ.md`, the block added at 19:45).
+- YouTube searches saved per beat (`research/deep-research-2026-11-14/yt_api_log.jsonl`):
+  - Michael's closed mall: 3 phrasings plus 1 near topic (a toy store). The third, "michael jackson closed mall", ran tonight.
+  - Speed's mall and gum line: 3 phrasings ("ishowspeed can't go to the mall" tonight; "ishowspeed aspire podcast" and
+    "ishowspeed emma grede" on 4 Dec, which find the same clip).
+  - Speed lonely: 5 saved queries (two of them about the Akon song).
+  - Speed and Michael together: 3 ("ishowspeed michael jackson" and "ishowspeed driver drove michael jackson" on 29 Nov
+    Pacific time, the morning of 30 Nov here; "ishowspeed michael jackson fame" tonight, for uploads since 3 Dec).
+  - View counts: 20 read at 18:39 (`redo/api/refresh_1845.json`) and 43 read at 19:39 (`redo/api/refresh_1939_searches.json`).
+- The words: two machine readings of Michael (`projects/katherine-never-got-over-him/win/asr_PHM.json` and the later
+  `redo/asr/phm_1270_1506.med.words.json`) and of Speed (`research/aw-speed-2026-12-04/yt/P4.wav.words.json` and the two
+  readings in `redo/WORDS-mall.md`).
+- Frames looked at for every beat (`redo/PICTURE-mall.md`, `redo/proof/`), loudness measured, spectrograms of the sound
+  under Michael's voice (`redo/proof/spec/`), our own channel checked for repeats.
+- Sharpness test with your own Topaz recipe, 2 seconds of Michael's seat shot, against the Prince shots you approved:
+  a close pass by eye (`redo/proof/recipe/recipe_anchor_1to1.jpg`).
+- Minors check on all the store footage the sequence touches (four contact sheets, `redo/proof/minors_PHM_*.jpg`).
+- 18 viewer-style cold reads over nine texts (`redo/COLD-READS-orders.md`, `redo/COLD-READS-final.md`).
+- The Fable advisor: three calls before committing and one on this final text; its four fixes are applied here
+  (`redo/ADVISOR-LOG.md`).
+- Two files-only fact checks by a fresh reader (`redo/COLD-READ-redo-facts.md`, `redo/COLD-READ-redo-facts-2.md`); every
+  finding of the first is fixed here.
+- The claims ledger was checked: no other session holds this idea (`research/deep-research-2026-11-14/CLAIMS.md`).
+
+## The idea in plain words
+On 3 Dec 2026 Speed told Emma Grede he can't even go to the deli for a pack of gum, or to the mall and just spend time for
+himself. That clip is spreading on Instagram now. In 2003 Michael Jackson said his dream was to go in a supermarket "and
+be like everybody else", and showed the day a friend had a whole mall closed and filled with people he knew, pretending to
+shop, so he could push a cart for the first time in 30 years. About a minute and a half later in the same interview,
+asked about being lonely, Speed says the same words: "I'm just like everybody else."
+
+**The arc in one line:** Speed says he can't go to the mall, then Michael, 23 years earlier, gets one closed and filled with
+people pretending and says it "wasn't the real thing", then Speed says "I'm just like everybody else".
+**The viewer gets:** two men, 23 years apart, each saying in his own words that he can't walk into a shop like anyone
+else, and the strange fact that Michael's one normal day needed a mall full of friends pretending to shop.
+It never says Speed is the new Michael Jackson.
+
+## THE SEQUENCE (48.64 s as recorded; every kept word, in play order)
+P4 is the Speed interview file. PHM is Michael's film, Private Home Movies. Both are named in full under the table.
+
+Text on screen from the first frame, two lines: **"I can't go to the mall."** / **A friend closed one for Michael Jackson.**
+Name and year labels sit low and small: "IShowSpeed, Dec 2026" and "Michael Jackson, 2003".
+(The first line was "Speed can't go to the mall." in the cold reads. 6 of the 8 readers who saw it called that a stretch,
+because he says he can't go "and just spend time for myself". So it is now his own words in quote marks. The new line has
+not been read cold.)
+
+| # | Who | Every word kept | Source, in to out (s) | Length | Picture |
+|---|---|---|---|---|---|
+| 1 HOOK | SPEED | "You just can't do regular stuff. Like I can't even go to the deli and buy a pack of gum. I can't go to the mall and just spend time for myself." | P4 12.58 to 22.33 | 9.75 | Speed in the podcast chair, 4K, face and lips clear |
+| [cut] | | | | | |
+| 2 | MICHAEL | "it's my dream to go in a supermarket and just shop and be like everybody else and put things in a basket" | PHM 1299.70 to 1305.94 | 6.24 | Michael in the red seat, close, lips in sync |
+| [cut] | | | | | |
+| 3 | MICHAEL | "So a good friend of mine who owns this mall, he had them close the whole shopping mall, and he had people in there that I knew pretending as if they were shopping, so it felt like it was a real environment." | PHM 1333.38 to 1351.22 (one unbroken take) | 17.84 | to about 1342.5: the film's own picture, Michael alone from behind with his cart (start the picture at 1333.5; the frame before it is a fan collage. The film's own "2003" is burned in from about 1334 to 1337.5 and matches our label). From about 1343: Michael on camera in the red seat, lips in sync |
+| [cut] | | | | | |
+| 4 | MICHAEL | "This is my first shopping experience in 30 years." | PHM 1487.42 to 1490.12 | 2.70 | NOT its own picture (a young man of unknown age stands at Michael's shoulder for the whole line, see the minors check). Default: the line plays over Michael alone by the checkout, cap on, facing the camera with his mouth closed, PHM 1369.4 to 1372.1 (checked at 5 frames a second, `redo/proof/beat4_cover_1368_1374_5fps_face.jpg`; the film's voice-over there ends at 1370.06 and he is not speaking on camera) |
+| [cut] | | | | | |
+| 5 | MICHAEL | "it gave me a chance to see, in my way, kind of what the real world is like, even though it wasn't the real thing." | PHM 1398.18 to 1405.26 | 7.08 | its own picture from 1398.5: Michael riding the cart down the empty aisle, seen from behind |
+| [cut] | | | | | |
+| 6 END | SPEED | "I'm a human. It's only natural for me to feel lonely sometimes. At the end of the day, I'm just like everybody else." | P4 102.33 to 107.36 | 5.03 | Speed in the chair, tight shot |
+
+Total 48.64 s. Speed is on screen 14.8 s, Michael 33.9 s. No narrator, no card in the middle, no music from us.
+
+**Tight cut, about 45 s (my pick for length):** start beat 1 at "I can't even go to the deli" (P4 14.24) and close the two
+long pauses in beat 3 (the slow "and he ... had" between 1341.84 and 1343.98, and the 0.90 s before "pretending"). Those
+two pause times come from the first reading only; the second reading times them differently, so they are set by ear.
+Readers found Speed's 9.75 s slow, but "gum" is the word they quoted back, so the gum sentence stays whole.
+
+P4 = `research/aw-speed-2026-12-04/yt/P4_2030-2225.mkv` (the Aspire episode `_Or7gHGYb9Q`; episode time = P4 time + 1236.59 s,
+`research/aw-speed-2026-12-04/SEQUENCES.md:233`). PHM = `E:\Bullshit Folder\Henry\Michael Jackson - Private Home Movies (Full
+Version).mp4` (FOX, 2003). Times are from the first reading of each: `research/aw-speed-2026-12-04/yt/P4.wav.words.json`
+and `projects/katherine-never-got-over-him/win/asr_PHM.json`.
+
+**Where the two machine readings differ (hear these before the cut is locked):**
+- Beat 1: two readings have "Like I can't even go"; the P4 words file drops "Like".
+- Beat 2: the first reading has a stray "market" after "supermarket"; the second does not. The second starts the line 0.54 s
+  later (1300.24) and ends it at 1306.06.
+- Beat 3: "close **the** whole shopping mall" or "close **a** whole shopping mall". The second reading places the whole beat
+  later (1333.74 to 1351.70) and has no 0.90 s gap before "pretending".
+- Beat 4: "**This is** my first shopping experience" or "**It was** my first ...". The second reading runs 1487.58 to
+  1490.42. "30 years" is in both.
+- Beat 5: "wasn't **the** real thing" or "wasn't **a** real thing". In the first reading the word "but" ends exactly on the
+  in point (1398.18); the second reading starts "It" at 1398.38 and ends at 1405.48. Check that "but" does not bleed in.
+**Edges to check by ear (not a difference between readings):**
+- Beat 6 starts 0.06 s after "I mean, yeah, I mean,". If the edge clicks, start at P4 101.44 and keep those words (5.92 s).
+- Beat 6 ends on his first "everybody else". He says it again right after ("I feel regular emotions just like everybody
+  else", P4 107.92 to 110.08); the cut must land before that.
+
+**Left out on purpose**
+- Emma's question (P4 6.40 to 8.50): the hook text does its job, and the machines disagree on her words.
+- Speed "I can't go to a restaurant with my family and just relax" (P4 22.47 to 26.53) and the hotel room and mirror line
+  (P4 95.38 to 99.80): good lines, but they pull the Short away from the shop.
+- Michael "because I can't do it" (PHM 1305.94 to 1307.30): our 15 Aug Short carries it.
+- Michael "I had my cousins dressed like they were bag boys and I went shopping, it was great." (PHM 1356.78 to 1363.24) and
+  "They planned everything right down to the music." (PHM 1366.08 to 1370.06): more of the same fact; the Short is already long.
+- Michael "It was just like being at Disneyland, in my opinion." (PHM 1494.10 to 1496.26): a second ending; beat 5 is the
+  stronger one.
+- The 1997 Barbara Walters "I can't go to the store ... you feel like you're in prison": that lane already lost for us
+  (point 4 under "What speaks against it").
+
+## Minors check on the store footage (looked at, 2 frames a second)
+- **PHM 1478 to 1498** (`redo/proof/minors_PHM_1478_1498_2fps.jpg`): from 1479 to 1490 a young man in a white polo with a
+  camera strap stands at Michael's shoulder, face clear, laughing, his hand on Michael's cap. From 1482 to 1484 a young
+  woman with red hair is at the left edge. From 1495 to 1498 Michael poses with four young men in white polos (the "bag
+  boys"; he calls them his cousins). I cannot tell their ages; they look like teenagers or young adults. **Result: flagged.
+  Beat 4's own picture (1487.42 to 1490.12) is not used by default.**
+- **PHM 1352 to 1374** (`redo/proof/minors_PHM_1352_1374_2fps.jpg`): 1352.0 to 1353.0 Michael alone from behind. 1353.5 to
+  1367.5 a man in a white polo and jeans stocks shelves beside him (mostly his back; age not known): not used. 1368.0 to
+  1373.5 Michael alone in cap and sunglasses by the checkout: clean; 1369.4 to 1372.1 is used for beat 4.
+- **PHM 1333 to 1352** (`redo/proof/minors_PHM_1333_1352_2fps.jpg`): Michael alone from behind in the aisle, then alone in
+  the red seat. People at the far end of the aisle are tiny. Clean.
+- **PHM 1396 to 1406** (`redo/proof/minors_PHM_1396_1406_2fps.jpg`): Michael alone on the cart, from behind. Two tiny
+  figures appear at the far end in the last half second. Clean.
+- Speed's file: Speed alone in the chair.
+
+## Gate statement (PITCH-CHECKLIST section 0), weak gates first
+| Gate | Result | Evidence |
+|---|---|---|
+| **One story or two** (Shape) | **WEAK** | 12 of the 17 cold readers of the join called it two stories; 5 called it one (`redo/COLD-READS-final.md`, `redo/COLD-READS-orders.md`). Your own words: 28 Nov "its 2 people ith 2 stories colliding"; 12 Nov "its just 2 topics thats it nothing special". The link is in the two men's own words ("everybody else", said by both), not a line I supply, but readers call the echo "soft" |
+| **Does it turn a belief over** (Judgment) | **WEAK** | nothing is reversed. No comment or post on file shows a belief this Short turns over. It is an echo, not a reversal |
+| **Picture and sound** (Source quality) | **PART OPEN: sharpness a close pass, sound not settled** | Speed: 4K, clean audio, clearly sharper than the Prince shots. Michael in the seat: your Topaz recipe on 2 s of it gives a face 649 px wide with eyes and lips about as defined as the Prince shots (772 and 883 px); a close pass by eye, with a smaller face (`redo/proof/recipe/recipe_anchor_1to1.jpg`). **Sound, open:** the spectrograms show steady tonal bands under his voice on beat 4 (clear) and beat 5 (fainter), which reads as the film's music; it has not been heard, and the earlier loudness pass could not tell music from room sound (`redo/proof/spec/beats_exact_stack.png`, `redo/PICTURE-mall.md:17`). He says himself "They planned everything right down to the music". Music under the voice fails your clean-voice rule unless it is lifted off. The store footage is soft home video |
+| **Is it new** (G4 Freshness) | **PASS** | tonight's search for Shorts since 3 Dec with both names found 3: an age-comparison edit (21,467), "Who Has More Fans?" (1,947) and a 102-view clip of Emma comparing Speed to Michael. None joins the two mall lines (judged from titles and descriptions). Instagram: 1 search with results, 4 with none (`redo/IG-SPEED-MJ.md`) |
+| Are the facts right (G5) | PASS on source, by ear still to do | both men say it themselves, on camera, in files on disk. Speed's words are also quoted in other uploads' descriptions (`redo/api/refresh_1939_searches.json`, ids `70ktxr0q-7Y`, `6ztsnJ7HB20`); the pretend shoppers and the cousins are also in the caption of the reel `DakEl-btN1H` (`redo/BANK-mj.md:198`). The year on Michael's label is the film's own burned-in "2003" |
+| A line people repeat (G1) | PASS | "buy a pack of gum"; "put things in a basket"; "people in there that I knew pretending as if they were shopping" |
+| Is the event on screen (G2) | PASS | the day itself is on screen: Michael's own home video inside the closed store. Speed is a talking head |
+| Tone (G3) | PASS by picture and words (not heard) | Speed calm and low; Michael laughing in the store, quiet in the seat |
+| Proof | PASS | table below |
+| Your rules | PASS with flags | no censor words. No bed from us. Labels low. Minors: flagged and avoided by default (above). Title is your call |
+| Why it's interesting enough | | two men who are mobbed in public, 23 years apart, want the same small thing, and Michael could only have it with a mall full of people pretending |
+
+Closest winner of ours: "Michael Jackson's Daughter Had NO Idea How Famous He Was" (566,356, 15 Aug, 32 s; it holds the
+dream line without the words "and be like everybody else"). Closest losers: "Loneliness That Ended Michael Jackson"
+(81,854) and "Tragic Prison of Michael Jackson" (75,190) on Michael's side; "Why Speed Left His Mom's House" on Speed's
+side (5,723 about 7 and a half hours after posting). Numbers: `tables/aw.tsv`; the 5,723 is from `redo/api/refresh_1845.json`.
+
+## Orders and stagings compared
+Nine texts were read cold, four early and five later (`redo/COLD-READS-orders.md`, `redo/COLD-READS-final.md`). Scores are
+the reader's own, of 10: watch to the end / send it. The early versions are not word for word the same as the later ones
+(early version A also had the hotel-room line), so the rows are grouped by order only.
+| Order | Scores | Read as |
+|---|---|---|
+| Speed first, Michael in the middle, Speed's "everybody else" last (this order, without the shoppers line) | 6/3 early; 6/4 and 8/6 later | early: "two stories stitched into one"; later 1 said one story, 1 said two |
+| Michael first, then Speed | 6/4 early; 7/4, 6/4, 5/3 later | early: "two stories, one theme"; later 3 of 3 said two stories ("stapled together") |
+| Speed first with his "everybody else" second, Michael to the end | 6/3 | "two stories, stitched into one idea" |
+| Split screen: Speed above, Michael's silent store footage below | 7/5, 6/4, 6/4 | 2 said one story, 1 said two |
+| Split screen plus the shoppers line, Speed cut to 4.65 s | 6/4, 6/4, 6/4 | 1 said one story, 2 said two |
+| Cold open on "30 years", Speed second | 6/4, 6/3, 5/3 | 1 said one story, 2 said two |
+| Speed only, "Millions Know Speed, Not Darren" with the new lines | 6/3 | "one story, but it jumps around" |
+
+What the readers said, and what changed because of it:
+- **The scores did not move.** Five rewrites all landed near 6 / 4. Nobody scored "send it" above 6. The usual reason:
+  "nothing in it is shocking or funny enough for me to send". These reads can find a strong line or a weak part. They
+  cannot rank one order above another.
+- **The echo is noticed and it is soft.** Every reader saw "everybody else" twice without being told. "Tidy, but it's the
+  maker's tidiness, not an emotional punch."
+- **Michael's fans see Speed as an add-on.** "Borrowed relevance." "Leave Michael's moment alone." All four fan and
+  audience readers who were asked said they would like it more with Speed removed.
+- **One line they would repeat tomorrow:** all six who saw "he had people in there that I knew pretending as if they were
+  shopping" named it. So it is now in the sequence. This version of beat 3, in this order, has not been read cold.
+- **A word to keep off the screen:** "staged" and "pretending" as text on screen read as a scandal to all six readers who
+  saw them, when it was a friend's kindness. "Pretending" stays only where Michael says it himself.
+- **Runner-up staging:** the split screen (Speed above, Michael's store footage silent below) for beats 1 and 6. It shows
+  both men from the first frame; its three reads were 7/5, 6/4, 6/4.
+
+## Proof, bit by bit (every number from a named file)
+| Bit | Instagram | YouTube |
+|---|---|---|
+| Speed "can't go to the mall" and "a pack of gum" (3 Dec 2026) | `DggoVCkNdjG` @caramelmagazineusa: 754k views in about 9 h with 47.3K likes (`research/aw-speed-2026-12-04/IG-LOG.md:20-21`, 4 Dec); 164.4K likes, 7.1K shares on 5 Dec. Aspire's own clip of the answer with REVOLT, `Dgig2UDy9sc`: 143k views, 5.2K likes. The episode reel `DgfS2_eOT5f`: 8.8m views, 732.2K likes, 54.6K shares (`redo/IG-SPEED-MJ.md`) | 31 Shorts of this answer since 3 Dec in tonight's search: the biggest 27,666 and 12,657, and 22 of them under 100 views (`redo/api/refresh_1939_searches.json`). Outside that search, The Modern Take "Why iShowSpeed Can't Enjoy a Normal Day Out" `DANTvdVdSgI`: 6,867 on 4 Dec, 92,790 on 5 Dec. The episode: 793,236 (`redo/api/refresh_1845.json`) |
+| Speed "lonely ... just like everybody else" | his "feeling alone" posts: `DdzHMk0H1ob` @pubity 380.1K likes (`redo/IG-SPEED-MJ.md`) | "At The End Of The Day I'm Still A Human Being..." 926,590; "Asks Kai Cenat If He Feels Lonely" 920,755; Mindstance's clip of this line 27,417 a day and a half after posting (`redo/api/refresh_1845.json`). Speed Gang HQ's Short of both lines, 4 Dec: 27,666 |
+| Michael's closed mall and the people pretending | `DakEl-btN1H` 1.3m views, 78.2K likes, 18.3K shares; its caption tells the pretend shoppers and the cousins (`redo/BANK-mj.md:198`); `CwWgV-yoixS` @insidehistory 141.2K likes (`notes/IG-LOG.md:37`) | "Michael Jackson Rented a Whole Supermarket to Buy Cereal" 27,982,389; "Michael Jackson goes shopping (HD)" (2009, 3 min 30) 6,193,142; "When MJ Emptied a Whole Supermarket" 3,773,568 (`redo/api/refresh_1939_searches.json`). "Michael Jackson goes shopping in Las Vegas" 15,934,514 (read 3 Dec); Chris Story "Michael Jackson Closed a Store" 15,688,368; "Had to Rent a Supermarket to Shop Like a Normal Person" 12,663,225 (`redo/PROOF-mall.md` A.1.4) |
+| Other tellings of Michael at the mall | not searched on Instagram | Chris Tucker on going to the mall with Michael 5,670,014; ET "Michael Jackson and His Kids Get Mobbed at the Mall" 585,905; the Spider-Man mask telling 126,442 (30 Sep) and 22,484 (1 Dec); "Michael Jackson Emptied a Mall" 24,304 (17 Aug) (`redo/api/refresh_1939_searches.json`) |
+| Speed and Michael in one Short | found only two tiny reels (308 and 7 likes); one comment under the mall reel says "He the MJ of Streaming" (60 likes, `research/aw-speed-2026-12-04/IG-LOG.md:20`) | "Bro is the Modern Michael Jackson" 30,242,669; "Bro might be the new Micheal Jackson" 24,220,530 (read 30 Nov); "Bro is Michael Jackson Of Streaming" 19,864,241, up from 18,296,157 on 30 Nov (`redo/PROOF-mall.md` A.3.4). Judged from their titles only (nothing played), they are crowd and dance comparisons on Speed-fan channels. Since 3 Dec: 21,467, 1,947 and 102 (the gate table) |
+
+Nobody was found joining Speed's mall line to Michael's mall, on Instagram or in tonight's YouTube search of uploads
+since 3 Dec.
+
+## Found tonight, parked: Emma's line (not part of this sequence)
+In the same interview Emma Grede compares Speed's worldwide popularity to Michael Jackson. I know this only from the
+description of a 102-view clip posted on 4 Dec ("IShowSpeed Gets Compared to Michael Jackson", `_mn0FGQHv-Q`,
+`redo/api/refresh_1939_searches.json`). I have not seen or heard it, it is in none of the word files on disk from this
+interview (`research/aw-speed-2026-12-04/yt/`), and Aspire has not posted it as a reel among the Speed clips I opened tonight.
+- The sequence above stands without it.
+- It could help: the link between the two men would be said on camera, in the same room, by the host.
+- It could hurt: it is the comparison itself, which was priced low on 30 Nov because Michael's fans push back on it
+  (`research/aw30-mjspeed/COMPARE.md`). This sequence is built so that it never makes that comparison, and that claim
+  stays out of the title, the hook and the cards whatever her line turns out to be.
+- To look at it at all, YouTube downloads must be cleared on this machine (blocked since 15:18 today). Only your own
+  probe does that; the probe is in the chat message. It is row 41 in `redo/CANDIDATES.md`.
+
+## What speaks against it (not hidden)
+1. **Our own numbers** (`tables/aw.tsv`, pulled 5 Dec 15:53). Since 1 Nov we posted 27 Shorts: middle 40,292, three
+   passed 500K (572,659 on 10 Nov, 635,890 on 16 Nov, 1,120,744 on 17 Nov), none of the 10 posted from 18 Nov to 3 Dec
+   (highest 369,771). Michael Jackson titles since 1 Nov: 12 posted, middle 72,146, two over 500K. Speed titles, all five
+   ever: 950,126 (Dec 2024), 368,160, 44,110, 73,389, and this morning's at 5,723 about 7 and a half hours after posting
+   (`redo/api/refresh_1845.json`).
+2. **Two stories.** 12 of 17 readers. On 28 Nov you turned down a two-person sequence with "its 2 people ith 2 stories
+   colliding" (the file does not say which sequence; it may be the Culkin one, `redo/VERDICTS.md:201`).
+3. **Speed's line is weak on YouTube so far.** 31 Shorts of it in three days and the best two stand at 92,790 and 27,666.
+   It is strong on Instagram (the proof table). Aspire's own clip of it draws comments like "Yes you can lol" and "Come to
+   Atlanta, youll be fine lol" (`redo/IG-SPEED-MJ.md`).
+4. **The mall story sat in a weak lane for us.** Our two fame Shorts in July did 81,854 and 75,190 (`tables/aw.tsv`); an
+   earlier file counts three losses in that lane, at 74K, 81K and 89K, and did not take the mall story
+   (`redo/BANK-mj.md:198`; I could not match the 89K to a title). The big English tellings are from May and June. Of the
+   English Shorts since 1 Sep that name the mall, the best is 194,693; one Korean telling from 25 Sep has 7,229,266
+   (`PITCH-2026-12-05.md:180`).
+5. **The comparison was priced low once.** On 30 Nov "Speed is the Michael Jackson of streaming" was put at 60-90K because
+   Michael's fans push back (`research/aw30-mjspeed/COMPARE.md`). This Short does not make that claim, but today's fan
+   readers pushed back anyway.
+6. **A repeat of 5.7 s.** Our 15 Aug Short (566,356) used the dream line without the words "and be like everybody else"
+   (`redo/WORDS-mall.md`, part 3a). Nothing else in this sequence has been in a Short of ours on record.
+7. **The sound under Michael** on beats 4 and 5 (the gate table). If it is the film's music, lifting his voice off it needs
+   a voice-separation tool (Demucs), and its model file (about 80 MB) is a download that needs your OK
+   (`lanes/premiere/lab-notes.md:1263`). Without it the film's music would cut in and out at each edit.
+8. **Length.** 48.64 s as recorded. Our three over 500K since 1 Nov ran 32, 35 and 37 s (`tables/aw.tsv`).
+9. **The cold reads.** Watch 5 to 8, send 3 to 6, nearly all 6 / 4.
+10. **Two machine readings, no ears.**
+
+## Locked prediction (not lifted to match the mood)
+- Most likely about 100K. Likely 30K to 350K.
+- To pass 500K: about 1 in 9, which is our own rate since 1 Nov (3 of 27, `tables/aw.tsv`). I have no evidence that lets
+  me raise it. Tonight's YouTube numbers for Speed's line did not raise it either.
+- **If it does 5K:** our Michael viewers swipe on Speed's face in the first second, Speed's viewers swipe when the 2003
+  footage starts, and neither group finishes. This morning's Speed Short is that outcome so far.
+- **If it does 5M:** the Speed clip keeps climbing this week, the first frame puts both names in front of both crowds, and
+  the comments argue about whether fame did the same thing to both men, with "they were pretending around him" as the top one.
+
+## Your calls (my pick first on each)
+1. **Speed + Michael (my pick), or Michael alone** (the runner-up below). Why: it is the one built to your 5 Dec brief,
+   nobody has made the join, and Speed's clip is live on Instagram this week. Michael alone is the plainer Short and the
+   fan readers prefer it; its lane's numbers are in point 4 above.
+2. **Title, 5 words or fewer:** "Why Speed Can't Go Shopping 💔" (my pick when Speed opens; the Speed reader tapped it) /
+   "A Mall Closed For Michael 💔" (the Michael reader tapped it). "Speed Has Michael Jackson's Problem 💔" is dropped: the
+   Michael reader scrolled past it as clickbait. A flag on my pick: it states that he can't go shopping, the claim six
+   readers called a stretch and Instagram commenters answer with "Yes you can lol".
+3. **The young men in white polos** beside Michael on the "30 years" line: keep them off screen and play the line over
+   Michael alone (my pick, and the default in the table), or use the line's own picture, where he laughs on camera with
+   one of them at his shoulder.
+4. **Length:** the tight cut, about 45 s (my pick), or 48.64 s as recorded.
+5. **The sound under Michael:** OK the 80 MB Demucs download so the build can take the film's music off his voice (my
+   pick), or keep the film's sound as it is.
+
+## Runner-up: Michael alone (not read cold as its own text, not gated)
+The same story without Speed, all from the one film, closing on a loop in his own words: he wants to see "the real thing",
+and the day he gets "wasn't the real thing".
+| # | Every word kept | PHM, in to out (s) | Length |
+|---|---|---|---|
+| 1 HOOK | "This is my first shopping experience in 30 years." | 1487.42 to 1490.12 | 2.70 |
+| 2 | "it's my dream to go in a supermarket and just shop and be like everybody else and put things in a basket" | 1299.70 to 1305.94 | 6.24 |
+| 3 | "but when, when they see it's Michael Jackson they change. I don't see the real thing" | 1322.68 to 1327.42 | 4.74 |
+| 4 | "So a good friend of mine who owns this mall, he had them close the whole shopping mall, and he had people in there that I knew pretending as if they were shopping, so it felt like it was a real environment." | 1333.38 to 1351.22 | 17.84 |
+| 5 END | "it gave me a chance to see, in my way, kind of what the real world is like, even though it wasn't the real thing." | 1398.18 to 1405.26 | 7.08 |
+
+38.60 s. Both readings carry every line. In beat 3 the first reading has "when" twice (a stumble) and the second reading
+starts "But" later, at 1323.44, so that in point is set by ear. For it: it is what the fan and audience readers asked for,
+and it needs no join. Against it: it is one avatar and one source, not the multi-bit Short your 5 Dec brief asks for; it
+is candidate 4 in the kill log (the story has cooled in English); its hook line has the same young man on screen (the
+minors check), and beat 3's picture in the film is a graphic layout, so both need cover footage; and the lane lost for us
+before (point 4 above).
+
+## Found late, parked (not gated; rows 39 to 41 in `redo/CANDIDATES.md`)
+- Emma Grede's line (row 41): see "Found tonight, parked: Emma's line".
+- Michael, same film: "it's usually like 5,000 faints every night and we have all these doctors and paramedics" (PHM 277.16
+  to 282.52), over Wembley 1988 crowds and fans carried out on stretchers (`redo/proof/phm_262_292_faints.jpg`).
+- The Munich 1997 fan hug, the biggest proven bit in the Michael table: `DX29CPQtjgG` 104m views, 6.5M likes, 446.3K shares
+  on Instagram; 52,463,907 on YouTube (`redo/BANK-mj.md:86`). The file on disk does hold the moment
+  (`redo/proof/munich_5s_sheet.jpg`); it has a broadcaster logo and the song under it. We have not used it.
+The last two could each open a Michael-only Short ("the love that locked him in"). Neither has been checked.
+
+## Second on Speed alone
+"Millions Know Speed, Not Darren", your 17 Nov ask ("this idea is amazing"), with the piece it was missing: the CBS
+"nobody knows my real name" clip (13,846,175) as the hook, then the three new Aspire lines, ending on him at 18 saying "I
+really hope you're doing okay" (24,381,358 and 2,791,960). It read as three ideas to the cold reader, and it is mostly
+seated talking, which is where "too dry" came from last time. I moved off it to the mall join because the join has a
+second story and real pictures of the event; it stays logged as the second.
+
+## Still waiting on you from 4 Dec
+- Felton, "Draco's Wig Made Him CRY" (`research/aw-hp-angle-2026-12-04/SEQUENCES-felton.md`).
+- Michael and the hospitals, "Michael Jackson SAVED This Boy" (`research/aw-mj-2026-12-04/SEQ-hospitals.md`).
+
+## One note on the theory book
+The book's rule "one act per Short" does not rule a join out by itself: that rule is graded C in the book, and the only
+winner I read frame by frame was a two-source stitch with a claim on screen. Today's cold reads are a point for the rule.

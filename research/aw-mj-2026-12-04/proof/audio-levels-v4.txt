@@ -1,0 +1,16 @@
+# Audio levels for SEQ-hospitals.md v4 (4 Dec ~19:00 PKT). Silent: ffmpeg -vn ... -f null, nothing played.
+# Integrated = ebur128 summary over the span; gaps = volumedetect over the silence between two words (word edges from the named transcripts).
+PHM 3169.10-3249.00 (Michael's telling, all used beats)   I: -14.5 LUFS   LRA 2.4 LU
+PHM gap 3214.20-3214.70 ("kid?" > "She")                  mean -23.3 dB   max -7.6 dB
+PHM gap 3217.00-3217.65 ("liver." > "So")                 mean -22.4 dB   max -5.7 dB
+PHM gap 3222.80-3223.65 ("liver." > "I")                  mean -24.6 dB   max -8.1 dB
+  -> a bed ~9-10 dB under his speech in every gap: the PHM music/room bed under the voice.
+PT  1446.34-1453.60 (Elizabeth Taylor)                    I: -16.4 LUFS   LRA 1.9 LU
+PT  gap 1447.48-1448.34 ("tour," > "he")                  mean -40.6 dB   max -27.7 dB
+PT  gap 1451.58-1452.44 ("him," > "without")              mean -34.7 dB   max -19.1 dB
+  -> clean: the gaps sit 18-24 dB under her speech.
+HB  2319.90-2330.62 (Prince, beats 8-9 span)              I: -31.5 LUFS   LRA 2.2 LU
+  -> quiet (about +14 dB static gain); floor clean at -56.7 dB, one gap has a -18.4 dB peak (breath/room), see below.
+HB  gap 2321.80-2322.54 volumedetect: mean_volume: -38.7 dB max_volume: -18.4 dB 
+HB  gap 2323.06-2323.40 volumedetect: mean_volume: -56.7 dB max_volume: -30.5 dB 
+HB  2306.15-2308.93 (Prince, beat 7)   I: -29.7 LUFS

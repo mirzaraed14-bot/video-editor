@@ -648,3 +648,16 @@ Full numbers: `projects/_onyx-batch9-2026-11/reactions/B7-EXPORT-FINDINGS.md`. F
 
 ## 2026-12-03 · His review of the 30 fps check of the @affancuts reel "generic topics won't go viral" (C1530): lesson -> change -> file
 - **No notes: his whole reply was "build the 60 fps final".** The check's cut, captions, graphics, SFX and cover went to 60 fps unchanged; this job had run the voice dereverb before the cut and he raised no echo. -> no change; one job, a data point, not a new rule. -> `projects/_onyx-organic-2026-11/generic-topics-wont-go-viral/RUN.md`.
+
+## 2026-12-05 · His word on the 30 fps check of the @affancuts reel "Hook, Retention, Payoff" (C1531): lesson -> change -> file
+- **No change notes: he asked for the check to be played here, then said "Build the final".** The check's cut, captions, graphics, reading cover, SFX and cover JPG went to the final unchanged. -> no change; one job, a data point, not a new rule. -> `projects/_onyx-organic-2026-11/hook-retention-payoff-explained/RUN.md`.
+
+## 2026-12-05 · His review of the 12-04 batch sequences (7 jobs, v3): lesson -> change -> file
+- **"you really didn't give the actual word for word text sequence."** The chat message summarized the beats with short quotes; the full text sat only in the file. -> Every sequence now goes in the CHAT as the whole script, every kept word verbatim from words.json (extracted by script, never retyped), with speaker labels, [CUT] marks and cards. -> memory `feedback-sequencing-before-edit`; `research/onyx-samples-1204/SEQUENCES-2026-12-04.md`. One instance, but it's his direct instruction: a rule now.
+- **"1 is not good 5 is not good 6 is not good others are alright nothing crazy."**
+  - **Rick (#1):** the moment stays, because the before/after review needs the same Short. We had kept two beats where the room went silent (7.2 s at -41 dB after "free parking"), and dropped a 5.3 s laugh ("I won $10 in a beauty contest").
+    - Change: for a COMEDY moment, measure the room's laughter (gap length + RMS) after every line before picking beats; build on the loud ones, cut the silent ones, and never claim a "laugh" without measuring it (the cold read caught two false laugh claims).
+    - File: `SEQUENCES-2026-12-04.md` § 1-R2.
+  - **Kasem (#5) and Gabe (#6):** rejected picks that scored 7.9 and 7.7, "solid, not make-it". "Nothing crazy" on the 4 that passed says his bar is above "solid".
+    - Change: no runner-up below the rejected score gets offered. Say "no pick" and widen the pool by outside proof first.
+    - File: § 5 + 6 REDO.

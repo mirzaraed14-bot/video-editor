@@ -1,0 +1,63 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "pi1E_yS1RO9Ih_z68PyMsByD1zk",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "Na0E9RzBSfhFazPWIOGnmFv6F9M",
+      "id": "UCWQrSQ0wJ3oZshXsZcl_Srg",
+      "snippet": {
+        "title": "Music Media",
+        "description": "",
+        "customUrl": "@musicmediaco",
+        "publishedAt": "2022-12-05T08:39:21.364235Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/UkWvLzoJmelv2BssvcjcgURNHXSS3Tc2pwN8Lp8Gm8xFOX3l_atpViEKWwl43PPWeiIKP9l_lQ=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/UkWvLzoJmelv2BssvcjcgURNHXSS3Tc2pwN8Lp8Gm8xFOX3l_atpViEKWwl43PPWeiIKP9l_lQ=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/UkWvLzoJmelv2BssvcjcgURNHXSS3Tc2pwN8Lp8Gm8xFOX3l_atpViEKWwl43PPWeiIKP9l_lQ=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Music Media",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUWQrSQ0wJ3oZshXsZcl_Srg"
+        }
+      },
+      "statistics": {
+        "viewCount": "14432762436",
+        "subscriberCount": "6680000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "1676"
+      },
+      "brandingSettings": {
+        "channel": {
+          "title": "Music Media",
+          "keywords": "\"music media\" musicmedia \"music media co\" musicmediaco \"live performance\" rap \"hip hop\" edits concert festival music edit"
+        },
+        "image": {
+          "bannerExternalUrl": "https://yt3.googleusercontent.com/6JRV0YPd-J7Lnm9ot3Pev3MwBQ9MEzXKLluQ4qz4QEsQEscS3HjY5m7VOoT4J-owDWzMZd46EPY"
+        }
+      }
+    }
+  ]
+}

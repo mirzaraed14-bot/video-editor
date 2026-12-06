@@ -1,0 +1,66 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "WxdSOz7GE2j21LFrDVihLW_7djw",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "MyYJwnjV2CiZX8uAmIcQ_oahP24",
+      "id": "UChgDp_uE5PVqnpdV05xKOOA",
+      "snippet": {
+        "title": "Chaz NBA",
+        "description": "Subscribe to stay up to date with NBA highlights and breaking news!\n\nBusiness Inquiries: chaznbayt@gmail.com\n\nMelbourne based 🇦🇺\n",
+        "customUrl": "@chaznba",
+        "publishedAt": "2017-10-28T04:06:55Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_lIAjBmzwBgwstdpR-zWQAEBAu9Gy1g8ULscPtVAHB2kw=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_lIAjBmzwBgwstdpR-zWQAEBAu9Gy1g8ULscPtVAHB2kw=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_lIAjBmzwBgwstdpR-zWQAEBAu9Gy1g8ULscPtVAHB2kw=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Chaz NBA",
+          "description": "Subscribe to stay up to date with NBA highlights and breaking news!\n\nBusiness Inquiries: chaznbayt@gmail.com\n\nMelbourne based 🇦🇺\n"
+        },
+        "country": "AU"
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUhgDp_uE5PVqnpdV05xKOOA"
+        }
+      },
+      "statistics": {
+        "viewCount": "1315938384",
+        "subscriberCount": "679000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "4764"
+      },
+      "brandingSettings": {
+        "channel": {
+          "title": "Chaz NBA",
+          "description": "Subscribe to stay up to date with NBA highlights and breaking news!\n\nBusiness Inquiries: chaznbayt@gmail.com\n\nMelbourne based 🇦🇺\n",
+          "keywords": "nba \"nba highlights\" \"nba highlights today\" \"nba highlights channel\" \"nba games\" \"nba games today\" \"nba today\" basketball \"basketball highlights\" \"nba channel\" \"lebron james\" \"stephen curry\" \"steph curry\" giannis \"giannis antetokounmpo\" \"kyrie irving\" \"kevin durant\" \"russell westbrook\" lebron \"los angeles lakers\" lakers",
+          "country": "AU"
+        },
+        "image": {
+          "bannerExternalUrl": "https://yt3.googleusercontent.com/pcEgZ96wbMlTu35fbeV21C0OuQVKegneXQcGX8y6owxA2HKpmxyfeBQ-l8_edxbfvrJUGm1UGQ"
+        }
+      }
+    }
+  ]
+}

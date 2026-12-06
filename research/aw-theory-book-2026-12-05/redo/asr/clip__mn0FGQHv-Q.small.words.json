@@ -1,0 +1,889 @@
+{
+"src": "clip__mn0FGQHv-Q.wav",
+"model": "faster-whisper small.en cpu int8, no previous-text conditioning",
+"words": [
+{
+"w": "I",
+"start": 0.0,
+"end": 0.14,
+"p": 0.796
+},
+{
+"w": "could",
+"start": 0.14,
+"end": 0.26,
+"p": 0.977
+},
+{
+"w": "only",
+"start": 0.26,
+"end": 0.7,
+"p": 0.997
+},
+{
+"w": "think",
+"start": 0.7,
+"end": 1.18,
+"p": 0.998
+},
+{
+"w": "about,",
+"start": 1.18,
+"end": 1.68,
+"p": 0.996
+},
+{
+"w": "like,",
+"start": 1.96,
+"end": 2.0,
+"p": 0.405
+},
+{
+"w": "and",
+"start": 2.34,
+"end": 2.44,
+"p": 0.987
+},
+{
+"w": "again,",
+"start": 2.44,
+"end": 2.64,
+"p": 0.971
+},
+{
+"w": "this",
+"start": 2.7,
+"end": 2.86,
+"p": 0.997
+},
+{
+"w": "really",
+"start": 2.86,
+"end": 3.06,
+"p": 0.985
+},
+{
+"w": "is",
+"start": 3.06,
+"end": 3.28,
+"p": 0.996
+},
+{
+"w": "going",
+"start": 3.28,
+"end": 3.36,
+"p": 0.758
+},
+{
+"w": "to",
+"start": 3.36,
+"end": 3.44,
+"p": 0.999
+},
+{
+"w": "show",
+"start": 3.44,
+"end": 3.62,
+"p": 0.999
+},
+{
+"w": "my",
+"start": 3.62,
+"end": 3.8,
+"p": 0.999
+},
+{
+"w": "age,",
+"start": 3.8,
+"end": 4.1,
+"p": 0.999
+},
+{
+"w": "but",
+"start": 4.2,
+"end": 4.26,
+"p": 0.998
+},
+{
+"w": "it",
+"start": 4.26,
+"end": 4.34,
+"p": 0.996
+},
+{
+"w": "was",
+"start": 4.34,
+"end": 4.46,
+"p": 0.999
+},
+{
+"w": "like",
+"start": 4.46,
+"end": 4.76,
+"p": 0.972
+},
+{
+"w": "Michael",
+"start": 4.76,
+"end": 5.62,
+"p": 0.64
+},
+{
+"w": "Jackson,",
+"start": 5.62,
+"end": 6.06,
+"p": 1.0
+},
+{
+"w": "like",
+"start": 6.22,
+"end": 6.32,
+"p": 0.878
+},
+{
+"w": "back",
+"start": 6.32,
+"end": 6.52,
+"p": 0.941
+},
+{
+"w": "in",
+"start": 6.52,
+"end": 6.68,
+"p": 0.999
+},
+{
+"w": "the",
+"start": 6.68,
+"end": 6.78,
+"p": 0.998
+},
+{
+"w": "day,",
+"start": 6.78,
+"end": 6.92,
+"p": 0.998
+},
+{
+"w": "people",
+"start": 7.04,
+"end": 7.3,
+"p": 0.998
+},
+{
+"w": "were",
+"start": 7.3,
+"end": 7.56,
+"p": 0.995
+},
+{
+"w": "so",
+"start": 7.56,
+"end": 8.06,
+"p": 0.993
+},
+{
+"w": "feverish",
+"start": 8.06,
+"end": 9.0,
+"p": 0.783
+},
+{
+"w": "about",
+"start": 9.0,
+"end": 9.3,
+"p": 0.998
+},
+{
+"w": "seeing",
+"start": 9.3,
+"end": 9.66,
+"p": 0.998
+},
+{
+"w": "you.",
+"start": 9.66,
+"end": 10.0,
+"p": 0.998
+},
+{
+"w": "They",
+"start": 10.2,
+"end": 10.22,
+"p": 0.998
+},
+{
+"w": "were",
+"start": 10.22,
+"end": 10.36,
+"p": 0.996
+},
+{
+"w": "so",
+"start": 10.36,
+"end": 10.76,
+"p": 0.999
+},
+{
+"w": "excited.",
+"start": 10.76,
+"end": 11.32,
+"p": 0.999
+},
+{
+"w": "There",
+"start": 11.74,
+"end": 11.8,
+"p": 0.716
+},
+{
+"w": "were",
+"start": 11.8,
+"end": 11.94,
+"p": 0.998
+},
+{
+"w": "insane",
+"start": 11.94,
+"end": 12.48,
+"p": 0.999
+},
+{
+"w": "crowds.",
+"start": 12.48,
+"end": 12.96,
+"p": 0.996
+},
+{
+"w": "What",
+"start": 13.62,
+"end": 13.74,
+"p": 0.994
+},
+{
+"w": "do",
+"start": 13.74,
+"end": 13.9,
+"p": 0.999
+},
+{
+"w": "you",
+"start": 13.9,
+"end": 14.02,
+"p": 1.0
+},
+{
+"w": "think",
+"start": 14.02,
+"end": 14.2,
+"p": 0.999
+},
+{
+"w": "that",
+"start": 14.2,
+"end": 14.34,
+"p": 0.995
+},
+{
+"w": "you've",
+"start": 14.34,
+"end": 14.56,
+"p": 0.999
+},
+{
+"w": "learned",
+"start": 14.56,
+"end": 14.92,
+"p": 0.999
+},
+{
+"w": "from",
+"start": 14.92,
+"end": 15.18,
+"p": 0.999
+},
+{
+"w": "spending",
+"start": 15.18,
+"end": 15.58,
+"p": 0.998
+},
+{
+"w": "so",
+"start": 15.58,
+"end": 15.9,
+"p": 0.999
+},
+{
+"w": "much",
+"start": 15.9,
+"end": 16.08,
+"p": 1.0
+},
+{
+"w": "time",
+"start": 16.08,
+"end": 16.48,
+"p": 0.999
+},
+{
+"w": "in",
+"start": 16.48,
+"end": 16.76,
+"p": 0.998
+},
+{
+"w": "other",
+"start": 16.76,
+"end": 17.02,
+"p": 0.999
+},
+{
+"w": "cultures",
+"start": 17.02,
+"end": 17.5,
+"p": 0.999
+},
+{
+"w": "and",
+"start": 17.5,
+"end": 17.72,
+"p": 0.995
+},
+{
+"w": "other",
+"start": 17.72,
+"end": 17.94,
+"p": 0.999
+},
+{
+"w": "places,",
+"start": 17.94,
+"end": 18.54,
+"p": 0.999
+},
+{
+"w": "like",
+"start": 18.94,
+"end": 19.12,
+"p": 0.994
+},
+{
+"w": "being",
+"start": 19.12,
+"end": 19.42,
+"p": 0.988
+},
+{
+"w": "out",
+"start": 19.42,
+"end": 19.78,
+"p": 0.999
+},
+{
+"w": "in",
+"start": 19.78,
+"end": 19.94,
+"p": 0.999
+},
+{
+"w": "the",
+"start": 19.94,
+"end": 20.04,
+"p": 1.0
+},
+{
+"w": "world?",
+"start": 20.04,
+"end": 20.3,
+"p": 0.998
+},
+{
+"w": "What",
+"start": 20.46,
+"end": 20.54,
+"p": 0.996
+},
+{
+"w": "are",
+"start": 20.54,
+"end": 20.64,
+"p": 0.997
+},
+{
+"w": "you",
+"start": 20.64,
+"end": 20.78,
+"p": 1.0
+},
+{
+"w": "taking",
+"start": 20.78,
+"end": 21.12,
+"p": 0.999
+},
+{
+"w": "from",
+"start": 21.12,
+"end": 21.42,
+"p": 0.996
+},
+{
+"w": "all",
+"start": 21.42,
+"end": 21.58,
+"p": 0.999
+},
+{
+"w": "of",
+"start": 21.58,
+"end": 21.68,
+"p": 0.999
+},
+{
+"w": "those",
+"start": 21.68,
+"end": 21.86,
+"p": 0.997
+},
+{
+"w": "moments?",
+"start": 21.86,
+"end": 22.4,
+"p": 0.997
+},
+{
+"w": "Listen,",
+"start": 22.72,
+"end": 23.12,
+"p": 0.793
+},
+{
+"w": "I've",
+"start": 23.28,
+"end": 23.46,
+"p": 0.998
+},
+{
+"w": "been",
+"start": 23.46,
+"end": 23.62,
+"p": 0.999
+},
+{
+"w": "to",
+"start": 23.62,
+"end": 24.0,
+"p": 0.97
+},
+{
+"w": "so",
+"start": 24.0,
+"end": 24.24,
+"p": 0.951
+},
+{
+"w": "many",
+"start": 24.24,
+"end": 24.48,
+"p": 0.999
+},
+{
+"w": "countries.",
+"start": 24.48,
+"end": 24.8,
+"p": 0.811
+},
+{
+"w": "I've",
+"start": 24.92,
+"end": 25.0,
+"p": 0.972
+},
+{
+"w": "been",
+"start": 25.0,
+"end": 25.1,
+"p": 0.998
+},
+{
+"w": "to",
+"start": 25.1,
+"end": 25.22,
+"p": 0.958
+},
+{
+"w": "over",
+"start": 25.22,
+"end": 25.44,
+"p": 0.998
+},
+{
+"w": "a",
+"start": 25.44,
+"end": 25.54,
+"p": 0.461
+},
+{
+"w": "hundred",
+"start": 25.54,
+"end": 25.74,
+"p": 0.988
+},
+{
+"w": "countries.",
+"start": 25.74,
+"end": 26.22,
+"p": 0.992
+},
+{
+"w": "I've",
+"start": 26.42,
+"end": 26.58,
+"p": 0.718
+},
+{
+"w": "seen",
+"start": 26.58,
+"end": 26.66,
+"p": 0.796
+},
+{
+"w": "it",
+"start": 26.66,
+"end": 26.78,
+"p": 0.916
+},
+{
+"w": "all.",
+"start": 26.78,
+"end": 27.0,
+"p": 0.945
+},
+{
+"w": "I've",
+"start": 27.26,
+"end": 27.32,
+"p": 0.989
+},
+{
+"w": "been",
+"start": 27.32,
+"end": 27.38,
+"p": 0.995
+},
+{
+"w": "in",
+"start": 27.38,
+"end": 27.46,
+"p": 0.981
+},
+{
+"w": "the",
+"start": 27.46,
+"end": 27.56,
+"p": 0.934
+},
+{
+"w": "most",
+"start": 27.56,
+"end": 27.7,
+"p": 0.994
+},
+{
+"w": "rural",
+"start": 27.7,
+"end": 28.04,
+"p": 0.971
+},
+{
+"w": "spots,",
+"start": 28.04,
+"end": 29.24,
+"p": 0.521
+},
+{
+"w": "the",
+"start": 29.24,
+"end": 29.56,
+"p": 0.355
+},
+{
+"w": "most",
+"start": 29.56,
+"end": 29.74,
+"p": 0.983
+},
+{
+"w": "populated",
+"start": 29.74,
+"end": 30.34,
+"p": 0.999
+},
+{
+"w": "spots,",
+"start": 30.34,
+"end": 30.84,
+"p": 0.97
+},
+{
+"w": "villages,",
+"start": 31.7,
+"end": 32.08,
+"p": 0.987
+},
+{
+"w": "tribes,",
+"start": 32.54,
+"end": 32.94,
+"p": 0.995
+},
+{
+"w": "different",
+"start": 33.98,
+"end": 34.18,
+"p": 0.999
+},
+{
+"w": "cultures,",
+"start": 34.18,
+"end": 34.62,
+"p": 0.806
+},
+{
+"w": "different",
+"start": 34.78,
+"end": 34.96,
+"p": 0.996
+},
+{
+"w": "religions,",
+"start": 34.96,
+"end": 35.48,
+"p": 0.993
+},
+{
+"w": "different,",
+"start": 35.92,
+"end": 35.92,
+"p": 0.567
+},
+{
+"w": "just",
+"start": 36.16,
+"end": 36.36,
+"p": 0.99
+},
+{
+"w": "different",
+"start": 36.36,
+"end": 36.72,
+"p": 0.996
+},
+{
+"w": "everything.",
+"start": 36.72,
+"end": 37.3,
+"p": 0.884
+},
+{
+"w": "Honestly,",
+"start": 38.68,
+"end": 39.1,
+"p": 0.344
+},
+{
+"w": "it",
+"start": 39.32,
+"end": 39.4,
+"p": 0.997
+},
+{
+"w": "taught",
+"start": 39.4,
+"end": 39.6,
+"p": 0.908
+},
+{
+"w": "me",
+"start": 39.6,
+"end": 39.74,
+"p": 0.999
+},
+{
+"w": "to",
+"start": 39.74,
+"end": 39.86,
+"p": 0.999
+},
+{
+"w": "stay",
+"start": 39.86,
+"end": 40.04,
+"p": 0.999
+},
+{
+"w": "humble.",
+"start": 40.04,
+"end": 40.32,
+"p": 0.999
+},
+{
+"w": "After",
+"start": 40.98,
+"end": 41.1,
+"p": 0.974
+},
+{
+"w": "all",
+"start": 41.1,
+"end": 41.32,
+"p": 0.981
+},
+{
+"w": "that,",
+"start": 41.32,
+"end": 41.46,
+"p": 0.614
+},
+{
+"w": "it",
+"start": 41.6,
+"end": 41.6,
+"p": 0.981
+},
+{
+"w": "just",
+"start": 41.6,
+"end": 41.74,
+"p": 0.96
+},
+{
+"w": "taught",
+"start": 41.74,
+"end": 41.94,
+"p": 0.998
+},
+{
+"w": "me",
+"start": 41.94,
+"end": 42.06,
+"p": 1.0
+},
+{
+"w": "to",
+"start": 42.06,
+"end": 42.16,
+"p": 0.998
+},
+{
+"w": "stay",
+"start": 42.16,
+"end": 42.3,
+"p": 0.998
+},
+{
+"w": "humble.",
+"start": 42.3,
+"end": 42.48,
+"p": 0.998
+}
+],
+"segments": [
+{
+"start": 0.0,
+"end": 2.64,
+"text": "I could only think about, like, and again,"
+},
+{
+"start": 2.7,
+"end": 4.1,
+"text": "this really is going to show my age,"
+},
+{
+"start": 4.2,
+"end": 6.92,
+"text": "but it was like Michael Jackson, like back in the day,"
+},
+{
+"start": 7.04,
+"end": 10.0,
+"text": "people were so feverish about seeing you."
+},
+{
+"start": 10.2,
+"end": 11.32,
+"text": "They were so excited."
+},
+{
+"start": 11.74,
+"end": 12.96,
+"text": "There were insane crowds."
+},
+{
+"start": 13.62,
+"end": 14.92,
+"text": "What do you think that you've learned"
+},
+{
+"start": 14.92,
+"end": 17.5,
+"text": "from spending so much time in other cultures"
+},
+{
+"start": 17.5,
+"end": 20.3,
+"text": "and other places, like being out in the world?"
+},
+{
+"start": 20.46,
+"end": 22.4,
+"text": "What are you taking from all of those moments?"
+},
+{
+"start": 22.72,
+"end": 24.8,
+"text": "Listen, I've been to so many countries."
+},
+{
+"start": 24.92,
+"end": 26.22,
+"text": "I've been to over a hundred countries."
+},
+{
+"start": 26.42,
+"end": 27.0,
+"text": "I've seen it all."
+},
+{
+"start": 27.26,
+"end": 29.24,
+"text": "I've been in the most rural spots,"
+},
+{
+"start": 29.24,
+"end": 32.94,
+"text": "the most populated spots, villages, tribes,"
+},
+{
+"start": 33.98,
+"end": 35.48,
+"text": "different cultures, different religions,"
+},
+{
+"start": 35.92,
+"end": 37.3,
+"text": "different, just different everything."
+},
+{
+"start": 38.68,
+"end": 40.32,
+"text": "Honestly, it taught me to stay humble."
+},
+{
+"start": 40.98,
+"end": 42.48,
+"text": "After all that, it just taught me to stay humble."
+}
+]
+}

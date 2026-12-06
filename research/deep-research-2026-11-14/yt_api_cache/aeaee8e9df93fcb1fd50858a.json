@@ -1,0 +1,54 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "SFtDy-oN48QZrwOK6gxsxakSIK8",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "J2TXwUvr-SysFCNyUYlUvddjgEs",
+      "id": "UCYAe7TEkYwiBC4E0xXi7aBQ",
+      "snippet": {
+        "title": "HOOG",
+        "description": "",
+        "customUrl": "@hoog",
+        "publishedAt": "2006-05-04T07:40:35Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_kg0UPKiASzXbwiFjfIx_G_G3F6mjesBHTc_e9BHe8OEg=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_kg0UPKiASzXbwiFjfIx_G_G3F6mjesBHTc_e9BHe8OEg=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_kg0UPKiASzXbwiFjfIx_G_G3F6mjesBHTc_e9BHe8OEg=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "HOOG",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUYAe7TEkYwiBC4E0xXi7aBQ"
+        }
+      },
+      "statistics": {
+        "viewCount": "73693",
+        "subscriberCount": "20",
+        "hiddenSubscriberCount": false,
+        "videoCount": "12"
+      }
+    }
+  ]
+}

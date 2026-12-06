@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 1fe6aac6-5cf4-4105-9f7c-ab604e212ebe
-  modified: 2026-11-26T06:58:01.556Z
+  modified: 2026-12-04T21:35:56.103Z
 ---
 
 On sensitive-topic films he wants "a lot more censoring": every word referring to **drugs, self-harm, suicide** ("things like that")
@@ -26,3 +26,7 @@ ask once (caption-only is the likely answer), never assume it.
 **Afterhours GTA reactions (2026-11-26, GTA 41 full v2 review):** "censoring too strong you're supposed to censor words not full
 sentences" + "censor fuck". The bleep covers ONLY the offending word ("cocaine", "coke", "snort"), never the phrase or sentence around
 it. Every f-word (fuck / fucking / fucked) is bleeped too.
+
+**A swear inside a line he wants whole is bleeped, never cut (GTA video 49 review, 2026-12-05):** "what the fuck are you doing
+in here is cut abruptly just censor the fuck". The rough cut had removed the word and chopped the line. Keep the whole line, mute
+only that word and lay the beep over it.

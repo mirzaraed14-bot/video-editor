@@ -1,0 +1,65 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "hA3rrY-hp24PNg7LQCh4m41wJsk",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "UkZSpKLa-zqB6MpMJmhAUZTV4IQ",
+      "id": "UCo1lGd7X2EPgpUcg-ha4i9A",
+      "snippet": {
+        "title": "NBA Impact",
+        "description": "High Quality NBA Content🏀🔥\nBucks🫎\n",
+        "customUrl": "@nbaimpacts",
+        "publishedAt": "2021-07-21T03:26:29.967182Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/qmuTPdJdLkYfHMfT8aLYZlZMdfoZNPfYhv6rx-jkOLJtbUiphTwxEenEoEIZu-9nxYc11CzQqu0=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/qmuTPdJdLkYfHMfT8aLYZlZMdfoZNPfYhv6rx-jkOLJtbUiphTwxEenEoEIZu-9nxYc11CzQqu0=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/qmuTPdJdLkYfHMfT8aLYZlZMdfoZNPfYhv6rx-jkOLJtbUiphTwxEenEoEIZu-9nxYc11CzQqu0=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "NBA Impact",
+          "description": "High Quality NBA Content🏀🔥\nBucks🫎\n"
+        },
+        "country": "AU"
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUo1lGd7X2EPgpUcg-ha4i9A"
+        }
+      },
+      "statistics": {
+        "viewCount": "219162021",
+        "subscriberCount": "53500",
+        "hiddenSubscriberCount": false,
+        "videoCount": "342"
+      },
+      "brandingSettings": {
+        "channel": {
+          "title": "NBA Impact",
+          "description": "High Quality NBA Content🏀🔥\nBucks🫎\n",
+          "country": "AU"
+        },
+        "image": {
+          "bannerExternalUrl": "https://yt3.googleusercontent.com/Ogq8Im8Q7PMRH5govpz3NYGxAI2X3fj2LyyJxgfnraxHr3GMcdhq-ShSX7CPzZU-ina5UwFQ0eU"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[youtube] Extracting URL: nVjeT0iZt9M
+[youtube] nVjeT0iZt9M: Downloading webpage
+[youtube] nVjeT0iZt9M: Downloading tv samsung player API JSON
+[youtube] nVjeT0iZt9M: Downloading visionos player API JSON
+[youtube] nVjeT0iZt9M: Downloading player 05692067-main
+[youtube] [jsc:deno] Solving JS challenges using deno
+WARNING: [youtube] [jsc] Error solving n challenge request using "deno" provider: Error running deno process (returncode: 1): [0m[1m[31merror[0m: Uncaught (in promise) TypeError: a.addOnDisposeCallback is not a function
+    at [0m[1m[3mObject.g.W[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1204/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m4393[0m:[0m[33m7[0m)
+    at new [0m[1m[3miD[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1204/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m21071[0m:[0m[33m7[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1204/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m93565[0m:[0m[33m13[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1204/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m131474[0m:[0m[33m3[0m)
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1204/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6289[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1204/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6295[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1204/[0m[0m[36m$deno$stdin.js[0m:[0m[33m59[0m:[0m[33m36[0m.
+         input = NChallengeInput(player_url='https://www.youtube.com/s/player/05692067/player_ias.vflset/en_US/base.js', challenges=['oBfvWxnZAXoBRRNl6j', 'lnTExjwheRg8aZyQzG'])
+         Please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+WARNING: [youtube] nVjeT0iZt9M: n challenge solving failed: Some formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
+[youtube] nVjeT0iZt9M: Downloading m3u8 information
+[info] nVjeT0iZt9M: Downloading 1 format(s): 788+251-19
+[info] Writing video metadata as JSON to: X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1204\gypsy-tales\nVjeT0iZt9M\raw\nVjeT0iZt9M.info.json
+[download] Destination: X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1204\gypsy-tales\nVjeT0iZt9M\raw\nVjeT0iZt9M.f788.mp4
+[download]   0.0% of    6.20MiB at   26.18KiB/s ETA 04:02[download]   0.0% of    6.20MiB at   76.89KiB/s ETA 01:22[download]   0.1% of    6.20MiB at  177.33KiB/s ETA 00:35[download]   0.2% of    6.20MiB at  375.13KiB/s ETA 00:16[download]   0.5% of    6.20MiB at  101.98KiB/s ETA 01:01[download]   1.0% of    6.20MiB at  122.70KiB/s ETA 00:51[download]   2.0% of    6.20MiB at  169.26KiB/s ETA 00:36[download]   4.0% of    6.20MiB at  252.20KiB/s ETA 00:24[download]   8.1% of    6.20MiB at  405.58KiB/s ETA 00:14[download]  16.1% of    6.20MiB at  659.95KiB/s ETA 00:08[download]  32.3% of    6.20MiB at    1.08MiB/s ETA 00:03[download]  64.5% of    6.20MiB at    1.87MiB/s ETA 00:01[download] 100.0% of    6.20MiB at    2.43MiB/s ETA 00:00[download] 100% of    6.20MiB in 00:00:03 at 1.67MiB/s   
+[download] Destination: X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1204\gypsy-tales\nVjeT0iZt9M\raw\nVjeT0iZt9M.f251-19.webm
+[download]   0.1% of    1.19MiB at  948.29KiB/s ETA 00:01[download]   0.2% of    1.19MiB at    1.83MiB/s ETA 00:00[download]   0.6% of    1.19MiB at    3.38MiB/s ETA 00:00[download]   1.2% of    1.19MiB at    6.01MiB/s ETA 00:00[download]   2.5% of    1.19MiB at   10.48MiB/s ETA 00:00[download]   5.2% of    1.19MiB at   11.28MiB/s ETA 00:00[download]  10.4% of    1.19MiB at   10.88MiB/s ETA 00:00[download]  21.0% of    1.19MiB at   10.46MiB/s ETA 00:00[download]  42.0% of    1.19MiB at   10.53MiB/s ETA 00:00[download]  84.1% of    1.19MiB at   10.50MiB/s ETA 00:00[download] 100.0% of    1.19MiB at   10.52MiB/s ETA 00:00[download] 100% of    1.19MiB in 00:00:01 at 775.79KiB/s 
+[Merger] Merging formats into "X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1204\gypsy-tales\nVjeT0iZt9M\raw\nVjeT0iZt9M.mp4"
+Deleting original file X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1204\gypsy-tales\nVjeT0iZt9M\raw\nVjeT0iZt9M.f788.mp4 (pass -k to keep)
+Deleting original file X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1204\gypsy-tales\nVjeT0iZt9M\raw\nVjeT0iZt9M.f251-19.webm (pass -k to keep)

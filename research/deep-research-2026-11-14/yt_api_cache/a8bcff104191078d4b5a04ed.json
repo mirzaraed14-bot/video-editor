@@ -1,0 +1,71 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "g6hHDAbPwlKn37Jx7soG34oLFBs",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "TfeFFY-0uU4W3Cx-29mAYWh3M2Y",
+      "id": "xGMOBapUgSc",
+      "snippet": {
+        "publishedAt": "2025-09-24T22:25:42Z",
+        "channelId": "UC9gNiQ9UMOMjIUxZ65ZbPXg",
+        "title": "Prince Jackson: The Power of My Dad's Kindness #shorts",
+        "description": "Prince Jackson, Michael Jackson's son, recalls visiting orphanages and hospitals with his father. He shares a defining moment: seeing his dad bring joy and wonder to sick children, temporarily lifting their spirits and bringing life back to their faces. #PrinceJackson #MichaelJackson #Kindness #Philanthropy",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/xGMOBapUgSc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/xGMOBapUgSc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/xGMOBapUgSc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/xGMOBapUgSc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/xGMOBapUgSc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Edutainment Learning",
+        "categoryId": "27",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Prince Jackson: The Power of My Dad's Kindness #shorts",
+          "description": "Prince Jackson, Michael Jackson's son, recalls visiting orphanages and hospitals with his father. He shares a defining moment: seeing his dad bring joy and wonder to sick children, temporarily lifting their spirits and bringing life back to their faces. #PrinceJackson #MichaelJackson #Kindness #Philanthropy"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT1M46S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "401",
+        "likeCount": "7",
+        "favoriteCount": "0",
+        "commentCount": "1"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 1
+  }
+}

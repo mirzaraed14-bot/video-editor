@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 4f6ff510-e01c-4ae4-a5c4-8388b194173e
-  modified: 2026-10-13T23:07:46.988Z
+  modified: 2026-12-05T12:54:29.368Z
 ---
 
 Affan, 2026-10-14 (batch 3, six new YESes): "give me the sequencing via text for each video before you start editing."
@@ -14,8 +14,10 @@ Affan, 2026-10-14 (batch 3, six new YESes): "give me the sequencing via text for
 build + QA cycle, and in batch 2 one pick (Jeremy) was ranked on titles alone.
 
 **How to apply:** research first (each pick READ ON A TRANSCRIPT), then a PICKS file + a chat message with, per video: the hook
-line, each beat in order with the speaker's words (quoted, short), the button line, the length, and one line each on what the
-YouTube look and the Instagram look will show. No build starts until he approves; this replaces batch mode's "no storyboard
+line, then the WHOLE SCRIPT WORD FOR WORD (every kept spoken line, verbatim from words.json, in play order, speaker labels, [cut]
+marks, cards in brackets), the button line, the length, and one line each on what the YouTube look and the Instagram look will show.
+**Affan 2026-12-05: "you really didn't give the actual word for word text sequence".** A beat summary or short quotes is NOT a
+sequence: paste every kept word in the CHAT itself (a file link alone doesn't count), extracted from words.json, never retyped. No build starts until he approves; this replaces batch mode's "no storyboard
 approval" for the sequencing (the storyboard/graphics still need no approval). Related: [[project-onyx-sample-shorts]],
 [[feedback-every-video-better-than-last]].
 

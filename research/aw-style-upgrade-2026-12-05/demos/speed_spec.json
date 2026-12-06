@@ -1,0 +1,75 @@
+{
+ "lens": {
+  "cx": 770.0,
+  "cy": 1432.0,
+  "r": 165.0,
+  "s": 1.9,
+  "ox": 540.0,
+  "oy": 920.0,
+  "t_dot": 10.02,
+  "t_open": 10.14,
+  "t_exp": 11.12,
+  "t_end": 11.433333333333334,
+  "src_t": 14.62
+ },
+ "isolate": {
+  "t_drain": 23.4,
+  "d_drain": 0.32,
+  "t_fill": 24.52,
+  "d_fill": 0.5,
+  "cx": 540.0,
+  "cy": 640.0,
+  "n0": 1380
+ },
+ "depth": {
+  "shot": "S04",
+  "fg_s": 0.05,
+  "bg_s": 0.018,
+  "fg_dx": 6.0,
+  "bg_dx": -8.0,
+  "fg_ay": 0.55,
+  "planes_dir": "demos/work/depth_christmas"
+ },
+ "reveal": {
+  "y": 1452,
+  "pw": 400,
+  "ph": 96,
+  "cx": 540,
+  "t_head": 27.47,
+  "t_pill": 27.58,
+  "t_rev": 28.78,
+  "t_out0": 29.0333,
+  "t_out": 29.3666667,
+  "head": "MY FIRST BIG PURCHASE",
+  "answer": "A HOUSE"
+ },
+ "receipt": {
+  "cx": 540,
+  "cy": 1446,
+  "w": 600,
+  "h": 290,
+  "r": 30,
+  "t_in": 4.33,
+  "t_hl": 5.73,
+  "t_fail": 6.83,
+  "t_out": 8.1666667,
+  "kicker": "GOOGLE ADSENSE",
+  "hero": "PAYCHECK"
+ },
+ "guess": {
+  "y": 1452,
+  "pw": 320,
+  "ph": 96,
+  "xl": 360,
+  "xr": 720,
+  "t_head": 27.47,
+  "t_l": 27.56,
+  "t_r": 27.66,
+  "t_rev": 28.78,
+  "t_out0": 29.0333,
+  "t_out": 29.3666667,
+  "head": "MY FIRST BIG PURCHASE",
+  "left": "A CAR",
+  "right": "A HOUSE"
+ }
+}

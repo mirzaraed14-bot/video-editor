@@ -350,3 +350,42 @@ they go into the raw cut he reviews, never added to a cut he has already locked.
   recognisable, crisp, and matching the line, never "random overlays".
 - No cutaway in the 0-3 s hook claim. Never over a label card or a CTA, and never cutting away from the payoff line
   itself.
+
+## 14. Premium layers (Affan's pick, 5 Dec 2026: "All five in § A"), on top of §§ 1-13
+
+Source: `research/aw-style-upgrade-2026-12-05/` (STYLE-LAYERS.md for the evidence, ADOPT.md § C for the numbers below, demos in
+`demos/`, reel `demos/BEFORE-AFTER.mp4`). AW's own winners are LOW-layer (STYLE-LAYERS § 0), so every layer is a hypothesis
+that earns its place on a beat: the story and the footage still win.
+
+- **Opt-in per BEAT, never per Short:** a layer appears only where the words make its beat. **Max 3 new layers per Short.**
+  Photo Depth counts as one however many stills it touches.
+- **AW gold is the only accent on new graphics** (#FF6B00 → #FAC504, `finish.py GOLD`) plus the § 5 white glow line.
+  Captions keep § 8.
+- **Cue times:** the caption-line start, or a lead of up to 0.1 s before the word's start in `words.json`.
+- **Edges:** exits and full-frame changes land on a V1 cut or inside a § 7 transition. Entrances ride their word mid-shot,
+  never within a few frames of a V1 cut (the 2026-10-09 rule's own how-to). **D4 is still open** (ADOPT § B): if Affan rules
+  "every edge on a cut", entrances wait for the next V1 cut instead.
+- **Module:** `layers/aw_layers.py` + `layers/matte.py` + `layers/still_depth.py` (how to call: `layers/README.md`), driven by a
+  per-job `spec` (example: `research/aw-style-upgrade-2026-12-05/demos/speed_spec.json`). Landed 5 Dec ~16:27 with a parity
+  proof: lens, isolate, depth and reveal re-rendered bit-identical to the demos on all 648 frames
+  (`research/aw-style-upgrade-2026-12-05/demos/work/parity/PARITY.txt`). **Photo Depth needs a job engine with
+  `card_assets()`** (only the Speed engine, `projects/speed-bought-mom-a-house/build/`, has it): build layered Shorts from that engine.
+- **Not adopted yet:** the Proof Card / rebuilt headline (waits on D2: verbatim only?), the Guess Card (D1), entity colour in
+  captions (D3), the Live Readout (not demoed).
+
+| Layer | Beat | Max | Placement | Motion (eases out, `finish._ease` cubic, unless named; "back-out" = a slight overshoot, then settle) | SFX (`put()` level in `mix.py`; the demo's measured gap under the voice in brackets) |
+|---|---|---|---|---|---|
+| **Memory Lens** (the signature) | the line points at the past or at something off-screen ("that", "back then") | 1 | dot + lens in the label band, on the side with more room, clear of the mouth and the captions (demo centre 770, 1432), r **165**, y ≤ 1620 | dot r 12, back-out (s 2.2) over **0.18 s** on the word; lens opens back-out (s 1.4) over **0.34 s**, 0.12 s after the dot; content = the past span at **1/1.9** scale, warm ×(1.03, 1.00, 0.94), vignette 0.38; rim = gold gradient 3.2 px through the glow stack (1.0, 5.0), white inner line 1.3 px at r−3, shadow 26 px at 50 %; **expands to full frame** (r 1300, centre → 540/960, scale → 1.0) with ease-IN over the last **0.31 s**, ending ON the V1 cut | `cm_clean` **−17** on the dot (16.6 dB) |
+| **Colour Isolate** | the turn: loss, betrayal, "it changed everything" | 1 | backdrop only; the person matte (`matte.py`, remap (m−0.30)/0.45, blur 1.2) | drain over **0.32 s** (smoothstep) to luma × **0.78** × (0.97, 0.99, 1.03); colour floods back on the payoff word from the face centre, radius 0 → 2300 px over **0.50 s**, 160 px soft edge. Faces stay natural (never washed) | `cm_wind` **−21** under the drain (20.1 dB) |
+| **Photo Depth** | every still on a photo card | all stills | inside the card print | people plane +**5 %** scale and +**6 px**, anchored at **55 %** of the print height; backdrop +**1.8 %** and **−8 px**; time curve (linear + smoothstep)/2 across the card's shot. A second, slower move inside a card that already moves: Affan judges it by eye against § 3 | none (the card's own swish) |
+| **Hidden Answer** | a question answered a few seconds later, whose answer is NOT said before the pill | 1 | header y = pill top − 64, Inter Bold 30, tracking 6, 85 % white; pill **400 × 96**, centre y **1452**, Gretaros 50 | header and pill rise **30 px** over **0.34 s** (fade 0.12 s); answer mosaic **22 px** blocks at 85 %; on the answer word: clears in **0.18 s**, gold fill **0.14 s**, text to dark (0.06, 0.04, 0.01), pop +**7.5 %** (sine, 0.30 s), bloom blur 38 × 1.1 OUTSIDE the pill, warm (1.0, 0.70, 0.10), fades over 0.9 s; exit riseOut **22 px** inside the next transition | `cm_clean` **−21** on the pill, `cm_wide` **−17** on the answer (20.9 / 17.7 dB) |
+
+Placement checks for every layer:
+- inside y **200-1620**;
+- never over a CTA pill window (§ 12: centre y 1392, 2.8 s) or a label card;
+- never on a mouth;
+- caption colours follow § 8 unchanged. If the Hidden Answer pill and a gold caption bloom on the same words read as doubled,
+  the fix is a § 8 change, which joins D3.
+
+**SFX check at the first build:** the demo's added SFX sit 16.6-21.7 dB under the voice peaks, quieter than the voice-first
+rule (~8 dB under) and the "clearly audible" SFX rule. Set them by ear on the first Short and record the level here.

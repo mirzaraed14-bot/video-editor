@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: ba0c4372-a56a-4e31-9e42-90041477178f
-  modified: 2026-11-26T03:52:20.016Z
+  modified: 2026-12-05T10:33:04.211Z
 ---
 
 **Rule (Affan, 2026-10-21, MJ siblings short):** "don't use agents of fable, use opus only, and use advisor as well to see if a
@@ -87,5 +87,10 @@ Related: [[feedback-usage-budget]].
     - No extra Opus cold-check agent.
     - The Opus manager does no mechanical work itself (frame grabs, PSNR, composites, sheet scans). A Sonnet agent does it and flags; the manager views only the flagged items and decides.
     - Builders are resumed only when needed, with short hand-backs.
+
+- **2026-12-05, AW hub, an explicit exception in his words: "launch a new research session on Fable"** (the AW competitor theory
+  book: why we don't hit 1M every time). → When he asks for a Fable SESSION by name, give him one. `start_session` cannot start above
+  the hub's own model, so start it with a one-line "ready" first turn, switch it with `set_session_model` to `claude-fable-5-2`, then
+  send "go". Its agents stay Sonnet; no Fable agents. Without his explicit ask, research stays Opus + Fable advisor (below).
 
 **Standing from Mon 30 Nov 2026 (Main Brain's WEEK-PLAN.md, relaying Affan):** RESEARCH sessions run on Opus with the Fable advisor. EDITING runs in a NEW Sonnet session, started only when Affan gives the edit prompt, never by a research session moving on to build. The 27 Nov "all Sonnet until the reset" plan ended at the 30 Nov 07:00 reset.

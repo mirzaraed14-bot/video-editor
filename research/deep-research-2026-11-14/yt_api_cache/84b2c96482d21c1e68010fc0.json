@@ -1,0 +1,65 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "EOJnRgkasl-Ob1fotj2l_OR5ucY",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "xGijzIZ_rhb5SJtdJK33Ll2HASY",
+      "id": "UC80VcwWDczkcdtNCnbMkTRA",
+      "snippet": {
+        "title": "Visual Mindset",
+        "description": "Life starts in the mind\n\nFacebook = https://www.facebook.com/profile.php?id=61596519571989\nTiktok = https://www.tiktok.com/@visualmindset09\n",
+        "customUrl": "@visualmindsetanimations",
+        "publishedAt": "2026-10-27T19:10:40.094868Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/UO0KSl9oX4BkVo1LbPPHQxr05i3fZ6yfiOndJuceSO61292sXYNiVXTFdeAg9if3o92iOch2=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/UO0KSl9oX4BkVo1LbPPHQxr05i3fZ6yfiOndJuceSO61292sXYNiVXTFdeAg9if3o92iOch2=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/UO0KSl9oX4BkVo1LbPPHQxr05i3fZ6yfiOndJuceSO61292sXYNiVXTFdeAg9if3o92iOch2=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Visual Mindset",
+          "description": "Life starts in the mind\n\nFacebook = https://www.facebook.com/profile.php?id=61596519571989\nTiktok = https://www.tiktok.com/@visualmindset09\n"
+        },
+        "country": "ZA"
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UU80VcwWDczkcdtNCnbMkTRA"
+        }
+      },
+      "statistics": {
+        "viewCount": "52286173",
+        "subscriberCount": "61900",
+        "hiddenSubscriberCount": false,
+        "videoCount": "65"
+      },
+      "brandingSettings": {
+        "channel": {
+          "title": "Visual Mindset",
+          "description": "Life starts in the mind\n\nFacebook = https://www.facebook.com/profile.php?id=61596519571989\nTiktok = https://www.tiktok.com/@visualmindset09\n",
+          "country": "ZA"
+        },
+        "image": {
+          "bannerExternalUrl": "https://yt3.googleusercontent.com/sMd6hT9Tl6VUGCWjG7hAzejyyEASSjT9kr9gDJplPPdwlNx981-nuGimDvdc8ZszwQtYk4OZLw"
+        }
+      }
+    }
+  ]
+}

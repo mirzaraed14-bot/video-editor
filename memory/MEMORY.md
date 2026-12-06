@@ -43,7 +43,7 @@
 - [Sequencing before the edit](feedback-sequencing-before-edit.md) — research incl. Instagram → sequence text → his OK → build
 - [Google Drive = G:](reference-google-drive.md) — Drive for desktop mounts as G:\My Drive; upload = copy there; nearly full
 - [Viral pick bar](feedback-viral-pick-bar.md) — a moment ends in a usable lesson or reversed belief (VIRAL-BAR.md)
-- [Model roles: Fable advises, Opus judges, Sonnet executes](feedback-use-fable-allowance.md) — NO Fable agents; research = Opus + Fable advisor; edits = a NEW Sonnet session on his edit prompt (11-30); check `advisorModel`
+- [Model roles: Fable advises, Opus judges, Sonnet executes](feedback-use-fable-allowance.md) — NO Fable agents; research = Opus + Fable advisor; edits = a NEW Sonnet session on his edit prompt (11-30); a Fable SESSION only when he names it (12-05); check `advisorModel`
 - [Usage costs, measured](reference-usage-costs.md) — weekly cap ≈ $2,150–2,450 (1 % ≈ $22); % per job type; Fable advisor call ≈ $5
 - [Usage budget](feedback-usage-budget.md) — hit 100 % right at the Monday 7 AM reset; the nightly pace report says spend or go lean
 - [AW shorts session start](reference-aw-shorts-session-start.md) — AW short passes start at presets/youtube-shorts/abundance-wisdom/SESSION-START.md
@@ -61,8 +61,8 @@
 - [Music is his job](feedback-music-is-his-job.md) — AW code-built Shorts ship with NO music bed (AW Shorts only)
 - [AffanWiz beds are ours](feedback-affanwiz-beds-are-ours.md) — AffanWiz long-forms ship with his Epidemic beds
 - [Reactions keep his whole intro](feedback-reaction-whole-intro.md) — his full credential intro stays in every Onyx reaction
-- [Music arc](feedback-music-arc.md) — mellow start, intense build, mellow end; never one flat bed
-- [Censor sensitive words](feedback-censor-sensitive-words.md) — drugs/self-harm words censored in audio AND captions; ask once on the next
+- [Music arc](feedback-music-arc.md) — emotional films: mellow, build, mellow; list videos: own track per item, never a sentimental opener (12-05)
+- [Censor sensitive words](feedback-censor-sensitive-words.md) — drugs/self-harm words censored in audio AND captions; a swear in a line he wants whole is beeped, never cut
 - [Clip pauses max 2 s](feedback-clip-pauses-max-2s.md) — no silence over 2 s inside third-party clips
 - [No promo frames](feedback-no-promo-frames.md) — check every clip edge frame by frame for promo frames
 - [Scott Shorts 20K guarantee](project-scott-clary-shorts-guarantee.md) — last 12 must average 20K; start at the ENGINE ▶ STATUS
@@ -118,7 +118,8 @@
 - [Streamer face cams: label, don't blur](feedback-streamer-facecams-labelled.md) — keep streamer face cams with the name on; blur chat + viewer counts
 - [Wikimedia stills route](reference-wikimedia-stills-route.md) — pull via en.wikipedia Special:Redirect/file?width=N
 - [Scott IG = Scott's advice](feedback-scott-ig-advice-yt-stories.md) — IG = Scott giving advice on real video; funny stories = YouTube only
-- [GTA 6 launch strategy](project-gta6-launch-strategy.md) — his play = funny moments + MrBeast-style challenge firsts (11-27); What If, guides, 5 vs 6 = research-led faceless VO
+- [GTA 6 launch strategy](project-gta6-launch-strategy.md) — his play = funny moments; challenges DROPPED 12-05; What If, guides, 5 vs 6 = research-led faceless VO
+- [GTA brand: watched for HIM](feedback-gta-commentary-brand.md) — sit-down commentary, Moist Critical / SOG mould; curious topics + clever angle + his take; no challenges, no overreacting (12-05)
 - [GTA dialogue holds = real game audio](feedback-gta-dialogue-real-audio.md) — a quote hold plays the real line in sync, never a card over silence
 - [Verify before done, no late writes](feedback-verify-before-done-no-late-writes.md) — check delivered files BEFORE "done"; no writes to his sequence after a hand-off without his go
 - [Scott source picture quality](feedback-scott-source-picture-quality.md) — full-size quality check per span; never crop Zoom 16:9 to 9:16 + sharpen

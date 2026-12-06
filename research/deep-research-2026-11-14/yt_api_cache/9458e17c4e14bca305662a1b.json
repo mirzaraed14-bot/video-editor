@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "nX0Y13mpNb9w6V_VN8pGHSBP8BA",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "34cs81RCjb367T5gJV3U3BzOGjs",
+      "id": "UCqQo7ewe87aYAe7ub5UqXMw",
+      "snippet": {
+        "title": "House of Highlights",
+        "description": "️\u200d🔥EVERYTHING YOU NEED TO SEE IN SPORTS️\u200d🔥\n",
+        "customUrl": "@houseofhighlights",
+        "publishedAt": "2018-01-23T19:32:41Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/yprfd_gp8Cc15t_0vBTK1hTQh4p_llF97vPvHrFesbVO9QUqMSR3F5sIWvF6Ywq5Y07oC_qrPw=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/yprfd_gp8Cc15t_0vBTK1hTQh4p_llF97vPvHrFesbVO9QUqMSR3F5sIWvF6Ywq5Y07oC_qrPw=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/yprfd_gp8Cc15t_0vBTK1hTQh4p_llF97vPvHrFesbVO9QUqMSR3F5sIWvF6Ywq5Y07oC_qrPw=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "House of Highlights",
+          "description": "️\u200d🔥EVERYTHING YOU NEED TO SEE IN SPORTS️\u200d🔥\n"
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "13558920257",
+        "subscriberCount": "17700000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "12884"
+      }
+    }
+  ]
+}

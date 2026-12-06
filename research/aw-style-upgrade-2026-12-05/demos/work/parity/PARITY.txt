@@ -1,0 +1,8 @@
+# PARITY.txt: refactored layers/aw_layers.py vs the demo harness (demos/tools/parity_diff.py)
+# NEW = demos/work/parity/<k>_v.mp4   OLD = demos/work/<k>_v.mp4   (both: same x264 settings, crf 9)
+lens     frames new 180 / old 180 | per-frame PSNR: 180 frames, 180 identical (inf), min inf dB, 0 under 50 dB | render-diff exit 0: PARITY OK: 12 samples, worst mean 0.0 | PASS
+isolate  frames new 156 / old 156 | per-frame PSNR: 156 frames, 156 identical (inf), min inf dB, 0 under 50 dB | render-diff exit 0: PARITY OK: 12 samples, worst mean 0.0 | PASS
+depth    frames new 123 / old 123 | per-frame PSNR: 123 frames, 123 identical (inf), min inf dB, 0 under 50 dB | render-diff exit 0: PARITY OK: 12 samples, worst mean 0.0 | PASS
+reveal   frames new 189 / old 189 | per-frame PSNR: 189 frames, 189 identical (inf), min inf dB, 0 under 50 dB | render-diff exit 0: PARITY OK: 12 samples, worst mean 0.0 | PASS
+RESULT: PASS
+# module: presets/youtube-shorts/abundance-wisdom/layers/aw_layers.py sha256 faa8b3d2f3a9d9ea..., all four renders from this final version (re-run 16:27), each under lock.sh gpu

@@ -1,0 +1,55 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "UYe0gt7DQkQ0LNl1nYUPhTRzEdI",
+  "regionCode": "PK",
+  "pageInfo": {
+    "totalResults": 1213,
+    "resultsPerPage": 1
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "1KTdyabPSiZvxM8gn9tHB5Jzdd4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "xGMOBapUgSc"
+      },
+      "snippet": {
+        "publishedAt": "2025-09-24T22:25:42Z",
+        "channelId": "UC9gNiQ9UMOMjIUxZ65ZbPXg",
+        "title": "Prince Jackson: The Power of My Dad&#39;s Kindness #shorts",
+        "description": "Prince Jackson, Michael Jackson's son, recalls visiting orphanages and hospitals with his father. He shares a defining moment: ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/xGMOBapUgSc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/xGMOBapUgSc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/xGMOBapUgSc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/xGMOBapUgSc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/xGMOBapUgSc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Edutainment Learning",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-09-24T22:25:42Z"
+      }
+    }
+  ]
+}

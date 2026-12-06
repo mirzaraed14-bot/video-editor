@@ -1,5 +1,6 @@
 # Instagram log, aw-speed-dec4 (4 Dec 2026), his signed-in Chrome, read-only, pace.sh before every load
-Format: time (PKT) | what | result | numbers (likes / comments / reposts / shares as the post page shows them; views from the Reels tab tiles).
+**Clock note (4 Dec 15:49, machine clock):** the times in this log were written from estimates, not read off the clock; the ORDER of rows is right, the times are not (all loads happened between ~14:58 and ~15:40).
+Format: time (PKT, estimated) | what | result | numbers (likes / comments / reposts / shares as the post page shows them; views from the Reels tab tiles).
 
 | t | what | result | numbers |
 |---|---|---|---|
@@ -9,3 +10,12 @@ Format: time (PKT) | what | result | numbers (likes / comments / reposts / share
 | 15:24 | @aspirewithemmagrede /reels/ tiles | 15 tiles | DgfuF8bSOJW 37.1k; Dgfg-SiSLAK 227k; DgfS2_eOT5f 7.1m (collab); DgdkR87y5FQ 119k; DgdYLqpSpyi 155k; Dgc8MpsycMu 68.3k; DganV_QS9wb 35.3k; DgaW_48BVPn 42.1k; DgaJPN9uTKe 1.3m; DgYANHWSfPY 47.4k; DgXyMk7BPDI 27.3k; DgS2LgvyiBr 35.3k (pinned DLSavzwRV-M 1.4m, DLS2FHpSUOd 2.5m, DMI7kOwStMc 1.3m) |
 | 15:25 | post Dgfg-SiSLAK (Aspire, 2026-12-03T16:04:28Z) "How did @ishowspeed go from ... a partnership with FIFA and Fox" | loaded | 227k views · 10.7K / 158 / 214 / 930. Business clip (FIFA/Fox deal, "making good content is the number one rule") |
 | 15:26 | post DgfuF8bSOJW (Aspire, 2026-12-03T18:00:16Z) "focus on what you're already great at" | loaded | 37.1k views · 1.7K / 47 / 66 / 170. Business riff |
+| 15:27 | kw: "ishowspeed podcast" | No results | — |
+| 15:44 | tag: #aspirewithemmagrede | 24 tiles (no counts on grid) | DggXd9NBys6, DggERMKpw4H, DggNgJKAcN6, DggUzPKPmFn, DgguN3BSdIb, DggbYqfiiEh, DghQYb5S77Q, DggMJQ1Ay3s, Dgf7ThRSV6w, DggXF4at1Kh, DggcjcaB8Rf, Dgfp4jANCYN, DghInbUxs92, DgfxmSnhPzf (Dg* = 3-4 Dec) + older |
+| 15:50 | kw: "speed bought his mom a house" | No results | — |
+| 15:51 | kw: "ishowspeed mom" | No results (Speed-name keyword pages return nothing today, as on 19 Nov: hashtags + Reels tabs only) | — |
+| 15:55 | post DggXd9NBys6 @elzop_007 (AI-generated profile, 2026-12-04T00:00:57Z) "Millions of fans, but does that mean you can never feel lonely?" | loaded | 34 likes, 0 comments: the tag grid is the clip farm, tiny |
+| 15:56 | @speednation10 /reels/ | 9 tiles | newest all 100-494 views; DfnweMbzzKh 1.9m ("He makes me proud everyday", logged 30 Nov). No Aspire clip |
+| 16:20 | tag: #ishowspeed (redirects to keyword ?q=%23ishowspeed) | 24 tiles, no counts on grid | top: DggoVCkNdjG, DggLcyENo4M, Dgd-OI-xiBE, DgfS2_eOT5f (the episode), DggFdjNO_0v, DgdYKOqsZti, DgeYMBJxCqC, Dgg-XGENB-m, DgeLDXEB_0J, DaoBlY_MYZw, DgftGXDBGM-, DggjEuWh606, DggK1Hip4Dp, DgdddCUB6Vx, DggyiMpAmFQ, DO6VqsFip8D, DggKcFVnEGX, Dgfg-SiSLAK (Aspire FIFA), Dgg_iRVJl2Q, Ddeb2fHw301, DggyGPqqUwC, C_-T8uEKxn0, DgfACvjvbTE, Dgfw2UThrV4 |
+| 16:33 | post DggoVCkNdjG @caramelmagazineusa (top of #ishowspeed, 2026-12-04T02:28:24Z) "#IShowSpeed is getting candid about the realities of fame ... going to the mall alone to enjoying dinner with his family" (= Aspire L2, fame cost) | loaded | 47.3K / 837 / 1.3K / 2.5K in ~8 h. Comments: "He the MJ of Streaming 🔥" 60; "Low key flex keep going speed" 6 |
+| 16:52 | @caramelmagazineusa /reels/ tiles (views) | 15 tiles | **DggoVCkNdjG (the Aspire fame-cost clip) 754k in ~9 h**; page's other recent: DggCK8PJ3OD 82k, DgfwSUaON0U 41k, DgfZzLQJPkZ 395k, DgdWVxbJA-3 1.2m, Dgcr9s1hJp1 799k, DgbRXNfhZWy 290k, DgbAXV-h_4h 1.4m, DgaG3wlBhvY 179k, DgY0C0uPNb- 211k (pinned DZBUjJ4TwaI 4.7m, DURDuMDD_0D 5m, DTVQ0RPALM0 3m). IG stopped here (cap: hashtag grids carry no counts) |

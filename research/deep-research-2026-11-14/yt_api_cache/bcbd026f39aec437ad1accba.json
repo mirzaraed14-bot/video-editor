@@ -1,0 +1,60 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "xtNu0uyikQ06IMt1NzUR60V9uXc",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "KT7hcfRDNosMuNGfhc1qdNj_Jj0",
+      "id": "UCsbjeKyocR-JqXUwV-0QeeQ",
+      "snippet": {
+        "title": "WORST pLAYEr",
+        "description": "👇SUBSCRIBE👇\n\n\n",
+        "customUrl": "@wrstplr",
+        "publishedAt": "2026-04-01T15:04:03.126336Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/E_A850T2a7mv8BtaRXFz_3sRmMWqEfKcW4ReFLP97GPHomycgCGMsxVqbX6l6hzyvjMT2GvVmA=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/E_A850T2a7mv8BtaRXFz_3sRmMWqEfKcW4ReFLP97GPHomycgCGMsxVqbX6l6hzyvjMT2GvVmA=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/E_A850T2a7mv8BtaRXFz_3sRmMWqEfKcW4ReFLP97GPHomycgCGMsxVqbX6l6hzyvjMT2GvVmA=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "WORST pLAYEr",
+          "description": "👇SUBSCRIBE👇\n\n\n"
+        }
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUsbjeKyocR-JqXUwV-0QeeQ"
+        }
+      },
+      "statistics": {
+        "viewCount": "719006726",
+        "subscriberCount": "376000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "260"
+      },
+      "brandingSettings": {
+        "channel": {
+          "title": "WORST pLAYEr",
+          "description": "👇SUBSCRIBE👇\n\n\n"
+        }
+      }
+    }
+  ]
+}

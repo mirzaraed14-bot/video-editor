@@ -1,0 +1,39 @@
+# Beat mining: the HOSPITALS story (4 Dec, Affan's ask: "do beat mining and expand the story")
+
+Method: every MJ transcript on disk scanned for hospital / liver / Farkas / charity / burn / orphan / heal / volunteer
+(`C:/…/scratchpad/mine.py`, 118 hits across 20+ transcripts), each candidate span then checked for: speaker on frame (silent
+0.5 s sheets in `proof/`), children on frame, earlier AW use (the shipped EDLs), allegation context, audio floor.
+Instagram per-beat proof: `work/IG-BEATS.md` (helper). Adult Farkas: `api/s15*.json`, `api/s16*.json`, pull `dl/3nvPaPhgm7Q/`.
+
+## Beats found (KEEP = usable in the default)
+| # | Who | Source + span (word edges, machine ASR) | Words | Picture (sheet) | Used on AW? | Verdict |
+|---|---|---|---|---|---|---|
+| M1 | Michael (VO, 2003) | PHM 3169.10 → 3172.22 | "I do as many hospitals as I do concerts." | VO; stage footage PHM 3104.0-3108.9 is clean (`proof/phm_3090-3146_1s.jpg`) | no | KEEP (hook) |
+| M1b | Michael (VO) | PHM 3172.78 → 3175.24 | "I do as many orphanages as I do concerts." | VO | no | optional |
+| M2 | Michael (VO) | PHM 3176.12 → 3179.78 | "But because it's good news, the press don't cover it. They want bad news." | VO | no | KEEP or swap for T1 |
+| M3 | Michael (VO) | PHM 3195.46 → 3202.48 | "This is Lisa Marie and myself at a hospital in Budapest, and I saw this little kid. His name was Farkas." | PHM 3195.5-3199.9 window shot, Michael + Lisa Marie, clean | no | KEEP (picture matches the words) |
+| M4 | Michael (VO) | PHM 3210.94 → 3222.78 | "I asked this nurse, what's wrong with this kid? She said that he needs a liver. So I said, does that mean he's going to die? She said, yes, he's going to die unless he gets a liver." | VO (children on every PHM frame here) | no | KEEP (the stakes; new vs v3) |
+| M5 | Michael (VO) | PHM 3223.68 → 3227.50 | "I said, I'm not going to let him die, this sweet, sweet angel." | VO | no | optional |
+| M6 | Michael (VO) | PHM 3228.14 → 3230.86 | "No matter what it takes, I'm going to find a liver for him." | VO | no | KEEP |
+| M7 | Michael (VO) | PHM 3245.08 → 3249.00 | "They told me we found the liver, and he has his life." | VO | no | KEEP |
+| M8 | Michael (VO) | PHM 3253.36 → 3254.60 | "I love you, Farkas." | VO | no | optional end |
+| T1 | **Elizabeth Taylor, on camera (PrimeTime 1995)** | `E:\Bullshit Folder\Henry\Michael Jackson & Lisa Marie Presley PRIMETIME Interview (1995) 4K UPSCALE.mp4` 1446.34 → 1453.60 (+ 1454.72 → 1461.77) | "When he's on tour, he goes to hospitals without the press following him, without anyone knowing." (+ "He'll get up in a disguise and do it, take his disguise off when he's there, and kids know, wow, it's Michael Jackson.") | Taylor close-up 1447.0-1462.5; 1446.34-1446.9 is the studio wide (Michael, Lisa Marie, Sawyer; adults) (`proof/pt_1438-1464_0.5s.jpg`) | NO: `mj-allegations` used Taylor 1469.97-1520.79 only (other lines) | **KEEP (new, adult face, -16.4 LUFS, gap floor -36 dB = clean)** |
+| P1 | **Prince, on camera (Hotboxin' 2023)** | HB 1130.14 → 1134.67 | "he used those tours to go and visit children's hospitals and orphanages." | Prince close 1130.14-1133.3 (head turns 1130.5-1131.5), Mike Tyson listening 1133.5-1134.67 (`proof/hb_1128-1160_0.5s.jpg`) | no | **KEEP (the echo of M1)** |
+| P1b | Prince | HB 1150.05 → 1155.61 | "He was visiting almost as many hospitals and orphanages as he was doing shows while doing those shows." | ROOM WIDE from 1151.0 (Prince small at right); Prince close only to 1150.5 | no | audio-only over Michael footage, or skip. Context: he is describing a fan's year-by-year book of the visits (HB 1134.69-1149.69), so caption it as his words, never as his own memory |
+| P2 | Prince | HB 2306.15 → 2310.97 | "My father used to go to children's hospitals and he would spend time with terminally ill children." | v3 § 5 | no | KEEP |
+| P3 | Prince | HB 2319.90 → 2324.60 + 2327.84 → 2330.62 | "After he died, I used to go to the children's hospital in L.A. and I would volunteer" + "we would just go and spend time with the kids, read books to them" | v3 § 5 | no | KEEP (ending). NEVER 2332.08 "only did that for like three times" |
+| J1 | Jermaine, on camera (Larry King, 8 Aug 2009) | `E:\Bullshit Folder\JERMAINE-SPEAKS-ABOUT-SnapYT.App.mp4` (720x480) 569.06 → 575.66 + 575.80 → 578.95 | "He's a great humanitarian ... he's a bigger humanitarian. He's done so much. I mean, people who needed liver transplants, he would pay for them." | close 566-573.3, two-shot 573.5-576.5, close 577-580.3 (`proof/jlk_566-590_0.5s.jpg`); lower third "JERMAINE ON AUTOPSY RESULTS" must be covered | no (`mj-siblings-found-out` used jermaine_hu, not jermaine_lk) | backup only (720x480, a 4x upscale in 9:16) |
+| F1 | Béla (now Tamás) Farkas, adult | YT `3nvPaPhgm7Q` pulled to `dl/3nvPaPhgm7Q/3nvPaPhgm7Q.mp4` (1280x720, 25 fps, 84.3 s, h264 + opus; one paced pull, 4 Dec 18:27) | **He does not speak in it.** It is a fan slideshow (watermark "Edited by PowerDirector", "kingmjathina"): "WITHOUT MICHAEL JACKSON, I WOULD BE DEAD! //BELA FARKAS" is the fan's title card over 2-7 s, and every "subtitle" is the fan's text (the description's paragraphs, quoting the RTBF/print interview). Audio is a low bed (-39 / -35 / -32 dB mean at 2 / 5 / 8 s). Adult Farkas is on frame only 2-10 s: an interview shot inside a framed composite, overlays across his chest (title 2-7 s, text from 8 s) (`proof/rtbf_0-84_2s.jpg`, `proof/rtbf_subs_1s.jpg`, `proof/rtbf_adult_frames.jpg`). From 16 s on, the child Farkas is on frame (archive). His quoted words (text only, via the fan description and Slate.fr "«Pourquoi moi?»"): "Michael Jackson saved my life. Until today, every day, I am asking myself: Why me? Why did he choose me?"; "Michael Jackson already gave me the biggest present ever: Life!" (the same description carries a Leaving Neverland quote: never use it) | — | no | **NOT in the default** (no voice; the face crop would be a ~5x upscale of a 720p panel under burned text). Upgrade = F2 |
+| F2 | Farkas adult, on camera, HD (TV2 Mokka, 12 Jul 2016) | YT `Y2JhDy2IEXg` 6:55, 149,556 views, TV2 Magyarország (official). Per its description: Farkas Tamás, his wife Heléna and their little daughter were the show's guests (`api/s15_v.json`) | Hungarian, no captions (not read) | — | no | **UPGRADE CARD (Affan's call):** 2-min paced pull + Hungarian transcription + translation; his daughter (a minor) must stay off frame |
+
+## Dropped
+| Beat | Why |
+|---|---|
+| Michael on Oprah 1993: "I gave all the money. We built this place called the Michael Jackson Burn Center." | already on AW: `projects/mj-showed-his-mother/edl.json` (Oprah 1319.16-1323.59), "What Was Under Michael Jackson's Burnt Hair 💔" 101,121 (8 Nov) |
+| Bodyguard Matt Fiddes: "he'd turn up unannounced at children's hospitals and talk to kids with cancer and burn victims" (bodyguard_e152 656.44-663.94) | the raw is gone from disk (`aw-mj-scan-2026-11-13/raw/bodyguard_e152.mp4` missing); his lead-in is allegation context |
+| Michael, 60 Minutes 2003: "I've helped many, many, many children, thousands of children, cancer kids, leukemia kids." | said about the accuser (allegation lane) |
+| Michael, 1993 Grammy Legend: "thank all the children of the world, including the sick and deprived" | used in BANNED / HATED picture (POOL P03); weak line |
+| Victory Tour 1984: "I've decided to donate all my money I make from the performance to charity" | build rejected 8 Nov on footage/audio quality (POOL § B) |
+| Joe Jackson: "kids he gives to all kind of charities and things that never hits the news" | Joe = the villain voice on AW; mixed signal |
+| Paris CHD 500.59-511.50 (Neverland rides for terminally ill children) | stays variant D / backup B1 |
+| Randy / memorial "Heal the World Foundation" | narration-like, no wound |

@@ -1,0 +1,88 @@
+[
+ {
+  "file": "tone/beat3a_13333_13425.wav",
+  "seconds": 9.2,
+  "frames": 280,
+  "steady_lines_hz_share": [],
+  "steady_lines_on_mains_multiples": 0,
+  "held_tones": 2,
+  "held_tones_per_10s": 2.2,
+  "held_tone_list_start_len_hz": [
+   [
+    1.09,
+    0.74,
+    146.6
+   ],
+   [
+    7.39,
+    0.42,
+    139.4
+   ]
+  ],
+  "semitone_grid_R": 0.91
+ },
+ {
+  "file": "tone/beat3b_13425_13513.wav",
+  "seconds": 8.8,
+  "frames": 267,
+  "steady_lines_hz_share": [],
+  "steady_lines_on_mains_multiples": 0,
+  "held_tones": 4,
+  "held_tones_per_10s": 4.5,
+  "held_tone_list_start_len_hz": [
+   [
+    1.12,
+    0.51,
+    148.4
+   ],
+   [
+    2.72,
+    0.45,
+    299.9
+   ],
+   [
+    3.23,
+    0.54,
+    149.8
+   ],
+   [
+    8.0,
+    0.38,
+    149.7
+   ]
+  ],
+  "semitone_grid_R": 0.9
+ },
+ {
+  "file": "tone/beat2_exact_12996_13060.wav",
+  "seconds": 6.4,
+  "frames": 192,
+  "steady_lines_hz_share": [],
+  "steady_lines_on_mains_multiples": 0,
+  "held_tones": 4,
+  "held_tones_per_10s": 6.2,
+  "held_tone_list_start_len_hz": [
+   [
+    0.9,
+    0.42,
+    157.2
+   ],
+   [
+    2.66,
+    0.45,
+    134.5
+   ],
+   [
+    3.55,
+    0.38,
+    133.8
+   ],
+   [
+    5.47,
+    0.45,
+    140.6
+   ]
+  ],
+  "semitone_grid_R": 0.74
+ }
+]
