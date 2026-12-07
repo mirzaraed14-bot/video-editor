@@ -1,9 +1,15 @@
 # BRIEF: tyso-sal-monopoly-puns (Onyx sample, a YES)
 
-## ▶ STATUS: resume here (2026-12-05, hub)
-- **Sequence APPROVED** by Affan on 2026-12-05. Build chip offered by the hub (not started yet). Phase A (no network) is next.
-- Final footage NOT on disk: YouTube is blocked until Affan clears it. The hub pulls it later and writes `raw/PULLED.txt`.
-- Read `projects/_onyx-batch-2026-12-05/BUILD-COMMON.md` first (the rules, both phases, the gates), then `SEQUENCE.md`.
+## ▶ STATUS: resume here (2026-12-07, build session)
+- **v4 DONE, NOT SENT** (the graphics layer rebuilt after Affan's "watered down" note, via the Onyx hub). Sample
+  `X:\Claude Projects\Exports\tyso-sal-monopoly-puns.yt.v4.final.mp4` (43.18 s, md5 d030bec22fb10b7d4343d925bb932a20) and review
+  `X:\Claude Projects\Exports\tyso-sal-monopoly-puns.review-ba.v4.mp4` (72.17 s). v3a (`...yt.final.mp4`, `...review-ba.mp4`) kept, untouched.
+- v4 = the same cut, voice and captions + 2 full-screen MG scenes, 9 overlay props, the booking-photo VFX and 22 SFX cues
+  (`work/plan/graphics-v4.md`; RUN.md ▶ STATUS and BUILD LOG v4 V1-V8 have every step).
+- Open for Affan: Sal's laughing echo "the other day, yeah" (33.99-34.9 s) uncaptioned; "OR WAS THAT" vs "OR IS THAT"
+  undecided (kept as built); Instagram vs YouTube look (YouTube by default).
+- Everything on screen is typeset or drawn in code (capture lock); card wording = the classic US cards. Nothing sent, nothing on Drive.
+- History: 2026-12-05 sequence APPROVED by Affan; 2026-12-07 Phase A, Phase B (v3a), then v4 on the hub's relay of Affan's note.
 
 ## Who and what
 - **Show:** Take Your Shoes Off with Rick Glassman, episode #377 with Sal Vulcano (`-pn-smAzC2A`, 84:29). The host said YES to
@@ -55,3 +61,23 @@
 - `outputs/tyso-sal-monopoly-puns.sample-yt.final.mp4`
 - `X:\Claude Projects\Exports\tyso-sal-monopoly-puns.yt.final.mp4`
 - the BEFORE/AFTER review: `X:\Claude Projects\Exports\tyso-sal-monopoly-puns.review-ba.mp4`
+
+## Catalog pass (v4)
+Written 2026-12-07, AFTER the v4 build, at the pre-done check: the pass should have come first and did not. Read
+`research/effects-catalog/CATALOG.md` and looked at all 137 stills in `research/effects-catalog/shots/` as three contact sheets
+(`work/qa/v4/catalog_sheet_1..3.jpg`). **Result: it confirms the v4 choices and changes nothing in the build.**
+- **In v4 (the catalog move each graphic is closest to):**
+  - FX-55 Red Pen Underline: the strike on the $200 (G9), one mark only.
+  - FX-63 Tilted Board Title: the G4 board tilting flat into the scene.
+  - FX-65 Team Banner Bars: the G11 colour plates that slam in and merge.
+  - FX-11 Rival Colour Split: the orange CHANCE deck vs the yellow COMMUNITY CHEST deck (G6/G7).
+  - FX-24 Red Dash Map: the G5 street map with the pin on the named place.
+  - FX-33 Dust Void Drop: the $200 bill isolated on the felt.
+  - FX-76 Freeze & Talk: the booking-photo freeze under Sal's first words.
+  - FX-54 (rebuilt, never screenshotted): the GO TO JAIL card and the TITLE DEED are typeset in code.
+  - FX-58 Speaker-Coded Subs and FX-23 / FX-42 name tags: the kit's captions (Rick white, Sal yellow) and tags.
+- **Not used, and why:** FX-13 Depth-Sandwich Type (needs a per-shot matte, and it was killed on a close talking head in the Scott
+  ledger, `presets/youtube-shorts/scott-clary/UPGRADES.md` § Killed); FX-81 stepped low fps (an AW long-form lock); FX-15 Red Ink Bleed
+  and FX-71 Funnel Count (no beat in this sequence fits them).
+- **Density** (BUILD-COMMON § Graphics density, re-read): overlays run through the whole Short; the longest bare face stretch is 3.3 s.
+- **What v4 adds over v3a:** the two full-screen MG scenes (board, bill), 9 overlay props, the booking-photo VFX and 22 SFX cues.

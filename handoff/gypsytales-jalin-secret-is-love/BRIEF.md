@@ -1,17 +1,27 @@
 # BRIEF: gypsytales-jalin-secret-is-love (Onyx sample, a YES)
 
-## ▶ STATUS: resume here (2026-12-05, hub)
-- **Sequence APPROVED** by Affan on 2026-12-05. Build chip offered by the hub (not started yet). Phase A (no network) is next.
-- Final footage NOT on disk: YouTube is blocked until Affan clears it. The hub pulls it later and writes `raw/PULLED.txt`.
-- Read `projects/_onyx-batch-2026-12-05/BUILD-COMMON.md` first, then `SEQUENCE.md`.
+## ▶ STATUS: resume here (2026-12-07, build session): v4 DONE, NOT SENT
+- **v4 (Affan's "watered down" note, via the Onyx hub):** `X:\Claude Projects\Exports\gypsytales-jalin-secret-is-love.yt.v4.mp4`
+  (md5 3cc0e6d8…), next to the untouched v3 final `...yt.final.mp4`. The cut is unchanged; the graphics layer is new. Gates, the Opus read
+  and the fix round: RUN.md ▶ STATUS and § B8. The BEFORE/AFTER review still shows v3.
+- **Open for Affan (the first blocks SENDING):** every v4 graphic is their Short's footage, which needs his yes (the beat-2 yes/no is still open); an HQ poster (no network
+  here, so the card is built from their tale-of-the-tape); "UFC 234" kept off the card (SEQUENCE: no event number).
+- Nothing sent, nothing committed.
+
+## Catalog pass and what v4 does better (2026-12-07)
+- Catalog pass: `work/v4/GRAPHICS-PLAN-v4.md` (research/effects-catalog, 137/137 stills viewed; the moves chosen per beat).
+- Better than v3: v3 had 2 labels and a hook over a talking head. v4 opens on the fight card (Jalin on the card with Adesanya vs Silva
+  on frame 1), has a graphic in every beat (13 groups: cutaways, a trading card, a quote card, a "love" montage of his own fights and
+  training, the quote echo, his walk-off and his return), and an SFX on every entrance (18 cues).
 
 ## Who and what
 - **Show:** Gypsy Tales, Chapter 427, "Jalin Turner QUIT the UFC... Here's Why He's Coming BACK!" (`j6e7umYbh80`). The host
   said YES.
-- **Their Short (permitted):** `nVjeT0iZt9M`, "Anderson Silva Told Jalin Turner the SECRET to Fighting!" (1:29, 1,697 views). It is
+- **Their Short (permitted):** `nVjeT0iZt9M`, "Anderson Silva Told Jalin Turner the SECRET to Fighting!" (1:29, 1,699 views on 4 Dec, info.json). It is
   2:09:38-2:12:25 of the episode: produced, with green captions, fight footage and a tale-of-the-tape card. It ends flat.
 - **Ours:** the same Silva story, plus the loop the episode closes 32 minutes later. He walked away because the love was gone, and now
-  it's back. About 40 s (37.3 s of speech plus about 3 s of fight hold).
+  it's back. Planned at about 40 s (37.3 s of speech plus about 3 s of fight hold). Built at 38.46 s: no inset exists at beat 2,
+  so there is no hold (see ▶ STATUS).
   - **SEQUENCE.md = section 4, MAIN table only.** H2/O2 and L1+ are NOT approved.
 
 ## Look

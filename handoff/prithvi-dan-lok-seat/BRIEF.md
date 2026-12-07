@@ -1,11 +1,12 @@
 # BRIEF: prithvi-dan-lok-seat (Onyx sample, a DIRECT LEAD: sample first, no permission email)
 
-## ▶ STATUS: resume here (2026-12-05, hub)
-- **Sequence APPROVED** by Affan on 2026-12-05. **His style direction:** *"prithvi's build will be ig minimalist motion graphic
-  rectangle aesthetic"*.
-- Build chip offered by the hub (not started yet). Phase A (no network) is next.
-- Final footage NOT on disk: YouTube is blocked until Affan clears it. The hub pulls it later and writes `raw/PULLED.txt`.
-- Read `projects/_onyx-batch-2026-12-05/BUILD-COMMON.md` first, then `SEQUENCE.md`.
+## ▶ STATUS: resume here (2026-12-07, build session local_c603df32)
+- **v2 DONE (Affan's "watered down" note): delivered next to v1, NOT sent.** `X:\Claude Projects\Exports\prithvi-dan-lok-seat.ig.v2.final.mp4`
+  (= `outputs/prithvi-dan-lok-seat.sample-ig.v2.final.mp4`, md5 e035468b...): the v1 cut, voice and captions + the graphics layer below
+  ("v2 storyboard, AS BUILT", 8 groups, 22 SFX cues). Gates all PASS; Opus cold read 0 / 0 / 3 minor (caption blink fixed). Proof sheet
+  `outputs/prithvi-dan-lok-seat.sample-ig.v2.proof.jpg`. Log: RUN.md ▶ STATUS + "v2 BUILD LOG".
+- v1 (untouched): `X:\Claude Projects\Exports\prithvi-dan-lok-seat.ig.final.mp4` (md5 83f45552...). No review video (direct lead).
+  The hub and the email session handle delivery.
 
 ## Who and what
 - **Creator:** Prithvi Chauhan, a lead from Affan's friend. 18.1K YouTube subscribers, 2.3K on Instagram, no Shorts since 2024.
@@ -77,3 +78,40 @@ captions.
 - a 16-frame proof sheet.
 
 No review video. Nothing is sent: the hub and the email session handle delivery.
+
+## v2 (2026-12-07): Affan's note "watered down" -> the graphics layer rebuilt (the cut, the captions and the sound chain stay)
+Affan, relayed by the Onyx hub 2026-12-07: "These shorts all look so watered down ... no cool overlays or motion graphics or creative
+visual effects, how we do it for Scott Clary ... It looks like the first draft." The hub's reading for this job: the STYLE, not the cut. The
+approved sequence (lines, order, length) stays; the look stays the gold @affancuts window; minimalist = clean, not sparse; real motion
+graphics, overlays and visual effects through the whole Short at the Scott Clary level of craft; every overlay gets its SFX; new version
+next to the old one. v1 had 4 graphic moments in 51 s (hook, ONE EMPTY SEAT, the board + 3 cards) and 16 s of face with nothing on it.
+
+### Catalog pass (research/effects-catalog/CATALOG.md + the four `_catalog_sheet_*.jpg` reference sheets; Scott UPGRADES.md)
+- **Fit this story (a told memory, nothing filmed to show, names only on screen):**
+  - FX-21 Red Silhouette Set, in gold: the seminar REBUILT as a thin line-drawing set (seats, people as flat silhouettes); the one person
+    who matters marked, like LEMMiNO's red passenger. Not used on this channel's IG window yet.
+  - FX-23 Pointer Tag: the DAN LOK label boxed on a line over his silhouette (LEMMiNO's one label system).
+  - FX-47 Eyelid Vignette: "I had a vision" closes the window into a soft dream oval that OPENS onto the seminar.
+  - FX-66 Trading Card Wall: the vision board's three cards as portrait frames (a drawn silhouette, never a photo) with the name strip.
+  - FX-70 Ring and Benchmark + FX-03 strings: "no plan / no idea how" as broken dashed paths that stop short; "circumstances took
+    shape" as one gold path that draws itself through the story's own icons (the empty seat, the group table) to the card.
+  - FX-27 rack-out: every full-window scene sits on a frozen, pre-blurred, darkened clone of his frame, crossfaded (never a filter tween).
+- **Used before on this look / channel:** FX-55 underline (the hook), FX-66/69 tile rows (C1530), glass plates. **Not this time:**
+  anything that needs a photo (BRIEF: typographic only), maps, newsprint, CRT.
+
+### v2 storyboard, AS BUILT (cut seconds; every entrance on its word, measured onsets; `ig/build_v2.py`, schedule `ig/work/v2/schedule_v2.json`)
+The advisor's corrections before the build: beat 4's picture is "Prithvi", so G7 is an OVERLAY, not a scene; the gold path goes to DAN LOK
+only (he met Dan Lok through the seat, not the other two); the cards stay typographic (no drawn silhouettes on them); the full-window
+scenes sit on a clean charcoal stage (no rack-out clone), and they live in beat 2 only.
+| id | cut s | on | what | zone | SFX |
+|---|---|---|---|---|---|
+| G1 | 0-3.56 | frame 0 | the v1 hook card (gold underline) + a light sweep across DAN LOK at 1.20 s | A | swish |
+| G2 | 6.90-8.05 | "vision" | DREAM: the window closes into a soft dark oval round his face (FX-47) | effect | soft whoosh |
+| G3 | 8.05-11.66 | "attended" | SEMINAR SCENE (full window, 0.25 s dissolves): a line-drawn hall (stage, screen, lectern, rows of seated figures from behind, the near rows defocused); the oval opens onto it; on "participant" one figure turns gold and a DAN LOK pointer tag rises over it (FX-21 + FX-23); slow push 1.00 -> 1.12 | window | whoosh, soft |
+| G4 | 12.44-19.63 | "seat for that" | SEAT ROW on a glass plate over his shirt: 7 empty seats rise; figures fill them ("wasn't available"); the middle one empties and turns gold on "could not make it" + ONE EMPTY SEAT (band B); a gold figure drops into it on "person's seat" | A + B | swish, soft, swish, soft |
+| G5 | 19.61-25.29 | "And then I got assigned" | MINI GROUP SCENE (full window, hides joint 1): a top-down round table draws; his gold seat pops on "assigned"; MINI GROUP + a drawing gold rule; four white seats pop on "four", a fifth ghosts on "five"; the seat next to his turns gold + a DAN LOK tag on "next to Dan Lok"; slow push 1.00 -> 1.04 | window | whoosh, soft x3, swish |
+| G6 | 26.29-37.55 | "my vision board" | VISION BOARD on glass over his shirt (FX-66, typographic): three pinned dashed slots; each card (two-line name) rises on its spoken name, a gold tick draws on it; the newest card's edge is gold | A | soft x4 |
+| G7 | 37.55-44.945 | "I had no plan" | NO PLAN -> TOOK SHAPE (an overlay; beat 4 stays on his face; FX-03/70): a gold dot pops under the window, three dashed threads reach toward the cards and stop short, then fall away on "no idea"; on "circumstances" a seat icon and a group icon pop, one solid gold thread draws dot -> seat -> group -> DAN LOK ("took shape"), DAN LOK lights gold, then the other two; all out ON joint 2 | A + B | whoosh, soft, whoosh |
+| G8 | 46.12-end | "mentor" | HIS GROUP on a glass plate over his shirt: a small round table, four white seats; his gold seat slides in (motion-blurred) on "put me in"; the table rim turns gold and one gold ring pulse goes out on "happened" | A | swish, whoosh |
+Face with nothing on it: 3.56-6.90, 25.29-26.29, 44.945-46.12. Two full-window scenes (3.6 s and 5.7 s), both in beat 2; beats 1, 3, 4 and 5
+keep his face. 22 SFX cues, one per graphic event (exits, dissolves and the light sweep are silent).

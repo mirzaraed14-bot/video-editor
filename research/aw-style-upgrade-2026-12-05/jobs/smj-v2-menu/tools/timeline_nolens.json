@@ -1,0 +1,712 @@
+{
+ "_doc": "Speed and Michael can't go shopping (AW Short): HIS live cut of 7 Dec (read-only) + his Tella O1/O2 letterbox overlays, 60 fps, 32.117 s.",
+ "fps": 60,
+ "frames": 1927,
+ "audio": "renders/dialogue.wav",
+ "sources": {
+  "P4": {
+   "path": "X:/Claude Projects/video-editor-client/video-editor/projects/speed-mj-cant-go-shopping/seq_src/smj_p4_v1.mov",
+   "w": 3840,
+   "h": 2160,
+   "fps": 23.976023976023978,
+   "scale": 0.97,
+   "t0": 0.0,
+   "t1": 115.0
+  },
+  "PHM": {
+   "path": "X:/Claude Projects/video-editor-client/video-editor/projects/speed-mj-cant-go-shopping/seq_src/smj_phm_w1290_v1.mov",
+   "w": 1440,
+   "h": 1080,
+   "fps": 25.0,
+   "scale": 1.95,
+   "t0": 0.0,
+   "t1": 90.0
+  },
+  "SH": {
+   "path": "X:/Claude Projects/video-editor-client/video-editor/projects/speed-mj-cant-go-shopping/seq_src/smj_sharpe_4795-4875_v1.mov",
+   "w": 1920,
+   "h": 1080,
+   "fps": 23.976023976023978,
+   "scale": 1.95,
+   "t0": 0.0,
+   "t1": 80.0
+  }
+ },
+ "shots": [
+  {
+   "id": "S01",
+   "beat": 0,
+   "t0": 0.0,
+   "t1": 1.9166666666666667,
+   "kind": "face",
+   "src": "P4",
+   "setup": "S1",
+   "s0": 38.9167,
+   "lock": true,
+   "scale": 1.12,
+   "note": "v0 S1 P4 38.917"
+  },
+  {
+   "id": "S02",
+   "beat": 0,
+   "t0": 1.9166666666666667,
+   "t1": 2.9,
+   "kind": "face",
+   "src": "P4",
+   "setup": "S1",
+   "s0": 14.1667,
+   "lock": true,
+   "scale": 1.12,
+   "note": "v1 S1 P4 14.167"
+  },
+  {
+   "id": "S03",
+   "beat": 0,
+   "t0": 2.9,
+   "t1": 4.466666666666667,
+   "kind": "face",
+   "src": "P4",
+   "setup": "S1",
+   "s0": 15.6333,
+   "lock": true,
+   "scale": 1.12,
+   "note": "v2 S1 P4 15.633"
+  },
+  {
+   "id": "S04",
+   "beat": 0,
+   "t0": 4.466666666666667,
+   "t1": 6.033333333333333,
+   "kind": "face",
+   "src": "P4",
+   "setup": "S1",
+   "s0": 17.6667,
+   "lock": true,
+   "scale": 1.12,
+   "note": "v3 S1 P4 17.667"
+  },
+  {
+   "id": "S05",
+   "beat": 0,
+   "t0": 6.033333333333333,
+   "t1": 6.866666666666666,
+   "kind": "face",
+   "src": "P4",
+   "setup": "S1",
+   "s0": 19.9667,
+   "lock": true,
+   "scale": 1.12,
+   "note": "v4 S1 P4 19.967"
+  },
+  {
+   "id": "S06",
+   "beat": 0,
+   "t0": 6.866666666666666,
+   "t1": 7.533333333333333,
+   "kind": "face",
+   "src": "P4",
+   "setup": "S1",
+   "s0": 21.75,
+   "lock": true,
+   "scale": 1.12,
+   "note": "v5 S1 P4 21.750"
+  },
+  {
+   "id": "S07",
+   "beat": 0,
+   "t0": 7.533333333333333,
+   "t1": 13.583333333333334,
+   "kind": "face",
+   "src": "PHM",
+   "setup": "MJ",
+   "s0": 10.0667,
+   "lock": true,
+   "scale": 1.95,
+   "note": "v6 MJ PHM 10.067"
+  },
+  {
+   "id": "S08",
+   "beat": 0,
+   "t0": 13.583333333333334,
+   "t1": 15.766666666666667,
+   "kind": "face",
+   "src": "P4",
+   "setup": "S1T",
+   "s0": 28.6,
+   "lock": true,
+   "scale": 0.97,
+   "note": "v7 S1T P4 28.600"
+  },
+  {
+   "id": "S09",
+   "beat": 0,
+   "t0": 15.766666666666667,
+   "t1": 16.833333333333332,
+   "kind": "face",
+   "src": "P4",
+   "setup": "S1T",
+   "s0": 31.1,
+   "lock": true,
+   "scale": 0.97,
+   "note": "v8 S1T P4 31.100"
+  },
+  {
+   "id": "S10",
+   "beat": 0,
+   "t0": 16.833333333333332,
+   "t1": 17.216666666666665,
+   "kind": "face",
+   "src": "P4",
+   "setup": "EW",
+   "s0": 32.1667,
+   "lock": false,
+   "scale": 1.3,
+   "note": "v8 EW P4 32.167",
+   "pick_x": 0.66
+  },
+  {
+   "id": "S11",
+   "beat": 0,
+   "t0": 17.216666666666665,
+   "t1": 19.916666666666668,
+   "kind": "overlay",
+   "ov": "O1",
+   "full": false,
+   "twin_cy": 920.0,
+   "note": "O1 SPEED MOBBED: a huge crowd around him, letterboxed (his Tella O1)"
+  },
+  {
+   "id": "S12",
+   "beat": 0,
+   "t0": 19.916666666666668,
+   "t1": 21.883333333333333,
+   "kind": "face",
+   "src": "PHM",
+   "setup": "FANS",
+   "s0": 20.3667,
+   "lock": false,
+   "scale": 1.86,
+   "note": "v9 FANS PHM 20.367"
+  },
+  {
+   "id": "S13",
+   "beat": 0,
+   "t0": 21.883333333333333,
+   "t1": 23.916666666666668,
+   "kind": "face",
+   "src": "P4",
+   "setup": "S1",
+   "s0": 95.3667,
+   "lock": true,
+   "scale": 1.12,
+   "note": "v10 S1 P4 95.367"
+  },
+  {
+   "id": "S14",
+   "beat": 0,
+   "t0": 23.916666666666668,
+   "t1": 24.033333333333335,
+   "kind": "face",
+   "src": "P4",
+   "setup": "EM1",
+   "s0": 97.4,
+   "lock": true,
+   "scale": 0.97,
+   "note": "v10 EM1 P4 97.400"
+  },
+  {
+   "id": "S15",
+   "beat": 0,
+   "t0": 24.033333333333335,
+   "t1": 25.033333333333335,
+   "kind": "face",
+   "src": "P4",
+   "setup": "EM1",
+   "s0": 98.2333,
+   "lock": true,
+   "scale": 0.97,
+   "note": "v11 EM1 P4 98.233"
+  },
+  {
+   "id": "S16",
+   "beat": 0,
+   "t0": 25.033333333333335,
+   "t1": 25.766666666666666,
+   "kind": "face",
+   "src": "P4",
+   "setup": "S1",
+   "s0": 99.2333,
+   "lock": true,
+   "scale": 1.12,
+   "note": "v11 S1 P4 99.233"
+  },
+  {
+   "id": "S17",
+   "beat": 0,
+   "t0": 25.766666666666666,
+   "t1": 27.35,
+   "kind": "face",
+   "src": "SH",
+   "setup": "SHC",
+   "s0": 32.1667,
+   "lock": true,
+   "scale": 1.95,
+   "note": "v12 SHC SH 32.167"
+  },
+  {
+   "id": "S18",
+   "beat": 0,
+   "t0": 27.35,
+   "t1": 28.45,
+   "kind": "overlay",
+   "ov": "O2",
+   "full": false,
+   "twin_cy": 920.0,
+   "note": "O2a MICHAEL MOBBED: walking inside a huge crowd, hiding his face, letterboxed (his Tella O2)"
+  },
+  {
+   "id": "S19",
+   "beat": 0,
+   "t0": 28.45,
+   "t1": 29.05,
+   "kind": "overlay",
+   "ov": "O2",
+   "full": false,
+   "twin_cy": 920.0,
+   "note": "O2b MICHAEL MOBBED (his second V2 piece: the same overlay continues)"
+  },
+  {
+   "id": "S20",
+   "beat": 0,
+   "t0": 29.05,
+   "t1": 30.7,
+   "kind": "face",
+   "src": "SH",
+   "setup": "SHC",
+   "s0": 44.0167,
+   "lock": true,
+   "scale": 1.95,
+   "note": "v13 SHC SH 44.017"
+  },
+  {
+   "id": "S21",
+   "beat": 0,
+   "t0": 30.7,
+   "t1": 31.25,
+   "kind": "face",
+   "src": "SH",
+   "setup": "SPR",
+   "s0": 51.0167,
+   "lock": true,
+   "scale": 1.95,
+   "note": "v14 SPR SH 51.017"
+  },
+  {
+   "id": "S22",
+   "beat": 0,
+   "t0": 31.25,
+   "t1": 32.11666666666667,
+   "kind": "face",
+   "src": "SH",
+   "setup": "SHC",
+   "s0": 51.5667,
+   "lock": true,
+   "scale": 1.95,
+   "note": "v14 SHC SH 51.567"
+  }
+ ],
+ "zooms": [
+  {
+   "dir": "in",
+   "t0": 0.0,
+   "t1": 7.533333333333333,
+   "shots": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06"
+   ],
+   "pivot": [
+    540.0,
+    840.0
+   ],
+   "depth": 0.77
+  },
+  {
+   "dir": "in",
+   "t0": 7.533333333333333,
+   "t1": 13.583333333333334,
+   "shots": [
+    "S07"
+   ],
+   "pivot": [
+    540.0,
+    840.0
+   ],
+   "depth": 0.77
+  },
+  {
+   "dir": "in",
+   "t0": 13.583333333333334,
+   "t1": 16.833333333333332,
+   "shots": [
+    "S08",
+    "S09"
+   ],
+   "pivot": [
+    540.0,
+    840.0
+   ],
+   "depth": 0.77
+  },
+  {
+   "dir": "in",
+   "t0": 16.833333333333332,
+   "t1": 17.216666666666665,
+   "shots": [
+    "S10"
+   ],
+   "pivot": [
+    540.0,
+    840.0
+   ]
+  },
+  {
+   "dir": "in",
+   "t0": 17.216666666666665,
+   "t1": 19.916666666666668,
+   "shots": [
+    "S11"
+   ],
+   "pivot": [
+    540.0,
+    920.0
+   ],
+   "depth": 0.86
+  },
+  {
+   "dir": "in",
+   "t0": 19.916666666666668,
+   "t1": 21.883333333333333,
+   "shots": [
+    "S12"
+   ],
+   "pivot": [
+    540.0,
+    840.0
+   ]
+  },
+  {
+   "dir": "in",
+   "t0": 21.883333333333333,
+   "t1": 23.916666666666668,
+   "shots": [
+    "S13"
+   ],
+   "pivot": [
+    540.0,
+    840.0
+   ]
+  },
+  {
+   "dir": "in",
+   "t0": 23.916666666666668,
+   "t1": 25.033333333333335,
+   "shots": [
+    "S14",
+    "S15"
+   ],
+   "pivot": [
+    540.0,
+    840.0
+   ]
+  },
+  {
+   "dir": "in",
+   "t0": 25.033333333333335,
+   "t1": 25.766666666666666,
+   "shots": [
+    "S16"
+   ],
+   "pivot": [
+    540.0,
+    840.0
+   ]
+  },
+  {
+   "dir": "in",
+   "t0": 25.766666666666666,
+   "t1": 27.35,
+   "shots": [
+    "S17"
+   ],
+   "pivot": [
+    540.0,
+    840.0
+   ]
+  },
+  {
+   "dir": "in",
+   "t0": 27.35,
+   "t1": 29.05,
+   "shots": [
+    "S18",
+    "S19"
+   ],
+   "pivot": [
+    540.0,
+    920.0
+   ],
+   "depth": 0.86
+  },
+  {
+   "dir": "in",
+   "t0": 29.05,
+   "t1": 30.7,
+   "shots": [
+    "S20"
+   ],
+   "pivot": [
+    540.0,
+    840.0
+   ]
+  },
+  {
+   "dir": "in",
+   "t0": 30.7,
+   "t1": 31.25,
+   "shots": [
+    "S21"
+   ],
+   "pivot": [
+    540.0,
+    840.0
+   ]
+  },
+  {
+   "dir": "in",
+   "t0": 31.25,
+   "t1": 32.11666666666667,
+   "shots": [
+    "S22"
+   ],
+   "pivot": [
+    540.0,
+    840.0
+   ]
+  }
+ ],
+ "transitions": [
+  {
+   "t": 7.533333333333333,
+   "type": "purple"
+  },
+  {
+   "t": 13.583333333333334,
+   "type": "cyan"
+  },
+  {
+   "t": 17.216666666666665,
+   "type": "cyan"
+  },
+  {
+   "t": 19.916666666666668,
+   "type": "peach"
+  },
+  {
+   "t": 21.883333333333333,
+   "type": "purple"
+  },
+  {
+   "t": 25.766666666666666,
+   "type": "cyan"
+  },
+  {
+   "t": 27.35,
+   "type": "cyan"
+  },
+  {
+   "t": 29.05,
+   "type": "peach"
+  },
+  {
+   "t": 30.7,
+   "type": "cyan"
+  }
+ ],
+ "face_interp": false,
+ "letterbox": {
+  "band": [
+   370,
+   1470
+  ],
+  "mask_x": [
+   -60,
+   1140
+  ],
+  "twin_scale": 1.98,
+  "twin_opacity": 0.33
+ },
+ "refit": {},
+ "saturation": [
+  [
+   0.0,
+   1.0
+  ],
+  [
+   99.0,
+   1.0
+  ]
+ ],
+ "temperature": [
+  [
+   0.0,
+   0.0
+  ]
+ ],
+ "temperature_mode": "step",
+ "_grade_doc": "his AE grade layer 43 (the approved AW look)",
+ "fade_out": [
+  999.0,
+  1000.0
+ ],
+ "zoom_curve": "table",
+ "zoom_long_after": 2.5,
+ "grade_layer": 43,
+ "grade_mode": "ae",
+ "caption_shift": -40.0,
+ "gain_level": {},
+ "gamma_level": {},
+ "tint": {},
+ "no_vignette": [],
+ "no_grade": [],
+ "sat_level": {
+  "S1": 0.9,
+  "S1T": 0.9,
+  "EM1": 0.9,
+  "EW": 0.9,
+  "MJ": 0.9,
+  "FANS": 0.9,
+  "SHC": 0.9,
+  "SPR": 0.9,
+  "O1": 0.95,
+  "O2": 0.95
+ },
+ "despeckle": [],
+ "grain": [],
+ "pre_blur": {},
+ "pre_sharp": {
+  "S1": 0.3,
+  "S1T": 0.3,
+  "EM1": 0.3,
+  "EW": 0.3,
+  "MJ": 0.3,
+  "FANS": 0.3,
+  "SHC": 0.3,
+  "SPR": 0.3,
+  "O1": 0.35,
+  "O2": 0.35
+ },
+ "anchors": {
+  "EW": [
+   2800.0,
+   700.0
+  ],
+  "FANS": [
+   720.0,
+   540.0
+  ]
+ },
+ "Y_override": {
+  "S1": 768.0,
+  "S1T": 760.0,
+  "EM1": 780.0,
+  "EW": 760.0,
+  "MJ": 780.0,
+  "FANS": 960.0,
+  "SHC": 780.0,
+  "SPR": 780.0
+ },
+ "lock_full": false,
+ "lb_nose_y": 875.0,
+ "lock_calm": 100.0,
+ "expose_top": {},
+ "X_pos": {
+  "S1": 385.0,
+  "S1T": 325.0,
+  "EM1": 700.0
+ },
+ "expose_bottom": {
+  "S1T": 360.0,
+  "EM1": 140.0
+ },
+ "memory": {
+  "shots": [],
+  "vig": 0.42,
+  "soft": 3.0,
+  "tint": [
+   0.94,
+   0.98,
+   1.06
+  ],
+  "sat": 0.82
+ },
+ "lower_thirds": [
+  {
+   "t": 3.217,
+   "name": "ISHOWSPEED",
+   "rel": "2026",
+   "dur": 2.4,
+   "y0": 1262
+  },
+  {
+   "t": 7.783,
+   "name": "MICHAEL JACKSON",
+   "rel": "2003",
+   "dur": 2.6,
+   "y0": 1262
+  },
+  {
+   "t": 29.15,
+   "name": "SHANNON SHARPE",
+   "rel": "CLUB SHAY SHAY",
+   "dur": 1.5,
+   "y0": 1262
+  }
+ ],
+ "cta": {
+  "mid": [
+   12.0,
+   22.6
+  ],
+  "mid_dy": [
+   0,
+   0
+  ],
+  "end": false,
+  "subs": 541000
+ },
+ "cap_fx": [],
+ "viewer_mg": null,
+ "podium_label": null,
+ "shake": [],
+ "layers": {
+  "_about": "README § 14 layers for this Short: ONE, the Memory Lens on Sharpe's 'You're like MICHAEL Jackson', expanding ON the 27.35 cut into O2 (Michael mobbed, letterboxed) under the existing cyan transition. Plan: aw-style-upgrade (side-session-notes/.../aw-style-plan-speed-mj.md, 7 Dec). Colour Isolate dropped (CTA window / host cutaway / matte keeps every person). Lens content = O2 itself read backwards from its in-point (plate n = frame - plate_n0), clamped to src_clamp so the whip blur before the take is never shown."
+ },
+ "sfx_transitions": [
+  17.216666666666665,
+  19.916666666666668,
+  27.35,
+  29.05
+ ],
+ "sfx_extra": [
+  {
+   "k": "cm_clean",
+   "t": 25.95,
+   "db": -17.0,
+   "why": "Memory Lens dot"
+  }
+ ]
+}

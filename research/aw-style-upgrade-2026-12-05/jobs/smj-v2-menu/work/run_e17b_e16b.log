@@ -1,0 +1,14 @@
+clip audio peak -1.5 dBFS
+DONE X:\Claude Projects\video-editor-client\video-editor\research\aw-style-upgrade-2026-12-05\jobs\smj-v2-menu\clips\E17_light_leak_20.90-22.90.mp4  120 frames  26.9 s (4.5 fps)
+face luma + 0 f: 93.3
+face luma + 1 f: 89.4
+face luma + 2 f: 86.4
+face luma + 3 f: 83.2
+face luma + 6 f: 76.9
+face luma +12 f: 79.2
+face luma +40 f: 89.1
+sfx Mouse_Click_1_on_hp1200_t0.07.wav t=29.726 voice peak -4.2 dBFS (dialogue[29.23,30.73])  sfx peak -2.5 -> -22.3 dBFS (18.1 dB under voice, gain -19.8 dB)
+sfx Mouse_Click_1_on_hp1200_t0.07.wav t=29.750 voice peak -4.2 dBFS (dialogue[29.25,30.75])  sfx peak -2.5 -> -22.2 dBFS (18.0 dB under voice, gain -19.7 dB)
+sfx es_impact_deep_on_hp70.wav   t=29.800 voice peak -4.2 dBFS (dialogue[29.30,30.80])  sfx peak -5.6 -> -14.2 dBFS (10.0 dB under voice, gain -8.6 dB)  hp 70
+clip audio peak -0.2 dBFS
+DONE X:\Claude Projects\video-editor-client\video-editor\research\aw-style-upgrade-2026-12-05\jobs\smj-v2-menu\clips\E16_counter_28.40-31.60.mp4  192 frames  41.3 s (4.6 fps)

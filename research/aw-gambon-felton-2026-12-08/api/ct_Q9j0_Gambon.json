@@ -1,0 +1,45 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "hanKYxvISkTZWKhGHy1OcQVbJus",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 50
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "eEAUxQeXGTyAnejuT2_VcPa-Nus",
+      "id": "UgyKrZ-WnvrGe-sTmlp4AaABAg",
+      "snippet": {
+        "channelId": "UCZRLDuaN8O4q6JX-qx_UKZQ",
+        "videoId": "Q9j0gSZoPRk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "RaclhoLD_l3FfxtqZx_BszirQfw",
+          "id": "UgyKrZ-WnvrGe-sTmlp4AaABAg",
+          "snippet": {
+            "channelId": "UCZRLDuaN8O4q6JX-qx_UKZQ",
+            "videoId": "Q9j0gSZoPRk",
+            "textDisplay": "When Tom nervously apologized to Gambon for messing up his lines and wasting his precious time, but Gambon was like \"Do you have any idea how much they're paying me each day? if you keep (f*cking) up at this rate, I'll have a new Ferrari by tomorrow.\"\nI think that's a very Dumbledore thing to say.",
+            "textOriginal": "When Tom nervously apologized to Gambon for messing up his lines and wasting his precious time, but Gambon was like \"Do you have any idea how much they're paying me each day? if you keep (f*cking) up at this rate, I'll have a new Ferrari by tomorrow.\"\nI think that's a very Dumbledore thing to say.",
+            "authorDisplayName": "@rizza8906",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k94hDrBY2Dv0bekouAO47_Iq7a2PIpr__7X77pXeG4iyw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@rizza8906",
+            "authorChannelId": {
+              "value": "UCKvAHZ63MOWVJiGP3msgLgg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1809,
+            "publishedAt": "2020-06-26T16:39:59Z",
+            "updatedAt": "2020-06-26T16:39:59Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 7,
+        "isPublic": true
+      }
+    }
+  ]
+}
+

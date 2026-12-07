@@ -1,0 +1,908 @@
+{
+ "_about": "timeline seconds; wav2vec2 forced alignment per piece on renders/dialogue.wav (captions/words_smj.py)",
+ "clips": [
+  {
+   "duration": 32.11666666666667,
+   "words": [
+    {
+     "w": "I",
+     "start": 0.081,
+     "end": 0.182,
+     "score": 0.91,
+     "piece": "v0"
+    },
+    {
+     "w": "generally",
+     "start": 0.222,
+     "end": 0.585,
+     "score": 0.9,
+     "piece": "v0"
+    },
+    {
+     "w": "can't",
+     "start": 0.605,
+     "end": 0.767,
+     "score": 0.75,
+     "piece": "v0"
+    },
+    {
+     "w": "go",
+     "start": 0.787,
+     "end": 0.908,
+     "score": 0.81,
+     "piece": "v0"
+    },
+    {
+     "w": "anywhere",
+     "start": 1.069,
+     "end": 1.332,
+     "score": 0.94,
+     "piece": "v0"
+    },
+    {
+     "w": "on",
+     "start": 1.412,
+     "end": 1.453,
+     "score": 1.0,
+     "piece": "v0"
+    },
+    {
+     "w": "this",
+     "start": 1.473,
+     "end": 1.594,
+     "score": 0.66,
+     "piece": "v0"
+    },
+    {
+     "w": "earth",
+     "start": 1.715,
+     "end": 1.856,
+     "score": 0.73,
+     "piece": "v0"
+    },
+    {
+     "w": "I",
+     "start": 1.999,
+     "end": 2.019,
+     "score": 0.02,
+     "piece": "v1"
+    },
+    {
+     "w": "can't",
+     "start": 2.081,
+     "end": 2.265,
+     "score": 0.8,
+     "piece": "v1"
+    },
+    {
+     "w": "even",
+     "start": 2.306,
+     "end": 2.47,
+     "score": 0.93,
+     "piece": "v1"
+    },
+    {
+     "w": "go",
+     "start": 2.511,
+     "end": 2.675,
+     "score": 1.0,
+     "piece": "v1"
+    },
+    {
+     "w": "to",
+     "start": 2.92,
+     "end": 2.98,
+     "score": 0.42,
+     "piece": "v2"
+    },
+    {
+     "w": "the",
+     "start": 3.0,
+     "end": 3.081,
+     "score": 0.18,
+     "piece": "v2"
+    },
+    {
+     "w": "deli",
+     "start": 3.121,
+     "end": 3.402,
+     "score": 0.66,
+     "piece": "v2"
+    },
+    {
+     "w": "and",
+     "start": 3.422,
+     "end": 3.503,
+     "score": 0.49,
+     "piece": "v2"
+    },
+    {
+     "w": "buy",
+     "start": 3.543,
+     "end": 3.744,
+     "score": 0.91,
+     "piece": "v2"
+    },
+    {
+     "w": "a",
+     "start": 3.784,
+     "end": 3.804,
+     "score": 0.95,
+     "piece": "v2"
+    },
+    {
+     "w": "pack",
+     "start": 3.844,
+     "end": 4.045,
+     "score": 0.82,
+     "piece": "v2"
+    },
+    {
+     "w": "of",
+     "start": 4.065,
+     "end": 4.105,
+     "score": 0.22,
+     "piece": "v2"
+    },
+    {
+     "w": "gum",
+     "start": 4.145,
+     "end": 4.306,
+     "score": 0.98,
+     "piece": "v2"
+    },
+    {
+     "w": "I",
+     "start": 4.487,
+     "end": 4.527,
+     "score": 0.45,
+     "piece": "v3"
+    },
+    {
+     "w": "can't",
+     "start": 4.567,
+     "end": 4.768,
+     "score": 0.8,
+     "piece": "v3"
+    },
+    {
+     "w": "go",
+     "start": 4.788,
+     "end": 4.909,
+     "score": 0.84,
+     "piece": "v3"
+    },
+    {
+     "w": "to",
+     "start": 4.949,
+     "end": 5.029,
+     "score": 0.99,
+     "piece": "v3"
+    },
+    {
+     "w": "the",
+     "start": 5.049,
+     "end": 5.15,
+     "score": 0.49,
+     "piece": "v3"
+    },
+    {
+     "w": "mall",
+     "start": 5.17,
+     "end": 5.471,
+     "score": 0.9,
+     "piece": "v3"
+    },
+    {
+     "w": "and",
+     "start": 5.552,
+     "end": 5.632,
+     "score": 0.5,
+     "piece": "v3"
+    },
+    {
+     "w": "just",
+     "start": 5.652,
+     "end": 5.893,
+     "score": 0.61,
+     "piece": "v3"
+    },
+    {
+     "w": "spend",
+     "start": 6.074,
+     "end": 6.338,
+     "score": 0.66,
+     "piece": "v4"
+    },
+    {
+     "w": "time",
+     "start": 6.379,
+     "end": 6.704,
+     "score": 0.77,
+     "piece": "v4"
+    },
+    {
+     "w": "for",
+     "start": 6.867,
+     "end": 6.968,
+     "score": 0.32,
+     "piece": "v5"
+    },
+    {
+     "w": "myself",
+     "start": 6.988,
+     "end": 7.392,
+     "score": 0.97,
+     "piece": "v5"
+    },
+    {
+     "w": "It's",
+     "start": 7.633,
+     "end": 7.773,
+     "score": 0.83,
+     "piece": "v6"
+    },
+    {
+     "w": "my",
+     "start": 7.813,
+     "end": 7.974,
+     "score": 0.92,
+     "piece": "v6"
+    },
+    {
+     "w": "dream",
+     "start": 8.074,
+     "end": 8.495,
+     "score": 0.93,
+     "piece": "v6"
+    },
+    {
+     "w": "to",
+     "start": 8.535,
+     "end": 8.615,
+     "score": 0.74,
+     "piece": "v6"
+    },
+    {
+     "w": "go",
+     "start": 8.655,
+     "end": 8.795,
+     "score": 0.97,
+     "piece": "v6"
+    },
+    {
+     "w": "in",
+     "start": 8.835,
+     "end": 8.915,
+     "score": 0.45,
+     "piece": "v6"
+    },
+    {
+     "w": "a",
+     "start": 8.955,
+     "end": 8.975,
+     "score": 0.56,
+     "piece": "v6"
+    },
+    {
+     "w": "supermarket",
+     "start": 9.015,
+     "end": 9.777,
+     "score": 0.89,
+     "piece": "v6"
+    },
+    {
+     "w": "and",
+     "start": 9.917,
+     "end": 10.017,
+     "score": 0.61,
+     "piece": "v6"
+    },
+    {
+     "w": "just",
+     "start": 10.037,
+     "end": 10.278,
+     "score": 0.78,
+     "piece": "v6"
+    },
+    {
+     "w": "shop",
+     "start": 10.378,
+     "end": 10.939,
+     "score": 0.8,
+     "piece": "v6"
+    },
+    {
+     "w": "and",
+     "start": 10.77,
+     "end": 11.019,
+     "score": 0.0,
+     "piece": "v6",
+     "w2v_start": 10.959
+    },
+    {
+     "w": "be",
+     "start": 11.159,
+     "end": 11.299,
+     "score": 0.97,
+     "piece": "v6"
+    },
+    {
+     "w": "like",
+     "start": 11.339,
+     "end": 11.5,
+     "score": 0.97,
+     "piece": "v6"
+    },
+    {
+     "w": "everybody",
+     "start": 11.58,
+     "end": 12.06,
+     "score": 0.86,
+     "piece": "v6"
+    },
+    {
+     "w": "else",
+     "start": 12.141,
+     "end": 12.281,
+     "score": 0.97,
+     "piece": "v6"
+    },
+    {
+     "w": "and",
+     "start": 12.321,
+     "end": 12.401,
+     "score": 0.84,
+     "piece": "v6"
+    },
+    {
+     "w": "put",
+     "start": 12.421,
+     "end": 12.561,
+     "score": 0.86,
+     "piece": "v6"
+    },
+    {
+     "w": "things",
+     "start": 12.621,
+     "end": 12.842,
+     "score": 0.8,
+     "piece": "v6"
+    },
+    {
+     "w": "in",
+     "start": 12.882,
+     "end": 12.962,
+     "score": 0.9,
+     "piece": "v6"
+    },
+    {
+     "w": "a",
+     "start": 13.002,
+     "end": 13.042,
+     "score": 0.5,
+     "piece": "v6"
+    },
+    {
+     "w": "basket",
+     "start": 13.082,
+     "end": 13.563,
+     "score": 0.94,
+     "piece": "v6"
+    },
+    {
+     "w": "All",
+     "start": 13.7,
+     "end": 13.866,
+     "score": 0.83,
+     "piece": "v7",
+     "w2v_start": 13.765
+    },
+    {
+     "w": "it",
+     "start": 13.906,
+     "end": 13.987,
+     "score": 0.49,
+     "piece": "v7"
+    },
+    {
+     "w": "takes",
+     "start": 14.008,
+     "end": 14.169,
+     "score": 0.94,
+     "piece": "v7"
+    },
+    {
+     "w": "is",
+     "start": 14.21,
+     "end": 14.291,
+     "score": 0.48,
+     "piece": "v7"
+    },
+    {
+     "w": "one",
+     "start": 14.371,
+     "end": 14.493,
+     "score": 0.79,
+     "piece": "v7"
+    },
+    {
+     "w": "person",
+     "start": 14.513,
+     "end": 14.776,
+     "score": 0.89,
+     "piece": "v7"
+    },
+    {
+     "w": "Yo",
+     "start": 14.877,
+     "end": 14.978,
+     "score": 0.39,
+     "piece": "v7"
+    },
+    {
+     "w": "is",
+     "start": 15.018,
+     "end": 15.079,
+     "score": 0.46,
+     "piece": "v7"
+    },
+    {
+     "w": "that",
+     "start": 15.099,
+     "end": 15.241,
+     "score": 0.62,
+     "piece": "v7"
+    },
+    {
+     "w": "Speed",
+     "start": 15.281,
+     "end": 15.564,
+     "score": 0.9,
+     "piece": "v7"
+    },
+    {
+     "w": "It's",
+     "start": 15.767,
+     "end": 15.888,
+     "score": 0.17,
+     "piece": "v8"
+    },
+    {
+     "w": "like",
+     "start": 15.908,
+     "end": 16.029,
+     "score": 0.26,
+     "piece": "v8"
+    },
+    {
+     "w": "a",
+     "start": 16.069,
+     "end": 16.109,
+     "score": 0.49,
+     "piece": "v8"
+    },
+    {
+     "w": "domino's",
+     "start": 16.19,
+     "end": 16.693,
+     "score": 0.81,
+     "piece": "v8"
+    },
+    {
+     "w": "effect",
+     "start": 16.734,
+     "end": 17.036,
+     "score": 0.38,
+     "piece": "v8"
+    },
+    {
+     "w": "Boom",
+     "start": 17.217,
+     "end": 17.398,
+     "score": 0.37,
+     "piece": "O1"
+    },
+    {
+     "w": "boom",
+     "start": 17.418,
+     "end": 17.6,
+     "score": 0.44,
+     "piece": "O1"
+    },
+    {
+     "w": "boom",
+     "start": 17.62,
+     "end": 17.781,
+     "score": 0.49,
+     "piece": "O1"
+    },
+    {
+     "w": "boom",
+     "start": 17.801,
+     "end": 17.963,
+     "score": 0.41,
+     "piece": "O1"
+    },
+    {
+     "w": "boom",
+     "start": 17.983,
+     "end": 18.124,
+     "score": 0.44,
+     "piece": "O1"
+    },
+    {
+     "w": "Oh",
+     "start": 18.144,
+     "end": 18.184,
+     "score": 0.0,
+     "piece": "O1"
+    },
+    {
+     "w": "my",
+     "start": 18.204,
+     "end": 18.265,
+     "score": 0.18,
+     "piece": "O1"
+    },
+    {
+     "w": "God",
+     "start": 18.285,
+     "end": 18.486,
+     "score": 0.7,
+     "piece": "O1"
+    },
+    {
+     "w": "Speed",
+     "start": 18.507,
+     "end": 18.728,
+     "score": 0.44,
+     "piece": "O1"
+    },
+    {
+     "w": "Speed",
+     "start": 18.748,
+     "end": 18.97,
+     "score": 0.37,
+     "piece": "O1"
+    },
+    {
+     "w": "Speed",
+     "start": 18.99,
+     "end": 19.212,
+     "score": 0.44,
+     "piece": "O1"
+    },
+    {
+     "w": "Speed",
+     "start": 19.232,
+     "end": 19.454,
+     "score": 0.48,
+     "piece": "O1"
+    },
+    {
+     "w": "Speed",
+     "start": 19.474,
+     "end": 19.836,
+     "score": 0.55,
+     "piece": "O1"
+    },
+    {
+     "w": "crowd",
+     "start": 20.178,
+     "end": 20.459,
+     "score": 0.86,
+     "piece": "v9"
+    },
+    {
+     "w": "around",
+     "start": 20.519,
+     "end": 20.78,
+     "score": 0.64,
+     "piece": "v9"
+    },
+    {
+     "w": "you",
+     "start": 20.82,
+     "end": 20.92,
+     "score": 0.52,
+     "piece": "v9"
+    },
+    {
+     "w": "they",
+     "start": 20.94,
+     "end": 21.041,
+     "score": 0.54,
+     "piece": "v9"
+    },
+    {
+     "w": "want",
+     "start": 21.061,
+     "end": 21.201,
+     "score": 0.47,
+     "piece": "v9"
+    },
+    {
+     "w": "autographs",
+     "start": 21.262,
+     "end": 21.823,
+     "score": 0.58,
+     "piece": "v9"
+    },
+    {
+     "w": "You",
+     "start": 21.903,
+     "end": 22.004,
+     "score": 0.63,
+     "piece": "v10"
+    },
+    {
+     "w": "go",
+     "start": 22.024,
+     "end": 22.104,
+     "score": 0.99,
+     "piece": "v10"
+    },
+    {
+     "w": "back",
+     "start": 22.144,
+     "end": 22.265,
+     "score": 0.9,
+     "piece": "v10"
+    },
+    {
+     "w": "to",
+     "start": 22.305,
+     "end": 22.385,
+     "score": 0.73,
+     "piece": "v10"
+    },
+    {
+     "w": "your",
+     "start": 22.405,
+     "end": 22.526,
+     "score": 0.74,
+     "piece": "v10"
+    },
+    {
+     "w": "hotel",
+     "start": 22.566,
+     "end": 22.908,
+     "score": 0.75,
+     "piece": "v10"
+    },
+    {
+     "w": "room",
+     "start": 22.948,
+     "end": 23.229,
+     "score": 0.44,
+     "piece": "v10"
+    },
+    {
+     "w": "and",
+     "start": 23.269,
+     "end": 23.33,
+     "score": 0.46,
+     "piece": "v10"
+    },
+    {
+     "w": "it's",
+     "start": 23.37,
+     "end": 23.45,
+     "score": 0.2,
+     "piece": "v10"
+    },
+    {
+     "w": "just",
+     "start": 23.49,
+     "end": 23.611,
+     "score": 0.4,
+     "piece": "v10"
+    },
+    {
+     "w": "me",
+     "start": 23.712,
+     "end": 23.832,
+     "score": 0.98,
+     "piece": "v10"
+    },
+    {
+     "w": "I'm",
+     "start": 24.033,
+     "end": 24.093,
+     "score": 0.0,
+     "piece": "v11"
+    },
+    {
+     "w": "just",
+     "start": 24.114,
+     "end": 24.194,
+     "score": 0.37,
+     "piece": "v11"
+    },
+    {
+     "w": "looking",
+     "start": 24.214,
+     "end": 24.396,
+     "score": 0.74,
+     "piece": "v11"
+    },
+    {
+     "w": "at",
+     "start": 24.416,
+     "end": 24.456,
+     "score": 0.01,
+     "piece": "v11"
+    },
+    {
+     "w": "myself",
+     "start": 24.476,
+     "end": 24.779,
+     "score": 0.83,
+     "piece": "v11"
+    },
+    {
+     "w": "in",
+     "start": 24.799,
+     "end": 24.859,
+     "score": 0.92,
+     "piece": "v11"
+    },
+    {
+     "w": "the",
+     "start": 24.88,
+     "end": 24.94,
+     "score": 0.08,
+     "piece": "v11"
+    },
+    {
+     "w": "mirror",
+     "start": 24.96,
+     "end": 25.162,
+     "score": 0.6,
+     "piece": "v11"
+    },
+    {
+     "w": "like",
+     "start": 25.182,
+     "end": 25.343,
+     "score": 0.85,
+     "piece": "v11"
+    },
+    {
+     "w": "whoa",
+     "start": 25.383,
+     "end": 25.524,
+     "score": 0.51,
+     "piece": "v11"
+    },
+    {
+     "w": "You're",
+     "start": 25.767,
+     "end": 25.889,
+     "score": 0.05,
+     "piece": "v12"
+    },
+    {
+     "w": "like",
+     "start": 25.909,
+     "end": 26.051,
+     "score": 0.67,
+     "piece": "v12"
+    },
+    {
+     "w": "Michael",
+     "start": 26.092,
+     "end": 26.417,
+     "score": 0.69,
+     "piece": "v12"
+    },
+    {
+     "w": "Jackson",
+     "start": 26.457,
+     "end": 26.823,
+     "score": 0.93,
+     "piece": "v12"
+    },
+    {
+     "w": "when",
+     "start": 26.843,
+     "end": 26.965,
+     "score": 0.98,
+     "piece": "v12"
+    },
+    {
+     "w": "you",
+     "start": 26.985,
+     "end": 27.086,
+     "score": 0.84,
+     "piece": "v12"
+    },
+    {
+     "w": "go",
+     "start": 27.127,
+     "end": 27.229,
+     "score": 1.0,
+     "piece": "v12"
+    },
+    {
+     "w": "how",
+     "start": 27.411,
+     "end": 27.554,
+     "score": 0.93,
+     "piece": "O2a"
+    },
+    {
+     "w": "the",
+     "start": 27.574,
+     "end": 27.656,
+     "score": 0.36,
+     "piece": "O2a"
+    },
+    {
+     "w": "crowd",
+     "start": 27.717,
+     "end": 28.104,
+     "score": 0.92,
+     "piece": "O2a"
+    },
+    {
+     "w": "just",
+     "start": 28.144,
+     "end": 28.307,
+     "score": 0.84,
+     "piece": "O2a"
+    },
+    {
+     "w": "hundreds",
+     "start": 28.89,
+     "end": 29.232,
+     "score": 0.72,
+     "piece": "O2b+v13"
+    },
+    {
+     "w": "and",
+     "start": 29.292,
+     "end": 29.393,
+     "score": 0.78,
+     "piece": "O2b+v13"
+    },
+    {
+     "w": "hundreds",
+     "start": 29.453,
+     "end": 29.735,
+     "score": 0.83,
+     "piece": "O2b+v13"
+    },
+    {
+     "w": "of",
+     "start": 29.795,
+     "end": 29.835,
+     "score": 0.36,
+     "piece": "O2b+v13"
+    },
+    {
+     "w": "thousands",
+     "start": 29.876,
+     "end": 30.258,
+     "score": 0.82,
+     "piece": "O2b+v13"
+    },
+    {
+     "w": "of",
+     "start": 30.278,
+     "end": 30.318,
+     "score": 0.32,
+     "piece": "O2b+v13"
+    },
+    {
+     "w": "people",
+     "start": 30.358,
+     "end": 30.64,
+     "score": 0.94,
+     "piece": "O2b+v13"
+    }
+   ]
+  }
+ ]
+}

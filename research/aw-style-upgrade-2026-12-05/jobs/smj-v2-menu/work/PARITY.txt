@@ -1,0 +1,5 @@
+reader exactness (windowed vs from-zero sequential, max abs diff): {'stageT': 0, 'caps': 0}
+window 2.0-4.0 s (120 frames): per-frame mean abs diff  avg 1.302  max 1.415 | max abs diff  worst 68 | frames compared 120
+   worst-mean frame index 19 (abs frame 139)
+window 20.5-22.5 s (120 frames): per-frame mean abs diff  avg 1.045  max 1.355 | max abs diff  worst 46 | frames compared 120
+   worst-mean frame index 27 (abs frame 1257)

@@ -1,0 +1,11 @@
+wait mem 01:15:42
+wait mem 01:16:03
+wait mem 01:16:24
+wait mem 01:16:44
+wait mem 01:17:05
+wait mem 01:17:26
+locks taken 2026-12-08 01:17:47
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done X:/Claude Projects/video-editor-client/video-editor/research/aw-gambon-felton-2026-12-08/asr/win_fabian_whisper.wav 60
+finished 2026-12-08 01:18:25

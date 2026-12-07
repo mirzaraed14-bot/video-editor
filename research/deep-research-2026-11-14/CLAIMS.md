@@ -101,3 +101,4 @@ over what you found (append a line saying so) and move on. Append one line per c
 | Sat 5 Dec ~20:50 PKT | aw-theory-book | Michael "5,000 faints every night" over Wembley 1988 (PHM 277.16-282.52) | `redo/CANDIDATES.md` row 39 | parked, not searched |
 | Sat 5 Dec ~20:50 PKT | aw-theory-book | Munich 1997 fan hug as an opening picture (IG `DX29CPQtjgG` 104m views) | `redo/CANDIDATES.md` row 40 | parked, not checked |
 | Sat 5 Dec ~20:50 PKT | aw-theory-book | Emma Grede comparing IShowSpeed to Michael Jackson on camera (Aspire, same interview) | `redo/CANDIDATES.md` row 41, `redo/WEB-EMMA.md` | parked, unseen (needs a YouTube pull) |
+| Tue 8 Dec ~00:45 PKT | aw-gambon-felton (Opus research, hub brief 8 Dec) | Michael Gambon × Tom Felton "new Ferrari" take on Dumbledore's death, plus Radcliffe and Gambon's own voice (Affan's sheet; inspiration `dpaJPydk5bE` 1,757,454) | `research/aw-gambon-felton-2026-12-08/` | claimed |

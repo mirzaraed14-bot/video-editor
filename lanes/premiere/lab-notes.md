@@ -1572,3 +1572,15 @@ Always check the EDL bash can actually see before re-splicing.
 - **TaskStop did not end the child processes of a background bash script on Windows:** after stopping the task, the `uv run python` children kept running to completion. Check for survivors before relaunching the same job into the same files.
 - **Changing a whole voice track on a timeline he has trimmed = one media relink:** remux the new audio under the same video as a new file (same codec, layout, rate and sample count) and `changeMediaPath` the camera project item. Every cut, trim and per-clip effect stays; nothing needs the sequence active (`projects/gta6-more-story/premiere/relink_c3.js`, verified by `verify_relink.py` on a readback taken before and after).
 - **Idle waiters:** poll `quietgate.idle_seconds()` (OS only) and call `status` (it reads his sequence through the bridge) once he is away (`premiere/drive50.py`).
+
+
+## 6 Dec 2026 (AW speed-mj-raw-build, inserting a clip into a placed V1/A1 run; logged by the AW hub)
+- `Track` items: moving clips with per-clip `move` (latest first) opens a gap; there is no ripple-insert. The `Time.ticks` setter and extending `trackItem.end` both work.
+- Overwrite with the out point one frame short, so it cannot eat the shifted neighbour.
+- Sequence markers do not follow a move: delete them and re-create them after the shift.
+- yt-dlp `--download-sections "*00:79:55-00:81:15"` accepts minutes over 59.
+
+## 7 Dec 2026 (AW neverland-raw-build, 1440x1080 50 fps Oprah upscale + 23.976 CHD into a 60 fps clone; logged by the AW hub)
+- **Pixel aspect guard on 1440x1080 sources:** after import read `getFootageInterpretation().pixelAspectRatio` on our own items, set it to 1 if not, and refuse if it stays off; carry a pixel-aspect column in the read-back and fail anything but 1. (These Oprah files were tagged 1:1 and Premiere read 1, but 1440x1080 is the anamorphic-HDV size.)
+- **A frame on a source shot change can be a blend** (upscaled tape): look at frames n-1, n, n+1 at full size for every source cut inside a placed span; a J-cut / hold file built with `tpad start_mode=clone` avoids opening on 0.1 s of the old shot (`projects/neverland-wasnt-for-us/analysis/make_special.sh`).
+- `create_seq.jsx`: refuse BEFORE the clone if Sequence 02 is not 60 fps (no setSettings path at all). `place` script: set `marker.end` as a number on creation, no fix-up pass.

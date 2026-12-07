@@ -1,0 +1,899 @@
+{
+ "source": "wav2vec2 LARGE-LV60K forced alignment of the approved MAIN text to the cut (Phase B: the final voice, voice_polished_raw.wav), mapped to EPISODE time via work/cut/spans.json (RAW_T0 applies in Phase B)",
+ "words": [
+  {
+   "word": "So",
+   "start": 972.797,
+   "end": 972.857,
+   "score": 0.148
+  },
+  {
+   "word": "there",
+   "start": 973.283,
+   "end": 973.383,
+   "score": 0.998
+  },
+  {
+   "word": "was",
+   "start": 973.403,
+   "end": 973.483,
+   "score": 0.909
+  },
+  {
+   "word": "nothing",
+   "start": 973.503,
+   "end": 973.783,
+   "score": 0.986
+  },
+  {
+   "word": "exceptional",
+   "start": 973.923,
+   "end": 974.523,
+   "score": 0.986
+  },
+  {
+   "word": "about",
+   "start": 974.603,
+   "end": 974.843,
+   "score": 0.973
+  },
+  {
+   "word": "the",
+   "start": 974.903,
+   "end": 974.983,
+   "score": 0.927
+  },
+  {
+   "word": "British",
+   "start": 975.023,
+   "end": 975.224,
+   "score": 1.0
+  },
+  {
+   "word": "involvement",
+   "start": 975.264,
+   "end": 975.644,
+   "score": 0.963
+  },
+  {
+   "word": "in",
+   "start": 975.684,
+   "end": 975.724,
+   "score": 0.236
+  },
+  {
+   "word": "slavery",
+   "start": 975.764,
+   "end": 976.144,
+   "score": 0.976
+  },
+  {
+   "word": "in",
+   "start": 976.284,
+   "end": 976.344,
+   "score": 0.973
+  },
+  {
+   "word": "the",
+   "start": 976.444,
+   "end": 976.584,
+   "score": 0.997
+  },
+  {
+   "word": "17th",
+   "start": 977.53,
+   "end": 977.91,
+   "score": 0.618
+  },
+  {
+   "word": "and",
+   "start": 977.93,
+   "end": 977.99,
+   "score": 0.569
+  },
+  {
+   "word": "18th",
+   "start": 978.01,
+   "end": 978.25,
+   "score": 0.834
+  },
+  {
+   "word": "centuries.",
+   "start": 978.27,
+   "end": 978.69,
+   "score": 0.982
+  },
+  {
+   "word": "What",
+   "start": 979.931,
+   "end": 980.051,
+   "score": 0.958
+  },
+  {
+   "word": "was",
+   "start": 980.111,
+   "end": 980.252,
+   "score": 1.0
+  },
+  {
+   "word": "exceptional",
+   "start": 980.352,
+   "end": 980.832,
+   "score": 0.999
+  },
+  {
+   "word": "and",
+   "start": 981.112,
+   "end": 981.172,
+   "score": 0.992
+  },
+  {
+   "word": "extraordinary",
+   "start": 981.232,
+   "end": 981.772,
+   "score": 0.984
+  },
+  {
+   "word": "was",
+   "start": 981.972,
+   "end": 982.192,
+   "score": 1.0
+  },
+  {
+   "word": "that",
+   "start": 982.292,
+   "end": 982.432,
+   "score": 0.967
+  },
+  {
+   "word": "toward",
+   "start": 982.492,
+   "end": 982.812,
+   "score": 1.0
+  },
+  {
+   "word": "the",
+   "start": 982.932,
+   "end": 983.072,
+   "score": 1.0
+  },
+  {
+   "word": "end",
+   "start": 983.332,
+   "end": 983.472,
+   "score": 1.0
+  },
+  {
+   "word": "of",
+   "start": 983.572,
+   "end": 983.612,
+   "score": 0.999
+  },
+  {
+   "word": "the",
+   "start": 983.652,
+   "end": 983.712,
+   "score": 0.935
+  },
+  {
+   "word": "18th",
+   "start": 983.732,
+   "end": 983.972,
+   "score": 0.981
+  },
+  {
+   "word": "century,",
+   "start": 984.012,
+   "end": 984.353,
+   "score": 0.964
+  },
+  {
+   "word": "partly",
+   "start": 986.339,
+   "end": 986.599,
+   "score": 1.0
+  },
+  {
+   "word": "because",
+   "start": 986.659,
+   "end": 986.859,
+   "score": 0.98
+  },
+  {
+   "word": "of",
+   "start": 987.16,
+   "end": 987.22,
+   "score": 0.976
+  },
+  {
+   "word": "Enlightenment",
+   "start": 987.28,
+   "end": 987.74,
+   "score": 0.963
+  },
+  {
+   "word": "views,",
+   "start": 987.8,
+   "end": 988.12,
+   "score": 0.995
+  },
+  {
+   "word": "mainly",
+   "start": 988.84,
+   "end": 989.1,
+   "score": 0.999
+  },
+  {
+   "word": "because",
+   "start": 989.14,
+   "end": 989.4,
+   "score": 0.998
+  },
+  {
+   "word": "of",
+   "start": 989.48,
+   "end": 989.52,
+   "score": 1.0
+  },
+  {
+   "word": "Christian",
+   "start": 991.033,
+   "end": 991.414,
+   "score": 0.998
+  },
+  {
+   "word": "views,",
+   "start": 991.654,
+   "end": 991.994,
+   "score": 0.995
+  },
+  {
+   "word": "the",
+   "start": 994.106,
+   "end": 994.186,
+   "score": 0.999
+  },
+  {
+   "word": "idea",
+   "start": 994.306,
+   "end": 994.586,
+   "score": 1.0
+  },
+  {
+   "word": "that",
+   "start": 994.746,
+   "end": 994.866,
+   "score": 1.0
+  },
+  {
+   "word": "owning",
+   "start": 996.063,
+   "end": 996.323,
+   "score": 0.999
+  },
+  {
+   "word": "other",
+   "start": 996.403,
+   "end": 996.563,
+   "score": 0.999
+  },
+  {
+   "word": "human",
+   "start": 996.743,
+   "end": 996.943,
+   "score": 1.0
+  },
+  {
+   "word": "beings",
+   "start": 996.983,
+   "end": 997.243,
+   "score": 0.995
+  },
+  {
+   "word": "as",
+   "start": 997.344,
+   "end": 997.424,
+   "score": 0.998
+  },
+  {
+   "word": "property",
+   "start": 997.544,
+   "end": 997.964,
+   "score": 0.999
+  },
+  {
+   "word": "began",
+   "start": 999.47,
+   "end": 999.73,
+   "score": 0.999
+  },
+  {
+   "word": "to",
+   "start": 999.79,
+   "end": 999.85,
+   "score": 0.897
+  },
+  {
+   "word": "be",
+   "start": 999.91,
+   "end": 999.97,
+   "score": 0.999
+  },
+  {
+   "word": "questioned",
+   "start": 1000.03,
+   "end": 1000.37,
+   "score": 1.0
+  },
+  {
+   "word": "on",
+   "start": 1000.43,
+   "end": 1000.47,
+   "score": 1.0
+  },
+  {
+   "word": "principle.",
+   "start": 1000.57,
+   "end": 1000.99,
+   "score": 0.984
+  },
+  {
+   "word": "So",
+   "start": 1050.15,
+   "end": 1050.33,
+   "score": 1.0
+  },
+  {
+   "word": "the",
+   "start": 1051.605,
+   "end": 1051.685,
+   "score": 0.992
+  },
+  {
+   "word": "fact",
+   "start": 1051.765,
+   "end": 1051.966,
+   "score": 1.0
+  },
+  {
+   "word": "that",
+   "start": 1052.066,
+   "end": 1052.266,
+   "score": 0.995
+  },
+  {
+   "word": "Britain",
+   "start": 1053.172,
+   "end": 1053.492,
+   "score": 0.972
+  },
+  {
+   "word": "was",
+   "start": 1054.092,
+   "end": 1054.212,
+   "score": 1.0
+  },
+  {
+   "word": "among",
+   "start": 1054.272,
+   "end": 1054.512,
+   "score": 0.965
+  },
+  {
+   "word": "the",
+   "start": 1054.592,
+   "end": 1054.652,
+   "score": 0.999
+  },
+  {
+   "word": "first",
+   "start": 1054.712,
+   "end": 1054.912,
+   "score": 1.0
+  },
+  {
+   "word": "states",
+   "start": 1054.952,
+   "end": 1055.212,
+   "score": 0.999
+  },
+  {
+   "word": "in",
+   "start": 1055.592,
+   "end": 1055.632,
+   "score": 1.0
+  },
+  {
+   "word": "the",
+   "start": 1055.732,
+   "end": 1055.812,
+   "score": 0.999
+  },
+  {
+   "word": "history",
+   "start": 1055.912,
+   "end": 1056.213,
+   "score": 1.0
+  },
+  {
+   "word": "of",
+   "start": 1056.273,
+   "end": 1056.333,
+   "score": 0.999
+  },
+  {
+   "word": "the",
+   "start": 1056.373,
+   "end": 1056.433,
+   "score": 1.0
+  },
+  {
+   "word": "world",
+   "start": 1056.493,
+   "end": 1056.793,
+   "score": 0.999
+  },
+  {
+   "word": "to",
+   "start": 1058.501,
+   "end": 1058.681,
+   "score": 1.0
+  },
+  {
+   "word": "abolish",
+   "start": 1058.941,
+   "end": 1059.241,
+   "score": 1.0
+  },
+  {
+   "word": "the",
+   "start": 1059.302,
+   "end": 1059.361,
+   "score": 0.983
+  },
+  {
+   "word": "slave",
+   "start": 1059.401,
+   "end": 1059.641,
+   "score": 0.992
+  },
+  {
+   "word": "trade",
+   "start": 1059.701,
+   "end": 1059.901,
+   "score": 1.0
+  },
+  {
+   "word": "and",
+   "start": 1060.161,
+   "end": 1060.261,
+   "score": 0.998
+  },
+  {
+   "word": "then",
+   "start": 1060.322,
+   "end": 1060.501,
+   "score": 0.999
+  },
+  {
+   "word": "to",
+   "start": 1060.601,
+   "end": 1060.661,
+   "score": 0.999
+  },
+  {
+   "word": "abolish",
+   "start": 1060.721,
+   "end": 1061.001,
+   "score": 1.0
+  },
+  {
+   "word": "slavery.",
+   "start": 1061.042,
+   "end": 1061.361,
+   "score": 0.985
+  },
+  {
+   "word": "And",
+   "start": 1061.783,
+   "end": 1061.882,
+   "score": 0.988
+  },
+  {
+   "word": "it",
+   "start": 1061.922,
+   "end": 1061.962,
+   "score": 0.99
+  },
+  {
+   "word": "then",
+   "start": 1062.023,
+   "end": 1062.162,
+   "score": 0.999
+  },
+  {
+   "word": "led",
+   "start": 1062.263,
+   "end": 1062.422,
+   "score": 1.0
+  },
+  {
+   "word": "the",
+   "start": 1062.503,
+   "end": 1062.582,
+   "score": 1.0
+  },
+  {
+   "word": "world",
+   "start": 1062.642,
+   "end": 1062.962,
+   "score": 0.999
+  },
+  {
+   "word": "in",
+   "start": 1063.242,
+   "end": 1063.283,
+   "score": 0.999
+  },
+  {
+   "word": "suppressing",
+   "start": 1063.362,
+   "end": 1063.882,
+   "score": 0.982
+  },
+  {
+   "word": "both",
+   "start": 1064.263,
+   "end": 1064.442,
+   "score": 0.997
+  },
+  {
+   "word": "of",
+   "start": 1064.503,
+   "end": 1064.543,
+   "score": 0.997
+  },
+  {
+   "word": "those,",
+   "start": 1064.602,
+   "end": 1064.902,
+   "score": 0.999
+  },
+  {
+   "word": "as",
+   "start": 1065.482,
+   "end": 1065.524,
+   "score": 0.985
+  },
+  {
+   "word": "I",
+   "start": 1065.583,
+   "end": 1065.603,
+   "score": 0.994
+  },
+  {
+   "word": "said,",
+   "start": 1065.683,
+   "end": 1065.863,
+   "score": 0.954
+  },
+  {
+   "word": "from",
+   "start": 1065.903,
+   "end": 1066.004,
+   "score": 0.999
+  },
+  {
+   "word": "Brazil",
+   "start": 1066.063,
+   "end": 1066.323,
+   "score": 0.995
+  },
+  {
+   "word": "across",
+   "start": 1066.383,
+   "end": 1066.603,
+   "score": 0.967
+  },
+  {
+   "word": "Africa",
+   "start": 1066.663,
+   "end": 1066.943,
+   "score": 1.0
+  },
+  {
+   "word": "to",
+   "start": 1067.224,
+   "end": 1067.303,
+   "score": 0.869
+  },
+  {
+   "word": "Malaysia.",
+   "start": 1067.363,
+   "end": 1067.724,
+   "score": 0.512
+  },
+  {
+   "word": "That",
+   "start": 1068.303,
+   "end": 1068.443,
+   "score": 0.998
+  },
+  {
+   "word": "was",
+   "start": 1068.484,
+   "end": 1068.583,
+   "score": 0.999
+  },
+  {
+   "word": "extraordinary.",
+   "start": 1068.643,
+   "end": 1069.123,
+   "score": 0.978
+  },
+  {
+   "word": "No",
+   "start": 1069.725,
+   "end": 1069.804,
+   "score": 0.999
+  },
+  {
+   "word": "other",
+   "start": 1069.884,
+   "end": 1070.024,
+   "score": 0.999
+  },
+  {
+   "word": "state",
+   "start": 1070.064,
+   "end": 1070.264,
+   "score": 0.998
+  },
+  {
+   "word": "had",
+   "start": 1070.304,
+   "end": 1070.384,
+   "score": 0.999
+  },
+  {
+   "word": "done",
+   "start": 1070.604,
+   "end": 1070.764,
+   "score": 0.998
+  },
+  {
+   "word": "that",
+   "start": 1070.804,
+   "end": 1070.924,
+   "score": 0.999
+  },
+  {
+   "word": "before.",
+   "start": 1070.965,
+   "end": 1071.304,
+   "score": 1.0
+  },
+  {
+   "word": "So",
+   "start": 1117.199,
+   "end": 1117.28,
+   "score": 0.975
+  },
+  {
+   "word": "I",
+   "start": 1117.419,
+   "end": 1117.439,
+   "score": 0.999
+  },
+  {
+   "word": "do",
+   "start": 1117.499,
+   "end": 1117.54,
+   "score": 1.0
+  },
+  {
+   "word": "think",
+   "start": 1117.6,
+   "end": 1117.699,
+   "score": 1.0
+  },
+  {
+   "word": "we",
+   "start": 1117.719,
+   "end": 1117.78,
+   "score": 0.999
+  },
+  {
+   "word": "need",
+   "start": 1117.8,
+   "end": 1117.899,
+   "score": 0.507
+  },
+  {
+   "word": "to",
+   "start": 1117.919,
+   "end": 1117.979,
+   "score": 0.832
+  },
+  {
+   "word": "remember",
+   "start": 1117.999,
+   "end": 1118.34,
+   "score": 0.995
+  },
+  {
+   "word": "the",
+   "start": 1119.976,
+   "end": 1120.036,
+   "score": 0.999
+  },
+  {
+   "word": "fact",
+   "start": 1120.096,
+   "end": 1120.256,
+   "score": 0.996
+  },
+  {
+   "word": "that",
+   "start": 1120.336,
+   "end": 1120.476,
+   "score": 1.0
+  },
+  {
+   "word": "we",
+   "start": 1121.156,
+   "end": 1121.216,
+   "score": 0.995
+  },
+  {
+   "word": "couldn't",
+   "start": 1121.276,
+   "end": 1121.476,
+   "score": 0.986
+  },
+  {
+   "word": "undo",
+   "start": 1121.516,
+   "end": 1121.796,
+   "score": 0.998
+  },
+  {
+   "word": "what",
+   "start": 1121.916,
+   "end": 1122.016,
+   "score": 0.991
+  },
+  {
+   "word": "we'd",
+   "start": 1122.056,
+   "end": 1122.196,
+   "score": 0.707
+  },
+  {
+   "word": "done",
+   "start": 1122.236,
+   "end": 1122.396,
+   "score": 0.998
+  },
+  {
+   "word": "for",
+   "start": 1122.476,
+   "end": 1122.556,
+   "score": 0.999
+  },
+  {
+   "word": "200",
+   "start": 1122.676,
+   "end": 1123.016,
+   "score": 0.999
+  },
+  {
+   "word": "years",
+   "start": 1123.036,
+   "end": 1123.216,
+   "score": 1.0
+  },
+  {
+   "word": "worth",
+   "start": 1123.536,
+   "end": 1123.716,
+   "score": 0.897
+  },
+  {
+   "word": "of",
+   "start": 1124.943,
+   "end": 1124.983,
+   "score": 0.966
+  },
+  {
+   "word": "enslaving.",
+   "start": 1125.063,
+   "end": 1125.543,
+   "score": 0.99
+  },
+  {
+   "word": "All",
+   "start": 1126.183,
+   "end": 1126.303,
+   "score": 0.99
+  },
+  {
+   "word": "we",
+   "start": 1126.343,
+   "end": 1126.403,
+   "score": 0.999
+  },
+  {
+   "word": "could",
+   "start": 1126.443,
+   "end": 1126.543,
+   "score": 1.0
+  },
+  {
+   "word": "do",
+   "start": 1126.563,
+   "end": 1126.623,
+   "score": 1.0
+  },
+  {
+   "word": "was",
+   "start": 1126.663,
+   "end": 1126.743,
+   "score": 0.428
+  },
+  {
+   "word": "stop",
+   "start": 1126.803,
+   "end": 1127.003,
+   "score": 1.0
+  },
+  {
+   "word": "it",
+   "start": 1127.083,
+   "end": 1127.143,
+   "score": 1.0
+  },
+  {
+   "word": "and",
+   "start": 1127.383,
+   "end": 1127.463,
+   "score": 1.0
+  },
+  {
+   "word": "then",
+   "start": 1127.503,
+   "end": 1127.623,
+   "score": 0.997
+  },
+  {
+   "word": "try",
+   "start": 1127.683,
+   "end": 1127.783,
+   "score": 0.969
+  },
+  {
+   "word": "and",
+   "start": 1127.843,
+   "end": 1127.923,
+   "score": 0.038
+  },
+  {
+   "word": "stop",
+   "start": 1127.943,
+   "end": 1128.083,
+   "score": 1.0
+  },
+  {
+   "word": "it",
+   "start": 1128.143,
+   "end": 1128.183,
+   "score": 0.999
+  },
+  {
+   "word": "elsewhere.",
+   "start": 1128.243,
+   "end": 1128.684,
+   "score": 0.997
+  }
+ ]
+}

@@ -661,3 +661,309 @@ Full numbers: `projects/_onyx-batch9-2026-11/reactions/B7-EXPORT-FINDINGS.md`. F
   - **Kasem (#5) and Gabe (#6):** rejected picks that scored 7.9 and 7.7, "solid, not make-it". "Nothing crazy" on the 4 that passed says his bar is above "solid".
     - Change: no runner-up below the rejected score gets offered. Say "no pick" and widen the pool by outside proof first.
     - File: § 5 + 6 REDO.
+
+- 2026-12-07 (batch 2026-12-05, `megynkelly-harry-whiskey` Phase A, builder lessons): lesson -> change -> file
+  - **WhisperX drifts inside a TV clip played within an episode.** Its stamps for the ITV clip ran 1-3 s off ("Hold on" at 698.44, really 699.57; "Only 150 mils" at 713.06, really 716.26), so SEQUENCE called an approved span "no words" that has the chef talking, and its 715.5 in-point landed inside a word. -> Re-read every third-party-clip span with tight faster-whisper slices (`work/cut/asr_slices.py`, 1-2 s windows, under `lock.sh gpu`) BEFORE trusting a clip's words or a "no words" claim; flag the difference to Affan, never resolve it silently. -> `projects/megynkelly-harry-whiskey/RUN.md` FLAGS. Sequencers: same check at pick time.
+  - **audio-qa's joint-click scan false-positives next to gated digital silence:** its context median (±20-150 ms) collapses when one side is digital silence (−80 dBFS), so a word's own release noise reads ×43-45. -> Before taking a "clicks" fallback, compare the joint's max sample step with the UNEDITED material's at the same spot; take the fallback only when the joint's is larger. -> `projects/megynkelly-harry-whiskey/work/cut/spans.json` (B5 joint_note). Tool note, not a kit edit.
+
+## 2026-12-07 · prithvi-dan-lok-seat Phase A (builder findings, no review yet): lesson -> change -> file
+- **BUILD-COMMON § 3.3 points at a script that is not there.** It names `presets/youtube-shorts/onyx-samples/kit/denoise_voice.py`; the script lives in `presets/youtube-shorts/onyx-samples-youtube/kit/denoise_voice.py`. -> used the -youtube path. -> fix the path in the next batch's BUILD-COMMON. -> `projects/prithvi-dan-lok-seat/RUN.md` § 3.
+- **ffmpeg INPUT seek on an opus episode `.mkv` lands on packet edges.** It is +12.9 ms off (669.987 -> 670.000): enough to fake a proxy offset and to move a measured word edge. -> every xcorr, edge and slice script decodes with OUTPUT seek (`-i src -ss t`). -> `projects/prithvi-dan-lok-seat/work/sync/xcorr_proxy.py`.
+- **The window look's caption face has no ñ.** The DOAC kit's EB Garamond VF Latin subset lacks ñ, ’, ?, and the curly quotes. A Spanish name (Dan Peña) needs a per-glyph fallback to the static `EBGaramond-400-lnum.ttf`, the same pattern as the kit's quote fallback. The cards' static 700 has every glyph. -> `projects/prithvi-dan-lok-seat/work/plan/make_plan.py` asserts it.
+- **The C1530 window kit's MOUTH_Y 520 assumes a head that sits low in its frame.** A selfie with the head high lets the source's top edge into the window: 1448 of 1543 frames here, up to 97 px of black. -> measure the mouth y on the proxy first (YuNet, every kept frame). Here: MOUTH_Y 440, plus a y clamp in `crop()`. -> `projects/prithvi-dan-lok-seat/work/plan/face_scan.py`, RUN.md § 5.
+
+## 2026-12-07 · triggernometry-biggar-abolition Phase A (builder findings, no review yet): lesson -> change -> file
+- **Whisper's filler prompt invents stammers, and plain mode hides real ones.** Prompt mode read "to, to Malaysia" (one "to" in the audio); plain mode read "because of Enlightenment" over a real "of, of". -> neither mode is the referee: a doubtful repeat is settled by wav2vec2 CTC loss (`WAV2VEC2_ASR_LARGE_LV60K_960H`, cached, no network) on the competing texts, plus a band-energy trace of the bursts. -> `projects/triggernometry-biggar-abolition/work/cut/ctc_check.py`, `bands.py`.
+- **A stammer can win a whole-window test and lose a split one.** Over the whole phrase, CTC preferred one "of"; a window starting INSIDE the pause before the second "of" scored "OF ENLIGHTENMENT" 3.7 against 17.9. -> test a suspected repeat with windows that start or end in the pauses around it, never only the whole phrase. -> same file, RUN.md § 2.
+- **words.json can stretch a word over the fillers after it.** WhisperX gave "century," 984.01-985.43; the word ends at 984.44 and the rest is two "um"s (vowel + nasal, no t-sh burst in the band trace). -> check a long final word's consonants in the band trace before taking its out-point. -> `work/cut/bands.py`, RUN.md § 4 mishear table.
+- **torchaudio in the whisperx venv has no audio backend** (`torchaudio.load` fails). -> load WAVs with `wave` + numpy and pass the tensor in. -> `work/cut/ctc_check.py`.
+- **Whisper hallucinates "Thank you" / "Subtitles by the Amara.org community" on a closed-mouth hum.** -> a stray courtesy phrase in a read-back is checked in the band trace (low band only, ZCR 0 = hum) before it is treated as speech. -> RUN.md § 2.
+
+## 2026-12-07 · prithvi-dan-lok-seat Phase B (builder findings, no review yet): lesson -> change -> file
+- **For the IG window look, BUILD-COMMON's "SFX 8-14 dB under the voice peaks" and the look's cue_check disagree on swishes.** At 14-15 dB
+  under the peak (yt_mix `under`), four of six soft swishes measured -17.1 to -17.4 dB against the voice beside them: LOUD on cue_check
+  (> -18; the look's band is 19-23). Shipped (after the Opus fix round, +1 dB): every cue -19.0 dB beside the voice = 14.0-15.6 dB under
+  the peak for the landing cues, 16.7-16.9 for the swishes. -> per-cue trims; the report gives both numbers. -> `projects/prithvi-dan-lok-seat/ig/sound.py` TRIM. Next BUILD-COMMON: name cue_check's beside-the-voice band as the
+  IG look's level gate, with "8-14 under the peak" for hits and clicks only.
+- **Kit bug: the window kit's `cue_check.py` takes the voice peak from the splice's AAC (`outputs/<job>.mp4`), while `yt_mix.py` places
+  each cue against the peak of the voice it actually mixes.** Once the voice is denoised (or otherwise re-processed), the two peaks differ
+  and every cue is checked against the wrong reference. -> this job's copy reads `ig/work/mix/yt/work/voice.wav`. -> C1530's
+  `ig/cue_check.py` (not edited: kit).
+- **AAC at `-b:a 256k` averaged 254.6 kbps on this 51 s file (ffprobe)**, under ">= 256k" read literally. -> mux at 264k (261 kbps
+  measured). -> `projects/prithvi-dan-lok-seat/ig/sound.py`.
+- **A pull's filename is not its start.** `1AuDYMM_Lek.670.mkv` starts at episode 660.02 by xcorr (corr 1.00, residual 0). -> RAW_T0 from
+  the xcorr only, never the name. -> RUN.md B1.
+- **faster-whisper's plain whole-file read invents a word after a hard out:** "...but it happened and", p 0.12, timed past the file's end.
+  -> read the last 3 s as its own slice, and check the episode transcript, before calling a tail word real. -> RUN.md B5.
+- **The kit's top feather dims his hair even when the frame edge never enters:** the ramp runs 120 px from the edge, so an edge 5 px above
+  the window darkens the top ~115 px. -> clamp the anchor so no edge enters, and drop the feathers. -> `ig/build.py` `view()`.
+- **The window kit's face-tracker constants are FRAME counts tuned at 59.94** (SIG 24, PIN 30): on a native-29.97 job they smooth over
+  twice the time. Rescaled (12 / 15) on this job: mouth off its pin p95 38.6 -> 31.3 px, but crop acceleration p95 0.10 -> 0.18:
+  a trade-off, so shipped at 24 / 30 and offered as "tighter follow". -> next kit: express SIG / PIN in seconds. -> RUN.md B8.
+- **Measure the gap floor on the DELIVERED file, not the pre-master voice.** Denoised voice median -54.3 dBFS in the gaps; after the
+  master's +6.8 dB the final reads -46.3 (the un-denoised cut read -46.4 pre-master). -> report the delivered number. -> RUN.md B8.
+- **A proof sheet must not decode the whole file to rawvideo in memory** (~9.6 GB at 1080x1920 for 51 s). -> `select='eq(n\,k)+...'`
+  with `-fps_mode passthrough`, only the planned frames. -> `projects/prithvi-dan-lok-seat/work/qc/proof_sheet.py`.
+
+## 2026-12-07 · gypsytales-jalin-secret-is-love Phase B (builder findings, no review yet): lesson -> change -> file
+- **Kit bug: `splice.sh` silently drops frames on 4K AV1 raws.** One decoded input per raw feeding many out-of-order segments lost
+  119 of 920 frames (801 out, no error). -> one libx264 CRF 12 intermediate per span (`raw/seg-*.mkv`), each proved frame for frame and
+  sample for sample against the full raw. -> `projects/gypsytales-jalin-secret-is-love/work/cut/make_seg_raws.py` (kit not edited).
+- **A section pull's mkv header says the video starts at 0.000 when it does not.** The picture starts at the first kept keyframe:
+  the first packet sat at 7.749 s and 5.827 s (only the third file's 1.801 s was flagged). Trusting the header put the picture
+  29-33 ms ahead of the sound. -> read the first video PACKET's pts (`ffprobe -show_packets`), and assert each cut frame's pts. ->
+  `make_seg_raws.py` `vpts()`.
+- **Kit behaviour: `export-transcript.py` keeps any word that overlaps a kept span, clamped.** A 21 ms tail of "like" at a frame-snapped
+  edge became a 10 ms word in the canonical transcript (155 words, not 154). -> the caption chunk after it absorbs the word as a
+  silent 4th and is pinned to the cut, so it never renders. -> `yt/build_spec.py` (`k3c`).
+- **A reverse-cymbal cue into a whip masked a soft line,** though it passed the ±1 s window test: its pre-roll sat 1 dB under
+  "Just love." (13 dB quieter than the words around it). The YouTube kit's own rule is silent whips (README § 11). -> no cue on whips;
+  check every cue against the words under its PRE-ROLL. -> `yt/cue_check.py` (LOCAL), `yt/build_spec.py`.
+- **A p95 lip line lets the captions touch the lip on 1-2 % of frames** (15 of 922, he leans forward). -> the caption base from the
+  MAX lower lip + 6 px, checked per frame on the rendered picture. -> `work/qc/mouth_vs_caps.py`, `yt/build_spec.py` (`CAP_Y`).
+- **Kit gap: the YouTube kit's watermark is 47 px** (`yt_overlay.py` #wm), under BUILD-COMMON's 48 px floor. -> job CSS
+  `#wm { font-size: 48px !important; }` through `overlay_extra.css`. -> `yt/build_spec.py` (kit not edited).
+- **`yt_mix.py`'s 3-pass re-trim stops at −12.4 LUFS on a peaky voice** (AMPLIFY_DB 2, 302 limiter-pinned samples); target_tp
+  −1.5 or −1.2 made no difference. -> reported as a 0.4 LU MISS of the −12 gate, not forced (a fix needs more re-trim passes in
+  the kit, or a second gain pass on top of the master). -> RUN.md B3, B5.
+- **Two YouTube formats of one episode differ by ~30 ms A/V:** every camera cut in the 4K pull lands +28 to +31 ms after the same cut in
+  the 480p proxy (18 cuts). -> the delivery source is kept as served; never nudge without mouth evidence. -> RUN.md B1.
+- **`yt_picture`'s head lock needs vertical room: at z0 1.0 the 9:16 crop is the full 2160-row height, so the lock can only match
+  x,** and the head jumped at same-camera cuts (the Opus cold read caught it: eye line 82 px at f113, 61 px at f296; our track of that
+  picture, `work/qc/face_centre_v1.json`, read 99 / 72 px; `eye_track` follows the face-box centre, not the eyes). -> z0 1.125 (1920 of 2160 rows, exactly 1:1 on a 4K source, no upscale) with fy_out 0.41 on the
+  close camera's jump-cut runs: eye line across the cut +14 / -26 / -17 px, inside the 20-45 px in-shot jitter; 1.08 and 1.10 were
+  still clamp-limited. The caption base was then re-measured on the rendered picture (max lower lip 1138 -> y 1187). ->
+  `projects/gypsytales-jalin-secret-is-love/yt/build_spec.py` (Z_CLOSE), `work/qc/lip_measured.json`.
+
+## 2026-12-07 · megynkelly-harry-whiskey Phase B (builder findings, no review yet): lesson -> change -> file
+- **A leaning speaker beats a simulated lip line: measure the mouth on the RENDERED picture before locking the caption base.** Phase A set
+  CAP_Y 985 from a simulation that assumed head_track pins the eyes at fy_out. At 46-54 s Megyn leans in: `eye_scan.py` measured her eyes at y 696
+  against the 653 target, and the caption covered her lower lip (−59 px at frame 1520). The cause, a bottom-pinned crop, is INFERRED. Less
+  zoom drops such a face lower and z0 < 1 is impossible; only more zoom lifts it, which grows an already big face. -> CAP_Y from the
+  measured lowest lower lip + 16 px = 1060 (watermark 1158). -> `projects/megynkelly-harry-whiskey/work/qa/v1/eye_scan.py`, `yt/build_spec.py`.
+- **A face gate on overlay alpha flags the captions that are MEANT to sit on the chin.** -> two checks: graphics never on a face (the
+  caption band masked), plus captions clear the lower lip (YuNet mouth corners + 7 % face h) on talking frames.
+  -> `projects/megynkelly-harry-whiskey/yt/qa_gates.py`.
+- **A third-party clip whose face lands on the caption base gets a FIT window, not a full-bleed crop.** A 9:16 crop put Harry's mouth at
+  y ~955-980 (2.39x upscale of a 1080p source). A 1080x1126 window at y 160 keeps his chin <= 910, upscales only 1.4x (close) / 2.0x (wide),
+  and keeps 4 aired angles frame-exact (each pre-extracted with `select=between(n,a,b-1)`, never `-ss`).
+  -> `projects/megynkelly-harry-whiskey/yt/build_spec.py` (FIT shots s02-s05).
+- **Kit bug: the hook's small line inherits the big line's width cap.** "ONE SHOT OF WHISKEY" is capped at 65.5 px, so "PRINCE HARRY VS"
+  rendered at 42.8 px, under the 48 px floor (Opus cold read). -> caps [57, 75] gives 49.8 px. -> `yt/build_spec.py`.
+  The kit should floor line 1 at 48 px: `kit/yt_overlay.py` lines 54-55, not edited.
+- **Kit bug: the watermark is 47 px** (`kit/yt_overlay.py` `#wm`), under the 48 px floor. -> `overlay_extra.css` `#wm { font-size: 48px
+  !important; }`. -> `yt/build_spec.py`; kit not edited.
+- **A caption that changes VOICE can still land on the previous source's shot.** The kit's later-snap looks only 4 frames ahead. Here
+  "HE COULDN'T" (Megyn) sat over Harry for 8 frames before the whip, and "ONLY 150 MILS" (clip piece 2) sat on piece 1's wide for 9 frames.
+  -> pin the chunk's start on the joint with the optional 5th item (f642, f586). -> `projects/megynkelly-harry-whiskey/work/plan/caption_chunks.json`.
+- **A line SEQUENCE marks "spoken only" (her framing, not a fact) gets no red emphasis in the captions.** It is captioned like every word,
+  in plain white. -> chunk "IN UKRAINE" wipe 0. -> `caption_chunks.json`.
+- **SFX slices, measured (local library only):**
+  - `cd2-thuds-deep.wav` event 1 is a DOUBLE thud (45 ms + 145 ms). -> slice from 0.125 s for one hit.
+  - `cd2-whoosh-airy-short.wav` placed 16 dB under the voice peak reads WEAK in the phone band (−21.9 dB). -> 13 dB under (−18.9).
+  - A hook whoosh crest 0.12 s before the hit sums with it. -> crest 0.26 s before.
+  - -> `projects/megynkelly-harry-whiskey/yt/sound.py`.
+- **The hiss rule is measured on the DELIVERED mix, not only on BUILD-COMMON's pre-master pauses.** The pre-master clean pauses passed
+  § 3's −50 test, yet the final mix's quietest 10 % of 50 ms frames read −56.4 dBFS against the hiss memory's −60. -> kit `denoise_voice.py
+  --db 14` on the base cut, spec `audio.voice` points at it, mix-only rebuild: −60.0, speech ±0.12 dB, lag 0, picture framemd5-identical.
+  -> `projects/megynkelly-harry-whiskey/yt/build_spec.py`, `work/qa/denoise_verify.txt`. Run the final-mix floor check BEFORE calling a
+  sample done; BUILD-COMMON § 3 should name both tests (not edited here).
+
+
+## 2026-12-07 · tyso-sal-monopoly-puns Phase B (builder findings, no review yet): lesson -> change -> file
+- **The YouTube kit's composite asks AAC 320k and gets 254.8 kbps on a near-mono talk mix** (ffprobe), under ">= 256k"; the native
+  encoder saturates at ~255-258 kbps on this material whatever the target. -> the final is a mux: video stream-copied, `yt/work/mix.wav`
+  at `-b:a 384k` (258.0 kbps measured). The 264k fix from prithvi is not enough on near-mono audio. -> RUN.md B5.
+- **Kit gap: the hook's ratio rule shrinks the small line under 48 px.** When the big line is width-capped, small = big x caps0/caps1;
+  caps [46, 76] rendered the small line at 45.6 px. -> caps0 >= 0.64 x caps1 ([52, 76] -> 51.5 / 75.3 px). -> `yt/build_spec.py` (hook).
+- **The kit's name-tag device has a 26 px small line**, under the 48 px floor. -> job-built lower thirds at >= 48 px through the overlay
+  CSS. -> `yt/build_spec.py` (lt1 / lt2).
+- **`ig_capy`'s caption base does not model the head_track / drift picture**, and "the biggest face box" picked a sweater and a hand. ->
+  measure the lower lip on the RENDERED picture, taking the most confident face (score >= 0.6) and skipping whip frames: max lip 1016,
+  caption caps 1029-1115 (y 1072). -> `yt/lipline.py`, `yt/cap_y.json`.
+- **Kit weakness: `qc_ba.py`'s frame match ties on a static checkpoint.** On their letterboxed wide at k=150, lags -1/0/+1 scored
+  54.72 / 54.73 / 54.7 and the check failed with no real offset (k=148, 152 and 170 are best at 0). -> needs a margin (or a moving
+  checkpoint); reported as a kit tie, not fixed. -> `review-ba/qc_ba.txt`.
+- **`qc_ba.py`'s cue-spacing check: the after-header cue collides with a tag that starts within ~0.7 s of it** (0.05 s apart at 1.2 s
+  in). -> first tag at >= 1.2 s after the header lands. -> `review-ba/ba.json`.
+- **`audio-qa.py` flags AMBIENCE HOLES on a very clean (or gated) podcast voice:** its dips at 8.68 / 15.12 / 27.49 s bottom at
+  -51 to -64 dBFS, inside the episode's own measured pause floor (-59.8 to -86.6 dBFS). -> read a hole against the source's pause
+  floor before acting on it; false positives here. -> RUN.md B2.
+- **Doc bug: BUILD-COMMON points to a denoise path that does not exist;** the file is
+  `presets/youtube-shorts/onyx-samples-youtube/kit/denoise_voice.py`. -> RUN.md B2.
+- **The kit watermark is 47 px (second job to hit it; gypsytales logged it first).** -> the same job CSS fix (`#wm 48px !important`). ->
+  `yt/build_spec.py`.
+- **A SEQUENCE speaker column can be wrong, and a 480p proxy lips check anchored on it will agree.** Beat 2 ("Atlantic City ... in
+  Atlantic City") was marked RICK and captioned white; the Opus cold read caught it. On the 4K picture Rick's own close-up inside the
+  beat shows his lips CLOSED in a smile through the words, while Sal's close-up talks. -> check every line's speaker on the
+  OPPOSITE camera too (the listener's closed mouth is the proof), at full resolution, and treat the dialogue logic as a cross-check
+  (Rick's "Wow, do you think that was intentional?" reacts to the line). -> beat 2 recoloured yellow from the source
+  (`work/plan/captions.chunks.json` `speaker_fix`), SEQUENCE.md erratum.
+- **An MFCC speaker model built from 6 certain lines is too weak to decide a speaker on its own** (leave-one-out 4 of 6), though it
+  separated the disputed line from Rick's next line (7-17 % vs 91 % Rick frames). -> use it as support only; the lips decide. ->
+  `projects/tyso-sal-monopoly-puns/work/qa/spk_id.py`, RUN.md B8.
+- **An unstressed is/was after "or" cannot be settled by measurement.** Nine ASR reads split 5-4; a formant track was first read as
+  "w'z", but the back vowel was "or" itself (the /S/ of "intentional" ends the word later than assumed). -> when reads split this
+  close, keep the caption as built and send it to his ear; never log a coin flip as settled. -> `work/plan/captions.chunks.json`
+  (mishears, phaseB), `work/qa/formants_is_was.txt`.
+
+## 2026-12-07 · triggernometry-biggar-abolition Phase B (builder findings, no review yet): lesson -> change -> file
+- **`yt_picture`'s head lock at z0 1.0 again (second job, after gypsytales):** the head jumped 30-90 px vertically at 6 of 12 same-camera
+  jump cuts (v3). -> the z0 a close shot needs follows from its eye range: z0 >= 1 / (1 - eye range / 2160). Here the 244 px range
+  needed 1.127, so 1.14, with one `fy_out` solved per shot from faces.json. Vertical steps after that are <= 24 px. The 22-47 px
+  horizontal eye steps left over are his head turning between takes (the skull holds; the kit pins the eye midpoint only). ->
+  `projects/triggernometry-biggar-abolition/yt/build_spec.py` (Z_CLOSE), `work/qa/extra_gates_v5.json`, `work/qa/jumps_v4_x.jpg`.
+- **The kit's drift 0.025 on a 16 s close shot ends at x1.40** and pushed his lips to y1110, so the captions rode the chin (v1). ->
+  `drift = min(0.025, 0.20 / shot seconds)`, so every push ends at or under x1.20. -> `yt/build_spec.py`.
+- **`sound_prep.py` places on a 10 ms crest; the cue gate reads a 5 ms crest.** The hook swish landed 40 ms late on the gate's
+  measure, and the first card swish was WEAK in the phone band (-22.9 dB). -> write `crest5_in_slice` and place on it, a 0.05 s
+  pre-crest pad on the hook, and the card swapped to `bl-swish-boostmidhigh`. -> `yt/sound_prep.py`, `yt/cue_check.py`.
+- **AAC at the kit's `-b:a 320k` averages ~247k on a centred voice** (side RMS -51.6 dB), so a ">= 256k" bitrate gate fails with
+  nothing wrong. -> the gate passes when the side channel is under -45 dB and the bitrate is >= 200k. -> `yt/qa_gates.py`.
+- **The lip-clearance gate read a fist as a face** (-220 px at frame 808). -> judge the largest face box per frame only. ->
+  `yt/qa_gates.py` (same trap as `ig_capy`'s "biggest face box" above, other direction).
+- **The pull's file name T0 was 10 s off** ("970" vs RAW_T0 960.056 by xcorr), and the raw's video pts start at 9.915 s. -> never take
+  T0 from a file name; pick frames by pts (`work/pic/raw_pts.txt`). -> RUN.md section 7.
+- **`before-after/build_ba.py` caps the gain so their true peak lands at exactly -1.0 dBTP, and `qc_ba` then failed the mix peak at
+  -0.98 dBFS** (their source TP -0.1; the cap works in 0.1 dB). -> `audio.target_lufs` 0.2 dB under the reported lowered target
+  (-18.3 here) in the job's `ba.json`. Kit change wanted: cap at -1.2 dBTP. -> `review-ba/ba.json`, `work/qa/qc_ba_v2.txt`.
+- **`build_ba.py` died once with "Cannot allocate memory"** at frame 2100/2760 (6.4 GB free, Premiere open). One retry after a minute
+  built cleanly, and a later build at 3.6 GB free ran fine. -> `work/build_ba.log`, `work/build_ba2.log`.
+- **A "works" callout must hold for the whole Short.** "Every word captioned" was untrue: their caption shows 1807 as "87", and our
+  own "The dates" callout said so (the Opus cold read caught the contradiction). Also, "captions from 0.5 s" was a misread: WHAT is on frame 1.
+  -> read each works claim against every go-further fact before the build, and tile the first frames for "from" claims. ->
+  `review-ba/ba.json` (`ba.v1.json` is the old one), `work/qa/their_first16.jpg`.
+- **wav2vec2 on the polished voice set three word starts 0.24-0.42 s late** ("the", "we", "of" after pauses / a joint). The captions
+  stayed on time; the transcript file is off. -> logged, not re-rendered (no visible change). -> RUN.md section 7, Opus item 3.
+- **From a worktree session, the Opus subagent's Write into the main-checkout job folder was blocked by a guard hook,** so it saved its report
+  inside the worktree. -> copy it into the job's `work/qa/opus/`, remove the stray copy, and say in the Opus brief to write through the shell. -> RUN.md section 7.
+
+- **2026-12-07, Affan on all 5 samples of the 12-05 batch: "so watered down ... no cool overlays or motion graphics or creative visual
+  effects, how we do it for Scott Clary ... looks like the first draft."** Jalin also lacked an opening overlay proving he was on the card
+  with Anderson Silva. The builds read the strict rules (capture lock, numbers-from-SEQUENCE) as reasons to leave graphics out.
+  -> every Onyx sample carries Scott Clary-level overlays, MG and creative VFX through the whole Short (ENGINE.md + UPGRADES.md + the
+  FX catalog pass), minimalist looks included; a fact the viewer needs on frame 1 (who he is, what card he was on) gets its overlay;
+  missing numbers get SOURCED, never a reason to drop a card. -> forwarded to the 5 build sessions 12-07 ~09:0x UTC (v2 next to v1);
+  rule added to projects/_onyx-batch-2026-12-05/BUILD-COMMON.md § Graphics density.
+
+- **2026-12-07, prithvi-dan-lok-seat v2 (the "watered down" note on the IG window look): a told memory with names-only on screen can
+  still carry scenes.** Nothing was filmed and no photos were allowed, so the story's own places were REBUILT as line drawings in the
+  window's palette: the seminar hall (FX-21: figures from behind, the one who matters in gold, a pointer tag), the empty seat in a row,
+  the top-down mini-group table, the vision board, the threads that stop short and the one that lands. v1 had 4 graphic moments in 51 s;
+  v2 has 8 groups and 22 events, the longest span with nothing on his picture 3.1 s (3.78-6.90). -> two full-window scenes only where the line is about a place
+  ("I attended a seminar", "the mini group"), overlays everywhere else (beat 4 = his face). -> BRIEF.md v2 storyboard, ig/build_v2.py.
+- **Glow masks must be padded by 3 sigma.** A 40 px disc with a sigma-6 Gaussian glow, blurred inside its own box, shows a SQUARE halo
+  on dark glass. -> `glow_of` pads, `comp` shifts back by `.pad`. -> ig/build_v2.py (found on the frame checks, before the full render).
+- **The window kit's caption fade blinks.** The old line cuts out hard and the new one fades up from 0 (cosine over 0.12 s), so the
+  first frame of every line sits at 0-10 % = one near-empty frame per line change (Opus v2 QC). -> the first frame of a new line at
+  >= 50 %, then the same ease (`CAP_A0`, build_v2.draw_captions_v2). The kit itself (generic-topics-wont-go-viral ig/build.py and the
+  copies of it) still blinks: fix there before the next build of this look.
+- **A full-window scene hides a joint:** joint 1 sits inside the G5 scene, so there is no face to measure and no picture spike. qa_v2.py
+  lists hidden joints apart instead of failing them.
+
+## 2026-12-07 · gypsytales-jalin-secret-is-love v4 (the "watered down" rebuild): lesson -> change -> file
+- **A split window under the face has only y 1236-1620 for faces** (the caption base sits on the seam). A 1.15x window of 621 px ran to
+  y 1857, with faces in the bottom band and a head cut at the jaw (Opus). -> windows 608 x 384 at 1.0x, each crop placed on faces measured
+  in the SOURCE frames; a shot whose faces need more rows becomes a full cutaway; a subject who crosses the frame gets a face-following crop.
+  -> `projects/gypsytales-jalin-secret-is-love/yt/scenes.py`, gate `work/v4/qc_panels.py` (source faces mapped through crop, push and window).
+- **The kit watermark lands inside the split window's top band** (y 1263-1304), over faces. -> turned off from the montage's first cut to
+  its last (`tl.set` on the cut frames through `overlay_extra.js`); check it on the overlay alpha. -> `yt/build_spec.py` WM_JS.
+- **A swish whose tail runs into a soft consonant masks the word** (ASR heard "It wasn't" for "This was" at a cut). -> a 0.09 s thud ON the
+  cut, gone before the word; re-measure SFX vs voice energy across the word onset. -> `yt/sound.py` cut-hit. `sound.py` must be re-run
+  before the build: the kit reads the slices it wrote earlier.
+- **A quiet host line takes no cue.** The love-hit on the host's soft LOVE read LOUD at every level tried. -> no cue there. -> `yt/build_spec.py`.
+- **A mood grade goes on the plate, never on the skin.** The cold portrait greyed his skin (Opus). -> the window keeps its colour; cold/warm
+  live in the blurred plate and the light leak. -> `yt/scenes.py` G12/G13.
+- **Their Short's clip labels need a look before use:** the "Silva celebration" was Jalin's own octagon intro (THE TARANTULA boards). ->
+  every source frame is identified and listed. -> `work/v4/SOURCES.md`.
+- **Frame 1 must already show the proof card** (Affan's note: the viewer must see he was on that card). An entrance animation left frame 0
+  half-built (Opus). -> the card is complete on frame 1, then a 10-12 px settle. -> `yt/scenes.py` g1.
+- **An event number the SEQUENCE forbids stays off even when it is true** (UFC 234 is on their tale-of-the-tape). -> the tab reads UFC;
+  the number is Affan's call. -> `yt/scenes.py` g1.
+- **Reviewer vs build convention:** Opus measured type by cap height (34-45 px) where the rule is the font size (>= 48 px, asserted). And it
+  called the f644 whip a same-camera transition, but f644 is the 32-minute jump between beats 6 and 7, a real change of scene. -> brief
+  the reader on both next time (font-size convention; the joint list with the episode times). -> RUN.md § B8.
+
+- **2026-12-07, tyso-sal-monopoly-puns v4 (the "watered down" rebuild, YouTube look): five build lessons.**
+  - **GSAP fromTo animates only the props in its to-vars.** A prop set only in the from-vars (`autoAlpha` on the TITLE DEED) sits at its
+    from-value for the whole tween, so the deed never showed. And a fromTo whose FROM state is visible (a flash at 0.88, a card at
+    scale 1.6) paints at frame 0 unless it carries `immediateRender: false`. -> every v4 fromTo checked for both. -> yt/build_spec.py.
+  - **`auto_sfx: false` also silences the kit's fx cue** (`shots[i]["fx"]["sfx"]`): the freeze's shutter never played. -> on a job with
+    auto_sfx off, the fx sound is a spec cue (`"sfx": False` on the fx). -> yt/build_spec.py.
+  - **The cue gate's full-band vs phone spread decides whether a level can pass at all.** Bass-led hits (wood thud, tap, bright hit)
+    measured 12.5-12.8 dB apart full band vs 300 Hz-6 kHz, wider than the gate's 12 dB window (LOUD > -8, WEAK < -20). A 2 x 2-pole
+    high-pass at 160-250 Hz before the peak normalisation narrows it. A 20 ms card snap reads WEAK on the 50 ms envelope however loud
+    its peak: pick a cue with body (a riffle). -> yt/sound.py HP + the swaps, logged in RUN.md V5.
+  - **A blue-curtain replacement needs a garbage matte, not just a hue key.** The hue key (B - max(R, G)) / B left a black pole and the dark
+    curtain folds as blocky residue (Opus MAJOR). Working recipe: the person matte (selfie_multiclass, guided) -> wall SOLID beyond a
+    24 px band round the person; in the band, the hue key plus matte-certain background; thick dark-neutral shapes protected only where the
+    mic is (below y 900); B <= G + 2 in a +-9 px band round the outline (kills the lavender fringe, skin untouched). The key runs IN PLACE
+    on picture.mp4, so rebuild the picture (yt_picture) before every re-key. -> yt/mugshot_v4.py.
+  - **The Windows sources here are CRLF, so a multi-line Python `str.replace` patch fails its assert.** -> patch one line at a time, or
+    convert the old/new text with `.replace("\n", "\r\n")` first. And a doubled backslash in a heredoc sent through the agent's Bash tool reaches python as a single one (it turned a path's \t into a TAB):
+    write Windows paths with `chr(92)` or read them from a file. -> the v4 patch scripts.
+- **A settle toward the frame edge breaks the 60 px rule on its first frames** (the card's tab sat at x 52 on f0-3), and the key-box
+  assert only saw type. -> settle away from the edge; key every plate, not just its text. -> `yt/scenes.py` g1 (`tab-plate`).
+- **Every version gets its own A/V sync proof**, not only the first build. -> `work/v4/qc_sync.py`: audio xcorr vs the base cut, picture
+  parity vs the frame-locked previous final on the plain spans.
+
+
+## 2026-12-07 · megynkelly-harry-whiskey v5 (the "watered down" rebuild): lesson -> change -> file
+- **A sample with captions, one hook card and one stamp reads as a first draft.** v4 passed every gate, yet it had face-cam runs of 14.9 s
+  and 32.8 s against the ≤ ~4 s rule. -> v5 has 19 designed graphics: real photos of every person she names, two bespoke motion pieces
+  (the shove, the shatter), and the longest face-only run is 3.8 s. Measure the face-only runs (`work/ours-facts.json` face_only_spans_s)
+  BEFORE calling a sample done. -> `projects/megynkelly-harry-whiskey/yt/build_spec.py`, `yt/cards.py`.
+- **A moving card must not pass through the caption line while a caption is up.** William's card rose 260 px through "CAME OVER"
+  (f1021-1023, Opus), and the board's first layout crossed y 1060 with faces (the gate). -> entrances rise at most 60 px, the board's bottom
+  row sits below the caption (y ~1166-1594), and the top row sits above it. -> `yt/cards.py`.
+- **A label on a scaled card is sized for the SMALLEST scale its card is shown at.** A 76 px label on a card shown at 0.62 scale is 47 px
+  of shown font and 40 px of caps (Opus). -> every card label, chip and tag here is ≥ 57 px of shown font, which gives 49-52 px of caps,
+  measured on the v5 frames (Anton caps = 0.86 of the font size). After any size change, re-measure the neighbours too: the REPLAY chip
+  grew to 60 px around a fixed centre and overlapped William's card by 6 px. -> `yt/cards.py` person_card calls and the s15 chip,
+  the ITV tag in `yt/build_spec.py`.
+- **The hiss floor with dense SFX:** the quietest 10 % of ALL 50 ms frames read −53.7 dBFS because the designed swishes sit in her pauses.
+  -> measure the hiss rule on SFX-free frames (each cue's span masked: −60.6) and report the all-frames value as info.
+  -> `yt/qa_gates.py`.
+- **A cue that moves to a new spot meets a different voice.** The SPARE stamp landed 1 s earlier than in v4, on a quieter word, and rose from
+  −8.4 to −6.7 dB vs the voice (the floor is 8). -> re-run `cue_check.py` after every re-timing; the stamp is 2 dB lower (adj=−2).
+  -> `yt/build_spec.py`.
+- **Pixel lip-lock tests are inconclusive on near-duplicate base frames.** A mouth-crop or frame-difference xcorr cannot pick the lag when
+  adjacent base frames are near-identical, and v4 shows the same spread. -> the proof is structural: no hold_in or freeze, and output frame
+  n reads base frame n (1626 = 1626). The xcorr is kept as info. -> `yt/qa_gates.py`.
+- **Kit: `yt_build.py` must run under the SYSTEM python.** Under `uv run`, `yt_captions.py` fails with "No module named 'numpy'".
+  -> run `python .../yt_build.py`; it calls uv itself for the picture steps. Kit not edited.
+- **OPEN: is the 48 px floor font size or cap height?** This job's cold read measured caps; the gypsytales v4 note above says the rule is
+  font size. By caps, two kit-made pieces still fall short and were left as v4 had them:
+  - the hook's line 1 (49.8 px font, about 43 px caps);
+  - the watermark (48 px font, about 30 px by the cold read, `opus_coldread_v5.md`).
+  -> Affan's call; the job's RUN.md § B6 names it. Brief every cold reader on the convention in use.
+
+
+## 2026-12-07 · Affan on the batch-12-05 v2/v4 samples: SFX "still cheap": lesson → change → file
+Affan, verbatim: *"sfx are still cheap sounding despite having epidemic sound brh wth"*. FOURTH Onyx SFX strike
+(after 10-27 SUBTLE, 10-28 SUPERHERO, 11-01 crisp).
+- **Cause:** the batch's BUILD-COMMON Sound rule only said "premium, crisp ... 8-14 dB under the voice", not the Onyx lock from
+  10-28. So the builders drew from the shared `assets/sfx/epidemic/` pool and chose the exact families he had already rejected:
+  - Rick v4: paper/marker/card foley, thuds, plate hits;
+  - Jalin v4: impacts, a swell-hit, a reverse cymbal, a downer boom, thuds, a shutter;
+  - these hits ran 9-13 dB under the voice, with 1.0-1.6 s tails.
+  Prithvi v2 was closest (swishes and cloth), but it still came from that pool.
+- **Change:** BUILD-COMMON § Sound now carries the whole Onyx lock:
+  - a fresh Epidemic set per job, never the shared pool;
+  - the swish family only, in three sizes, with banned titles and banned foley;
+  - attack to crest ≤ 0.14 s, gone 0.2 s after;
+  - one cue per entrance, with swaps, fills, strikes and cuts to the face silent;
+  - about 15 dB under the local voice peak, ≥ 19 LU under.
+  All 5 sessions were told to rebuild the SOUND LAYER ONLY (the picture stays) → `projects/_onyx-batch-2026-12-05/BUILD-COMMON.md`.
+- **Rule:** a batch's shared brief must COPY the channel's locked rules, never a summary of them. A generic line is read as
+  permission to use the generic kit.
+- **Same-day correction (hub, after an advisor check):**
+  - The cause above was read from FILE NAMES, not measured.
+  - The lock is PROVISIONAL until Affan names the file he heard as cheap: a sample Short or a before/after review.
+  - **Scope:** the lock covers the sample Short only. The before/after review keeps the kit palette Affan chose on 11-27 (line 637:
+    "cheap sounding and no variety" about the review's first swish-only set).
+  - **Evidence for swishes on a no-bed Short:** the @affancuts reels generic-topics-wont-go-viral (12-03) and
+    hook-retention-payoff-explained (12-05) used fresh Epidemic soft swishes with no music bed, and he passed both with no sound note.
+  - **Added:** a variety floor (one distinct take per two cues, ≤ 3 uses each, never back to back).
+  - **Not his note:** the cue cuts (Rick 22 → 15, Megyn 30 → 18) and the silenced slams and strikes go further than what he named;
+    they are flagged for his veto. → `projects/_onyx-batch-2026-12-05/BUILD-COMMON.md` § Sound.

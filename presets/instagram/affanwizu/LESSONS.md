@@ -3,6 +3,11 @@
 Format: *lesson → change made → file*. Newest first. A lesson that repeats becomes a rule in
 `deep-talks-style.md` / `roman-urdu.md` / `PLAYBOOK.md`.
 
+## 2026-12-08: a timeline gap read as "speech level" (ABW11 Sequence 38)
+- **Lesson:** `transcript_check.py` flagged SILENCE 30.50-38.32. A per-second check with `astats=reset=16000` printed about -31 dB there, which looked like dropped speech. But astats `reset` counts audio FRAMES, not samples, so those numbers were wrong. The GATE B command (`volumedetect` on 1 s spans) read **-91 dB**, which is digital silence. `sequence.json` confirmed it: no clip on any track from 30.53 to 38.32. It is a hole in his timeline, and the A2 music bed also ends at 30.53.
+- **Change:** measure gaps only with the PLAYBOOK GATE B `volumedetect` command. A span that is empty on every track gets a blank cue (`@30.53 |`). The hand-off names the hole in case he means to fill it.
+- **File:** `projects/abw11-seq38-short/RUN.md`.
+
 ## 2026-12-04: a censor word in a caption-only lane; a repeated emphatic word (ABW11 Sequence 34)
 - **"suicide" in his own talk (the poisoned-apple example):** the standing rule censors drug / self-harm / suicide words in audio AND captions, but this lane never touches his audio. → captioned `s*icide` (the AW asterisk form, word still readable), audio left alone, and the bleep asked once in the hand-off. His answer sets this lane's rule.
 - **"allegedly allegedly" spoken slowly (1.65 s) FAILED HANGING as one cue.** Second time a drawn-out delivery tripped the gate (11-24 was a list). → a repeated emphatic word gets one cue per repeat (0.8 s each passes); no words were missing.

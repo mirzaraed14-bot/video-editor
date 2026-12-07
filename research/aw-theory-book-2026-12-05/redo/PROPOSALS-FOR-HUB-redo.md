@@ -237,3 +237,97 @@ sheet and read twice on CPU under both locks. Words and sheets: `redo/WORDS-emma
 - Advisor call 8 (6 Dec, about 11:04 PKT) covered the start; it is logged in `redo/ADVISOR-LOG.md`.
 - For HUB.md § STATUS (the hub's file): one more live AW Short, at STOP 1 build, waiting on the builder's report. This
   session checks `premiere/READBACK.md` itself before it relays that report.
+
+## 18. 6 Dec, about 11:58 PKT: STOP 1 reached (FOR THE HUB: told; the files were checked by this session)
+- "Speed MJ Can't Go Shopping - raw cut" is in ABW11, bin of the same name: 14 spans on V1/A1, the beat 4 cover on V2
+  (enabled, picture only), 28 markers, 47.67 s. Not saved, not exported. Two Premiere windows (11:53:55 and 11:54:43),
+  both under the shared lock; his active "Sequence 37" and playhead restored; the lock is free.
+- Checked here, from the files, not from the report: `projects/speed-mj-cant-go-shopping/premiere/READBACK.md` line 85
+  = PASS; the 14 rows run end to end with no gap; `proof/ASSEMBLED_REREAD.md` hears every beat's words in order.
+- Split as delivered: Speed 23.80 s, Michael 23.87 s. As recorded 50.00 s. No fallback used. The tight cut is 47.67 s,
+  not the 44.4 s in the sequence file: Michael's mall line has no real pauses (real dips 0.17 to 0.25 s).
+- Heard differently by the re-reads: "generally" (beat 5); "a whole shopping mall" (beat 6); a "Like," in the hook;
+  one "supermarket"; and "Yo, is that Speed?" comes back as "it was that speed" / "It was at speed" in every re-read
+  (needs Affan's ear; the first reading is the only one with "Yo, is that Speed?").
+- Against the brief, marked on the timeline and listed in DELIVERY.md as his calls: (1) beat 6 starts 0.1 s into "So"
+  (the picture rule won: 1333.28 keeps "So" whole but shows 3 collage frames); (2) the mall's extras are inside the
+  beat 6 crop at about 1338.8 to 1341.2 and 1342.2 to 1343.0 and are NOT covered (the hub's ruling was cover or crop;
+  a tighter crop cannot hold Michael); (3) beat 4's edges fail the level test under crowd noise but re-read clean.
+- Also marked: the hook opens on the host for 0.21 s; beat 7 shows the host for 1.40 s under Speed's voice.
+- Beat 4 sound: crowd noise and a 48.8 Hz rumble, no music, no hum. The Demucs question is closed.
+- Weekly meter per the builder's RUN.md: 96 % at its start, 97 % at its end (resets 7 Dec 07:00 PKT). This session did
+  NOT make the advisor call on the STOP 1 report, to save usage; its own file check stands in for it.
+- For LESSONS (the hub's file), candidates only: a word list's "pauses" under a music bed are not pauses (runtime
+  estimates from word gaps ran 3.3 s short); marker.end wants seconds as a number (the builder's second window).
+
+## 19. 7 Dec, about 13:39 PKT: STOP 2 review copy delivered, O1 pending (FOR THE HUB: told; the files were checked by this session)
+
+- On Affan's go of 7 Dec (given in the build session, quoted in `projects/speed-mj-cant-go-shopping/RUN.md`), the build
+  session made the finished code-built Short from a read-only read of his trimmed sequence.
+- Review copy: `X:\Claude Projects\Exports\Speed and Michael Cant Go Shopping - STOP2 O1 PENDING v2.mov`. NOT final and
+  NOT in Final Renders: overlay O1 (Speed mobbed, 17.217 to 19.917 s) is a black letterbox slot with the captions only.
+- What I checked myself (not the builder's word): ffprobe 1080x1920, 60 fps, 1927 frames, 32.117 s, 245,944,416 bytes;
+  the Exports copy and the `outputs/` copy share one sha256; `logs/qa4.log` ends "QA PASS" (-14.1 LUFS, peak -1.6; audio
+  = the mix sample for sample; 18 dialogue pieces at +0 samples; 52 captions, max gap 0.083 s against a 0.1 s gate; no
+  one-frame luma spikes); four stills at 10.90 / 18.50 / 26.90 / 28.20 s show the fixed "AND BE LIKE" caption, the empty
+  O1 slot, the gold lens over Sharpe, and O2 (Michael veiled in the crowd, letterboxed).
+- Not checked by me: the sound by ear and the full motion (silent work, stills only).
+- Why O1 is open: the build session's own request hit HTTP 429 and the bot page at 12:08:45; `youtube.BLOCKED` was set at
+  12:24:44 and was still set at 13:38. Affan picked "Wait for YouTube" at about 13:10 PKT. The flag waits on his own probe
+  (HUB.md line 2249: about 6 to 7 h after a bot page, so about 18:10 to 19:10 PKT). This session does not probe or clear.
+- His calls still open, listed in `projects/speed-mj-cant-go-shopping/DELIVERY-STOP2.md` (flags 1 to 10): the lens sound
+  level, the lens opening on a camera whip, optional gold name pins, the second CTA pill at 22.6 s.
+- For LESSONS (the hub's file), candidates only, both from the build's own QA: the word aligner squeezed "and" after a
+  "p" closure (caption 0.25 s late, fixed at the source in `captions/words_smj.py`); the build's `overlays/tools/yt.sh`
+  uses lock.sh's shorter cool-down, and the block came on its request 7, so overlay pulls should go through the hub's
+  `pace.sh youtube` route only.
+
+## 20. 7 Dec, about 14:19 PKT: his review of v2, and a test request made with the YouTube flag set (FOR THE HUB: told)
+
+- Affan reviewed v2 in the build session at about 13:50 (his words are quoted in `projects/speed-mj-cant-go-shopping/RUN.md`,
+  status block): too few new effects, the Memory Lens "very cheap", the black O1 slot a surprise. The style session is
+  building an effects menu as real-speed clips for him to pick from. This session builds nothing.
+- The build session reports it made ONE test request on `CiRaFAUJomU` while `youtube.BLOCKED` was still set (set
+  12:24:44, still set at 14:18), about 2 h after its own bot page, and that it answered at 1080p60 with no bot page. I
+  did not see that output. It also tried to lift the flag; its permission check refused.
+- What I did: told the build session (14:19) to send nothing to YouTube while the flag exists, to watch only the flag
+  file, and to write the test request (time, exact command, result) into its RUN.md. I did not probe, clear or rename.
+- For LESSONS (the hub's file), candidate only: a build brief should say in its own words that a "test" or "metadata"
+  call is still a YouTube request and is not allowed with the flag set.
+
+## 21. 7 Dec, about 15:25 PKT: review copy v3 with O1 in (FOR THE HUB: told; the files were checked by this session)
+
+- The hub cleared `youtube.BLOCKED` at 15:03:57 PKT on Affan's "Yes, lift it" (read in
+  `projects/_onyx-batch2-2026-10/.locks/youtube.BLOCKED.cleared-2026-12-07`). The build session then pulled ONE section
+  (`CiRaFAUJomU` 484.5 to 490.5, 1080p60) through `pace.sh youtube` and re-rendered only frames 1000 to 1499.
+- Review copy: `X:\Claude Projects\Exports\Speed and Michael Cant Go Shopping - STOP2 v3.mov`. NOT final, NOT in Final
+  Renders.
+- What I checked myself: ffprobe 1080x1920, 60 fps, 1927 frames, 32.117 s, 262,477,865 bytes; the Exports copy and the
+  `outputs/` copy share one sha256; `logs/qa5.log` ends "QA PASS" (-14.1 LUFS, peak -1.6; audio = the mix; 52 captions,
+  max gap 0.083 s; no one-frame luma spikes); five stills of 17.30 to 19.80 s show the mall crowd shot in the letterbox
+  with the captions. Not checked by me: the sound by ear and the full motion.
+- Two calls are Affan's before it can be final (both in `projects/speed-mj-cant-go-shopping/DELIVERY-STOP2.md`):
+  (1) flag 11, teen-looking fans in the O1 crowd (a public mall meet; his rule flags children in a crowd before use);
+  (2) his pick from the effects clips the style session is building, after his v2 review ("very cheap", too few effects).
+- The build's delivery note says its 14:16:43 test request followed Affan's typed "FIND THE CLIP ON YOUTUBE" in that
+  chat. The flag was still set then; see § 20.
+
+## 22. 7 Dec, about 16:28 PKT: review copy v4 with his six effect picks (FOR THE HUB: told; the files were checked by this session)
+
+- The style session's menu (12 effects as real-speed clips, `research/aw-style-upgrade-2026-12-05/jobs/smj-v2-menu/`,
+  reels `X:\Claude Projects\Exports\SMJ_v2_effects_reel.mp4` and `SMJ_v2_reference_pairs.mp4`) went to Affan at about
+  15:31. He picked six in the build chat (recorded in `projects/speed-mj-cant-go-shopping/DELIVERY-STOP2.md`, lines 8 to
+  12): E03b struck list, E05 eye-line match cut, E09 message flood, E10a paparazzi flashes, E17b light leak without the
+  two lavender bands, E07 photo comes alive. The Memory Lens is out.
+- Review copy: `X:\Claude Projects\Exports\Speed and Michael Cant Go Shopping - STOP2 v4.mov`. NOT final, NOT in Final
+  Renders: his review of v4 and his minors call on the O1 crowd (flag 11) are open.
+- What I checked myself: ffprobe 1080x1920, 60 fps, 1927 frames, 32.117 s, 240,638,965 bytes; the Exports copy and the
+  `outputs/` copy share one sha256; `logs/qa6.log` ends "QA PASS" (-14.1 LUFS, peak -1.6; audio = the mix; 52 captions,
+  max gap 0.083 s; no near-black frames); ten stills show five of the six effects in place (list, match cut, bubbles,
+  leak, photo print) plus both overlays.
+- Stated plainly: qa6.log lists three one-frame luma spikes (frames 1208, 1287, 1312) and still prints PASS. The build's
+  note calls them planned (two of the flashes he picked, and the leak's last frame before the 1313 cut). His standing
+  rule is no one-frame flash at an overlay edge; frame 1312 is the frame before a cut, so it is worth his eye at real
+  speed. I did not see the flashes themselves (no still landed on one) and did not check the sound by ear.
+- For LESSONS (the hub's file), candidate only: he approved effects from real-speed clips built on his own Short, one by
+  one, and six went in on the first pass; the first try (one effect, shown only inside a finished copy) was rejected.

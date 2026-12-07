@@ -1,0 +1,71 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "mk5x0pLIMXIAS2lHp1iAJ3KCCYM",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "kZm-fhhqojt9WIyF74_VVNwv6Mk",
+      "id": "dpaJPydk5bE",
+      "snippet": {
+        "publishedAt": "2026-11-25T05:00:36Z",
+        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
+        "title": "Michael Gambon Saved Tom Felton’s Big Scene 🥹❤️",
+        "description": "Subscribe #shorts",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/dpaJPydk5bE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/dpaJPydk5bE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/dpaJPydk5bE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/dpaJPydk5bE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/dpaJPydk5bE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Fabian",
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Michael Gambon Saved Tom Felton’s Big Scene 🥹❤️",
+          "description": "Subscribe #shorts"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT39S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1757454",
+        "likeCount": "20097",
+        "favoriteCount": "0",
+        "commentCount": "104"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 1
+  }
+}
