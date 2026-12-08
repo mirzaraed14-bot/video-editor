@@ -1,11 +1,15 @@
 # BRIEF: gypsytales-jalin-secret-is-love (Onyx sample, a YES)
 
-## ▶ STATUS: resume here (2026-12-07, build session): v4 DONE, NOT SENT
-- **v4 (Affan's "watered down" note, via the Onyx hub):** `X:\Claude Projects\Exports\gypsytales-jalin-secret-is-love.yt.v4.mp4`
-  (md5 3cc0e6d8…), next to the untouched v3 final `...yt.final.mp4`. The cut is unchanged; the graphics layer is new. Gates, the Opus read
-  and the fix round: RUN.md ▶ STATUS and § B8. The BEFORE/AFTER review still shows v3.
-- **Open for Affan (the first blocks SENDING):** every v4 graphic is their Short's footage, which needs his yes (the beat-2 yes/no is still open); an HQ poster (no network
-  here, so the card is built from their tale-of-the-tape); "UFC 234" kept off the card (SEQUENCE: no event number).
+## ▶ STATUS: resume here (2026-12-08, build session): v5 DONE (sound only), NOT SENT
+- **v5 (Affan's "sfx are still cheap sounding", via the Onyx hub):** `X:\Claude Projects\Exports\gypsytales-jalin-secret-is-love.yt.v5.mp4`
+  (md5 0b2d6d6f…), next to the untouched v4 (`...yt.v4.mp4`) and v3 final. Only the sound changed: v4's 18 library cues (impacts, booms,
+  thuds, swells, a reverse cymbal, foley) became 10 crisp swishes from a fresh Epidemic pull (Affan approved the downloads in chat),
+  one per graphic entrance, 19-21 dB under the voice beside it. Gates: RUN.md ▶ STATUS and § B9. The BEFORE/AFTER review still shows v3.
+- **Open for Affan (the first blocks SENDING):** every graphic is their Short's footage, which needs his yes (the beat-2 yes/no is still open); an HQ poster (no network
+  here, so the card is built from their tale-of-the-tape); "UFC 234" kept off the card (SEQUENCE: no event number); whether the HE WALKED
+  AWAY label keeps its cloth swish (the hub's silent list names "stamps").
+- What v5 does better than v4: one sound family instead of eight kinds, 8 fewer cues, every cue measured (attack <= 0.14 s, gone
+  <= 0.16 s after its crest, tonal p90 <= 12.6) and set against the voice beside it, not the global peak.
 - Nothing sent, nothing committed.
 
 ## Catalog pass and what v4 does better (2026-12-07)

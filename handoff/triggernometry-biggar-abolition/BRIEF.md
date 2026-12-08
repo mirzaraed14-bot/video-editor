@@ -1,10 +1,13 @@
 # BRIEF: triggernometry-biggar-abolition (Onyx sample, a YES)
 
-## ▶ STATUS: resume here (2026-12-07, build session): DONE, delivered, NOT SENT
+## ▶ STATUS: resume here (2026-12-08, build session): v2 DONE, delivered, NOT SENT (v1 below stays delivered)
+- **v2:** `X:\Claude Projects\Exports\triggernometry-biggar-abolition.yt.v2.final.mp4` (md5 9cc0d3c9... = build v19, 50.5 s, -12.1 LUFS / -1.7 dBTP,
+  AAC 388k) + review `X:\Claude Projects\Exports\triggernometry-biggar-abolition.review-ba.v2.mp4` (md5 59202d2c...; qc_ba: 1 check flagged, a tie, proved in sync by `work/qa/ba_sync_probe_v19.txt`). Archival stills, 3 motion
+  graphics, 11 entrances each with one fresh-pull crisp swish. Full record: `RUN.md` ▶ STATUS + § 8.
+- **v1:**
 - Sample: `X:\Claude Projects\Exports\triggernometry-biggar-abolition.yt.final.mp4` (50.5 s, -12.1 LUFS / -1.7 dBTP; gates PASS except AAC 247,936 b/s vs the >= 256k rule, see RUN.md ▶ STATUS).
   Review: `X:\Claude Projects\Exports\triggernometry-biggar-abolition.review-ba.mp4` (92.1 s, qc_ba ALL PASS). Full record: `RUN.md` ▶ STATUS + § 7.
 - One Opus cold read + one fix round (the review's captions callout). Open for Affan's ear: "worth of, mm, enslaving".
-- **v2 IN PROGRESS (2026-12-07):** Affan's "watered down" note on all 5 samples. The graphics layer is rebuilt to the Scott Clary level, the cut is untouched, and v1 stays delivered. Plan: `work/plan/graphics-v2.md`.
 
 ## Catalog pass (v2, 2026-12-07, after Affan's "watered down" note)
 Read all of `research/effects-catalog/CATALOG.md` (FX-01..81) and looked at the four reference sheets (`_catalog_sheet_1-4.jpg`,

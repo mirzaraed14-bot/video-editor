@@ -1,7 +1,27 @@
 # RUN: triggernometry-biggar-abolition
 
-## ▶ STATUS: resume here (2026-12-07, build session, Sonnet 5.5 xhigh): DONE, delivered, NOT SENT
-- **v2 IN PROGRESS (Affan's "watered down" note via the Onyx hub):** a new graphics layer at the Scott Clary level (archival receipts, void drop, a lit-region map, a red word quote, a funnel count, SFX). The cut is untouched; v1 below stays delivered. Plan: `work/plan/graphics-v2.md`; stills wait on Affan's yes to fetch; the v2 log will be § 8.
+## ▶ STATUS: resume here (2026-12-08, build session, Sonnet 5.5 xhigh): v2 DONE, delivered, NOT SENT (v1 below stays delivered)
+- **v2 (Affan's "watered down" note via the Onyx hub): DONE.** Sample `X:\Claude Projects\Exports\triggernometry-biggar-abolition.yt.v2.final.mp4`
+  (= `outputs/triggernometry-biggar-abolition.sample-yt.v2.final.mp4` = build v19, md5 9cc0d3c9b904747069be82f2dff79a65; 50.517 s, 1514 frames,
+  -12.1 LUFS / -1.7 dBTP, **AAC 388,318 b/s, the >= 256k rule met**). Review `X:\Claude Projects\Exports\triggernometry-biggar-abolition.review-ba.v2.mp4`
+  (= `review-ba-v2/`, md5 59202d2cd2c4ca35a94e6a45435f92ca, 92.1 s, `work/qa/qc_ba_v2review_v19.txt`: every check PASS but one frame-match
+  checkpoint that TIES on a slow push, 10.00 vs 10.02; `work/qa/ba_sync_probe_v19.txt` shows offset 0 wins by ~3,000 at both cuts, so it is in sync).
+- **What v2 adds** (the cut, words, voice, captions, hook card, act card and runtime are v1's): 6 PD / CC0 archival stills (the Brookes plan,
+  Wright of Derby's Orrery, the Wedgwood medallion on a dust void, the House of Commons 1808 with Hayter's 1833 slapping on, HMS Black Joke),
+  3 motion graphics (a lit-region world map, a red word quote over a frozen wide, a 200 funnel count): 11 graphic entrances, each with ONE
+  short crisp swish from a fresh Epidemic pull for this job (`sfx/epidemic/SOURCES.md`), 19.4-19.5 dB under the voice, per the batch's SFX lock.
+- **Gates on v19:** `work/qa/gates_v19.txt` ALL PASS; `cue_check_v13.txt` PASS (the audio stream is bit-identical); ASR read-back 149/149
+  (`asr_final_v13_diff.txt`); floor median -55.8 (no denoise); stray frames 0; head-steady CHECK as v1. Two Opus cold reads (v11, v13), each
+  must-fix fixed and re-measured; the third and fourth shot fixes (the Orrery band; the Commons stack, found by the
+  advisor's per-frame edge check) checked by meter, the gates and PSNR, NOT re-read by Opus (§ 8).
+- **Kit notes (not edited):** the YT kit's composite should encode the mix M/S off (`-aac_ms 0 -b:a 448k`); DOC `at` on a first layer leaves
+  a 1-frame plate; build_ba copies to Exports under the same name; the review kit's credit line sits 20 px from the top; qc_ba's frame-match checkpoint
+  can tie on a near-static frame pair one frame before a cut. All in LESSONS.
+- **Left by decision, named to Affan and the hub (v1's timing, not re-cut):** the hook card stays up over the Brookes shot to ~f96 (Brookes
+  starts f62); the act card's "1833 / SLAVERY ABOLITION ACT" holds under HMS Black Joke f901 to its exit at 31.613 s (~f947), where it can
+  read as the ship's label. Cutting either costs the card's readable hold. Also still open from v1: the faint "mm" before "enslaving";
+  the head-steady CHECK 37.9 px at the 1251 jump cut.
+- **v1 (2026-12-07), unchanged:**
 - **Sample:** `outputs/triggernometry-biggar-abolition.sample-yt.final.mp4` (= v5, md5 e7d1890eb2856605a574f2cf28162074), copy
   `X:\Claude Projects\Exports\triggernometry-biggar-abolition.yt.final.mp4` (md5 equal). 1080x1920, 29.97, 1514 frames, 50.517 s,
   -12.1 LUFS / -1.7 dBTP. **AAC 247,936 b/s MISSES the >= 256k rule on the letter** (the kit asks 320k; a centred voice, side -51.6 dB, so the encoder spends less; I relaxed my gate to side < -45 dB and >= 200k; not re-encoded, Affan decides). Proof sheet `work/qa/proof_final_16.jpg`.
@@ -212,6 +232,143 @@ Clean on everything else:
 - 316 joint (Opus -47 px vs my -11.9 px): frames 313-318 tiled with a grid (`work/qa/joint316_grid.jpg`). The ear and skull top hold
   their grid cells while the face turns and tilts down, so it is a head turn, not a picture jump.
 - Cost: 1.41 % / $30.94 (`session-cost.py`, session a08b1b4c, measured before the closing log edits and the advisor call).
+
+## 8. v2 BUILD LOG (2026-12-08, build session, Sonnet 5.5 xhigh): the graphics layer rebuilt after Affan's "watered down" note
+**Why.** The Onyx hub relayed Affan's note on all 5 samples: "no cool overlays or motion graphics or creative visual effects, how we
+do it for Scott Clary ... It looks like the first draft." The order: keep the approved sequence, rebuild the style only, export a NEW
+version next to v1.
+
+**Unchanged from v1:** the cut, the 149 words, the voice (`work/audio/voice_polished_raw.wav`), the 59 caption chunks (y960), the hook
+card, the act card, the watermark, the runtime (50.517 s).
+
+**New** (plan `work/plan/graphics-v2.md`; 11 graphic entrances, each with ONE soft swish):
+- Archival stills, 6 PD / CC0 files fetched after Affan's "Yes, download all" (`yt/assets/stills-src/SOURCES.md`):
+  - the Brookes slave-ship plan (b01, 62-169);
+  - Wright of Derby's Orrery (b02, 279-377);
+  - the Wedgwood medallion dropped on a dust void (mg_void, 454-595; `yt/v2_assets.py` cuts the oval and bakes its shadow);
+  - the House of Commons 1808 card, with Hayter's 1833 slapping on at "abolish slavery" (b03, 727-901);
+  - HMS Black Joke (b04, 901-1028).
+- Motion graphics (`yt/cards.py` -> `yt/assets/broll/mg-*.mp4`):
+  - a dark world map where Brazil, Africa and Malaysia light gold on their words (1028-1097; Natural Earth 1:110m via `yt/v2_mapdata.py`);
+  - the red word quote over a frozen, racked-out wide (1133-1207);
+  - the 200 count with YEARS (1332-1427).
+- Spec `yt/build_spec.py` (v1 kept as `yt/build_spec.v1.py` / `yt/spec.v1.json`); SFX slices `yt/sound_prep.py`.
+
+**Builds.**
+- **v6:** full build. The picture-track check found a 1-frame blurred plate at each DOC entrance (62, 727, 901): the kit hides a layer
+  until its `at`. Fix: no `at` on a DOC shot's first layer.
+- **v7** (`--skip overlay`; the overlay's inputs did not change): 0 stray frames (`work/v2/stray_check.py` -> `work/v2/stray_v7.json`).
+  Edges, the 1833 slap and the whips checked by eye (`work/v2/edges_v7.jpg`).
+- **cue_check on the v7/v8 mix FAILED:**
+  - drop-swish WEAK, −26.6 dB in the phone band (a bass-heavy card slide);
+  - stack-whoosh OFF by 0.10 s (a flat 70 ms top);
+  - mid-whoosh and quote-whoosh WEAK (−21.0 / −21.3).
+
+  Re-picked by measurement at the real positions (`work/v2/sfx_scan.py`, `work/v2/cue_sim.py`):
+  - the Brookes card and the medallion take the two crisp takes of mc-whoosh-mids;
+  - the 1808 card reuses air-whoosh (the Orrery's take, not its neighbour);
+  - the drop, Black Joke and quote cues are lifted to 13.8 / 13.6 / 13.5 dB under the voice (the tyso phone floor);
+  - both card-slide takes left the set, so it is swish family only.
+
+  cue_check now PASSES.
+- **AAC:** the kit's 320k with M/S on lands at 248-256k on this centred voice (v7: 253,615; a 384k target gave 256,423 on v8 and
+  255,134 on v9; 448k and 512k gave no more). With M/S off (`-aac_ms 0`), 320k gave 324,809 b/s but a −1.04 dBTP peak; 448k gives
+  387,008 b/s at −1.7 dBTP. **v11** = v7's video stream (`-c:v copy`, video md5 ad966206...) + `yt/work/mix.wav` encoded once that way.
+  The job's gate is back to >= 256k on the letter.
+
+**Gates on v11** (then the v2 final, md5 358e65d3...; superseded by v17 below):
+- `work/qa/gates_v11.txt` ALL PASS:
+  - 1514 frames at 29.97; AAC 387,008 b/s; −12.1 LUFS / −1.7 dBTP; A/V lag 0;
+  - picture lock +0 at all 18 edges; runtime 50.517 s, ending 0.204 s after "elsewhere.";
+  - captions 149/149; overlay safe; captions clear the lip (min +36 px); no overlay over a face.
+- `work/qa/cue_check_v11.txt` PASS: 11 cues, each crest on its event, phone band −11.5 to −19.8 dB, the loudest cue 14.8 dB under the
+  voice, closest crests 0.855 s apart.
+- `work/qa/extra_gates_v11.json` (run on v8, which has the same picture and overlay):
+  - caption chunks >= 3 frames, no single-frame overlay spike;
+  - head-steady CHECK, 37.9 px max at 1251: his head turning between takes, as in v1.
+- Picture-track stray frames: 0.
+- ASR read-back of the v11 mix: 149/149, no diff (`work/qa/asr_final_v11.json`, `asr_final_v11_diff.txt`).
+- Floor median −55.7 dBFS, p90 −44.9 (v1 −55.9): no denoise (`work/qa/final_gap_floor_v11.txt`).
+- Proof sheet `work/qa/proof_v2_16.jpg`.
+- The kit's payoff warnings are unchanged from v1 (mean shot after the turn 2.94 s, last shot 2.90 s): they come from the approved
+  cut, not the graphics.
+
+**Opus cold read of v11 + the pre-fix review** (`work/qa/opus/opus_coldread_v2.md`, brief `BRIEF-opus-v2.md`; defects only):
+- must-fix 1, b01 Brookes off both edges (w 900 x push 0.06 per second grew it to ~1090 px) -> w 820, push 0.035, focus x 0.5:
+  70 px clear on every frame 62-168 (`work/v2/card_bbox.py`).
+- must-fix 2, HMS Black Joke upscaled soft (a 540 px source) -> w 480, push 0.025: 488 -> 539 px, never above the source.
+- minor, the Orrery's top head at y120 -> a FIT band of the top 75 % over its own blur (fg_y 520): heads from y ~285.
+- minor, the hook and act cards keep v1's timing (unchanged-from-v1 rule; leaving by f62 would cut the hook's hold under 1 s): left.
+- minor, head jumps at the jump cuts: identical to v1 (approved cut): left.
+- minor, the review kit's credit line sits 20 px from the top: a kit bug, not edited (LESSONS + report).
+- The review's NEW HOOK tag (0.4-2.0 s) crowded the hook (qc_ba FAIL, cues 0.2 s apart) -> back to v1's 0.8-3.0.
+
+**The sound rebuilt to the ONYX SFX LOCK** (BUILD-COMMON § 2 Sound; the advisor caught that v11's swishes came from the shared pool,
+attacks to 0.22 s, ~15 dB under the voice). Affan: "Yes, pull them".
+- 18 fresh Epidemic takes -> `sfx/epidemic/` (`SOURCES.md`); measured (`work/v2/sfx_measure_v12.txt`): 8 rejected (phone share
+  -7 to -33 dB, or tonal p90 14.7-17.3).
+- `yt/sound_v12.py` -> `yt/sfx-v12/`: 10 slices from 10 takes, crisp recipe (start <= 0.14 s before the crest, gone 0.05-0.18 s after,
+  tonal p90 9.0-12.3), three sizes: cloth (medallion, 1833 slap), light airy (hook, Brookes, 1808 card, 1807 card, Black Joke, quote),
+  longer airy (Orrery, map, count). 11 cues, no take twice in a row, none more than twice.
+- Levels solved at each position (`work/v2/cue_solve_v12.py` -> `cue_solve_v12.txt`): each cue's loudest 50 ms 19.5 dB under the voice's
+  loudest 50 ms within +-1 s; phone band -14.0 to -18.6 dB; peaks 16-20 dB under the local voice peak.
+- The quote's cue moved off the freeze (silent by the lock) to the first red line's rise (38.20 s).
+- `work/qa/cue_check_v13.txt` PASS: loudest cue -19.4 dB, the SFX bus at its loudest -19.4 dB, closest crests 0.865 s.
+
+**v12** (`--skip overlay`): the picture fixes; stray frames 0 (`work/v2/stray_v12.json`); sheet `work/v2/v12_sheet.jpg`.
+**v13** = v12's video stream (`-c:v copy`, video md5 76396adf..., same as v12) + the new `yt/work/mix.wav`, AAC `-aac_ms 0 -b:a 448k`.
+**Gates on v13** (the v2 final until the Opus v3 read):
+- `work/qa/gates_v13.txt` ALL PASS: 1514 frames; AAC 388,318 b/s; -12.1 LUFS / -1.7 dBTP; A/V lag 0; picture lock +0 at all 18 edges;
+  runtime 50.517 s, ending 0.204 s after "elsewhere."; captions 149/149, one base; overlay safe; captions clear the lip (+36 px);
+  no overlay over a face.
+- `work/qa/extra_gates_v13.json`: caption chunks >= 3 frames, no single-frame overlay spike; head-steady CHECK 37.9 px at 1251 (as v1).
+- Floor median -55.8 dBFS, p90 -45.0: no denoise (`work/qa/final_gap_floor_v13.txt`).
+
+**Opus cold read v3 of v13 + the rebuilt review** (`work/qa/opus/opus_coldread_v3.md`, brief `BRIEF-opus-v3.md`): both v2 must-fixes
+and the Orrery head FIXED; the sound clean against the lock (11 cues on the 11 entrances, 19.5-19.9 dB under the voice, phone 14.7-19.0
+under, 10 takes, none twice in a row, crests within a frame); the review's tags and facts true. ONE new must-fix: the Orrery band
+(z0 0.95, r 0.025) grew 1026 -> 1109 px and touched both frame edges from frame 333. Left by decision, as before: the hook / act card
+timing (v1's), the head jumps (v1's), the review kit's credit line (kit bug).
+**v14** (`--skip overlay`): b02 z0 0.82, r 0.015 -> 892 -> 935 px, >= 72 px clear on all 98 frames (`work/v2/band_edges.py`), heads
+from y ~285, stray frames 0 (`work/v2/stray_v14.json`), sheet `work/v2/v14_orrery.jpg`. `yt/work/mix.wav` bit-identical (md5 72a774c5...).
+**v15** = v14's video stream + the same mix, encoded the same way: the audio stream is bit-identical to v13's, so v13's cue_check, ASR
+read-back and floor stand for it.
+**qa_gates v15 FAILED 2 face gates** ("no overlay over a face", "captions clear the lip"): with the band narrowed, YuNet read the
+exposed blurred backdrop as one 818x982 "face" at exactly its 0.70 threshold (`work/v2/face_probe_v14.jpg`: a false positive spanning
+the band and the blur; no painted face sits under the captions). The gate stays as written; the picture changes instead.
+**v16** (`--skip overlay`): b02 bg_dim 0.5 -> 0.38 (a 0.8x simulation on the real frames gave 0 such boxes on 49 frames,
+`work/v2/face_sim.py`). **v17** = v16's video + the same mix (audio stream bit-identical to v13's, md5 d9bdc80e...).
+**Gates on v17** (the v2 final until v19; superseded by v19 below):
+- `work/qa/gates_v17.txt` ALL PASS (11): 1514 frames; AAC 388,318 b/s; -12.1 LUFS / -1.7 dBTP; A/V lag 0; picture lock +0 at all
+  18 edges; runtime 50.517 s, ending 0.204 s after "elsewhere."; captions 149/149, one base; overlay safe; captions clear the lip
+  (+36 px at 1104); no overlay over a face.
+- `work/qa/extra_gates_v17.json`: caption chunks >= 3 frames, no single-frame overlay spike; head-steady CHECK 37.9 px at 1251 (as v1).
+- Orrery band 892 -> 935 px, >= 71 px clear on all 98 frames; stray frames 0 (`work/v2/stray_v17.json`); sheet `work/v2/v17_orrery.jpg`.
+- v17 vs the Opus-read v13 outside frames 279-376: PSNR >= 49.07 dB (encoder noise only, `work/v2/psnr_v13_v17.txt`), so the v3 read
+  stands for the rest of the picture; the audio is bit-identical, so `cue_check_v13`, `asr_final_v13` (149/149, no diff) and
+  `final_gap_floor_v13` (median -55.8 dBFS, p90 -45.0, no denoise) stand for v17.
+
+**Delivered (2026-12-08), superseded by v19 below:** `outputs/triggernometry-biggar-abolition.sample-yt.v2.final.mp4` = v17 (md5 e39f0226a53dd8d3867ab2f2129a70e1)
+-> `X:\Claude Projects\Exports\triggernometry-biggar-abolition.yt.v2.final.mp4`; review `review-ba-v2/` rebuilt on v17 (md5
+47851d42b677eeddd9a0bda7f72425e9, qc_ba ALL PASS) -> `X:\Claude Projects\Exports\triggernometry-biggar-abolition.review-ba.v2.mp4`.
+Both md5-checked; v1's two exports untouched (e7d1890e..., d517303f...). Nothing sent, no commits, no Premiere, nothing played.
+
+**v18 / v19 (2026-12-08, after the advisor's check):** `work/v2/card_bbox.py` on every frame of the Commons stack (b03, 727-900) of v17
+found it past the rules the Brookes and Orrery fixes were about: the stack's union reached x 31 and y 155 at f900 (the 200 px top band broken from
+f751, the left 60 px margin from f824, the right from f876 = the Hayter slap, min 52 px; `work/qa/card_edges_v17.txt`). The 1808 layer itself stayed <= 1:1. Brookes (>= 69 px,
+top y233) and Black Joke (>= 224 px) measured clean (`work/qa/card_edges_v19.txt`; v17 the same). **v18** (`--skip overlay`): b03 w 820 -> 700, max_h 560 -> 480, fg_y 560 -> 590
+(`work/v2/build_spec.v17.py` = the backup; spec diff = those 3 keys only, the cues unchanged). Result: x >= 98 / right >= 124, y 237-851 on all
+174 frames (`work/qa/card_edges_v19.txt`, sheet `work/v2/b03_check_v19.jpg`). **v19** = v18's video + the same mix (audio stream md5 d9bdc80e..., bit-identical to v13 / v17).
+**Gates on v19** (= the v2 final, md5 9cc0d3c9b904747069be82f2dff79a65): `work/qa/gates_v19.txt` ALL PASS (11; AAC 388,318 b/s; -12.1 LUFS /
+-1.7 dBTP; lock +0 at all 18 edges; overlay safe; no face covered); `extra_gates_v19.json` as v17 (head CHECK 37.9 px at 1251, as v1);
+stray frames 0 (`work/v2/stray_v19.json`); v17 vs v19 outside 727-900: PSNR-Y >= 49.49 dB (encoder noise, `work/v2/psnr_v17_v19.txt`), so the
+Opus v3 read, cue_check, ASR 149/149 and the floor stand. Review rebuilt on v19 (`ba.json` facts v17 -> v19; md5 59202d2c...), qc_ba: one
+frame-match checkpoint (ours k 900) ties, -1: 10.00 vs 0: 10.02, on two near-identical push frames one before the cut; the same maths at
+896-902 and 1028-1029 gives offset 0 by ~3,000 at the cuts (`work/v2/ba_sync_probe.py` -> `work/qa/ba_sync_probe_v19.txt`): in sync, a kit
+check fragility (LESSONS). Sheet of the AFTER half `work/v2/review_v19_sheet.jpg`. Plan drift closed: `work/plan/graphics-v2.md` § As built.
+**Delivered (2026-12-08, replaces the v17 copies, which were never sent or announced):** `X:\Claude Projects\Exports\triggernometry-biggar-abolition.yt.v2.final.mp4`
+(9cc0d3c9...) and `X:\Claude Projects\Exports\triggernometry-biggar-abolition.review-ba.v2.mp4` (59202d2c...), md5-checked; v1's two exports untouched
+(e7d1890e..., d517303f...). v17 stays in `outputs/` for the record.
 
 ## Constraints in force
 Main checkout only, no commits, no presets/kits edited, no network in Phase A, work in silence, nothing outward, no Premiere,

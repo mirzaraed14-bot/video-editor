@@ -1,6 +1,30 @@
 # RUN: tyso-sal-monopoly-puns
 
-## ▶ STATUS: resume here (2026-12-07, build session, Sonnet 5.5 xhigh)
+## ▶ STATUS: resume here (2026-12-08, build session, Sonnet 5.5)
+- **v5 DONE, NOT SENT: the SOUND LAYER rebuilt after Affan's "sfx are still cheap sounding despite having epidemic sound" (via the
+  Onyx hub).** Picture, cut, captions and graphics are v4's, byte for byte (video stream md5 525d51e1c19f59d4e49e6110a3312486 =
+  v4.final's, 1294 frames). Sample `X:\Claude Projects\Exports\tyso-sal-monopoly-puns.yt.v5.final.mp4` = `outputs/...sample-yt.v5.final.mp4`
+  (md5 771c886456eea293635e8ee73d01c95b, 43.18 s, -12.1 LUFS / -1.7 dBTP / AAC 259 kbps); review
+  `X:\Claude Projects\Exports\tyso-sal-monopoly-puns.review-ba.v5.mp4` (md5 a2c851a7f41ee38bb64bc13bd451984a, 72.17 s; its picture
+  stream = v4's review, md5 7249b608...). v4 and v3a untouched.
+- Sound v5 = 16 crisp swish cues from 8 fresh Epidemic takes (15 downloaded on Affan's own yes in this session, `sfx/_downloads/`,
+  ids `sfx/SOURCES.md`), one cue per graphic entrance, crest on the fastest frame, every cue's 50 ms level <= -19.5 dB under the voice
+  beside it (the lock's reference shape). Plan + levels + takes: `work/plan/sound-v5.md`; build log: BUILD LOG v5 below.
+- Gates on v5: `yt/qa.py` A/C PASS, D 16 cues none LOUD (-18 line) / WEAK (-20 phone), no source take back to back; tonal 10 slices
+  0 FAIL (`work/qa/tonal_v5.txt`); qc_ba v5 = v4's 12 PASS + the same proven tie (B10). Two fresh-eyes Sonnet checks of the cue
+  sheet: the first found 5 defects (4 fixed in v5c; 1 kept: the RICK tag at 13.5 dB under the local peak vs the lock's ~15, phone -19.45,
+  boxed in by the -19.5 ceiling and the -20 phone line), the delta check found none. The mix's SFX bus measured: 16 bursts, loudest
+  -19.5 dB (`work/qa/bus_v5.txt`).
+- **Listen points for Affan:** the trousers cloth stroke (SAL tag 5.66 s, G5 colour chips 13.73 s) starts on the take's first stroke's
+  tail and may read as a rustle; judgement calls for the hub: the G11 plates on the longer airy size, the G10 deed flip silent.
+- **Open for Affan (unchanged from v3a):** Sal's laughing echo "the other day, yeah" (33.99-34.9 s) uncaptioned; "OR WAS THAT" vs
+  "OR IS THAT" undecided; YouTube look by default.
+- Rebuild the SOUND only (job folder, PYTHONUTF8=1): `python yt/sound.py` -> `python yt/build_spec.py` (cwd yt/) -> `python
+  presets/youtube-shorts/onyx-samples-youtube/kit/yt_mix.py projects/tyso-sal-monopoly-puns` (repo root; check `mix.wav` is newer
+  than `spec.json`) -> mux onto `outputs/...sample-yt.v4.final.mp4` with `-c:v copy -c:a aac -b:a 384k -ar 48000` (no -shortest) ->
+  `python yt/qa.py <file>`. The picture pipeline is v4's (the v4 status below).
+
+### v4 status (2026-12-07, kept for the record)
 - **v4 DONE, NOT SENT: the graphics layer rebuilt after Affan's "watered down" note (via the Onyx hub).** Final = v4c:
   `outputs/tyso-sal-monopoly-puns.sample-yt.v4.final.mp4` = `X:\Claude Projects\Exports\tyso-sal-monopoly-puns.yt.v4.final.mp4`
   (md5 d030bec22fb10b7d4343d925bb932a20, 43.18 s); review `X:\Claude Projects\Exports\tyso-sal-monopoly-puns.review-ba.v4.mp4`
@@ -333,3 +357,30 @@ face up (the plan said a flip): the plan now says face up.
   stretch 3.3 s.
 - Kept on purpose, named for Affan: the 0.3 s freeze plus a 0.26 s camera flash (white 0.88 -> 0) over Sal's first words, and the
   CHANCE card arriving face up.
+
+## BUILD LOG v5 (2026-12-08, "sfx are still cheap sounding": the sound layer only)
+- S1. Backups of the v4 sound state: `yt/sound.v4c.py`, `yt/build_spec.v4c.py`, `yt/spec.v4c.json`, `yt/work/mix.v4c.wav`,
+  `yt/work/premix.v4c.wav`, `yt/sfx/slices.v4c.json`, `yt/sfx.v4c/` (22 wavs), `yt/qa.v4c.py`; review `review-ba/*.v4.*`.
+- S2. Cue sheet from the lock (BUILD-COMMON § Sound, `projects/_onyx-batch-2026-12-05/BUILD-COMMON.md` lines 64-90): 22 v4 cues -> one
+  per graphic entrance; foley, hits, the shutter, fills, strikes, the freeze + flash, whips and exits silent (`work/plan/sound-v5.md`).
+- S3. Epidemic: search, then HOLD for Affan's own yes ("Yes, download them", this session); 15 takes (~12.8 MB) into `sfx/_downloads/`.
+  Measured (sfx3_measure.py): 8 passed whole, 7 failed whole; the trousers cloth take passes cut to its second stroke.
+- S4. `yt/sound.py`: 10 crisp slices (HP 150 x2, onset to crest + 0.20, quarter-sine tail, peak -1 dBFS) -> `sfx/crisp/`.
+- S5. `yt/levels.py` (new) + `yt/build_spec.py` EV (16 cues). Three level passes:
+  - v5a levelled on a mono fold: a dual-mono voice reads 3 dB hot, every cue ~3 dB low. Fixed: stereo reads.
+  - v5b: qa.py D found 3 cues WEAK on a phone (-20.7 to -21.4) -> a phone floor (lift to -19); 3 wind whooshes at 0.145-0.150 s attack
+    -> a forced 0.13 s pre-crest. A remix with a wrong job path left the OLD mix.wav and the next mux shipped it; caught, re-muxed.
+  - v5c, after the fresh-eyes check: the lock's "19 LU" is the 50 ms measure (the reference reels' loudest cue -19.6 dB under the
+    voice beside it); v5b read it on 3 s, so 4 cues sat 14.0-17.4 dB under. Now a -19.5 dB full-band ceiling per cue, the phone lift
+    capped by it; qa.py D's LOUD line -8 -> -18, neighbours by SOURCE take.
+- S6. Fresh-eyes Sonnet check 1 (listen-free, read-only): 5 defects -> 4 fixed in v5c, 1 kept: SAL tag not cloth (-> the trousers stroke), G9 a
+  frame late (-> cut 786 + half a frame, shipped picture), G5 colour chips uncued (-> cue at 411->412, map-region motion), the RICK
+  phone_short flag (passes D: -19.45, kept), stale docs (graphics-v4.md SFX column and the shutter comment marked superseded).
+  The hook moved to the swipe take (the woodpole hook could not hold the ceiling and the phone line together).
+  Delta check: no objective defects; the trousers slice flagged as a taste risk (above).
+- S7. Mux v5c onto v4.final (`-c:v copy`): video md5 525d51e1... = v4's, 1294 frames. `yt/qa.py` -> `work/qa/qa_v5.txt` all PASS.
+- S8. Review: `review-ba/ba.v5.json` (ours = the v5 final) -> `build_ba.py --no-copy`, `sheet_ba.py`, `qc_ba.py` -> `qc_ba.v5.txt`
+  (12 PASS + the proven tie at their held frame 150). The review's own sounds are its kit palette (the lock's scope: the sample only).
+- S9. Exports (cp -n, nothing overwritten): `tyso-sal-monopoly-puns.yt.v5.final.mp4` 771c886456eea293635e8ee73d01c95b,
+  `tyso-sal-monopoly-puns.review-ba.v5.mp4` a2c851a7f41ee38bb64bc13bd451984a. Lessons: onyx-samples `LESSONS.md` (2026-12-08 block).
+

@@ -1,18 +1,22 @@
 # RUN: gypsytales-jalin-secret-is-love
 
-## ▶ STATUS: resume here (2026-12-07, build session, Sonnet 5.5 xhigh): v4 DONE, NOT SENT
-- **v4 = Affan's "watered down" note (via the Onyx hub): the graphics layer rebuilt, the approved cut untouched.**
-  `X:\Claude Projects\Exports\gypsytales-jalin-secret-is-love.yt.v4.mp4` (md5 3cc0e6d8c1b4186829b5954903601a8e = `outputs/...sample-yt.v4.mp4`),
-  38.455 s, 922 frames, native 23.976, −12.1 LUFS (0.1 LU off the −12 target; v3 was −12.4) / −1.4 dBTP, AAC 279 kbps. Proof sheet `outputs/...sample-yt.v4.proof-sheet.jpg`.
-  The v3 final sits beside it, untouched (`...yt.final.mp4`, md5 7217e628…). Every gate, the Opus read and the fix round: § BUILD LOG B8.
-- **The BEFORE/AFTER review still shows v3** (`review-ba.mp4`, md5 a01838d1…); it was not rebuilt for v4.
+## ▶ STATUS: resume here (2026-12-08, build session, Sonnet 5.5 xhigh): v5 DONE (sound only), NOT SENT
+- **v5 = Affan's "sfx are still cheap sounding despite having epidemic sound" (via the Onyx hub): the SOUND layer rebuilt, nothing else.**
+  `X:\Claude Projects\Exports\gypsytales-jalin-secret-is-love.yt.v5.mp4` (md5 0b2d6d6f9d4878b034cefd1be9494546 = `outputs/...sample-yt.v5.mp4`),
+  38.455 s, 922 frames, v4's video stream byte for byte, −12.0 LUFS / −1.4 dBTP, AAC 267 kbps. 10 cues (v4: 18), one family of crisp
+  swishes from a fresh Epidemic pull (Affan said "Yes, download them" in chat, 2026-12-08), each 19.1-21.3 dB under the voice beside it
+  (50 ms), 15.0-17.1 dB under the local voice peak, 23.6-28.4 LU under his loudness. Every gate PASS (cue_check, ASR 152/155, sync 0, picture 922/922 = v4): § BUILD LOG B9.
+- v4 (`...yt.v4.mp4`, md5 3cc0e6d8…) and the v3 final (`...yt.final.mp4`, md5 7217e628…) sit beside it, untouched.
+- **The BEFORE/AFTER review still shows v3** (`review-ba.mp4`, md5 a01838d1…); it waits for Affan's footage answer (hub, 12-07).
 - **Open for Affan. Item 1 blocks SENDING (not the build):**
-  1. Every v4 graphic is THEIR Short's footage (fights, his training, his portrait: work/v4/SOURCES.md); the BRIEF says their footage
+  1. Every v4/v5 graphic is THEIR Short's footage (fights, his training, his portrait: work/v4/SOURCES.md); the BRIEF says their footage
      needs his yes, and the beat-2 yes/no on it (item 4) is still open.
   2. An HQ fight-card poster: no network was allowed, so the frame-1 card is built from their Short's tale-of-the-tape (their f12).
   3. "UFC 234" was taken off the card (SEQUENCE.md: no year and no event number); the tab reads UFC. One word puts 234 back.
   4. Beat 2 (from v3): the episode has no fight inset there, so it plays as the episode shows it (B1).
-- Nothing was played, nothing went outward, no network, nothing committed.
+  5. v5 cue 7 sits on the HE WALKED AWAY label's own entrance (the kit calls its labels "stamps"; the hub's silent list names stamps).
+     One word makes it silent.
+- Nothing was played. The only network use was the approved Epidemic search + 8 downloads. Nothing went outward, nothing committed.
 
 ## Plan owners
 BRIEF.md (the what), SEQUENCE.md (the MAIN table is the contract), projects/_onyx-batch-2026-12-05/BUILD-COMMON.md (the how).
@@ -377,3 +381,67 @@ Opus found 0 blockers, 2 FIX, 3 MINOR:
 - **Cost:** the whole session now $51.92 = 2.36 % of the week, so v4 = about $24.24 (1.10 %) (session-cost.py, session 6ea63568, measured
   before the closing log edits and the advisor call).
 
+### B9. v5: the sound layer rebuilt (Affan 2026-12-07 "sfx are still cheap sounding despite having epidemic sound", via the Onyx hub; SOUND ONLY)
+- **Scope:** only the SFX changed. Picture, cut, captions and graphics are v4's: v5 carries v4's video stream byte for byte
+  (`-c:v copy`, video md5 ff3a18e5… in both). The kit's own v5 render matched v4 on 921 of 922 decoded frames, so per the advisor the
+  shipped file is v4's video + the v5 mix: `yt_mix.py`'s `yt/work/mix.wav` encoded the kit's way (AAC 320k, 48 kHz, -t 38.4551).
+  Kept for the record: `work/v5/<job>.sample-yt.v5.kit-render.mp4` (the kit's render), `...v5a.asr-fail.mp4` (see ASR below) and
+  `...v5b.pre-50ms.mp4` (before the 50 ms floor, see Level).
+- **Source:** a FRESH Epidemic search for this job (epidemic-sound connector), 8 WAVs in `sfx/epidemic/<take>/` (`sfx/epidemic/SOURCES.md`:
+  titles, ids). **Affan approved the downloads in chat on 2026-12-08 ("Yes, download them")**; the brief's no-network rule otherwise stands.
+  Rejected by title before download: impact, hit, boom, thud, sub, swell, riser, reverse cymbal, stinger, trailer, cinematic, scifi,
+  magic, and all foley. Four titles are the same takes as the Patrón set he approved, pulled fresh.
+- **Slices** (`yt/sound.py` -> `yt/sfx-v5/`, v4's `yt/sfx/` untouched; backup `work/v5/sound.v4.py`): each starts <= 0.14 s before its
+  crest (a short quarter-sine fade-in where the take rises slower), ends at crest + 0.20 s with a 0.13 s quarter-sine fade (the crisp recipe).
+  Measured (`sfx3_measure.py` method, -20 dB onset): attack 0.07-0.14 s, gone 0.04-0.16 s after the crest, tonal p90 11.2-12.6 (gate <= 13).
+
+| slice | take (Epidemic title) | attack | tail to -20 dB | tonal p90 |
+|---|---|---|---|---|
+| open-airy, scene-airy | Designed, Whoosh, Soft Airy | 0.09 / 0.14 | 0.14 / 0.14 | 11.7 / 11.4 |
+| scene-light | Swooshes, Whoosh, Designed, Swoosh, Light | 0.13 | 0.16 | 11.3 |
+| card-air | Swooshes, Whoosh, Designed, Generic, Air | 0.11 | 0.08 | 12.6 |
+| crisp-classic | Swooshes, Swish, Short, Classic, Noise, Filter, Dry | 0.08 | 0.14 | 11.2 |
+| cut-classic (cue 2) | the same Classic take, gone 60 ms after its crest | 0.08 | 0.04 | 11.1 |
+| tag-cloth | Fight, Cloth, Arm Whoosh, Clean | 0.07 | 0.04 | 11.3 |
+
+- **Cues: 10 (v4 had 18), one per graphic ENTRANCE, crest on the move's fastest frame** (`yt/build_spec.py`, backup `work/v5/build_spec.v4.py`;
+  plan `work/v5/SFX-PLAN.md`). Variety: 5 takes for 10 cues, none more than 3 times, never twice in a row.
+
+| # | crest | entrance | slice |
+|---|---|---|---|
+| 1 | 0.095 s (f2) | frame 1: the UFC card + the hook slide in (one event) | open-airy |
+| 2 | f113 | cut to the first-win cutaway (FIRST UFC WIN lands with it) | cut-classic |
+| 3 | f181 | the Adesanya vs Silva cutaway (its label lands with it) | scene-light |
+| 4 | f296 | the Silva trading card rises (ease-out: fastest on its first frame) | card-air |
+| 5 | f362 | the quote card opens | scene-airy |
+| 6 | f501 | the frame splits for the love montage | scene-light |
+| 7 | f659 | the HE WALKED AWAY label lands (the kit calls it a stamp; power4.in slam, fastest at its end) | tag-cloth |
+| 8 | f740 | the cold portrait cutaway | scene-airy |
+| 9 | f862 (on the cut; "So" starts 19 ms after it, hence the short tail) | the walk-off cutaway | cut-classic |
+| 10 | f897 | the octagon cutaway | scene-light |
+
+  Silent: the rim draw (f25, a fill), the quote's words and credit, the montage's inner cuts, the whip 6->7, the quote echo (f797),
+  every cut back to the face. The kit warns "hook card has no whoosh and no hit": deliberate, the opening is ONE scene swish.
+- **Level** (the `projects/shorts-cooked-not-your-fault/work/sfx3_build.py` method): each cue's peak 15 dB under the LOCAL voice peak
+  (+-1 s, cue_check's window) and never closer than 19 LU to his short-term loudness (K-weighted, 3 s at the crest); spread <= 3 LU.
+  **Plus (the advisor's final check): the cue's loudest 50 ms at least 19 dB under the voice's loudest 50 ms within +-1 s**, measured
+  as `yt/cue_check.py` does (BUILD-COMMON's reference reels: "loudest cue 19.6 dB under the voice beside it"; 19.1 for margin). The first
+  build met only the first two: five cues sat 17.1-18.9 dB under at 50 ms. Landed: 19.1-21.3 dB under at 50 ms (binding on cues 2, 5, 6,
+  7, 9), 15.0-17.1 dB under the local peak, 23.6-28.4 LU under; cues 3 and 10 trimmed 0.3 dB by the 3 LU spread cap. yt_mix gets
+  `gain_db` (-20.0 to -22.1 dB). On this limited voice the local peak is the global peak within 0.4 dB.
+- **v5 gates (the final file):**
+
+| Gate | Measured | File |
+|---|---|---|
+| Frames | 922 = 38.455 s, h264 24000/1001 (v4's stream); AAC 267 kbps (320k target) | ffprobe |
+| Loudness | −12.0 LUFS integrated, true peak −1.4 dBTP | ebur128 on the mp4 |
+| A/V sync | audio vs the base cut: xcorr lag 0 samples (corr 0.971); picture: 922/922 decoded frames identical to v4 | `work/v5/qc_sync_v5.py` |
+| Cues | PASS: 10 cues, crests within 3 ms of their events (cue 1: 15 ms), no LOUD, no WEAK, no gap; full band 19.1-21.3 dB / phone 13.8-20.0 dB under the voice's loudest 50 ms within 1 s (cue 1 sits ON the WEAK line in the phone band, −20.0: passes, level left at its 15 dB) | `yt/cue_check.py` (this job's copy of the chris-do `ig/cue_check.py` criteria) |
+| Shape, tone | attack <= 0.14 s, tail <= 0.16 s, tonal p90 <= 12.6 on every slice | `sfx3_measure.py` method |
+| ASR read-back | 152 of 155, the known two ("like" sliver, "at silver" heard as the caption's "Anderson Silva"). First pass 150: "This was" heard as "it wasn't": "This" starts 30 ms after the f113 cut and crisp-classic's 0.2 s tail sat on it (v4's failure again). Fix: cue 2 = cut-classic, the same take gone 60 ms after its crest; cue 9 ("So" 19 ms after its cut) got the same slice ON the cut | `work/cut/asr_v5.json` (earlier passes `work/v5/asr_v5a.json`, `asr_v5b.json`), `work/qc/asr_diff.py` |
+| Picture gates | carried over from v4 (same video stream): faces, labels, panels, safe zone, captions/lips | B8 |
+
+- **Delivered:** `X:\Claude Projects\Exports\gypsytales-jalin-secret-is-love.yt.v5.mp4` = `outputs/gypsytales-jalin-secret-is-love.sample-yt.v5.mp4`,
+  md5 **0b2d6d6f9d4878b034cefd1be9494546**. v4 and the v3 final are untouched.
+- **Cost:** the whole session now $66.38 = 3.02 % of the week, so v5 = about $14.46 (0.66 %) (session-cost.py, session 6ea63568, measured
+  before the closing log edits and the advisor call).

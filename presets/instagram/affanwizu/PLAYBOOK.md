@@ -26,6 +26,11 @@ First run 2026-09-19 (ABW6 · Sequence 18 → `projects/dowry-beggars`). The fas
 The creator hands over a **finished cut**. We return the same cut with captions, and touch nothing else.
 
 ## 1. Intake
+- **Read the sequence before trusting its name, every time, even one already delivered** (a rule since the second
+  repeat, 2026-12-08). He reuses tabs: "MJ Showed His Mother" held a new Urdu reel (11-08), and "Sequence 38" was re-cut
+  with a different take after its captions shipped (12-08). Run `sequence_reference.py` into a scratch folder and diff
+  `sequence.json` against the existing job. If it is the same, re-send the .srt. If it differs, open a NEW job named after
+  the source (`abw11-c1526-short`), never overwrite the delivered one.
 - Job name = the reel's topic, kebab-case (`never-insult-the-little-ones`), never the file name.
 - **Copy** the cut into `projects/<job>/raw/` (never move it). It must be the ONLY video in `raw/`,
   exported **without** captions, 9:16 (1080×1920; a 4K export renders the same look at 2×).

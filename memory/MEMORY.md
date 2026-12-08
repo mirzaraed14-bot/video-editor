@@ -97,7 +97,7 @@
 - [Subtle transitions](feedback-subtle-transitions.md) — Skool VSL: soft dissolves, no zoom transitions, no CTA push, head centred
 - [Scott IG: minimal format](feedback-scott-ig-minimal-format.md) — never invent a look; a code-built copy of a reel he picked is OK
 - [Reactions: fast, not perfect](feedback-reactions-fast-not-perfect.md) — one build, one review, one fix round, deliver
-- [Don't disturb his Premiere](feedback-dont-disturb-his-premiere.md) — never move his playhead; no parallel large-v3 ASR
+- [Don't disturb his Premiere](feedback-dont-disturb-his-premiere.md) — never move his playhead; no parallel large-v3 ASR; no write once he is in our delivered sequence, idle or not (12-08)
 - [YouTube Data API keys](reference-youtube-data-api-key.md) — one key per job (GTA watcher, AW research); metadata only, no downloads
 - [News Shorts get GPU priority](feedback-news-shorts-gpu-priority.md) — time-sensitive Shorts outrank research on gpu.lock; never kill
 - [AffanWiz: borrowed faces, Skool members](feedback-affanwiz-borrowed-faces.md) — goal = Skool members; borrowed faces carry the point; stats-backed ideas
@@ -140,3 +140,5 @@
 - [Tight cuts, retakes, zooms, music](feedback-tight-cuts-retakes-zooms-music.md) — 12-01: cut his failed retakes, 20/15 ms pads, ~10 hard-cut zooms/min, music OUT under every zoom
 - [GTA speculation: "reportedly" is enough](feedback-gta-speculation-reportedly.md) — theory videos: rumour beats in, on screen too, said "reportedly"; no hard fact-check on them (12-03)
 - [Faces never flashed out](feedback-faces-never-flashed-out.md) — no preset washes a face or whitens dark skin; skin organic, apart from the backdrop (12-03)
+- [Never ask to lift blocks](feedback-never-ask-to-lift-blocks.md) — YouTube/IG blocks are ours: hub probes + clears itself, a block never stops outreach at zero; never ask Affan to "lift" (12-08)
+- [No STOP jargon](feedback-no-stop-jargon.md) — never say "STOP 1/STOP 2" to him: "the raw cut" / "the full edit"; the pause after the raw cut stays (12-08)

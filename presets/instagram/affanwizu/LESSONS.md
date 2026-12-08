@@ -3,6 +3,12 @@
 Format: *lesson → change made → file*. Newest first. A lesson that repeats becomes a rule in
 `deep-talks-style.md` / `roman-urdu.md` / `PLAYBOOK.md`.
 
+## 2026-12-08 (2): "Sequence 38" again, a different cut (ABW11)
+- **Lesson:** a second "caps" on the same tab, hours after delivery, was a NEW cut: 18 clips of C1526 (38.55 s). The version delivered earlier had 15 clips of C1527. This is the second time a tab name hid another reel (MJ, 11-08).
+- **Change:** promoted to a PLAYBOOK § 1 rule. Read every sequence into a scratch folder and diff it against the job. If it differs, open a new job named after the source. The delivered `abw11-seq38-short` stays as it shipped.
+- **Also:** `codeswitch.json` hallucinated "tamkashan tariqe" over 9.6-30 s, and its prompt-led pass is not reliable on long English-heavy spans. Those 20 s were timed from the four ur/hi/en windows. HANGING on "underprivileged environment mai" came from long words, not missing ones, and splitting it 2+2 passed.
+- **File:** `projects/abw11-c1526-short/RUN.md`.
+
 ## 2026-12-08: a timeline gap read as "speech level" (ABW11 Sequence 38)
 - **Lesson:** `transcript_check.py` flagged SILENCE 30.50-38.32. A per-second check with `astats=reset=16000` printed about -31 dB there, which looked like dropped speech. But astats `reset` counts audio FRAMES, not samples, so those numbers were wrong. The GATE B command (`volumedetect` on 1 s spans) read **-91 dB**, which is digital silence. `sequence.json` confirmed it: no clip on any track from 30.53 to 38.32. It is a hole in his timeline, and the A2 music bed also ends at 30.53.
 - **Change:** measure gaps only with the PLAYBOOK GATE B `volumedetect` command. A span that is empty on every track gets a blank cue (`@30.53 |`). The hand-off names the hole in case he means to fill it.

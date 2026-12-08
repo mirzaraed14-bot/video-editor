@@ -1,6 +1,6 @@
 ---
 name: feedback-dont-disturb-his-premiere
-description: "Affan 2026-11-14: never move his playhead or switch his timeline while he edits in the same Premiere project; offline frames (offgrab.py) instead of window grabs, quietgate.py + QUIET-MODE gate writes on his idle time, no parallel large-v3 ASR (it crashed his Premiere)"
+description: "Affan 2026-11-14: never move his playhead or switch his timeline while he edits in the same Premiere project; offline frames (offgrab.py) instead of window grabs, quietgate.py + QUIET-MODE gate writes on his idle time, no parallel large-v3 ASR (it crashed his Premiere); 8 Dec: no write once he is in our delivered sequence, idle or not"
 metadata:
   node_type: memory
   type: feedback
@@ -20,5 +20,6 @@ When Affan edits in the same Premiere project as a Claude batch, nothing may mov
 **How to apply:**
 - Ask whether he is editing before a Premiere-heavy batch. While he is, create QUIET-MODE; delete it when he says he is not editing (as on 2026-11-14 evening).
 - Big rebuilds (re-lays) hold Premiere for minutes, so ask when they may run.
+- **An idle gap is not consent once he is in OUR sequence (8 Dec 2026, video 51).** A fix run that waited for idle took a 25 s gap while he was cutting the delivered GTA 51 and overwrote 4 of his V6 spots at the old times. Once a build is delivered, any later write first checks his active sequence: if it is the build's sequence, or its V1 count/end differ from the build, refuse and ask. A job-level HOLD file stops every write until he says go (model: projects/gta6-online-40-leak/premiere/drive51.py).
 
 Related: [[feedback-affan-exports-himself]], [[feedback-work-in-silence]].

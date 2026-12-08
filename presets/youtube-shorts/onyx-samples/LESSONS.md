@@ -967,3 +967,129 @@ Affan, verbatim: *"sfx are still cheap sounding despite having epidemic sound br
   - **Added:** a variety floor (one distinct take per two cues, ≤ 3 uses each, never back to back).
   - **Not his note:** the cue cuts (Rick 22 → 15, Megyn 30 → 18) and the silenced slams and strikes go further than what he named;
     they are flagged for his veto. → `projects/_onyx-batch-2026-12-05/BUILD-COMMON.md` § Sound.
+
+## 2026-12-08 · megynkelly-harry-whiskey v5, the SFX lock in practice: lesson -> change -> file
+- **Plan the download count from the cue count.** 18 entrance cues need 9 distinct takes (variety floor). After the trim, 4 of the 10
+  takes failed the tonal check, so the set fell short and two takes just over ~13 had to be used. -> Download at least cues / 2 + 50 %,
+  and measure the TRIMMED slices before the build. -> BUILD-COMMON § Sound; the job's `yt/sound.py`.
+- **The 19-20 dB level window is narrow.** A cloth flap at HP 150 Hz reads 1-5 dB lower on a phone than at full band, so no single
+  level puts it ≥ 19 dB under the voice and ≥ −20 dB on a phone. -> Per-take high-pass (500 Hz on cloth chips, 300 Hz on low-bodied
+  airy takes), and per-cue levels solved with cue_check's math. -> the job's `yt/sfx_levels.py` (`yt/sfx/levels.json`).
+  The cost: the 500 Hz cut raised one flap's tonality from 11.8 to 14.5. Equal RMS also put the shortest flap's PEAK 9.6 dB under the
+  voice, where the lock says ~15. Re-measure the INSTALLED slices, and check the peak as well as the RMS.
+- **A hiss gate on "frames free of SFX" moves when the cues move.** The identical voice bed read −60.6 under the old cues and −58.1
+  under the new ones, because the new cues cover the deepest pauses. -> Compare with the approved build on the frames free of SFX in
+  BOTH. -> the job's `yt/qa_gates.py`.
+- **A board photo landing is a PIN** under the lock, so it takes the cloth swish. That gives the chip size real work. -> the job's
+  `yt/build_spec.py`.
+
+## 2026-12-08 · prithvi-dan-lok-seat v3, "sfx are still cheap sounding": lesson -> change -> file
+- **Screen takes by measurement, never by title.** 7 of 15 fresh downloads whose titles passed the lock failed on the trimmed slice:
+  attack 0.22-0.42 s (soft airy, airy light, airy long) or tonal p90 13.2-16.0 / 38 % hiss above 6 kHz (soft long, office). -> Cut every
+  pass the crisp way, measure it, then pick. -> the job's `ig/sfx3_scan.py` (`ig/work/v3/scan/scan.json`).
+- **Calibrate against the set he approved.** "Swooshes, Swish, Short, Classic, Noise, Filter, Dry" (Epidemic 61fa6548) measures like the
+  Patron swish-classic (tonal 10.0 vs 10.3, loud part 0.14 s, 1.1 % above 6 kHz): a safe card take for any gold/IG look. -> RUN.md v3 W2.
+- **Crest on the measured fastest frame, not the keyframe start.** An ease-in eyelid or thread peaks late: v2's crests sat 0.2-0.24 s
+  early on g3, g7 and g7draw. -> Mean frame difference inside the graphic's region on the shipped picture. -> the job's `ig/sfx_v3_motion.py`.
+- **The lock's two level numbers conflict.** "Peak about 15 dB under the local voice peak" and "never closer than 19 LU" cannot both hold:
+  at -15 the 50 ms level crosses -19. The 19 LU floor wins; peaks land -14.4 to -21.0 (median about -18.5). -> Kit note for
+  BUILD-COMMON § Sound (not edited here): state the 50 ms floor as the binding number.
+- **Kit bug (not edited here):** BUILD-COMMON still says "no downloads" while § Sound asks for a fresh Epidemic pull per job. This job
+  asked Affan once and he said yes. -> The hub should reconcile the two lines in `projects/_onyx-batch-2026-12-05/BUILD-COMMON.md`.
+- **A sound-only fix ships with `-c:v copy`.** The video stream md5 equals v2's, so every picture gate and the Opus picture read carry
+  over and nothing is re-rendered. -> the job's `ig/sound_v3.py --mux`.
+
+## 2026-12-08 · tyso-sal-monopoly-puns v5, "sfx are still cheap sounding": lesson -> change -> file
+- **The lock's "19 LU" is the 50 ms measure, not a 3 s loudness.** The lock says copy the reference reels, whose loudest cue sits 19.6 dB
+  under the voice beside it (cue_check: 50 ms full band, pass <= -18). Read on a 3 s window, "never closer than 19 LU" never binds on a
+  0.2 s swish (it read 25.9-34 LU), and 4 cues shipped to the gate at 14.0-17.4 dB under the voice beside it. A fresh-eyes Sonnet check
+  caught it. -> A full-band ceiling of -19.5 dB per cue in the level method; the job's cue gate LOUD line moved from -8 to -18. -> the
+  job's `yt/levels.py`, `yt/qa.py` D.
+- **Level a stereo mix in stereo.** An `ffmpeg -ac 1` fold reads a dual-mono voice 3 dB hot against a wide swish, so every peak-set cue
+  landed ~3 dB low. -> Max-channel peak and BS.1770 summed-channel loudness. -> the job's `yt/levels.py`.
+- **...and check the phone band after levelling, inside the ceiling.** A phone is mono, so the 3 dB comes back there: cues where the voice
+  is loudest read WEAK (past -20). -> A phone floor that lifts toward -19 but never past the full ceiling. When a take's phone gap sits
+  more than ~1 dB under its full gap (the woodpole hook: -1.3), no gain holds both: swap the take (the swipe hook: -19.5 full, -19.1
+  phone). -> the job's `yt/levels.py`, `yt/sound.py`.
+- **Measure each stroke of a multi-stroke take.** The trousers cloth take "failed" at attack 0.45 s, measured across two strokes; its
+  second stroke cut alone is attack 0.105, tonal 10.6. That gave both name tags (back to back) a cloth swish with no new download.
+  7 of 15 title-passed downloads failed whole (repeats the prithvi lesson). -> the job's `yt/sound.py` SLICES (forced pre-crest).
+- **"Wind, short" whooshes measure 0.145-0.150 s attack**, just over the ~0.14 lock. -> A forced 0.13 s pre-crest keeps the body. -> same.
+- **Crest on the SHIPPED picture.** An MG scene behind a whip: the largest change after the whip's cut (cut + half a frame), not the MG
+  clip's own frames (G9 was a frame late). Ten staggered pops: the mean frame difference inside the graphic's rectangle (peak 0.27 s
+  after the first pop). -> the job's `yt/build_spec.py` EV.
+- **Gate repeats by SOURCE take.** Two slices of one take are one take; the build asserts and the cue gate compared slice names. -> Both
+  read `sfx/crisp/slices.json` src; the build also asserts the variety floor and the 3-use cap. -> `yt/build_spec.py`, `yt/qa.py`.
+- **A mux after a failed mix ships the OLD mix, and the cue gate still passes** (it reads the spec, not the export). A wrong job path
+  made `yt_mix.py` exit with a traceback and the next command muxed the stale `mix.wav`. -> Chain mix -> mux with `&&` and check that
+  `mix.wav` is newer than `spec.json`. -> RUN.md BUILD LOG v5.
+
+## 2026-12-08 · triggernometry-biggar-abolition v2, "watered down ... looks like the first draft": lesson -> change -> file
+(the job folder is `projects/triggernometry-biggar-abolition/`; every file below is in it unless a path says otherwise)
+- **A DOC card with `at` on its FIRST layer ships a 1-frame blurred plate.** The kit hides a layer until `at`, so `at` = shot start + 0.03 s
+  left frame f0 as the bare plate and the card slapped in on f0+1 (v6: frames 62, 727, 901). -> No `at` on a DOC shot's first layer (it is
+  present from frame 1, the cut is the entrance); `at` only for a later layer (here the 1833 Act on "abolish slavery"). -> the job's
+  `yt/build_spec.py`. Kit note (not edited): say so in the DOC section of the YT kit.
+- **The kit's stray-frame gate reads the overlay only.** Graphics baked into the PICTURE track (DOC, B stills, mg-*.mp4) are not seen by it.
+  -> A picture-track edge check: the luma step at f0 and at f0+1; a stray frame = two big steps in a row. It caught all 3 plates above and
+  nothing else. -> the job's `work/v2/stray_check.py`.
+- **Cutaway edges go ON a take joint, never a few frames before one.** Ending a cutaway 3-5 frames before a jump-cut joint left a 3-5 frame
+  sliver of a face take (164-169, 454-457). -> Edges moved onto the joints (169, 454). -> `yt/build_spec.py`.
+- **void-drop's shadow is a rectangle.** On a round or oval sprite (the Wedgwood medallion) it reads as a box. -> Cut the sprite to its oval
+  (fitEllipse on a LAB distance mask), bake a soft oval shadow into the sprite, shadow 0 in the drop. -> the job's `yt/v2_assets.py`.
+- **Offline world map:** `uv run --no-project --with "geopandas<1"` still ships Natural Earth 1:110m (removed in 1.0), so a lit-region map
+  needs no download. Country polygons -> one JSON, drawn per frame with a moving camera. -> `yt/v2_mapdata.py`, `yt/cards.py` map.
+- **build_ba copies to Exports under the SAME name** (`<job>.review-ba.mp4`), so a v2 review would overwrite v1's. -> `--no-copy`, then
+  copy by hand as `<job>.review-ba.v2.mp4`. Kit note (not edited): a version suffix in ba.json.
+- **(Superseded by the SFX lock below: those library swishes were replaced.) A swish picked by crest and tonality can still fail at its position.** 3 of 9 new slices failed cue_check (a bass-heavy card slide
+  −26.6 dB in the phone band; a flat-topped whoosh whose loudest 5 ms jumped 0.10 s with the sample alignment; two takes 1 dB short in
+  the phone band where the voice is loud). -> Judge each candidate AT ITS CUE POSITION with cue_check's own maths (gain, alignment,
+  local voice) before the mix; lift a WEAK cue toward −19.5 phone, capped at 13.5 dB under. -> the job's `work/v2/cue_sim.py`,
+  `work/v2/sfx_scan.py`.
+- **The native AAC encoder caps at about 256k on a centred voice, whatever the target** (M/S coding: 320k -> 248-254k, 384k -> 255-256k,
+  448k / 512k no more). `-aac_ms 0` lifts it (320k -> 325k, 448k -> 387k), but at 320k M/S-off quantization cost 0.6 dB of true peak
+  (−1.04 dBTP). -> `-aac_ms 0 -b:a 448k`: 387k, −1.7 dBTP. A sound-only remux keeps the video stream (`-c:v copy`). Kit note (not
+  edited): the YT kit's composite should encode the mix this way.
+- **A gate relaxed for one version must be put back.** v1 relaxed the job's bitrate gate to >= 250k; on v2 it passed a 255,134 b/s
+  build that misses the rule. -> back to >= 256,000 b/s on the letter. -> the job's `yt/qa_gates.py`.
+- **DOC `push` is a scale per SECOND, so a long cutaway grows a lot.** b01 at w 900, push 0.06 over 3.6 s ended ~1090 px wide, off both
+  frame edges (Opus v2 must-fix 1). -> End width = w x (1 + push x seconds) plus the tilt's bounding box, kept <= 960 (60 px margins);
+  w 820, push 0.035 measured 70 px clear on every frame. -> the job's `yt/build_spec.py`, measured by `work/v2/card_bbox.py`.
+- **A small archival source must never be pushed past its own pixels.** HMS Black Joke is 540 px wide; w 600 + push upscaled it soft
+  (Opus v2 must-fix 2). -> w 480, push 0.025: 488 -> 539 px over the shot, never above the source. -> `yt/build_spec.py`.
+- **A painting's crop can put a head in the top safe band.** The Orrery's top figure sat at y120 (Opus v2 minor). -> A FIT band of the
+  top 75 % over its own blur, fg_y 520: heads from y ~285. -> `yt/build_spec.py`.
+- **Kit bug, not edited: the review kit's credit line sits 20 px from the top** (Opus v2 minor 6; the rule is 60 px). -> reported, here.
+- **The batch's SFX lock binds every Onyx job, a v2 rebuild included.** The first v2 sound layer re-picked swishes from the shared
+  `assets/sfx/epidemic/` pool, with attacks up to 0.17-0.22 s and cues ~15 dB under the voice, which BUILD-COMMON § 2 Sound forbids
+  (the advisor caught it before export). -> Affan said yes to a fresh pull; 18 takes into the job's `sfx/epidemic/` (SOURCES.md).
+  -> Read BUILD-COMMON § Sound BEFORE choosing any sound on an Onyx job. -> `yt/sound_v12.py`, `yt/sfx-v12/`.
+- **Measure a fresh pull before slicing: about half fails.** 8 of 18 takes left: the long, wind, flap and flyby takes carry only -7 to
+  -33 dB of their energy in the phone band (300 Hz-6 kHz), two are tonal (p90 14.7-17.3). -> `work/v2/sfx_measure_v12.py`.
+- **Solve each cue's level at its position to the 19 LU floor, then read the phone band.** Setting the cue's loudest 50 ms at -19.5 dB
+  under the voice's loudest 50 ms within +-1 s put every phone gap at -14.0 to -18.6 (none WEAK), peaks 16-20 dB under the local voice
+  peak. One take that sat right at 0.11 s failed at 26.9 s (its loudest 5 ms jumped 38 ms with a 2.5 ms shift): solve at the position,
+  swap the take. -> `work/v2/cue_solve_v12.py` (-> `cue_solve_v12.txt`), gate `work/qa/cue_check_v13.txt`.
+- **A freeze is silent, so a cue moves to the next real entrance.** The quote's swish sat on the freeze-and-rack; it now crests on the
+  first red line's fastest rise frame (38.20 s). -> `yt/build_spec.py`.
+- **A FIT band's width is z0 x (1 + r x seconds) of the frame, so a band that starts near full width ends off both edges.** The
+  Orrery at z0 0.95, r 0.025 grew 1026 -> 1109 px and touched x 0 / 1079 from frame 333 (Opus v3 must-fix; a fix of the v2 read
+  made a new margin breach). -> Size every growing layer at its LAST frame: z0 0.82, r 0.015 = 892 -> 935 px, >= 72 px clear on all
+  98 frames. -> `yt/build_spec.py`, measured by `work/v2/band_edges.py` (column detail of a sharp band over its own blur).
+- **Re-measure every changed shot with a per-frame meter, not a first/last frame look.** Both size defects (Brookes, Orrery) were
+  invisible at the shot's first frame and only broke the margin rule in the last second of a slow push.
+- **Shrinking a band over its own blur exposes more blur, and YuNet can read a big blurred figure as one giant face.** With the Orrery
+  band narrowed, qa_gates' face detector found an 818x982 "face" at exactly its 0.70 threshold in the backdrop (v15: "no overlay over a
+  face" and "captions clear the lip" FAILED on that box). A detector false positive at its threshold, but the gate stays as written:
+  -> darken the FIT backdrop (bg_dim 0.5 -> 0.38), proved first by simulating 0.8x on the real frames (0 boxes on 49 frames). -> the
+  job's `yt/build_spec.py`, `work/v2/face_sim.py`, `work/v2/face_probe.py`.
+- **Measure the LAST frame of EVERY pushed card, not only the ones a reader flagged.** Opus caught Brookes and the Orrery growing off the
+  edges late in their push; the Commons stack (b03, two layers, a 7 % slap) did the same and nobody had measured it: its union reached x 31
+  and y 155 at f900, breaking the 200 px top band from f751 and the 60 px side margin from f824 (`work/qa/card_edges_v17.txt`). The overlay gate cannot see it (the card is picture, not
+  overlay). -> run `work/v2/card_edges.py <mp4> <label> f0 f1` (job folder) on every DOC / FIT shot before any read: min side margin >= 60, top >= 200,
+  bottom above the caption line, slap frames included. Fix here: b03 w 820 -> 700, max_h 560 -> 480, fg_y 590 (x >= 98, y 237-851, `work/qa/card_edges_v19.txt`).
+  -> the job's `yt/build_spec.py`, RUN.md § 8 v18 / v19.
+- **Kit note (not edited): qc_ba's frame-match checkpoint can tie.** Ours k = 900 sat on a slow push one frame before a cut: offsets -1 and
+  0 scored 10.00 vs 10.02 (two near-identical frames), so the check FAILED on a review that is in sync (offset 0 wins by ~3,000 at the
+  cuts 901 and 1028). -> the kit should break near-ties toward 0 or put checkpoints on frames that differ from their neighbours; until
+  then a FAIL there is proved with the same maths around the nearest cut: `work/v2/ba_sync_probe.py` (job folder).

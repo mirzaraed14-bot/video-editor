@@ -19,3 +19,13 @@ Loose only: DNEIZaUMqkj @universeforpotterheads, 7 Aug 2025, Gambon at Half-Bloo
 
 ## Ferrari story: nothing new beyond first pass.
 Not opened: grid tiles of Gambon+Radcliffe laughing at a premiere (BW4WzgUHQCd, 2017) and a Radcliffe/"last film" clip in "michael gambon funny".
+
+## Not run: WAITING ON THE IG PROBE (rebuilt from the helper's brief, 8 Dec ~02:00)
+These are the planned pass-2 loads left when the flag was set at load 16. Run them paced, read-only, only after the hub's GO.
+1. "radcliffe gambon laugh" (retry; load 16 hit the empty error page)
+2. "daniel radcliffe michael gambon"
+3. "gq michael gambon daniel radcliffe"
+4. "michael gambon prank tom felton"
+5. "michael gambon interview"
+6. "michael gambon jonathan ross"
+7. Re-read Felton's reel `Cj5wXJmA4JG` (likes, comments, views today)

@@ -1,10 +1,15 @@
 # BRIEF: tyso-sal-monopoly-puns (Onyx sample, a YES)
 
-## ▶ STATUS: resume here (2026-12-07, build session)
+## ▶ STATUS: resume here (2026-12-08, build session)
+- **v5 DONE, NOT SENT** (the SOUND layer rebuilt after Affan's "sfx are still cheap sounding", via the Onyx hub; picture = v4's, byte
+  for byte). Sample `X:\Claude Projects\Exports\tyso-sal-monopoly-puns.yt.v5.final.mp4` (md5 771c886456eea293635e8ee73d01c95b) and
+  review `X:\Claude Projects\Exports\tyso-sal-monopoly-puns.review-ba.v5.mp4` (md5 a2c851a7f41ee38bb64bc13bd451984a). v5 replaces
+  v4's 22 foley/hit cues with 16 crisp swishes from a fresh Epidemic set (`work/plan/sound-v5.md`; RUN.md BUILD LOG v5).
+### v4 (2026-12-07)
 - **v4 DONE, NOT SENT** (the graphics layer rebuilt after Affan's "watered down" note, via the Onyx hub). Sample
   `X:\Claude Projects\Exports\tyso-sal-monopoly-puns.yt.v4.final.mp4` (43.18 s, md5 d030bec22fb10b7d4343d925bb932a20) and review
   `X:\Claude Projects\Exports\tyso-sal-monopoly-puns.review-ba.v4.mp4` (72.17 s). v3a (`...yt.final.mp4`, `...review-ba.mp4`) kept, untouched.
-- v4 = the same cut, voice and captions + 2 full-screen MG scenes, 9 overlay props, the booking-photo VFX and 22 SFX cues
+- v4 = the same cut, voice and captions + 2 full-screen MG scenes, 9 overlay props, the booking-photo VFX and 22 SFX cues (v4's sound, replaced in v5)
   (`work/plan/graphics-v4.md`; RUN.md ▶ STATUS and BUILD LOG v4 V1-V8 have every step).
 - Open for Affan: Sal's laughing echo "the other day, yeah" (33.99-34.9 s) uncaptioned; "OR WAS THAT" vs "OR IS THAT"
   undecided (kept as built); Instagram vs YouTube look (YouTube by default).

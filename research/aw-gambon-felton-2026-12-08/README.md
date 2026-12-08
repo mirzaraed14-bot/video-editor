@@ -1,11 +1,21 @@
 # aw-gambon-felton (8 Dec 2026): Michael Gambon × Tom Felton, "the Ferrari take": research + TEXT SEQUENCE only
 
 ## ▶ STATUS: resume here (rewritten at every milestone)
-- **Stage (8 Dec ~01:55, machine clock):**
-  - `SEQUENCE.md` is final text.
-  - The Sonnet cold read is done ("ship after fixes"), and all 9 fixes are applied (list at the end of SEQUENCE.md).
-  - Next: the second ASR pass on the single-pass rows (running), then the final advisor call, then the hand-off.
+- **8 Dec 13:13 (machine clock): AFFAN PICKED THE 52.9 s CUT.** He typed "Build the 52.9 s cut" in this chat.
+  - Brief: `projects/gambon-felton-ferrari/BUILD-BRIEF.md`.
+  - Build session: gambon-felton-build (`local_e8ce1ae4-d184-4ce1-a3d8-b6760cd6326b`, Sonnet xhigh), STOP 1 = the raw cut in ABW11.
+  - The hub has been told.
+  - This research folder is closed. The build reads it but does not write here.
+- **Stage (8 Dec ~02:05, machine clock):**
+  - `SEQUENCE.md` is final.
+  - The checks are all done:
+    - the Sonnet cold read (9 fixes);
+    - the second ASR pass on every used line (it agrees; the "against/again" split was settled as "again?");
+    - the final advisor call (Fable; its fixes applied);
+    - a scoped Sonnet re-read (2 fixes applied).
   - Nothing is built, and nothing is in Premiere.
+  - Instagram pass 3 (after the hub's GO): 7 clean loads, no block, no new hit (`IG3.md`).
+  - **The sequence went to Affan ~02:15: he chooses the recommended cut or the lean one.**
 - **Recommended cut:** his sheet's order, trimmed to **52.89 s**:
   - the hook "do you have any idea how much they pay me per day";
   - the setup, with its pause tightened under a Draco cover;
@@ -21,18 +31,20 @@
   - Beat-7 quote: C 196.47-204.59.
   - Felton was 20 at HBP, not 17 (`FACTS.md`).
 - **Open:**
-  - **Instagram pass 2 is WAITING ON THE IG PROBE.** The hub probes at ~02:00. On its GO, run pass 2's 7 unrun searches (paced, read-only).
+  - Instagram: all planned loads are done (48 over 3 passes). 15 untitled "michael gambon interview" tiles were not opened.
   - Nothing has been heard by ear (we work silent).
   - The real Gambon stills for rows 9-10 are a build-step source.
   - At the build, row 5 needs its split edit: picture out at A 26.69, audio out at 26.75, and row 6's picture in at A 178.32.
-- **Advisor:** this session's .jsonl reads `"advisorModel":"claude-fable-5-2"`. The first call (~01:30) was to commit to his sheet, trimmed. The final call is next.
+- **Advisor:** this session's .jsonl reads `"advisorModel":"claude-fable-5-2"`.
+  - First call (~01:30): commit to his sheet, trimmed.
+  - Final call (~02:00): cover slots, the winner's length (39 s), face-cam cards, hard edges, a scoped re-read. All of it is applied.
 
 ## Files
 - `SEQUENCE.md`: **the deliverable**: both cuts, hooks and orders compared, defaults, gate statement, prediction.
 - `SEQUENCE-words.txt`: every span exactly as `tools/words_span.py` printed it.
 - `VARIANTS.md`: the beat bank before the advisor call.
 - `TEARDOWN.md`: the winners of this story (1.76M Fabian, 1.2M dns, the whisper half at ~300K, sibling proof).
-- `IG.md` and `IG2.md`: Instagram passes 1 and 2.
+- `IG.md`, `IG2.md` and `IG3.md`: Instagram passes 1, 2 and 3.
 - `FACTS.md`: the G5 web check (Codex) and ages.
 - `anchor/sheet_anchor.jpg`: the anchor test, top row Prince ×2 and Felton; bottom row Gambon, Radcliffe, and the press-conference SD (fail).
 - `api/`: YouTube Data API reads (lane `aw-gambon`, 25 of 25 searches used).

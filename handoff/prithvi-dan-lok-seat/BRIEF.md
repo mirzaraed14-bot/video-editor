@@ -1,7 +1,11 @@
 # BRIEF: prithvi-dan-lok-seat (Onyx sample, a DIRECT LEAD: sample first, no permission email)
 
-## ▶ STATUS: resume here (2026-12-07, build session local_c603df32)
-- **v2 DONE (Affan's "watered down" note): delivered next to v1, NOT sent.** `X:\Claude Projects\Exports\prithvi-dan-lok-seat.ig.v2.final.mp4`
+## ▶ STATUS: resume here (2026-12-08, build session local_c603df32)
+- **v3 DONE (Affan's "sfx are still cheap sounding"): the SOUND LAYER rebuilt, delivered next to v1 and v2, NOT sent.**
+  `X:\Claude Projects\Exports\prithvi-dan-lok-seat.ig.v3.final.mp4` (md5 411073a7...): v2's picture stream copied byte for byte + a
+  new mix: 21 crisp swishes (entrances only) from a fresh Epidemic pull for this job (`sfx/epidemic-v3/`), three sizes (cloth chip /
+  light airy card / longer airy scene), each on its move's measured fastest frame, 20 dB under the voice. Log: RUN.md "v3 BUILD LOG".
+- **(12-07) v2 DONE (Affan's "watered down" note): delivered next to v1, NOT sent.** `X:\Claude Projects\Exports\prithvi-dan-lok-seat.ig.v2.final.mp4`
   (= `outputs/prithvi-dan-lok-seat.sample-ig.v2.final.mp4`, md5 e035468b...): the v1 cut, voice and captions + the graphics layer below
   ("v2 storyboard, AS BUILT", 8 groups, 22 SFX cues). Gates all PASS; Opus cold read 0 / 0 / 3 minor (caption blink fixed). Proof sheet
   `outputs/prithvi-dan-lok-seat.sample-ig.v2.proof.jpg`. Log: RUN.md ▶ STATUS + "v2 BUILD LOG".

@@ -1,0 +1,30 @@
+---
+name: feedback-never-ask-to-lift-blocks
+description: "Never ask Affan to \"lift\"/\"clear\" a YouTube or Instagram block; the system handles blocks itself and work never stops at zero"
+metadata:
+  node_type: memory
+  type: feedback
+  originSessionId: 4f6ff510-e01c-4ae4-a5c4-8388b194173e
+  modified: 2026-12-08T08:22:50.762Z
+---
+
+Affan, 2026-12-08, after outreach drafted ZERO cold emails on 12-07 because `frames` refused to run while `youtube.BLOCKED` existed:
+"you have to figure this out ... we wasted our whole damn day ... when will I say not to lift the block ... I don't even know what
+these YouTube blocks are ... You've made this up yourself".
+
+**Why:** he never owned the block flags. The original lock.sh design (2026-10-14) said the MAIN SESSION removes the flag after one
+spaced probe answers normally. Over time sessions turned that into "Affan probes, Affan says clear it", which made him a bottleneck
+for a mechanism he doesn't know, and a stuck flag silently killed a whole day of outreach.
+
+**How to apply:**
+- Never ask Affan to lift, clear or probe a block. Never write "needs your clear it" in a report.
+- **When a flag appears:**
+  - The hub waits a cool-down (about an hour), runs ONE spaced probe itself (yt-dlp `--skip-download --print title` on a known
+    video via pace.sh), and on a normal answer renames the flag to `.cleared-<date>` with the probe noted.
+  - If the probe fails, wait and try again later.
+  - If a safety check refuses the clear, say so once, plainly, as a permission question.
+- **A block never stops a run at zero.** Do every step that doesn't need the blocked platform.
+  - The outreach `frames` check reads i.ytimg.com thumbnails, not the video player.
+  - DONE 12-08 on his "yes make the change": `yt_api_screen.py frames` no longer stops on the yt-dlp flag, only on 3 refusals
+    from i.ytimg.com. The daily task's SKILL.md step 3 says the same.
+- Related: [[feedback-criteria-have-holes]] (API out = keep going in Chrome), [[feedback-build-dont-block-on-questions]].

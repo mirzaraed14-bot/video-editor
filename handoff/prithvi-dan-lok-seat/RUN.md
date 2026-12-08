@@ -1,7 +1,13 @@
 # RUN: prithvi-dan-lok-seat
 
-## ▶ STATUS: resume here (2026-12-07, **v2 DONE: delivered next to v1, NOT sent**; build session local_c603df32, Sonnet 5.5 xhigh)
-- **v2 (Affan's "watered down" note, via the Onyx hub): the graphics layer rebuilt; the cut, voice and captions are v1's.**
+## ▶ STATUS: resume here (2026-12-08, **v3 DONE: the sound layer rebuilt, delivered next to v1 and v2, NOT sent**; build session local_c603df32, Sonnet 5.5)
+- **v3 (Affan's "sfx are still cheap sounding", via the Onyx hub): the SFX layer + mix only; the picture is v2's video stream, copied.**
+  `outputs/prithvi-dan-lok-seat.sample-ig.v3.final.mp4` = `X:\Claude Projects\Exports\prithvi-dan-lok-seat.ig.v3.final.mp4`
+  (md5 411073a7481608b7647256a64a77b7a5). 21 cues (entrances only) from a fresh Epidemic pull for this job (Affan's yes 12-08,
+  `sfx/epidemic-v3/`), 9 crisp slices of 8 takes in three sizes (cloth chip / light airy card / longer airy scene), each crest on its
+  move's measured fastest frame, 20 dB under the voice beside it. Every gate PASS. Log: "v3 BUILD LOG" (end).
+- v2 untouched: `X:\Claude Projects\Exports\prithvi-dan-lok-seat.ig.v2.final.mp4` (md5 e035468b5fac67e54e3735abb9e60afc); its log below.
+- **(12-07) v2 (Affan's "watered down" note, via the Onyx hub): the graphics layer rebuilt; the cut, voice and captions are v1's.**
   `outputs/prithvi-dan-lok-seat.sample-ig.v2.final.mp4` = `X:\Claude Projects\Exports\prithvi-dan-lok-seat.ig.v2.final.mp4`
   (md5 e035468b5fac67e54e3735abb9e60afc). 51.48 s, 1543 frames at 29.97, -12.1 LUFS / -2.1 dBTP, AAC 264k. 8 graphic groups (BRIEF.md
   "v2 storyboard, AS BUILT"), 22 SFX cues. Proof sheet `outputs/prithvi-dan-lok-seat.sample-ig.v2.proof.jpg`. Log: "v2 BUILD LOG" (end).
@@ -342,3 +348,68 @@ one base y1028), the window, the face tracker, the hook card. v1's files are unt
   joint 2 both sides, the last frame), looked at.
 - Cost: the session now reads $36.95 = 1.68 % of the week (`python workflows/session-cost.py --job prithvi-dan-lok-seat --quiet`,
   session 30f82121), so v2 = about $15.47 = 0.70 %; the closing advisor call is not in the figure.
+
+## v3 BUILD LOG (2026-12-08): Affan's "sfx are still cheap sounding" -> the SOUND LAYER rebuilt, the picture untouched
+Relayed by the Onyx hub (local_c15be84c) on 12-07: "sfx are still cheap sounding despite having epidemic sound brh wth". The hub's reading:
+v2's takes all came from the shared `assets/sfx/epidemic/` pool (rf-deep-drawer, rf-lowmid-thick, the cx/cd3 whooshes) and one cue sat on a
+non-entrance (g4fill, "the seats fill"); the batch brief now carries the full Onyx sound lock (BUILD-COMMON § 2 Sound). Sound only: the
+picture, cut, captions and graphics are v2's.
+### W1. Source: a fresh Epidemic pull for this job (Affan's yes in this session, 2026-12-08)
+- BUILD-COMMON still says "no downloads"; the new Sound lock asks for a fresh Epidemic pull. Asked Affan once: yes. 15 WAVs (96 kHz,
+  15 MB) via the epidemic-sound connector into `sfx/epidemic-v3/` (`MANIFEST.tsv` = name, Epidemic id, title). Titles screened before
+  download (no impact / hit / boom / thud / sub / swell / riser / reversed / stinger / trailer / cinematic / scifi / magic, no foley).
+  Searches: "swish short soft", "cloth swish fast", "swoosh airy short light", "whoosh soft short", plus similar-to the approved Skool
+  scene/chip takes.
+- Calibration (never placed): `sfx3_measure.py` on the Patron set he approved (pt2-*, yt/sfx/s1-s6) and the Skool crisp swishes: tonal p90
+  10.3-12.8, > 6 kHz mostly <= 5 %, loud part 0.13-0.29 s.
+### W2. Takes: measured, then picked (`ig/sfx3_scan.py` -> `ig/work/v3/scan/scan.json`)
+- Every pass of every file cut the crisp way (onset -> crest + 0.20 s, 4 ms fade-in, last 0.13 s quarter-sine) and measured.
+- Kept, 9 slices from 8 takes, three sizes:
+  | size | slice | Epidemic title (id) | attack | tonal p90 | > 6 kHz |
+  |---|---|---|---|---|---|
+  | chip (cloth) | cl-jacket-p0 | Cloth, Movement, Jacket, Sports Gear, Fast, Single (b4c664b4) | 0.060 | 12.3 | 1.8 % |
+  | chip (cloth) | cl-throw-p0 | Cloth, Handle, Shorts, Throw (ec69ae2b) | 0.125 | 12.6 | 3.4 % |
+  | chip (cloth) | cl-grab-p0 | Cloth, Handle, Grab, Fast (7b34345f) | 0.105 | 11.0 | 3.2 % |
+  | chip (cloth) | cl-soft02-p0 | Whoosh, Soft, Short 02 (e62847da, a cloth flap) | 0.040 | 11.9 | 0.0 % |
+  | card (light airy) | ai-classic-p0 | Swooshes, Swish, Short, Classic, Noise, Filter, Dry (61fa6548) | 0.125 | 10.0 | 1.1 % |
+  | card (light airy) | wi-windcool02-p2 | Swooshes, Whoosh, WInd, Cool, Short 02 (0dd68a32), pass 2 | 0.125 | 11.2 | 0.8 % |
+  | scene (longer airy) | wi-windcool02-p3 | the same file, pass 3 | 0.115 | 10.2 | 0.4 % |
+  | scene (longer airy) | wi-organicsoft-p1 | Swooshes, Whoosh, Organic, Wind, Soft, Short (808aa0f8), pass 1 | 0.160 | 11.4 | 0.6 % |
+  | scene (longer airy) | wi-windsoft01-p1 | Swooshes, Whoosh, Wind, Soft, Short 01 (7bb9a5be), pass 1 | 0.160 | 12.2 | 0.1 % |
+  ai-classic measures like the Patron "swish-classic" he approved (crest 0.18, loud 0.14 s, 1.1 % > 6 kHz, tonal 10.0 vs 10.3). Two scene
+  passes attack in 0.16 s (the lock's "~0.14"; the approved Skool scene-8 is 0.16).
+- Downloaded, NOT used (measured out): ai-softairy and wi-airylight01 / wi-airylong03 (attack 0.22-0.42 s), ai-office02 (tonal 14.1 and
+  38 % hiss above 6 kHz), ai-softlong01 / ai-softlong02 / cl-soft03 (tonal 13.2-16.0).
+### W3. Cues: entrances only, crest on the fastest frame (`ig/sfx_v3_motion.py` -> `ig/work/v3/crests.json`; `ig/sound_v3.py`)
+- 21 cues = v2's 22 minus g4fill (the seats filling: a fill, silent). Silent as before: the light sweep, the colour turns (DAN LOK going
+  gold, the seat going gold), the card ticks, the threads stopping short, the ring pulse on "happened" (it would also sit on the hard out),
+  every exit and the dissolves back to his face.
+- The crest of each cue = the move's fastest frame MEASURED on the shipped picture (mean frame difference inside the graphic's region),
+  or the easing's fastest point where the motion is too small to measure (g1 underline 0.08 s, g4me 0.10, g7seat 0.08, g7draw = mid-way of
+  its ease-in-out at 41.69, g8 0.03, g8me 0.07). Moved from v2 by the measurement: g3 (the eyelid opening is an ease-in: 8.76, v2 8.52),
+  g7 (the threads: 37.96, v2 37.75), g7draw (41.69, v2 41.55).
+- Sizes: chip = g1, g3tag, g4empty, g4me, g5me, g5four, g5dan, g7seat, g8me; card = g4, g5label, g6, c1, c2, c3, g8; scene = g2, g3, g5,
+  g7, g7draw. No take twice in a row; crests >= 0.25 s apart.
+- Level: each cue placed so its loudest 50 ms sits 20 dB under the voice's loudest 50 ms within 1 s (`TARGET`, the lock: never closer than
+  19 LU). The lock's other number, "peak about 15 dB under the LOCAL voice peak", lands at -14.4 to -21.0 (median about -18.5): at -15 the
+  50 ms level would cross -19, so the 19 LU floor wins.
+### W4. Gates on the v3 final
+| gate | result |
+|---|---|
+| picture untouched | the video stream is COPIED from the v2 final: stream md5 v2 = v3 = e50f83747a11dd02376cdbc9642f8632, so v2's picture gates (V4) and the Opus picture read (V5) hold as they are |
+| frames / runtime | 1543 frames at 30000/1001, video and audio 51.4848 s, both start at 0.000 |
+| loudness / true peak | -12.1 LUFS integrated, -2.2 dBTP, LRA 2.9 (ebur128 on the final) |
+| AAC | 48 kHz, 262.7 kbps |
+| cue check (`ig/cue_check_v3.py`) | every cue -19.9 to -20.1 dB vs the voice beside it; the whole SFX bus at its loudest -19.9 (PASS <= -19); phone band -17.5 to -24.3, none weak (< -28) |
+| tonal / shape | every slice tonal p90 10.0-12.6, attack 0.04-0.16 s, gone 0.20 s after its crest (W2) |
+| joints / end | no cue spans joint 1 (22.256) or joint 2 (44.945); the voice track is v2's (same file + 25 ms end fade): joints and the hard out on "happened" unchanged |
+| no clipped / masked word | faster-whisper large-v3 read-back of the v3 final under `lock.sh gpu` (`work/asr/phaseB_v3_mix.json`): prompt pass every word of the cut (178; "PEÑA" read as "Pena"), start / joint 1 / joint 2 / end slices word for word as v2; the plain pass drops the "you know" at 3.85 s (no cue within 2.5 s of it: whisper's filler habit, the prompt pass reads it) and adds the same trailing "and" as v1/v2 |
+### W5. Delivered (v1 and v2 untouched next to it)
+- `outputs/prithvi-dan-lok-seat.sample-ig.v3.final.mp4` = `X:\Claude Projects\Exports\prithvi-dan-lok-seat.ig.v3.final.mp4`, md5 equal
+  (411073a7481608b7647256a64a77b7a5). Re-checked after: v2 both copies e035468b5fac67e54e3735abb9e60afc, v1 both copies
+  83f45552269feb75b52467bf93689312.
+- No new Opus read: the picture is v2's stream byte for byte and v2's Opus read covered it; the sound is measured (W4).
+- Re-run v3: `bash ig/run.sh sfx3_scan.py` -> `bash ig/run.sh sfx_v3_motion.py` -> `bash ig/run.sh sound_v3.py --mux` ->
+  `python -X utf8 ig/cue_check_v3.py`.
+- Cost: the session now reads $43.29 = 1.97 % of the week (`python workflows/session-cost.py --job prithvi-dan-lok-seat --quiet`,
+  session 30f82121), so v3 = about $6.34 = 0.29 %.

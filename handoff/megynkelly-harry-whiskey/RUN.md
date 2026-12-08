@@ -1,39 +1,44 @@
 # RUN: megynkelly-harry-whiskey
 
-## ▶ STATUS: resume here (2026-12-07, build session, Sonnet 5.5 xhigh) — v5 PICTURE FINAL; SFX LAYER ON HOLD; NOT SENT; v4 kept next to it
-- **Asked (Affan via the Onyx hub, 2026-12-07: "these shorts all look so watered down"):** only the graphics layer was rebuilt to the Scott
-  Clary level. The approved cut (lines, order, 54.25 s), captions, voice and mix chain are v4's. Plan + catalog pass: `BRIEF.md`
-  § "Catalog pass + graphics v2". Full record: § B6 below.
-- **The v5 picture is final.** That includes the last fix, the REPLAY chip moved up so it clears William's card
-  (`yt/cards.py` s15, `blit(... 90 + w/2 - 40*(1-p), 91 ...)`), checked on f1460 / f1475.
-  - Sample: `outputs/megynkelly-harry-whiskey.sample-yt.v5.mp4`, md5 d700a1f47e45ef6778d493fe2b44cc44.
-  - Specs: 54.254 s, 1626 frames, 1080x1920, 30000/1001, AAC 321k, −12.0 LUFS / −1.5 dBTP, 206 MB.
-  - Gates: `work/qa/gates_v5.txt` ALL PASS and `work/qa/cue_check_v5.txt` PASS on this build.
-- **The SFX layer is ON HOLD. Do NOT ship this build's sound.** Its 30 cues are the OLD layer, from the shared `assets/sfx/epidemic` pool:
-  impacts, thuds, a stamp. That is exactly what the Onyx SFX lock bans (`projects/_onyx-batch-2026-12-05/BUILD-COMMON.md` § Sound;
-  Affan 12-07: "sfx are still cheap sounding despite having epidemic sound").
-  - The lock needs a fresh Epidemic set for this job. Its HOLD line says the downloads wait for Affan's OWN yes, relayed by the hub;
-    a hub message alone does not lift his "no downloads of any kind".
-  - Ten Epidemic swish takes were downloaded at 16:16-16:17 into `sfx/epidemic/` (titles and ids: `sfx/epidemic/TAKES.tsv`). That was
-    on the hub's message, before this session read the HOLD (BUILD-COMMON.md was written 16:15). They are UNUSED.
-  - On Affan's yes: run the drafted lock layer (`yt/sound.py` + the 18 entrance cues in `yt/build_spec.py`, § B7 below), then
-    `yt_build ... v5 --skip picture,overlay`, cue_check, the gates, and the Exports copies.
-  - On a no: the takes stay where they are, unused and NOT deleted. Deleting them needs a separate yes from Affan (the hub, 12-07).
-    The layer stays pending. Install only on Affan's own words, relayed by the hub or said in this job's chat.
-- **Exports copies are STALE:** `X:\Claude Projects\Exports\megynkelly-harry-whiskey.yt.v5.mp4` (md5 1a468c91..., the pre-chip build)
-  and `...review-ba.v5.mp4` (md5 5f43c6d6...). Re-copy both only after the SFX layer lands.
-  - The v5 review (`review-ba/v5/`) keeps the kit's sound palette exactly as it is. Affan picked it on 11-27, after calling the
-    swish-only review sounds "cheap sounding and no variety" (`kit/before-after/KIT.md`). The 12-07 sample lock does not cover it
-    (the hub, 12-07, third message).
-    - It is stale: it shows the pre-chip-fix sample. It also plays the sample's own audio, so rebuild it only after the sample's
-      sound is final.
+## ▶ STATUS: resume here (2026-12-08, build session, Sonnet 5.5 xhigh) — v5 EXPORTED (graphics v2 + the SFX lock); NOT SENT; v4 kept next to it
+- **Asked:**
+  - Affan via the Onyx hub, 2026-12-07: "these shorts all look so watered down". Only the graphics layer was rebuilt; the cut, captions
+    and voice are v4's (§ B6).
+  - Then, on the sound: "sfx are still cheap sounding despite having epidemic sound" (§ B7).
+  - Then, in this job's chat, 2026-12-08: "complete the damn export". I READ that as his go-ahead for the lock layer. It is his own
+    words in the job chat, but not an explicit yes to the takes, and the hub's last message was still re-checking the swish-only rule.
+    **Revert path:** the old 30-cue layer is kept as `yt/sound_v5pre.py`, `yt/build_spec_v5pre.py` and `yt/sfx_v5pre/`. Restore
+    those three, then run `python yt/build_spec.py` and `yt_build ... v5 --skip picture,overlay`: one mix pass.
+- **v5 sample (exported):** `X:\Claude Projects\Exports\megynkelly-harry-whiskey.yt.v5.mp4` = `outputs/megynkelly-harry-whiskey.sample-yt.v5.mp4`
+  (md5 99d11ab75048d325efa4f9bc29df001d, equal).
+  - Specs: 54.254 s, 1626 frames, 1080x1920, 30000/1001, AAC 322k, -12.1 LUFS / -1.4 dBTP, 206 MB.
+- **v5 review (exported):** `X:\Claude Projects\Exports\megynkelly-harry-whiskey.review-ba.v5.mp4` = `review-ba/v5/megynkelly-harry-whiskey.review-ba.mp4`
+  (md5 fb6bcbe0b71889e648135cf43b77207d, equal).
+  - The kit's own sound palette, unchanged: Affan's 11-27 pick, outside the sample lock (the hub, 12-07). `qc_ba.py` ALL PASS
+    (`work/qa/qc_ba_v5.txt`).
+- **Sound = the Onyx SFX lock (§ B7, § B8):**
+  - 18 cues, one per graphic entrance, from 9 distinct takes out of this job's own fresh Epidemic set (`sfx/epidemic/TAKES.tsv`). Each
+    take is used at most 3 times and never twice in a row.
+  - Each cue sits 19.5 to 19.5 dB under the voice beside it, and -19.9 to -18.4 dB on a phone.
+  - `work/qa/cue_check_v5.txt` PASS.
+  - The old 30-cue layer is kept as `yt/sound_v5pre.py`, `yt/build_spec_v5pre.py` and `yt/sfx_v5pre/`.
+- **Gates:** `work/qa/gates_v5.txt` ALL PASS. The hiss rule is now taken against v4 on the frames free of SFX in both builds: -58.4
+  vs v4 -58.5 dBFS, a +0.00 dB difference (§ B8).
 - **The v4 files are untouched** and still carry their names: `outputs/...sample-yt.final.mp4`, `review-ba/...review-ba.mp4` (+ its ba.json and
-  ba-report.json), and the two Exports copies (md5 ca9a7931... / 71dd7aa0...). Which one ships is Affan's call.
+  ba-report.json), and the two Exports copies (md5 ca9a7931... / 71dd7aa0...). Which one ships is Affan's call; v5 is NOT promoted
+  to `.final`.
 - **Open for Affan:**
   - The photo credits must go in the description (CC BY / BY-SA): see § B6 "Credits".
   - The bar chart (EVERYONE LISTENING vs PRINCE HARRY) is an opinion graphic with no numbers on it.
   - The Mixkit toast clip was not fetched (the download was refused); that beat is drawn.
   - The 48 px floor: font size or cap height? The hook's line 1 and the watermark pass by font size, not by caps (§ B6).
+  - The SFX layer: three takes sit over the ~13 tonal line as installed: scene-c 13.2 (used twice), scene-d 14.0 (once), and
+    chip-b 14.5 (twice). chip-b measured 11.8 at the 150 Hz high-pass, but the 500 Hz high-pass it needed for the phone raised its
+    tonality (§ B8).
+  - The first cue to listen to is KATE'S PIN, 37.58 s. Every cue sits 19.5 dB under the voice beside it (50 ms RMS), but by PEAK
+    against the voice's peak the cues run 9.6-17.5 dB under. Kate's pin (chip-b, a very short cloth flap) is at 9.6; the lock says
+    about 15.
+  - The lock cut the cues from 30 to 18 and silenced the slams and strikes. The hub flagged this for his veto.
   - Still open from v4:
     - "100 MILS READY?" is unverified by ear.
     - "IN UKRAINE" is captioned plain, as her words, never on a card.
@@ -311,7 +316,7 @@ work/qa/: ASR slice reads, proxy sheets, PROXY_joint_frames.png · work/phaseA/:
     - THE STORY, ANIMATED 34.44-43.12
     - PAYOFF: THE DOG BOWL 45.99-48.08
 
-### B7. The SFX lock (2026-12-07, ON HOLD for Affan's own yes)
+### B7. The SFX lock (2026-12-07, ON HOLD for Affan's own yes) — SUPERSEDED by § B8 (the installed 9-take layer)
 - **Why:** the hub relayed Affan on the finished samples: "sfx are still cheap sounding despite having epidemic sound brh wth". The fix is
   the Onyx SFX lock, `projects/_onyx-batch-2026-12-05/BUILD-COMMON.md` § Sound. v5's 30 cues come from the shared pool, and the
   lock bans several of them: `hook-hit` (an impact), `stamp` (a thud), double swishes, and cues on fills, drains, strikes and shoves.
@@ -389,3 +394,45 @@ work/qa/: ASR slice reads, proxy sheets, PROXY_joint_frames.png · work/phaseA/:
     - a kit change, an off switch (Affan's or the kit owner's call);
     - or a second mix over a SOUND-FREE review, which this kit cannot render.
   - The review in `review-ba/v5/` is also stale: it shows the pre-chip-fix sample. Not rebuilt.
+
+### B8. The SFX lock, installed and exported (2026-12-08, on Affan's "complete the damn export")
+- **Installed:** `yt/lock-sfx-draft/apply_lock_sfx.py` installed the draft from § B7. The old layer is kept as `yt/*_v5pre*`.
+- **Variety floor** (added to BUILD-COMMON § Sound by the hub after the draft): one distinct take per two cues, ≤ 3 uses each.
+  - The 6-take draft failed it: two takes were used 6 times each.
+  - v2 uses 9 takes:
+    - `chip-a`: Whoosh, Soft, Short 02
+    - `chip-b`: Cloth, Flap, Whoosh, Soft, Short, Multiple
+    - `card-a`: Designed, Whoosh, Soft Airy
+    - `scene-a`: Swooshes, Whoosh, Short, Wide Noise, Dry
+    - `card-b`: Swooshes, Whoosh, Designed, Swoosh, Light
+    - `card-c`: Swooshes, Whoosh, Airy, Light 01
+    - `scene-b`: Swooshes, Whoosh, Airy, Long 03
+    - `scene-c`: Swooshes, Whoosh, Airy, Long 02
+    - `scene-d`: Swooshes, Whoosh, Airy, Long 04
+  - Sizes come from the measured body after the trim, not the file title: chip 0.03-0.04 s, card 0.16-0.20 s, scene 0.24-0.28 s.
+  - Tonal p90 on the INSTALLED slices (`yt/sfx/*.wav`, `sfx3_measure.py`):
+    - card-c 10.3, card-b 11.0, scene-b 11.5, card-a 11.7 (300 Hz), scene-a 12.2 (300 Hz), chip-a 13.0 (500 Hz);
+    - over the ~13 line: scene-c 13.2, scene-d 14.0, chip-b 14.5 (500 Hz; 11.8 at 150 Hz).
+  - Left out: Swooshes, Whoosh, Softs, at 16.7 / 16.8 on both of its swishes.
+- **The board tiles are PINS.** Meghan, Kate and Harry pinning to the photo board get the cloth swish (the lock: "a cloth swish when a
+  chip, pin or tag lands"). This is what lets 9 takes cover the 18 cues.
+- **Level:** `yt/sfx_levels.py` solves each cue's level with cue_check's own math and writes `yt/sfx/levels.json`.
+  - Target: 19.5 dB under the voice beside it, inside the 19-20 window.
+  - It must also read ≥ −20 dB in the phone band.
+  - The low-bodied takes could not satisfy both at HP 150 Hz, so they get a steeper high-pass: 500 Hz on the two cloth chips, 300 Hz on
+    card-a / scene-a.
+  - The first lock build (6 takes, flat 15 dB under) read 16.0-22.8 dB under with 6 WEAK cues.
+- **Hiss gate:** v4 measured −60.9 on its own SFX-free frames, the pre-lock v5 build −60.6, and the lock build −58.1. Different cues cover different
+  pauses: the new cues sit over the deepest ones. On the frames free of SFX in BOTH builds, the audio is identical to v4.
+  `yt/qa_gates.py` now judges there.
+- **Checks:** gates ALL PASS; cue_check PASS (18 cues, loudest -19.5 dB vs the voice); qc_ba ALL PASS on the rebuilt
+  review. The ASR read-back was NOT re-run: the voice is v4's, and every cue is ≥ 19 dB under it.
+- **Peak vs level:** the solver equalises the 50 ms RMS reading. By PEAK against the voice's peak (`under` in `yt/spec.json`) the
+  cues run 9.6-17.5 dB under. The very short cloth flaps need the most peak to read the same:
+  - Kate's pin, chip-b: 9.6
+  - Harry's pin, chip-a: 12.2
+  - the bowl drop: 12.4
+  - REPLAY: 12.5
+  - THIS MORNING: 12.7
+  Named for Affan's ear, not rebuilt.
+- **Exports:** the sample md5 99d11ab75048d325efa4f9bc29df001d and the review md5 fb6bcbe0b71889e648135cf43b77207d were re-copied over the stale v5 copies. The v4 copies are untouched.

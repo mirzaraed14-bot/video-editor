@@ -200,3 +200,13 @@ Two related traps from the same job:
 ## 2026-12-05 · @affancuts C1531 reel, 60 fps final
 - **A QA pass window counted in FRAMES changes meaning at 60 fps.** The job's `ig/work/check/sync_seen.py` allows 0 to +1 frames (set at 30 fps), so the final printed CHECK on 4-5 captions that were on screen sooner than on the approved 30 fps check. Judge it in milliseconds, and give the 60 fps QA new log names so the check's stay.
 - **The Browser pane does not play a local mp4 from `file://`** (a still snapshot only). To play a delivered file here: a small localhost server with byte ranges, started with `preview_start` from a temporary `.claude/launch.json` entry; remove both afterwards.
+
+## 2026-12-08 · Shell heredocs (AW gambon-felton-build and the AW hub, the same day)
+- **An unquoted bash heredoc (`<<EOF`) turns a doubled backslash into one before Python sees it,** so `'\\'` arrives as `'\'`; and a path like `Exports\Neverland` inside a Python string is read as the `\N` escape (a unicodeescape SyntaxError; the hub hit it twice on 8 Dec, once in a quoted heredoc, because a single backslash before N is an escape in Python anyway). Quote the delimiter (`<<'EOF'`), build backslashes with `chr(92)`, use forward slashes, or write the .py with the Write tool and run it.
+
+## 2026-12-08 · AW gambon-felton full edit (the Speed + MJ engine fork; logged by the AW hub)
+- **Overlay speed below 1 with flow in-betweens needs a source frame AFTER the last one sampled.** At 0.42x over a 28-frame source, stage A died at f843. Rule: speed <= (n_src - 2) / (slot_s * src_fps). Clamp the speed before the render, or pull one more source frame.
+- **`build/zoom_layers.json` (the finish.py centres) must exist before the fx taps run,** or they fail with `zoom_layers None`. Order: centers, then taps.
+- **The E05 eye-line demo hook hard-coded cut frame 452.** Every job builds its own hook on its own cut frame (here 43.150 s). Never reuse the demo's number.
+- **A forked `win/deliver.sh` defaulted to Final Renders.** Fixed in this job: it delivers to `X:\Claude Projects\Exports\` only, refuses to overwrite, and proves the copy with sha256. Fork from `projects/gambon-felton-ferrari/win/`, not older kits.
+- **`sfx_transitions` is a hand list and missed a cover entrance (18.017),** so v1 shipped one picture entrance with no sound (memory `feedback-sfx-on-every-graphic`). The QA gate should check that every entrance into a new picture has a cue in `sfx_transitions` or `sfx_extra`.

@@ -8,6 +8,7 @@
   Same events as v3, new takes (cd2-whoosh-airy-short x4, mg-zoom-airy, pi-short-wide-dry, mg-whoosh-dry x2), crest ON each
   event, phone-band levels (cuts -21, graphics -23, peak cap -14 vs the local voice peak); the NEVERLAND label shares the leak cue.
 - The .mov finals are UNCHANGED (v3 audio). Re-mux the new mix into them only on his word.
+- Title + tags for YouTube (8 Dec): `TITLE-AND-TAGS.md`. Pick "Neverland Wasn't For His Kids 🥹", 5 alternates, 18 tags.
 
 ### v3 FINAL (8 Dec 00:00)
 **FINAL delivered (v3).** His review (7 Dec, chat): "pull paris's face down a lil in the shots thats it just give it to me after that".
