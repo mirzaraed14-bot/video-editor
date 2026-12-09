@@ -1,0 +1,861 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "HP8wUAC-LLxv4-r3SYDSIAigoCM",
+  "nextPageToken": "Z2V0X3JhbmtlZF9zdHJlYW1zLS1Dc01CQ0lBRUZSZTMwVGdhdUFFS3N3RUkyRjhRZ0FRWUJ5S29BZnVuUk1LTXhIMUdlaDZPa2RpblRTLXNJMXhKajRHaU9jV055dEpDTnBkcXBjaXVrQTQta2lpa0VFb1U0R1QwSmQ0M2I4alVqQ1hRd01fbWJiOUVEMjlsa0pGUWxXeUpVM2RQQUlVdzF2NmtKZzZHbHhnVFZCSXhnTlROS29JM0lxeEpCdk13cGkwRHFLSGJXVUlWc0ktRUVRZmNtdXFPa0lVSVRCN21OSXE4aXlISmUwYUdXd014b1NtaVlJODFpVU4zSFk0SmhHQ01QUW9MYVV1WnhONXFSRmJrVS1JakFSQVpFZ1VJaGlBWUFCSUZDS2dnR0FBU0JRaUpJQmdBRWdVSWlDQVlBQklGQ01BZ0dBQVNCd2lGSUJBWkdBRVNCUWlISUJnQUVnVUl1eUFZQUZBQVdBRQ==",
+  "pageInfo": {
+    "totalResults": 25,
+    "resultsPerPage": 25
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "XryaUJwvKLxGYaDCP62xRihTWSA",
+      "id": "Ugzw7OX_bGXcCXM8x7B4AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "5Oddj5Fqz7z57-kcUCnK1lapVcA",
+          "id": "Ugzw7OX_bGXcCXM8x7B4AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "Honestly, I admire MJ for raising such very well mannered children. Hats off..",
+            "textOriginal": "Honestly, I admire MJ for raising such very well mannered children. Hats off..",
+            "authorDisplayName": "@wizfari",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/iBPd4QLCX_mCqe2_dhdYjeoVCxZK5TCwGtiUJcv_tWHc655Q2swQWGtr5NMhUqpRYeP_zqgkPQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@wizfari",
+            "authorChannelId": {
+              "value": "UChc_WbAJ3ap1HfGYHzVldoA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 126,
+            "publishedAt": "2026-05-15T12:00:15Z",
+            "updatedAt": "2026-05-15T12:00:15Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "HYxn0sD1TI_LCF__5eKmBji2Gw8",
+      "id": "UgwCv4qyzwLxaxGwo-R4AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "w99b2-4sf-OKkaVgnsHNigvds00",
+          "id": "UgwCv4qyzwLxaxGwo-R4AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "I can't get over how grown up she is now. I still remember that little girl crying at Michael Jackson's funeral. Man, time flies.",
+            "textOriginal": "I can't get over how grown up she is now. I still remember that little girl crying at Michael Jackson's funeral. Man, time flies.",
+            "authorDisplayName": "@jaym5118",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mrBfA4P211evo3ppHw987DGb-en_4em-_MqWq-Nobc4B0=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@jaym5118",
+            "authorChannelId": {
+              "value": "UCMdec_6XXjV42Dy2WC6ipSw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1584,
+            "publishedAt": "2026-04-28T19:39:17Z",
+            "updatedAt": "2026-04-28T19:39:17Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 15,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "PUzrfhqgw04FzD9sIAimd97kScc",
+      "id": "UgyZkLW6mQHszdvihN54AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "P0mktTW3TDeLE5VS8QLlY0yglAM",
+          "id": "UgyZkLW6mQHszdvihN54AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "Her eyes are sooooo beautiful ❤",
+            "textOriginal": "Her eyes are sooooo beautiful ❤",
+            "authorDisplayName": "@ashleymichelle7523",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l3nJvIvDJE5NT0ZX9d32J0hCL3tJDR1AdCbUx8qMFwIn1j60kCPuW6QfBFjZOjjh96Tw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@ashleymichelle7523",
+            "authorChannelId": {
+              "value": "UCIlZcQi1ChbuQXlUVAU96Fg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2196,
+            "publishedAt": "2026-03-12T22:03:16Z",
+            "updatedAt": "2026-03-12T22:03:16Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 30,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "-JWzDGyGOzaE2IX9MtiDvD851c8",
+      "id": "UgyYE3j6A9nxPVmDdgx4AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "up6C99Navm07eIO_f8DRRIX3ODg",
+          "id": "UgyYE3j6A9nxPVmDdgx4AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "Love and light is exactly what the biopic transmits",
+            "textOriginal": "Love and light is exactly what the biopic transmits",
+            "authorDisplayName": "@annabellejanssen249",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nLP4LcrST1TDWvzii3HM_iNdmQM_Uq5GQz1v3V9hE=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@annabellejanssen249",
+            "authorChannelId": {
+              "value": "UCi7890rtqzygxQHK2Ox6ckg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1371,
+            "publishedAt": "2026-04-25T12:17:03Z",
+            "updatedAt": "2026-04-25T12:17:03Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 48,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "XUQKIVuUfzC30rh7ImVXRf3-4tM",
+      "id": "UgxV7USjxJywjPvP8314AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "F6DoGSMadrpcWt3idvUWB6jdQcI",
+          "id": "UgxV7USjxJywjPvP8314AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "Good to see her healthy, sober... She feels like she found a safe place.",
+            "textOriginal": "Good to see her healthy, sober... She feels like she found a safe place.",
+            "authorDisplayName": "@alifc1082",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/Bgdblh-uMuDM7JXt6_7F0RjZvAR0Qkn4HjG4FWdpNbEdCjShzEPQPqW67RYYyfHC1vN6LSL9m5g=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@alifc1082",
+            "authorChannelId": {
+              "value": "UCh5849_w8NA1_OSYwE1WyuQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 102,
+            "publishedAt": "2026-04-28T18:45:27Z",
+            "updatedAt": "2026-04-28T18:45:27Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "3kW7sI0YOR-Cxiciybl0JcWG_7E",
+      "id": "UgzfFpjT5StChe8ZljR4AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "ViHbwZ0T4OwVKm-8p4b6l22EPz8",
+          "id": "UgzfFpjT5StChe8ZljR4AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "She is so beautiful❤",
+            "textOriginal": "She is so beautiful❤",
+            "authorDisplayName": "@GraciasKashona-r2w",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lTjWu-3Nr3rnVWW3pjtTt92B02C81EFsYtH532LAAnVfdL_xLvCVos3GLgui6Fba6opw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@GraciasKashona-r2w",
+            "authorChannelId": {
+              "value": "UCv8_VuM7qnyg0bvlGJtLnCQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 708,
+            "publishedAt": "2026-03-12T22:15:57Z",
+            "updatedAt": "2026-03-12T22:15:57Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "sKTe1b_PKKy5PxH3VPV4FqyZjUA",
+      "id": "UgylF_tFCy1HOX9Ldzp4AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "eioSnsvb-yYzgF90sgVp2L86GmQ",
+          "id": "UgylF_tFCy1HOX9Ldzp4AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "She is so right, her father was pure “love and light” and I hope the biopic shows that more than his artistic or commercial success. I don’t trust Hollywood though, they are part of those who destroyed him.",
+            "textOriginal": "She is so right, her father was pure “love and light” and I hope the biopic shows that more than his artistic or commercial success. I don’t trust Hollywood though, they are part of those who destroyed him.",
+            "authorDisplayName": "@globalcitizenn",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l7Pk6cOWXmxq4KjQ5ZncAAwk-zZTchsE8KYF5yGHg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@globalcitizenn",
+            "authorChannelId": {
+              "value": "UC-EuxIrKD8hE3nGXH-cY8QQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 621,
+            "publishedAt": "2026-03-14T10:29:12Z",
+            "updatedAt": "2026-03-14T10:29:12Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 27,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "xPI7-a8L1n2jDRkk6y_UMr9WQAs",
+      "id": "UgwEVbvFcGt7V4TqjnF4AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "vD7boVsp66xnaFBVF1NyizqtmE0",
+          "id": "UgwEVbvFcGt7V4TqjnF4AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "What a beautiful woman she's grown up to be. Good for her!!",
+            "textOriginal": "What a beautiful woman she's grown up to be. Good for her!!",
+            "authorDisplayName": "@sherylhyatt3065",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/XV7vZJz2hxtBK0uKjH5eEerkdr8BqYdCmAeGrtouGo7tUkYoMjnlIINRtt0hbIWP3W0YGsyenA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@sherylhyatt3065",
+            "authorChannelId": {
+              "value": "UC4FaIXVpBK5xXk6XjKqBRbw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 372,
+            "publishedAt": "2026-03-12T18:42:22Z",
+            "updatedAt": "2026-03-12T18:42:22Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "GUm0qavmFsplL285muKqkESZ1ok",
+      "id": "Ugzc6TCh21FRyOahRYd4AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "QEMuPHWZ3P7620JitKB17_lMk2o",
+          "id": "Ugzc6TCh21FRyOahRYd4AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "She turned out great, all the trauma those children endured. Whether they like the movie or not, it’s great that they get to see how many billions of us loved that man. He will always be an icon",
+            "textOriginal": "She turned out great, all the trauma those children endured. Whether they like the movie or not, it’s great that they get to see how many billions of us loved that man. He will always be an icon",
+            "authorDisplayName": "@denisarussell7964",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/VyahHypT9jlemV2JTxr955hIA7QD-0xaAc7go-CP6TezvyY8sljeX8D_goA2xnrW1WC_3LIYXNw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@denisarussell7964",
+            "authorChannelId": {
+              "value": "UCcvF-Tk7omD7RpohVm0BTMw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 14,
+            "publishedAt": "2026-05-12T15:06:49Z",
+            "updatedAt": "2026-05-12T15:06:49Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "UpsqhCAJ8smW7qbqYB-x87pAKrA",
+      "id": "UgyHZCwtgzqGePjMsBx4AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "2N8CNqhc49D2nnlOgfaBquyGFZc",
+          "id": "UgyHZCwtgzqGePjMsBx4AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "Gorgeous\nI know Michael Jackson loved her so much",
+            "textOriginal": "Gorgeous\nI know Michael Jackson loved her so much",
+            "authorDisplayName": "@miakarakaki4062",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kfHXwSMSruCE05oWehjDGYBhsEhP056erw3Ge4RNE=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@miakarakaki4062",
+            "authorChannelId": {
+              "value": "UCUf7PTXZRM8MAMDfvB9vLhw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 10,
+            "publishedAt": "2026-06-26T06:09:21Z",
+            "updatedAt": "2026-06-26T06:09:21Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "N7GZ80SPxSMwQLUX4wf9RCVs8fQ",
+      "id": "Ugwv8D8W8D_Vac39yoZ4AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "bNTFHogLVye8DEO5XaoCvNHXdJA",
+          "id": "Ugwv8D8W8D_Vac39yoZ4AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "Beautiful girl and I love the way she always so loyal to her father's memory.",
+            "textOriginal": "Beautiful girl and I love the way she always so loyal to her father's memory.",
+            "authorDisplayName": "@dianesilva1078",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lHZV-Si-QNrESS0QLRDYHEPKAJzoy9XZ5doKE0YQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@dianesilva1078",
+            "authorChannelId": {
+              "value": "UCK_vI-yHG9z8vOiRsX9H2eg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 220,
+            "publishedAt": "2026-04-27T21:40:26Z",
+            "updatedAt": "2026-04-27T21:40:26Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 14,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "ml4WOw_Pj5W0TyjNSMA_p0V8eeU",
+      "id": "Ugxkqlcz-niPNqJvxx54AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "oo2Ko1Mc59EVLkxT93tHQz4H9kI",
+          "id": "Ugxkqlcz-niPNqJvxx54AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "Good thing is that MJ's children are focusing more on creating their own identity, not just getting trapped in people's sentimental pressure of being just like their dad",
+            "textOriginal": "Good thing is that MJ's children are focusing more on creating their own identity, not just getting trapped in people's sentimental pressure of being just like their dad",
+            "authorDisplayName": "@prathasha-m5",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lRyZkwPw0x7IAtIsr3h8RD7OLQiMj64AT9z9wg5IdKOvALoEa8EA9SKI35G023QyLAFA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@prathasha-m5",
+            "authorChannelId": {
+              "value": "UCOMLrL4VX9jHWQ0EOcKYFCw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 11,
+            "publishedAt": "2026-05-01T06:12:08Z",
+            "updatedAt": "2026-05-01T06:12:08Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "t9uUDVKkkDGdpLqCA53wK8XTdr8",
+      "id": "UgzqTB_z2bN94lB-rSl4AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "LGbb1aaCgf9g9IVGda8GLl7yZzk",
+          "id": "UgzqTB_z2bN94lB-rSl4AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "She is very pretty.",
+            "textOriginal": "She is very pretty.",
+            "authorDisplayName": "@GhettoGirlChoice",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/-up4G9OwppqY0OX6pX6u150Puix569fAolP6ZT_r2tg5m6_vptfHrK-nOSnY35sKHZt8WrC8=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@GhettoGirlChoice",
+            "authorChannelId": {
+              "value": "UCQ0IcF2oih9rjq12LxBAi6A"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 226,
+            "publishedAt": "2026-03-15T21:05:19Z",
+            "updatedAt": "2026-03-15T21:05:19Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "vv4yBFayTgZeRPY131vFgDD4lJw",
+      "id": "Ugyn5yhkvV7UME7pQ0F4AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "9NT_TCUMM8eDnrtWYViquGmq770",
+          "id": "Ugyn5yhkvV7UME7pQ0F4AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "She’s so gorgeous",
+            "textOriginal": "She’s so gorgeous",
+            "authorDisplayName": "@nemospodcast",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/YDAY5nU4lF8tSkKHkPfLQJlyzafb1jvdUeZY7tbAiXiabLp46gDdWWYCwAG8cG0xm_nnIuGYkg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@nemospodcast",
+            "authorChannelId": {
+              "value": "UCOO7oM0iTLT9tSexLWeAt4g"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 66,
+            "publishedAt": "2026-04-13T04:56:36Z",
+            "updatedAt": "2026-04-13T04:56:36Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "aSNvs-RJ4XFXjPkGXIoGQn7FwpY",
+      "id": "UgxsPzL98v4Hueg2V9t4AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "gZ8wojJGWFBRtnbyxG1As7J_r7A",
+          "id": "UgxsPzL98v4Hueg2V9t4AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "Paris you look like you in a good place in your life. Stay strong, healthy and love yourself always God bless you Amen 🙏 ❤️ ♥️",
+            "textOriginal": "Paris you look like you in a good place in your life. Stay strong, healthy and love yourself always God bless you Amen 🙏 ❤️ ♥️",
+            "authorDisplayName": "@carmennunez1405",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nspOsTSamNj0y-PPtCxi_dLjrzu6MKDPux2Xcl3-cqoi3a3KTrnVdMRxc3I3eEbQVJnQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@carmennunez1405",
+            "authorChannelId": {
+              "value": "UCGDtLSfGDjBDXU_jHTFGtgQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 9,
+            "publishedAt": "2026-05-24T16:00:50Z",
+            "updatedAt": "2026-05-24T16:00:50Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "PhNVDj1rZLz4QLupJXz-uaJzk0w",
+      "id": "UgyRb3N_kSSWx0LJFEV4AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "YAqZzhhyZJx1zWUBlK2NrylLLDY",
+          "id": "UgyRb3N_kSSWx0LJFEV4AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "i love paris she is such a sweet heart.",
+            "textOriginal": "i love paris she is such a sweet heart.",
+            "authorDisplayName": "@rebstalk108",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nBiBza47xrVI22HQqbI5vVMSjOKCrypMV0wpODLhDTVe4Nl2G7EKpFmagMA2FW4bucAg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@rebstalk108",
+            "authorChannelId": {
+              "value": "UCffnyzDLud2z4yYUWNPQO_g"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 3,
+            "publishedAt": "2026-06-18T16:04:12Z",
+            "updatedAt": "2026-06-18T16:04:12Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Co2VyZMLTikMEzTk2E-Q5JxYWnQ",
+      "id": "Ugy2lfRzHuYtduXomyd4AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "bzLML6ORYEREFqHlXeLFGnBuoMc",
+          "id": "Ugy2lfRzHuYtduXomyd4AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "Love and light ❤️ said perfectly Paris!",
+            "textOriginal": "Love and light ❤️ said perfectly Paris!",
+            "authorDisplayName": "@chelsalulu",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/BmbILnLKAWeJkHD-rFDZPt12ZRrSYiGgEbeNHU9hiI4y9eWp3CfvfvS65rwK9ndka-e5nF9k5Q=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@chelsalulu",
+            "authorChannelId": {
+              "value": "UC79DZo-6knQfpban55t9SAg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 9,
+            "publishedAt": "2026-04-27T15:56:29Z",
+            "updatedAt": "2026-04-27T15:56:29Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "DtWplviT6lw_XHUI_iuuPE-ag_w",
+      "id": "Ugwwvd17MgkEL1x3zxt4AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "XfkxDhlbQFByqgl3kZq3MoZ3IAw",
+          "id": "Ugwwvd17MgkEL1x3zxt4AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "Blessings to you and your sobriety.  Those who loved your Dad extend that to you and only want to see you thrive and well.  You look great here...stay strong.❤",
+            "textOriginal": "Blessings to you and your sobriety.  Those who loved your Dad extend that to you and only want to see you thrive and well.  You look great here...stay strong.❤",
+            "authorDisplayName": "@jacquelynn2051",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l-NMqfJAxnF36xJK7ngZ4Zh7ZNUeHEsYptOk484KDflXs=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@jacquelynn2051",
+            "authorChannelId": {
+              "value": "UCVewvNgGnRr4GeuQdpMORaQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 13,
+            "publishedAt": "2026-05-03T21:33:22Z",
+            "updatedAt": "2026-05-03T21:33:22Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "B_x4C4mCRa5ykkB4s_-u37ll898",
+      "id": "UgyMRLJ6qRMJUUUS9sZ4AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "c8FXV1eDLEVpnTDtto_x9z62S6o",
+          "id": "UgyMRLJ6qRMJUUUS9sZ4AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "She is a very beautiful young lady💜",
+            "textOriginal": "She is a very beautiful young lady💜",
+            "authorDisplayName": "@tiamoyocarnathan5060",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/8x_Td7yaEVNOKqHAysQrRqIQF31-Z8e4MFYeY-0YkOnk7Yxjalt50HguJDHp27lJFyPVu2i9CQw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@tiamoyocarnathan5060",
+            "authorChannelId": {
+              "value": "UCD3wEuen_mrfWWu7AYxAySA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 3,
+            "publishedAt": "2026-07-20T01:26:01Z",
+            "updatedAt": "2026-07-20T01:26:01Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "RbKwNirs6CjkgHO-HIh6c6-2lgI",
+      "id": "UgxQuaE84MHb2O-bl8J4AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "JbpyodP17Q5CA3qckWBJUqZ9D0s",
+          "id": "UgxQuaE84MHb2O-bl8J4AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "Her new song is awesome! It’s called “Zombies in love”.. all her music is wonderful. MJ lives on in his children.",
+            "textOriginal": "Her new song is awesome! It’s called “Zombies in love”.. all her music is wonderful. MJ lives on in his children.",
+            "authorDisplayName": "@globalcitizenn",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l7Pk6cOWXmxq4KjQ5ZncAAwk-zZTchsE8KYF5yGHg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@globalcitizenn",
+            "authorChannelId": {
+              "value": "UC-EuxIrKD8hE3nGXH-cY8QQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 164,
+            "publishedAt": "2026-03-14T10:27:26Z",
+            "updatedAt": "2026-03-14T10:27:26Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 4,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "dIe6c2qQKw0D3kWdanINLeoRtk0",
+      "id": "UgypIMKur7pIO7q5sY94AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "ifO5hKEU9hvtZoMGy-JWO1oh9Js",
+          "id": "UgypIMKur7pIO7q5sY94AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "What a beautiful young woman she's become. I remember watching her at her father's memorial service as a little girl. She's so well spoken so smart and super articulate..her father would be proud. She answered three words when asked about her father. \"Love and light\". That tells me all I need to know about that man. ❤",
+            "textOriginal": "What a beautiful young woman she's become. I remember watching her at her father's memorial service as a little girl. She's so well spoken so smart and super articulate..her father would be proud. She answered three words when asked about her father. \"Love and light\". That tells me all I need to know about that man. ❤",
+            "authorDisplayName": "@25matrik1",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kBaLKHgYOV8Uyysf7zywS7hDHzAkrPWzxtIuRy_UWHFRIUUAzOaUonVlmd6QtmclGU0w=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@25matrik1",
+            "authorChannelId": {
+              "value": "UCyGGL42mtooQ4qDPHABOLgw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-06-15T19:51:44Z",
+            "updatedAt": "2026-06-15T19:51:44Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "-4nmJNRbNyR7KEKALSroJ_zEoKk",
+      "id": "UgyDZ0-55c4AnO9hmit4AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "og_s80_-QVkSLXmkZU-9jsJMTds",
+          "id": "UgyDZ0-55c4AnO9hmit4AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "Im exited for the Michael movie!!",
+            "textOriginal": "Im exited for the Michael movie!!",
+            "authorDisplayName": "@MyNameIsVicoter",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/jJdDuEsbpIU3IK_cSAFrSgNEUX84K3IKcSQmilFYNQqwox_MZgFx3udX4KA1-_J2LRj4JXm3=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@MyNameIsVicoter",
+            "authorChannelId": {
+              "value": "UCw3WqQLksf--SQwXvRII-4Q"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 123,
+            "publishedAt": "2026-03-12T18:09:35Z",
+            "updatedAt": "2026-03-12T18:09:35Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 15,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "OflBI7AnkKIVlWxcXJCrpufLgzw",
+      "id": "UgwCL1SBrGwIzlEmNEJ4AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "dcUNpSoyYtQQIF0ZHGltgTNIA4A",
+          "id": "UgwCL1SBrGwIzlEmNEJ4AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "Damn those eyes !? 😵\u200d💫",
+            "textOriginal": "Damn those eyes !? 😵\u200d💫",
+            "authorDisplayName": "@themafia3119",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/N9YOdK-cs9j0hW--5zsb7EbPoRRoRSJocliUuRJJ3LZLg380veLa62TBK-XM00r-6uJRjIJOPA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@themafia3119",
+            "authorChannelId": {
+              "value": "UCn2FZbER0OHmDdEZbOUp8rw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 48,
+            "publishedAt": "2026-04-16T07:49:12Z",
+            "updatedAt": "2026-04-16T07:49:12Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "gDXGMfVuQR1bz7R8gXGbLLdj_e8",
+      "id": "UgysHsshAkKMqtWK7tV4AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "zfzWTkoBgnjkhcadc9bfI_hsJ5o",
+          "id": "UgysHsshAkKMqtWK7tV4AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "She is beautiful!",
+            "textOriginal": "She is beautiful!",
+            "authorDisplayName": "@jenniferhonohan4278",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nQPHf01P3ENX453l-sSzUW8Nn81qiHkFqDlgmYR_E=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@jenniferhonohan4278",
+            "authorChannelId": {
+              "value": "UCzGVFVH8LB1nkylpdnHySiQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 8,
+            "publishedAt": "2026-05-03T18:55:25Z",
+            "updatedAt": "2026-05-03T18:55:25Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "h9za_zQrTpHSr-YUZYKfUKWiyWo",
+      "id": "UgyPQ14jvx55F1KjERt4AaABAg",
+      "snippet": {
+        "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+        "videoId": "dxKk0NF96Lk",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "hRWZxPQtXKRRRGGzgbxMfa8nzuY",
+          "id": "UgyPQ14jvx55F1KjERt4AaABAg",
+          "snippet": {
+            "channelId": "UCdtXPiqI2cLorKaPrfpKc4g",
+            "videoId": "dxKk0NF96Lk",
+            "textDisplay": "I remember seeing her with her Dad and brothers at a theatre in London over 20 years ago. She was 7 years old! I can still see that little girl in this grown (beautiful!) woman's face - oh how time flies!",
+            "textOriginal": "I remember seeing her with her Dad and brothers at a theatre in London over 20 years ago. She was 7 years old! I can still see that little girl in this grown (beautiful!) woman's face - oh how time flies!",
+            "authorDisplayName": "@Trading101ProftbleTrdngSmplfid",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/vDC9-8lE8C9_UUPH1TcuIzHS7yS30A0Oeq-BAoboi0hTJ1h8iFlWw9J6l80AfwymQ-O25AIrH1o=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Trading101ProftbleTrdngSmplfid",
+            "authorChannelId": {
+              "value": "UCS-euO6rIhYkaKZ6gnJ6jng"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-05-05T20:25:30Z",
+            "updatedAt": "2026-05-05T20:25:30Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    }
+  ]
+}

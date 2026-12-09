@@ -1,0 +1,44 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "YjX5ToWwPi3uHU0atW05blSxj0Q",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 50
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "4CwYBnKTGq9zwtnkxYPMHHPseG4",
+      "id": "UgxZreJ_-82_jiVT_554AaABAg",
+      "snippet": {
+        "channelId": "UCbsykky6Lkn6VFT0lQ9eT6Q",
+        "videoId": "TXV8VXXnnN4",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "H8Q07xDE3xUG--pbl4nVfjR0Lgw",
+          "id": "UgxZreJ_-82_jiVT_554AaABAg",
+          "snippet": {
+            "channelId": "UCbsykky6Lkn6VFT0lQ9eT6Q",
+            "videoId": "TXV8VXXnnN4",
+            "textDisplay": "Spike Lee speaks at Rio Innovation week in Rio de Janeiro on the creative process, afro Brazilian culture, the Atlantic slave trade, using your ancestors for strength and inspiration, working with Michael Jackson the video The Don't Really Care About Us, and more. Part 1",
+            "textOriginal": "Spike Lee speaks at Rio Innovation week in Rio de Janeiro on the creative process, afro Brazilian culture, the Atlantic slave trade, using your ancestors for strength and inspiration, working with Michael Jackson the video The Don't Really Care About Us, and more. Part 1",
+            "authorDisplayName": "@thebrazilshow",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/VBoE2her8bAnjRGaahYsYZbunhKLxdB4eiVbfDUNeN4_9Tz2Fow83UduM_4nEFWMZ_gfcHWdNw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@thebrazilshow",
+            "authorChannelId": {
+              "value": "UCbsykky6Lkn6VFT0lQ9eT6Q"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 3,
+            "publishedAt": "2022-11-19T16:52:50Z",
+            "updatedAt": "2022-11-19T18:53:57Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+"src": "asr/beat/FWJ_ying.wav",
+"lang": "auto",
+"detected": "en",
+"model": "large-v3",
+"segments": [
+{
+"start": 0.0,
+"end": 0.08,
+"text": "What?",
+"avg_logprob": -0.918,
+"no_speech_prob": 0.444,
+"words": [
+{
+"w": " What?",
+"s": 0.0,
+"e": 0.08,
+"p": 0.02
+}
+]
+},
+{
+"start": 0.56,
+"end": 2.06,
+"text": "You want me to speak English?",
+"avg_logprob": -0.918,
+"no_speech_prob": 0.444,
+"words": [
+{
+"w": " You",
+"s": 0.56,
+"e": 1.12,
+"p": 0.48
+},
+{
+"w": " want",
+"s": 1.12,
+"e": 1.38,
+"p": 0.23
+},
+{
+"w": " me",
+"s": 1.38,
+"e": 1.66,
+"p": 0.78
+},
+{
+"w": " to",
+"s": 1.66,
+"e": 1.74,
+"p": 0.82
+},
+{
+"w": " speak",
+"s": 1.74,
+"e": 1.88,
+"p": 0.68
+},
+{
+"w": " English?",
+"s": 1.88,
+"e": 2.06,
+"p": 0.68
+}
+]
+},
+{
+"start": 2.72,
+"end": 3.28,
+"text": "English?",
+"avg_logprob": -0.918,
+"no_speech_prob": 0.444,
+"words": [
+{
+"w": " English?",
+"s": 2.72,
+"e": 3.28,
+"p": 0.98
+}
+]
+},
+{
+"start": 3.62,
+"end": 4.18,
+"text": "English!",
+"avg_logprob": -0.918,
+"no_speech_prob": 0.444,
+"words": [
+{
+"w": " English!",
+"s": 3.62,
+"e": 4.18,
+"p": 0.8
+}
+]
+},
+{
+"start": 4.98,
+"end": 5.54,
+"text": "English?",
+"avg_logprob": -0.918,
+"no_speech_prob": 0.444,
+"words": [
+{
+"w": " English?",
+"s": 4.98,
+"e": 5.54,
+"p": 0.87
+}
+]
+}
+]
+}

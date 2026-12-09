@@ -1,0 +1,109 @@
+[youtube] Extracting URL: https://www.youtube.com/watch?v=7wKf9xLoLzg
+[youtube] 7wKf9xLoLzg: Downloading webpage
+[youtube] Sleeping 3.0 seconds ...
+[youtube] 7wKf9xLoLzg: Downloading tv samsung player API JSON
+[youtube] Sleeping 3.0 seconds ...
+[youtube] 7wKf9xLoLzg: Downloading visionos player API JSON
+[youtube] Sleeping 3.0 seconds ...
+[youtube] 7wKf9xLoLzg: Downloading player 65ba00d2-main
+[youtube] [jsc:deno] Solving JS challenges using deno
+WARNING: [youtube] [jsc] Error solving n challenge request using "deno" provider: Error running deno process (returncode: 1): [0m[1m[31merror[0m: Uncaught (in promise) TypeError: a.addOnDisposeCallback is not a function
+    at [0m[1m[3mObject.g.V[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m4254[0m:[0m[33m7[0m)
+    at new [0m[1m[3mZC[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m20884[0m:[0m[33m7[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m94176[0m:[0m[33m13[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m132401[0m:[0m[33m3[0m)
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6289[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6295[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/[0m[0m[36m$deno$stdin.js[0m:[0m[33m59[0m:[0m[33m36[0m.
+         input = NChallengeInput(player_url='https://www.youtube.com/s/player/65ba00d2/player_ias.vflset/en_US/base.js', challenges=['pvbGzKuZfkOqW14k', 'P4h4O4EVQtk8a0JA'])
+         Please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+WARNING: [youtube] 7wKf9xLoLzg: n challenge solving failed: Some formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
+[youtube] Sleeping 3.0 seconds ...
+[youtube] 7wKf9xLoLzg: Downloading m3u8 information
+[info] 7wKf9xLoLzg: Downloading subtitles: en, en-orig
+[info] 7wKf9xLoLzg: Downloading 1 format(s): 399+251-16
+[info] Writing video subtitles to: sartain\subs\7wKf9xLoLzg.en.vtt
+[download] Sleeping 20.00 seconds ...
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+[youtube] Extracting URL: https://www.youtube.com/watch?v=tU93k6-jwpM
+[youtube] Sleeping 3.0 seconds ...
+[youtube] tU93k6-jwpM: Downloading webpage
+[youtube] Sleeping 3.0 seconds ...
+[youtube] tU93k6-jwpM: Downloading tv samsung player API JSON
+[youtube] Sleeping 3.0 seconds ...
+[youtube] tU93k6-jwpM: Downloading visionos player API JSON
+[youtube] [jsc:deno] Solving JS challenges using deno
+WARNING: [youtube] [jsc] Error solving n challenge request using "deno" provider: Error running deno process (returncode: 1): [0m[1m[31merror[0m: Uncaught (in promise) TypeError: a.addOnDisposeCallback is not a function
+    at [0m[1m[3mObject.g.V[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m4254[0m:[0m[33m7[0m)
+    at new [0m[1m[3mZC[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m20884[0m:[0m[33m7[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m94176[0m:[0m[33m13[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m132401[0m:[0m[33m3[0m)
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6289[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6295[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/[0m[0m[36m$deno$stdin.js[0m:[0m[33m59[0m:[0m[33m36[0m.
+         input = NChallengeInput(player_url='https://www.youtube.com/s/player/65ba00d2/player_ias.vflset/en_US/base.js', challenges=['ZtgFnp9f-XUGNmi0', '6_e1bulOvENWdB_6'])
+         Please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+WARNING: [youtube] tU93k6-jwpM: n challenge solving failed: Some formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
+[youtube] Sleeping 3.0 seconds ...
+[youtube] tU93k6-jwpM: Downloading m3u8 information
+[info] tU93k6-jwpM: Downloading subtitles: en-orig, en
+[info] tU93k6-jwpM: Downloading 1 format(s): 401+251-6
+[info] Writing video subtitles to: sartain\subs\tU93k6-jwpM.en-orig.vtt
+[download] Sleeping 20.00 seconds ...
+[download] Destination: sartain\subs\tU93k6-jwpM.en-orig.vtt
+[download]    1.00KiB at  Unknown B/s (00:00:02)[download]    3.00KiB at   75.36KiB/s (00:00:02)[download]    7.00KiB at  175.00KiB/s (00:00:02)[download]   15.00KiB at  305.23KiB/s (00:00:02)[download]   31.00KiB at  126.11KiB/s (00:00:03)[download]   63.00KiB at  163.92KiB/s (00:00:03)[download]  127.00KiB at  198.23KiB/s (00:00:03)[download]  255.00KiB at  284.24KiB/s (00:00:03)[download]  348.29KiB at  325.12KiB/s (00:00:03)[download] 100% of  348.29KiB in 00:00:03 at 89.14KiB/s
+[info] Writing video subtitles to: sartain\subs\tU93k6-jwpM.en.vtt
+[download] Sleeping 20.00 seconds ...
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+[youtube] Extracting URL: https://www.youtube.com/watch?v=DGw49TUH_nA
+[youtube] Sleeping 3.0 seconds ...
+[youtube] DGw49TUH_nA: Downloading webpage
+[youtube] Sleeping 3.0 seconds ...
+[youtube] DGw49TUH_nA: Downloading tv samsung player API JSON
+[youtube] Sleeping 3.0 seconds ...
+[youtube] DGw49TUH_nA: Downloading visionos player API JSON
+[youtube] [jsc:deno] Solving JS challenges using deno
+WARNING: [youtube] [jsc] Error solving n challenge request using "deno" provider: Error running deno process (returncode: 1): [0m[1m[31merror[0m: Uncaught (in promise) TypeError: a.addOnDisposeCallback is not a function
+    at [0m[1m[3mObject.g.V[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m4254[0m:[0m[33m7[0m)
+    at new [0m[1m[3mZC[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m20884[0m:[0m[33m7[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m94176[0m:[0m[33m13[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m132401[0m:[0m[33m3[0m)
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6289[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6295[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/[0m[0m[36m$deno$stdin.js[0m:[0m[33m59[0m:[0m[33m36[0m.
+         input = NChallengeInput(player_url='https://www.youtube.com/s/player/65ba00d2/player_ias.vflset/en_US/base.js', challenges=['NMoOnNsOX7iyxG3X', 'zCaufSGcMacuQyQx'])
+         Please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+WARNING: [youtube] DGw49TUH_nA: n challenge solving failed: Some formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
+[youtube] Sleeping 3.0 seconds ...
+[youtube] DGw49TUH_nA: Downloading m3u8 information
+[info] DGw49TUH_nA: Downloading subtitles: en, en-orig
+[info] DGw49TUH_nA: Downloading 1 format(s): 399+251-18
+[info] Writing video subtitles to: sartain\subs\DGw49TUH_nA.en.vtt
+[download] Sleeping 20.00 seconds ...
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests
+[youtube] Extracting URL: https://www.youtube.com/watch?v=j4RMRI5oW-0
+[youtube] Sleeping 3.0 seconds ...
+[youtube] j4RMRI5oW-0: Downloading webpage
+[youtube] Sleeping 3.0 seconds ...
+[youtube] j4RMRI5oW-0: Downloading tv samsung player API JSON
+[youtube] Sleeping 3.0 seconds ...
+[youtube] j4RMRI5oW-0: Downloading visionos player API JSON
+[youtube] [jsc:deno] Solving JS challenges using deno
+WARNING: [youtube] [jsc] Error solving n challenge request using "deno" provider: Error running deno process (returncode: 1): [0m[1m[31merror[0m: Uncaught (in promise) TypeError: a.addOnDisposeCallback is not a function
+    at [0m[1m[3mObject.g.V[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m4254[0m:[0m[33m7[0m)
+    at new [0m[1m[3mZC[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m20884[0m:[0m[33m7[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m94176[0m:[0m[33m13[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m132401[0m:[0m[33m3[0m)
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6289[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6295[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/[0m[0m[36m$deno$stdin.js[0m:[0m[33m59[0m:[0m[33m36[0m.
+         input = NChallengeInput(player_url='https://www.youtube.com/s/player/65ba00d2/player_ias.vflset/en_US/base.js', challenges=['OMq2r9RM-Llq-q4h', 'spNb6qHATH04xxwx'])
+         Please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+WARNING: [youtube] j4RMRI5oW-0: n challenge solving failed: Some formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
+[youtube] Sleeping 3.0 seconds ...
+[youtube] j4RMRI5oW-0: Downloading m3u8 information
+[info] j4RMRI5oW-0: Downloading subtitles: en, en-orig
+[info] j4RMRI5oW-0: Downloading 1 format(s): 616+251-19
+[info] Writing video subtitles to: sartain\subs\j4RMRI5oW-0.en.vtt
+[download] Sleeping 20.00 seconds ...
+ERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests

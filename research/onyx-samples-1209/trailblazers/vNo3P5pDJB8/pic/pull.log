@@ -1,0 +1,104 @@
+[youtube] Extracting URL: vNo3P5pDJB8
+[youtube] vNo3P5pDJB8: Downloading webpage
+[youtube] vNo3P5pDJB8: Downloading tv samsung player API JSON
+[youtube] vNo3P5pDJB8: Downloading visionos player API JSON
+[youtube] vNo3P5pDJB8: Downloading player 65ba00d2-main
+[youtube] [jsc:deno] Solving JS challenges using deno
+WARNING: [youtube] [jsc] Error solving n challenge request using "deno" provider: Error running deno process (returncode: 1): [0m[1m[31merror[0m: Uncaught (in promise) TypeError: a.addOnDisposeCallback is not a function
+    at [0m[1m[3mObject.g.V[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m4254[0m:[0m[33m7[0m)
+    at new [0m[1m[3mZC[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m20884[0m:[0m[33m7[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m94176[0m:[0m[33m13[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m132401[0m:[0m[33m3[0m)
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6289[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6295[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/[0m[0m[36m$deno$stdin.js[0m:[0m[33m59[0m:[0m[33m36[0m.
+         input = NChallengeInput(player_url='https://www.youtube.com/s/player/65ba00d2/player_ias.vflset/en_US/base.js', challenges=['RLYgO-WbfP_cBH-k', 'DYd3kCWAunlgB2YW'])
+         Please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+WARNING: [youtube] vNo3P5pDJB8: n challenge solving failed: Some formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
+[youtube] vNo3P5pDJB8: Downloading m3u8 information
+[info] vNo3P5pDJB8: Downloading 1 format(s): 397
+[info] vNo3P5pDJB8: Downloading 3 time ranges: 1055.0-1077.0, 1159.0-1174.0, 1259.0-1281.0
+[download] Destination: X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1209\trailblazers\vNo3P5pDJB8\pic\vNo3P5pDJB8_1055.mp4
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'https://rr3---sn-jtcxg-3ipr.googlevideo.com/videoplayback?expire=1796851515&ei=2nIZa7iUO_mFp-oPqayL0Ag&ip=103.244.175.64&id=o-APaWPTrjvZ3mErRpZoixYFBy8M8bqquG6oSiASA5PqCt&itag=397&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=170&met=1796829914%2C&mh=nk&mm=31%2C29&mn=sn-jtcxg-3ipr%2Csn-a5meknzr&ms=au%2Crdu&mv=m&mvi=3&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=621875&bui=AZIlyChpcQ3SHGEo9dic9zOrlJqTWdr2h0Ayo_tQbOWcOPTd1QaoJQZcrByzld7KF-5m6uYUeQy_cNeI&spc=nfZ8ZiNSXA9XUBQwu6YjFeWI_uS7xDnkhhm8AgiuhTihI81iIc9NkT5N8g1l&vprv=1&svpuc=1&mime=video%2Fmp4&rqh=1&gir=yes&clen=118157620&dur=3839.502&lmt=1795542613612102&mt=1796829737&fvip=1&epbp=1&keepalive=yes&fexp=51565116%2C52390982&c=VISIONOS&txp=5309224&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRAIgB6hTxH8aND5bsObGl741q0TAxY6ES55_1Nki94VTc1sCIBFY1WKf2GpNGxUGYOQPUzfqG5FHdAC2GnNZXTYvanOg&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIhAMWo8g7ZiyfAEVmF7P4j3-SJfRn9V8PdwYKjAOq5YQFWAiAwzW-qd1iPIZIwoXlRQVZ1aKSfQwXoOl86Jgkvhdf5zw%3D%3D':
+  Metadata:
+    major_brand     : dash
+    minor_version   : 0
+    compatible_brands: iso6av01mp41
+    creation_time   : 2026-11-24T17:49:06.000000Z
+  Duration: 01:03:59.50, start: 0.000000, bitrate: 246 kb/s
+  Stream #0:0[0x1](und): Video: av1 (libdav1d) (Main) (av01 / 0x31307661), yuv420p(tv, bt709), 854x480 [SAR 1:1 DAR 427:240], 390 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)
+    Metadata:
+      creation_time   : 2026-11-24T17:49:06.000000Z
+      handler_name    : ISO Media file produced by Google Inc.
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+Output #0, mp4, to 'file:X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1209\trailblazers\vNo3P5pDJB8\pic\vNo3P5pDJB8_1055.mp4.part':
+  Metadata:
+    major_brand     : dash
+    minor_version   : 0
+    compatible_brands: iso6av01mp41
+    encoder         : Lavf63.1.101
+  Stream #0:0(und): Video: av1 (Main) (av01 / 0x31307661), yuv420p(tv, bt709), 854x480 [SAR 1:1 DAR 427:240], q=2-31, 390 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)
+    Metadata:
+      creation_time   : 2026-11-24T17:49:06.000000Z
+      handler_name    : ISO Media file produced by Google Inc.
+Press [q] to stop, [?] for help
+frame=    1 fps=0.0 q=-1.0 size=       0KiB time=-00:00:03.91 bitrate=N/A speed=N/A elapsed=0:00:00.50    frame=   39 fps= 38 q=-1.0 size=       0KiB time=-00:00:02.64 bitrate=N/A speed=N/A elapsed=0:00:01.02    frame=  121 fps= 79 q=-1.0 size=       0KiB time=00:00:00.08 bitrate=   4.4kbits/s speed=0.0568x elapsed=0:00:01.53    frame=  146 fps= 71 q=-1.0 size=       0KiB time=00:00:00.92 bitrate=   0.4kbits/s speed=0.449x elapsed=0:00:02.05    frame=  151 fps= 59 q=-1.0 size=       0KiB time=00:00:01.08 bitrate=   0.4kbits/s speed=0.424x elapsed=0:00:02.56    frame=  185 fps= 60 q=-1.0 size=       0KiB time=00:00:02.22 bitrate=   0.2kbits/s speed=0.72x elapsed=0:00:03.08    frame=  216 fps= 60 q=-1.0 size=       0KiB time=00:00:03.25 bitrate=   0.1kbits/s speed=0.904x elapsed=0:00:03.60    frame=  300 fps= 73 q=-1.0 size=       0KiB time=00:00:06.06 bitrate=   0.1kbits/s speed=1.47x elapsed=0:00:04.12    frame=  316 fps= 68 q=-1.0 size=     256KiB time=00:00:06.59 bitrate= 318.1kbits/s speed=1.42x elapsed=0:00:04.63    frame=  369 fps= 72 q=-1.0 size=     256KiB time=00:00:08.36 bitrate= 250.8kbits/s speed=1.63x elapsed=0:00:05.14    frame=  407 fps= 72 q=-1.0 size=     256KiB time=00:00:09.63 bitrate= 217.8kbits/s speed= 1.7x elapsed=0:00:05.66    frame=  450 fps= 73 q=-1.0 size=     256KiB time=00:00:11.06 bitrate= 189.6kbits/s speed=1.79x elapsed=0:00:06.18    frame=  460 fps= 69 q=-1.0 size=     256KiB time=00:00:11.39 bitrate= 184.0kbits/s speed= 1.7x elapsed=0:00:06.68    frame=  474 fps= 66 q=-1.0 size=     256KiB time=00:00:11.86 bitrate= 176.8kbits/s speed=1.64x elapsed=0:00:07.21    frame=  495 fps= 64 q=-1.0 size=     256KiB time=00:00:12.56 bitrate= 166.9kbits/s speed=1.63x elapsed=0:00:07.72    frame=  532 fps= 65 q=-1.0 size=     256KiB time=00:00:13.80 bitrate= 152.0kbits/s speed=1.67x elapsed=0:00:08.24    frame=  553 fps= 63 q=-1.0 size=     512KiB time=00:00:14.50 bitrate= 289.3kbits/s speed=1.66x elapsed=0:00:08.75    frame=  600 fps= 65 q=-1.0 size=     512KiB time=00:00:16.07 bitrate= 261.0kbits/s speed=1.73x elapsed=0:00:09.28    frame=  631 fps= 64 q=-1.0 size=     512KiB time=00:00:17.10 bitrate= 245.2kbits/s speed=1.75x elapsed=0:00:09.79    frame=  691 fps= 67 q=-1.0 size=     512KiB time=00:00:19.10 bitrate= 219.5kbits/s speed=1.85x elapsed=0:00:10.30    frame=  716 fps= 66 q=-1.0 size=     512KiB time=00:00:19.94 bitrate= 210.4kbits/s speed=1.84x elapsed=0:00:10.82    frame=  717 fps= 63 q=-1.0 size=     512KiB time=00:00:19.97 bitrate= 210.0kbits/s speed=1.76x elapsed=0:00:11.33    frame=  750 fps= 63 q=-1.0 size=     512KiB time=00:00:21.07 bitrate= 199.0kbits/s speed=1.78x elapsed=0:00:11.84    [out#0/mp4 @ 000001d35a354a00] video:737KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.326227%
+frame=  778 fps= 64 q=-1.0 Lsize=     739KiB time=00:00:22.00 bitrate= 275.1kbits/s speed=1.81x elapsed=0:00:12.13    
+[download] 100% of  739.10KiB in 00:00:15 at 48.56KiB/s
+[download] Destination: X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1209\trailblazers\vNo3P5pDJB8\pic\vNo3P5pDJB8_1159.mp4
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'https://rr3---sn-jtcxg-3ipr.googlevideo.com/videoplayback?expire=1796851515&ei=2nIZa7iUO_mFp-oPqayL0Ag&ip=103.244.175.64&id=o-APaWPTrjvZ3mErRpZoixYFBy8M8bqquG6oSiASA5PqCt&itag=397&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=170&met=1796829914%2C&mh=nk&mm=31%2C29&mn=sn-jtcxg-3ipr%2Csn-a5meknzr&ms=au%2Crdu&mv=m&mvi=3&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=621875&bui=AZIlyChpcQ3SHGEo9dic9zOrlJqTWdr2h0Ayo_tQbOWcOPTd1QaoJQZcrByzld7KF-5m6uYUeQy_cNeI&spc=nfZ8ZiNSXA9XUBQwu6YjFeWI_uS7xDnkhhm8AgiuhTihI81iIc9NkT5N8g1l&vprv=1&svpuc=1&mime=video%2Fmp4&rqh=1&gir=yes&clen=118157620&dur=3839.502&lmt=1795542613612102&mt=1796829737&fvip=1&epbp=1&keepalive=yes&fexp=51565116%2C52390982&c=VISIONOS&txp=5309224&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRAIgB6hTxH8aND5bsObGl741q0TAxY6ES55_1Nki94VTc1sCIBFY1WKf2GpNGxUGYOQPUzfqG5FHdAC2GnNZXTYvanOg&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIhAMWo8g7ZiyfAEVmF7P4j3-SJfRn9V8PdwYKjAOq5YQFWAiAwzW-qd1iPIZIwoXlRQVZ1aKSfQwXoOl86Jgkvhdf5zw%3D%3D':
+  Metadata:
+    major_brand     : dash
+    minor_version   : 0
+    compatible_brands: iso6av01mp41
+    creation_time   : 2026-11-24T17:49:06.000000Z
+  Duration: 01:03:59.50, start: 0.000000, bitrate: 246 kb/s
+  Stream #0:0[0x1](und): Video: av1 (libdav1d) (Main) (av01 / 0x31307661), yuv420p(tv, bt709), 854x480 [SAR 1:1 DAR 427:240], 390 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)
+    Metadata:
+      creation_time   : 2026-11-24T17:49:06.000000Z
+      handler_name    : ISO Media file produced by Google Inc.
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+Output #0, mp4, to 'file:X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1209\trailblazers\vNo3P5pDJB8\pic\vNo3P5pDJB8_1159.mp4.part':
+  Metadata:
+    major_brand     : dash
+    minor_version   : 0
+    compatible_brands: iso6av01mp41
+    encoder         : Lavf63.1.101
+  Stream #0:0(und): Video: av1 (Main) (av01 / 0x31307661), yuv420p(tv, bt709), 854x480 [SAR 1:1 DAR 427:240], q=2-31, 390 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)
+    Metadata:
+      creation_time   : 2026-11-24T17:49:06.000000Z
+      handler_name    : ISO Media file produced by Google Inc.
+Press [q] to stop, [?] for help
+frame=   16 fps=0.0 q=-1.0 size=       0KiB time=-00:00:02.31 bitrate=N/A speed=N/A elapsed=0:00:00.51    frame=   46 fps= 44 q=-1.0 size=       0KiB time=-00:00:01.31 bitrate=N/A speed=N/A elapsed=0:00:01.03    frame=   61 fps= 39 q=-1.0 size=       0KiB time=-00:00:00.80 bitrate=N/A speed=N/A elapsed=0:00:01.54    frame=   91 fps= 44 q=-1.0 size=       0KiB time=00:00:00.19 bitrate=   2.0kbits/s speed=0.0929x elapsed=0:00:02.06    frame=  121 fps= 47 q=-1.0 size=       0KiB time=00:00:01.19 bitrate=   0.3kbits/s speed=0.461x elapsed=0:00:02.58    frame=  141 fps= 46 q=-1.0 size=       0KiB time=00:00:01.85 bitrate=   0.2kbits/s speed= 0.6x elapsed=0:00:03.09    frame=  151 fps= 42 q=-1.0 size=       0KiB time=00:00:02.19 bitrate=   0.2kbits/s speed=0.607x elapsed=0:00:03.61    frame=  174 fps= 42 q=-1.0 size=       0KiB time=00:00:02.96 bitrate=   0.1kbits/s speed=0.718x elapsed=0:00:04.12    frame=  204 fps= 44 q=-1.0 size=     256KiB time=00:00:03.96 bitrate= 529.4kbits/s speed=0.854x elapsed=0:00:04.64    frame=  218 fps= 42 q=-1.0 size=     256KiB time=00:00:04.42 bitrate= 473.6kbits/s speed=0.858x elapsed=0:00:05.16    frame=  225 fps= 40 q=-1.0 size=     256KiB time=00:00:04.66 bitrate= 449.9kbits/s speed=0.821x elapsed=0:00:05.67    frame=  246 fps= 40 q=-1.0 size=     256KiB time=00:00:05.36 bitrate= 391.1kbits/s speed=0.866x elapsed=0:00:06.19    frame=  261 fps= 39 q=-1.0 size=     256KiB time=00:00:05.86 bitrate= 357.7kbits/s speed=0.874x elapsed=0:00:06.70    frame=  292 fps= 40 q=-1.0 size=     256KiB time=00:00:06.89 bitrate= 304.1kbits/s speed=0.955x elapsed=0:00:07.22    frame=  301 fps= 39 q=-1.0 size=     256KiB time=00:00:07.19 bitrate= 291.4kbits/s speed=0.931x elapsed=0:00:07.73    frame=  330 fps= 40 q=-1.0 size=     256KiB time=00:00:08.16 bitrate= 256.9kbits/s speed=0.99x elapsed=0:00:08.24    frame=  341 fps= 39 q=-1.0 size=     512KiB time=00:00:08.53 bitrate= 491.6kbits/s speed=0.974x elapsed=0:00:08.76    frame=  361 fps= 39 q=-1.0 size=     512KiB time=00:00:09.20 bitrate= 455.9kbits/s speed=0.992x elapsed=0:00:09.27    frame=  391 fps= 40 q=-1.0 size=     512KiB time=00:00:10.20 bitrate= 411.2kbits/s speed=1.04x elapsed=0:00:09.80    frame=  414 fps= 40 q=-1.0 size=     512KiB time=00:00:10.96 bitrate= 382.4kbits/s speed=1.06x elapsed=0:00:10.30    frame=  450 fps= 42 q=-1.0 size=     512KiB time=00:00:12.17 bitrate= 344.7kbits/s speed=1.12x elapsed=0:00:10.82    frame=  451 fps= 40 q=-1.0 size=     512KiB time=00:00:12.20 bitrate= 343.7kbits/s speed=1.08x elapsed=0:00:11.35    frame=  481 fps= 41 q=-1.0 size=     512KiB time=00:00:13.20 bitrate= 317.7kbits/s speed=1.11x elapsed=0:00:11.86    frame=  490 fps= 40 q=-1.0 size=     512KiB time=00:00:13.50 bitrate= 310.6kbits/s speed=1.09x elapsed=0:00:12.37    frame=  535 fps= 42 q=-1.0 size=     768KiB time=00:00:15.00 bitrate= 419.3kbits/s speed=1.16x elapsed=0:00:12.89    [out#0/mp4 @ 000001ecab5ad140] video:778KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.247413%
+frame=  535 fps= 41 q=-1.0 Lsize=     780KiB time=00:00:15.00 bitrate= 425.8kbits/s speed=1.15x elapsed=0:00:13.05    
+[download] 100% of  779.90KiB in 00:00:14 at 53.58KiB/s
+[download] Destination: X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1209\trailblazers\vNo3P5pDJB8\pic\vNo3P5pDJB8_1259.mp4
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'https://rr3---sn-jtcxg-3ipr.googlevideo.com/videoplayback?expire=1796851515&ei=2nIZa7iUO_mFp-oPqayL0Ag&ip=103.244.175.64&id=o-APaWPTrjvZ3mErRpZoixYFBy8M8bqquG6oSiASA5PqCt&itag=397&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=170&met=1796829914%2C&mh=nk&mm=31%2C29&mn=sn-jtcxg-3ipr%2Csn-a5meknzr&ms=au%2Crdu&mv=m&mvi=3&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=621875&bui=AZIlyChpcQ3SHGEo9dic9zOrlJqTWdr2h0Ayo_tQbOWcOPTd1QaoJQZcrByzld7KF-5m6uYUeQy_cNeI&spc=nfZ8ZiNSXA9XUBQwu6YjFeWI_uS7xDnkhhm8AgiuhTihI81iIc9NkT5N8g1l&vprv=1&svpuc=1&mime=video%2Fmp4&rqh=1&gir=yes&clen=118157620&dur=3839.502&lmt=1795542613612102&mt=1796829737&fvip=1&epbp=1&keepalive=yes&fexp=51565116%2C52390982&c=VISIONOS&txp=5309224&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRAIgB6hTxH8aND5bsObGl741q0TAxY6ES55_1Nki94VTc1sCIBFY1WKf2GpNGxUGYOQPUzfqG5FHdAC2GnNZXTYvanOg&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIhAMWo8g7ZiyfAEVmF7P4j3-SJfRn9V8PdwYKjAOq5YQFWAiAwzW-qd1iPIZIwoXlRQVZ1aKSfQwXoOl86Jgkvhdf5zw%3D%3D':
+  Metadata:
+    major_brand     : dash
+    minor_version   : 0
+    compatible_brands: iso6av01mp41
+    creation_time   : 2026-11-24T17:49:06.000000Z
+  Duration: 01:03:59.50, start: 0.000000, bitrate: 246 kb/s
+  Stream #0:0[0x1](und): Video: av1 (libdav1d) (Main) (av01 / 0x31307661), yuv420p(tv, bt709), 854x480 [SAR 1:1 DAR 427:240], 390 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)
+    Metadata:
+      creation_time   : 2026-11-24T17:49:06.000000Z
+      handler_name    : ISO Media file produced by Google Inc.
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+Output #0, mp4, to 'file:X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1209\trailblazers\vNo3P5pDJB8\pic\vNo3P5pDJB8_1259.mp4.part':
+  Metadata:
+    major_brand     : dash
+    minor_version   : 0
+    compatible_brands: iso6av01mp41
+    encoder         : Lavf63.1.101
+  Stream #0:0(und): Video: av1 (Main) (av01 / 0x31307661), yuv420p(tv, bt709), 854x480 [SAR 1:1 DAR 427:240], q=2-31, 390 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)
+    Metadata:
+      creation_time   : 2026-11-24T17:49:06.000000Z
+      handler_name    : ISO Media file produced by Google Inc.
+Press [q] to stop, [?] for help
+frame=    1 fps=0.0 q=-1.0 size=       0KiB time=-00:00:02.71 bitrate=N/A speed=N/A elapsed=0:00:00.51    frame=   91 fps= 89 q=-1.0 size=       0KiB time=00:00:00.29 bitrate=   1.3kbits/s speed=0.284x elapsed=0:00:01.02    frame=  150 fps= 98 q=-1.0 size=       0KiB time=00:00:02.26 bitrate=   0.2kbits/s speed=1.47x elapsed=0:00:01.53    frame=  151 fps= 73 q=-1.0 size=       0KiB time=00:00:02.29 bitrate=   0.2kbits/s speed=1.11x elapsed=0:00:02.05    frame=  181 fps= 70 q=-1.0 size=       0KiB time=00:00:03.29 bitrate=   0.1kbits/s speed=1.28x elapsed=0:00:02.57    frame=  211 fps= 68 q=-1.0 size=       0KiB time=00:00:04.29 bitrate=   0.1kbits/s speed=1.39x elapsed=0:00:03.08    frame=  241 fps= 67 q=-1.0 size=       0KiB time=00:00:05.29 bitrate=   0.1kbits/s speed=1.47x elapsed=0:00:03.60    frame=  260 fps= 63 q=-1.0 size=       0KiB time=00:00:05.93 bitrate=   0.1kbits/s speed=1.44x elapsed=0:00:04.11    frame=  300 fps= 65 q=-1.0 size=     256KiB time=00:00:07.26 bitrate= 288.7kbits/s speed=1.57x elapsed=0:00:04.62    frame=  301 fps= 58 q=-1.0 size=     256KiB time=00:00:07.29 bitrate= 287.4kbits/s speed=1.42x elapsed=0:00:05.15    frame=  331 fps= 58 q=-1.0 size=     256KiB time=00:00:08.29 bitrate= 252.7kbits/s speed=1.46x elapsed=0:00:05.67    frame=  361 fps= 58 q=-1.0 size=     256KiB time=00:00:09.30 bitrate= 225.5kbits/s speed= 1.5x elapsed=0:00:06.18    frame=  422 fps= 63 q=-1.0 size=     256KiB time=00:00:11.33 bitrate= 185.0kbits/s speed=1.69x elapsed=0:00:06.69    frame=  450 fps= 62 q=-1.0 size=     256KiB time=00:00:12.27 bitrate= 170.9kbits/s speed= 1.7x elapsed=0:00:07.21    frame=  451 fps= 58 q=-1.0 size=     256KiB time=00:00:12.30 bitrate= 170.5kbits/s speed=1.59x elapsed=0:00:07.72    frame=  481 fps= 58 q=-1.0 size=     256KiB time=00:00:13.30 bitrate= 157.7kbits/s speed=1.61x elapsed=0:00:08.24    frame=  524 fps= 60 q=-1.0 size=     512KiB time=00:00:14.73 bitrate= 284.6kbits/s speed=1.68x elapsed=0:00:08.75    frame=  541 fps= 58 q=-1.0 size=     512KiB time=00:00:15.30 bitrate= 274.0kbits/s speed=1.65x elapsed=0:00:09.27    frame=  600 fps= 61 q=-1.0 size=     512KiB time=00:00:17.27 bitrate= 242.8kbits/s speed=1.76x elapsed=0:00:09.78    frame=  601 fps= 58 q=-1.0 size=     512KiB time=00:00:17.30 bitrate= 242.4kbits/s speed=1.68x elapsed=0:00:10.31    frame=  661 fps= 61 q=-1.0 size=     512KiB time=00:00:19.31 bitrate= 217.2kbits/s speed=1.78x elapsed=0:00:10.82    frame=  701 fps= 62 q=-1.0 size=     512KiB time=00:00:20.64 bitrate= 203.2kbits/s speed=1.82x elapsed=0:00:11.33    frame=  742 fps= 63 q=-1.0 size=     512KiB time=00:00:22.01 bitrate= 190.6kbits/s speed=1.86x elapsed=0:00:11.85    [out#0/mp4 @ 00000269a673e780] video:713KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.325982%
+frame=  742 fps= 62 q=-1.0 Lsize=     716KiB time=00:00:22.01 bitrate= 266.3kbits/s speed=1.85x elapsed=0:00:11.88    
+[download] 100% of  715.61KiB in 00:00:13 at 53.55KiB/s

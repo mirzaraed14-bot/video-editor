@@ -1,0 +1,85 @@
+{
+ "segments": [
+  {
+   "clip": "short.mkv",
+   "start": 0.0,
+   "end": 5.033333333333333,
+   "transcript": "Everybody says to avoid saturated markets, but they're wrong. That's actually where all the money is.",
+   "_beat": 1,
+   "_src": "SHORT 0.07-5.04",
+   "no_refine": true,
+   "_edge": "out = frame 151: their transition flurry starts there (f151..f156), \"is.\" decays under it"
+  },
+  {
+   "clip": "short.mkv",
+   "start": 11.666666666666666,
+   "end": 19.066666666666666,
+   "transcript": "The difference is that all of the brands who sold for millions or billions of dollars did something a little bit different in that saturated space.",
+   "_beat": 2,
+   "_src": "SHORT 11.68-18.99",
+   "no_refine": true,
+   "_edge": "in = their audio edit (f350, onset of \"The\" ~11.67); out 19.067 = \"space.\" offset 19.033 + 34 ms",
+   "xfade": 0.008
+  },
+  {
+   "clip": "short.mkv",
+   "start": 25.6,
+   "end": 29.633333333333333,
+   "transcript": "Smart Sweets was the first candy that had less or no sugar.",
+   "_beat": 3,
+   "_src": "SHORT 25.56-29.58",
+   "no_refine": true,
+   "_edge": "in 25.600 = the 30 ms dip before \"Smart\" (real onset 25.615; WhisperX 25.56 sits in \"green.\"); out 29.633"
+  },
+  {
+   "clip": "cs352.mkv",
+   "start": 3.433333333333333,
+   "end": 7.266666666666667,
+   "transcript": "Tara did not try to run ads to grow Smart Sweets.",
+   "_beat": 4,
+   "_src": "CS 355.47-359.17",
+   "no_refine": true,
+   "_edge": "in 3.433 (onset 3.472); out 7.267 = frame 218, the CS camera cut at 359.267 (frames 218-219 are the next camera: a 2-frame flash); the \"s\" of \"Sweets.\" decays to ~7.28 and rides the 15 ms joint"
+  },
+  {
+   "clip": "cs352.mkv",
+   "start": 13.766666666666667,
+   "end": 20.2,
+   "transcript": "Instead, she built up a list of about 500 people and nurtured them to become raving fans.",
+   "_beat": 5,
+   "_src": "CS 365.88-372.10",
+   "no_refine": true,
+   "_edge": "in 13.767 (clean 13.76-13.82, onset 13.83); out 20.200 (clean 20.16-20.21, \"So\" pre-voicing from 20.21)"
+  },
+  {
+   "clip": "short.mkv",
+   "start": 39.63333333333333,
+   "end": 48.46666666666667,
+   "transcript": "And when they become raving fans, they're your entry point to take your product and your brand into that saturated market and dominate across all of the other competitors.",
+   "_beat": 6,
+   "_src": "SHORT 39.67-48.45",
+   "no_refine": true,
+   "_edge": "in = their cut f1189 (39.633; \"And\" onset 39.69); out 48.467 (\"competitors.\" s to 48.46, \"Don't\" 48.53)"
+  },
+  {
+   "clip": "cs1242.mkv",
+   "start": 3.3666666666666667,
+   "end": 12.166666666666666,
+   "transcript": "That, with a great product and decent timing, took a 21-year-old first-time founder from zero to a nine-figure exit in just four years.",
+   "_beat": 7,
+   "_src": "CS 1245.42-1253.99",
+   "no_refine": true,
+   "_edge": "in 3.367 (onset 3.405); out 12.167 = the clean gap 12.12-12.23 after \"years.\" (\"If\" 12.24)"
+  },
+  {
+   "clip": "tail.mkv",
+   "start": 0.0,
+   "end": 0.8,
+   "no_refine": true,
+   "transcript": "",
+   "_beat": 7,
+   "_src": "room tone shaped to CS 1254.12-1254.22 (make_tail.py)",
+   "_edge": "0.8 s shaped room tone"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "UqqeeBhDA__zKVxnlDIwLNUZ1rw",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "IOtH8BR0Q3-pHZVGNakC_Z7FK6w",
+      "id": "UCx5c_wPAC5DzLdl7ZH2x7cA",
+      "snippet": {
+        "title": "Film Family",
+        "description": "",
+        "customUrl": "@filmfamily5043",
+        "publishedAt": "2019-05-16T02:19:32Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_nAUF2ResDBZqXGYIGzveN0tpS2IG_oOc3rIY2oiwZN5A=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_nAUF2ResDBZqXGYIGzveN0tpS2IG_oOc3rIY2oiwZN5A=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_nAUF2ResDBZqXGYIGzveN0tpS2IG_oOc3rIY2oiwZN5A=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Film Family",
+          "description": ""
+        },
+        "country": "US"
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUx5c_wPAC5DzLdl7ZH2x7cA"
+        }
+      },
+      "statistics": {
+        "viewCount": "2467811",
+        "subscriberCount": "53900",
+        "hiddenSubscriberCount": false,
+        "videoCount": "111"
+      }
+    }
+  ]
+}

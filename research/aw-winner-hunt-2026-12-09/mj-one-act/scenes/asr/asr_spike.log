@@ -1,0 +1,9 @@
+commit headroom 15109 MB
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done X:/Claude Projects/video-editor-client/video-editor/research/aw-winner-hunt-2026-12-09/mj-one-act/scenes/asr/iySHEsc_Emg_spike_deepvoice.wav 112
+done X:/Claude Projects/video-editor-client/video-editor/research/aw-winner-hunt-2026-12-09/mj-one-act/scenes/asr/678dOm3sOw4_kimmel_tucker_b.wav 219

@@ -1,6 +1,32 @@
 # RUN: gypsytales-jalin-secret-is-love
 
 ## ▶ STATUS: resume here (2026-12-08, build session, Sonnet 5.5 xhigh): v5 DONE (sound only), NOT SENT
+- **MUSIC PASS 2026-12-08, SFX LIFT (Affan's standing rule: every swish clearly audible over the bed; `work/music/sfx_lift.py`).** Same takes and placement; only each cue's level changed, on the v5 stems
+  (voice.wav + premix.wav - voice.wav as the cue stem, per-cue gain windows), then the bed exactly as before (`music_mix.py`), mastered once. Per-cue lift (dB): cue2 +2.5, cue3 +1.6, cue6 +1.0, cue7 +5.9, cue8 +1.1, the rest 0.
+  In the mastered file: loudest 50 ms of every cue is +6.1 to +27.6 dB over the bed (louder of the bed's same 50 ms / its 400 ms around the onset; median 6.2; cue 10 27.6 because the bed is in its tail fade), and 9.5-15.3 dB under the voice's local 50 ms peak
+  (median 13.2); the 8 dB cap won at no cue. Floor: voice-to-bed worst 12.19 / median 13.71 / best 18.33 LU (0.1 s grid, mastered). -12.0 LUFS / -1.3 dBTP wav; mp4 -1.1 dBTP. Video stream md5 ff3a18e5... equal, lag 0 vs no-music v5.
+  **This replaces the first music files; old md5s: sample 9a58a491775359d01435ab6984674d8b (kept as `outputs/...sample-yt.v5.music.v1-quietsfx.mp4`), review e252291ccf43ce4d06a63c93194b8b97 (`...review-ba.music.v1-quietsfx.mp4`).**
+  NEW sample `X:\Claude Projects\Exports\gypsytales-jalin-secret-is-love.yt.v5.music.mp4` md5 **018845fab6061b64106cdad3df8a2b59**; NEW review `...review-ba.music.mp4` md5 **14383b35d7334c36e422aed789be0d1d** (qc_ba ALL PASS 13/13; BEFORE bit-identical to the v3 review).
+  ASR read-back (large-v3, `lock.sh gpu`, `work/music/asr_*.json`): no-music v5 152/155; first music version 149 ("This was" heard as "it wasnt", "and" at word 93 dropped); this version 150 ("This" heard as "it", "and" dropped). The two losses are from the BED (the no-music v5 has them);
+  the lift did not cause them (cue 2's +2.5 dB moved the read from 149 to 150). Not fixed: the bed sits at the 12 LU floor around 4.7 s and 21 s; a deeper dip there would need Affan's call on the floor.
+- **MUSIC PASS 2026-12-08 (Affan: his song under the v5 sample, then the review on it; build only, nothing sent).** Song: "Echo Sax End (Looped)" by Caleb Arredondo
+  (E:\C shit\Telegram Desktop\, the non-320kbps file; copy `assets/audio/Echo_Sax_End_Looped_Caleb_Arredondo.mp3`), in-point 1.684 s. Silero VAD on 1.684-43.7 s under `lock.sh gpu`:
+  0 regions at 0.5, one at threshold 0.3 (0-1.07 s, the sax's first note) = instrumental (`work/music/vad_scan.json`).
+  - **Stems proven:** `yt/work/premix.wav` (voice + the 10 v5 cues, pre-master) through +9.90 dB and the kit's limiter (ceiling -1.5 dBFS) nulls against `yt/work/mix.wav` at -87.6 dBFS peak;
+    mix.wav vs the v5 mp4's decoded audio: lag 0 samples, corr 0.99997 (AAC residual -57 dBFS rms). The kit was NOT re-run; yt/work untouched.
+  - **Recipe:** `work/music/music_mix.py` (Lebatard's master + goodnight's level curve). 1-4 kHz carved ~-5 dB; no fade-in; 2 s tail fade; bed = 3 s loudness 13.5 LU under the VOICE's own 3 s loudness
+    (2 s smoothing), capped at 12.3 LU in speech windows, then lowered where the MASTERED file measured under 12.2. Mastered once: -12.0 LUFS, limiter ceiling -1.5 dBFS.
+    **Why not a constant bed:** the voice has a quiet stretch (22-24.5 s, 3 s loudness down to -29 LUFS against -18..-20 normally); a constant bed 12 LU under that line sits ~22 LU under normal speech.
+    So the bed follows the voice's 3 s loudness slowly (goodnight's recipe), it never ducks on words.
+  - **Numbers (mastered output, 0.1 s grid, 323 speech windows):** voice-to-bed worst 12.19 / median 13.70 / best 18.30 LU (decomposition read); the difference read (mastered minus no-bed premix through the same chain) 12.19 / 13.74 / 18.30.
+    Sample mp4: -12.0 LUFS, -1.1 dBTP (the AAC adds 0.2 dB to the -1.3 of the wav).
+  - **Sample:** `X:\Claude Projects\Exports\gypsytales-jalin-secret-is-love.yt.v5.music.mp4` = `outputs/...sample-yt.v5.music.mp4`, md5 **9a58a491775359d01435ab6984674d8b**. Video stream md5 ff3a18e5927cd77714afc062f2285b78
+    = the v5 file's (922 frames, 38.455 s); audio lag vs the no-music v5: 0 samples (corr 0.983). v5 (0b2d6d6f...), v4, v3 untouched.
+  - **Review:** `ba.json` ours.video -> the music sample; `build_ba.py` + `qc_ba.py` **ALL PASS**: `X:\Claude Projects\Exports\gypsytales-jalin-secret-is-love.review-ba.music.mp4` = `outputs/...review-ba.music.mp4` = `review-ba/...review-ba.mp4`,
+    md5 **e252291ccf43ce4d06a63c93194b8b97**, 69.82 s. BEFORE half bit-identical to the v3 review (residual -240 dBFS), end card unchanged, AFTER = the music sample at -5.91 dB, lag +0.25 ms (the kit's frame-grid placement; sample vs no-music is 0).
+    AFTER now shows the v4 picture + v5 sound (the old review showed v3). Old review kept: `review-ba/...review-ba.v3-nomusic.mp4` (a01838d1..., also the Exports `review-ba.mp4`); ba.v3-nomusic.json, ba-report.v3-nomusic.json.
+  - **SFX against the bed (report only, nothing re-levelled; `work/music/sfx_vs_bed.py`)**, cue's loudest 50 ms vs the bed in the same 50 ms / the bed's 400 ms: cue 1 +6.5 / n.a.; 2 +3.7 / +4.3; 3 +6.0 / +4.6; 4 +6.1 / +6.9; 5 +14.0 / +7.9; 6 +5.2 / +5.2; 7 +0.3 / +3.8 (the bed has a hit there);
+    8 +6.9 / +5.1; 9 +10.4 / +9.4; 10 +27.6 / +27.9 (bed in its tail fade). Under 6 dB on at least one read: cues 2, 3, 6, 7, 8.
 - **v5 = Affan's "sfx are still cheap sounding despite having epidemic sound" (via the Onyx hub): the SOUND layer rebuilt, nothing else.**
   `X:\Claude Projects\Exports\gypsytales-jalin-secret-is-love.yt.v5.mp4` (md5 0b2d6d6f9d4878b034cefd1be9494546 = `outputs/...sample-yt.v5.mp4`),
   38.455 s, 922 frames, v4's video stream byte for byte, −12.0 LUFS / −1.4 dBTP, AAC 267 kbps. 10 cues (v4: 18), one family of crisp

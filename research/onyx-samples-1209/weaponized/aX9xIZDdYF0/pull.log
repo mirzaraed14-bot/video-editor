@@ -1,0 +1,27 @@
+[youtube] Extracting URL: aX9xIZDdYF0
+[youtube] aX9xIZDdYF0: Downloading webpage
+[youtube] aX9xIZDdYF0: Downloading tv samsung player API JSON
+[youtube] aX9xIZDdYF0: Downloading visionos player API JSON
+[youtube] aX9xIZDdYF0: Downloading player 65ba00d2-main
+[youtube] [jsc:deno] Solving JS challenges using deno
+WARNING: [youtube] [jsc] Error solving n challenge request using "deno" provider: Error running deno process (returncode: 1): [0m[1m[31merror[0m: Uncaught (in promise) TypeError: a.addOnDisposeCallback is not a function
+    at [0m[1m[3mObject.g.V[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m4254[0m:[0m[33m7[0m)
+    at new [0m[1m[3mZC[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m20884[0m:[0m[33m7[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m94176[0m:[0m[33m13[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m132401[0m:[0m[33m3[0m)
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6289[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6295[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/[0m[0m[36m$deno$stdin.js[0m:[0m[33m59[0m:[0m[33m36[0m.
+         input = NChallengeInput(player_url='https://www.youtube.com/s/player/65ba00d2/player_ias.vflset/en_US/base.js', challenges=['hQYY0UO-uABU1Ehm', '53vUeiPyPcLM206f'])
+         Please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+WARNING: [youtube] aX9xIZDdYF0: n challenge solving failed: Some formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
+[youtube] aX9xIZDdYF0: Downloading m3u8 information
+[info] aX9xIZDdYF0: Downloading 1 format(s): 788+251-19
+[info] Writing video metadata as JSON to: X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1209\weaponized\aX9xIZDdYF0\raw\aX9xIZDdYF0.info.json
+[download] Destination: X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1209\weaponized\aX9xIZDdYF0\raw\aX9xIZDdYF0.f788.mp4
+[download]   0.1% of  927.07KiB at   26.01KiB/s ETA 00:35[download]   0.3% of  927.07KiB at   76.78KiB/s ETA 00:12[download]   0.8% of  927.07KiB at  177.12KiB/s ETA 00:05[download]   1.6% of  927.07KiB at  375.63KiB/s ETA 00:02[download]   3.3% of  927.07KiB at  101.05KiB/s ETA 00:08[download]   6.8% of  927.07KiB at  121.65KiB/s ETA 00:07[download]  13.7% of  927.07KiB at  167.99KiB/s ETA 00:04[download]  27.5% of  927.07KiB at  250.30KiB/s ETA 00:02[download]  55.1% of  927.07KiB at  402.78KiB/s ETA 00:01[download] 100.0% of  927.07KiB at  607.60KiB/s ETA 00:00[download] 100% of  927.07KiB in 00:00:04 at 230.17KiB/s 
+[download] Destination: X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1209\weaponized\aX9xIZDdYF0\raw\aX9xIZDdYF0.f251-19.webm
+[download]   0.1% of  715.44KiB at   20.15KiB/s ETA 00:35[download]   0.4% of  715.44KiB at   59.77KiB/s ETA 00:11[download]   1.0% of  715.44KiB at  138.29KiB/s ETA 00:05[download]   2.1% of  715.44KiB at  293.63KiB/s ETA 00:02[download]   4.3% of  715.44KiB at  207.36KiB/s ETA 00:03[download]   8.8% of  715.44KiB at  260.36KiB/s ETA 00:02[download]  17.8% of  715.44KiB at  352.95KiB/s ETA 00:01[download]  35.6% of  715.44KiB at  554.07KiB/s ETA 00:00[download]  71.4% of  715.44KiB at  899.91KiB/s ETA 00:00[download] 100.0% of  715.44KiB at    1.03MiB/s ETA 00:00[download] 100% of  715.44KiB in 00:00:01 at 364.75KiB/s 
+[Merger] Merging formats into "X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1209\weaponized\aX9xIZDdYF0\raw\aX9xIZDdYF0.mp4"
+Deleting original file X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1209\weaponized\aX9xIZDdYF0\raw\aX9xIZDdYF0.f251-19.webm (pass -k to keep)
+Deleting original file X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1209\weaponized\aX9xIZDdYF0\raw\aX9xIZDdYF0.f788.mp4 (pass -k to keep)

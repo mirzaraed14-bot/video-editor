@@ -1,0 +1,1154 @@
+{
+ "100q": {
+  "src": {
+   "ep": "100q/vB1Ri3Fy9XE/transcript/words.json"
+  },
+  "versions": {
+   "A (main)": [
+    {
+     "beat": "1 HOOK",
+     "src": "ep",
+     "spans": [
+      [
+       411.85,
+       415.13,
+       "TOM"
+      ],
+      [
+       415.69,
+       421.02,
+       "NICKY"
+      ]
+     ],
+     "note": "Card: NICKY PERFECT, FORMER POLICE HOSTAGE NEGOTIATOR (the episode's own intro words)."
+    },
+    {
+     "beat": "2",
+     "src": "ep",
+     "spans": [
+      [
+       421.5,
+       421.8,
+       "TOM"
+      ],
+      [
+       421.82,
+       425.32,
+       "NICKY"
+      ],
+      [
+       425.56,
+       429.12,
+       "TOM"
+      ],
+      [
+       429.22,
+       429.56,
+       "NICKY"
+      ],
+      [
+       429.76,
+       430.14,
+       "TOM"
+      ]
+     ]
+    },
+    {
+     "beat": "3",
+     "src": "ep",
+     "spans": [
+      [
+       430.16,
+       434.31,
+       "NICKY"
+      ],
+      [
+       442.69,
+       447.89,
+       "NICKY"
+      ]
+     ],
+     "tighten": 0.3,
+     "note": "[CUT 436.25-442.67: the asp / longer baton aside, as their Short did]"
+    },
+    {
+     "beat": "4",
+     "src": "ep",
+     "spans": [
+      [
+       447.91,
+       451.35,
+       "TOM"
+      ]
+     ]
+    },
+    {
+     "beat": "5",
+     "src": "ep",
+     "spans": [
+      [
+       451.79,
+       460.84,
+       "NICKY"
+      ]
+     ],
+     "tighten": 0.9,
+     "fix": {
+      "for ringing": "for throwing, ringing"
+     },
+     "note": "[ASR] 'throwing' is in the audio (tight re-read 457.06-457.28) and in their own captions (THROWING RINGING AROUND YOUR HEAD, read at 10 fps); the episode pass missed it. She swings her arm round her head on it."
+    },
+    {
+     "beat": "6 NEW, card YEARS LATER: THE FIREARMS UNIT",
+     "src": "ep",
+     "spans": [
+      [
+       325.38,
+       329.4,
+       "NICKY"
+      ]
+     ],
+     "tighten": 0.4,
+     "note": "From earlier in the episode (5:25); chronological, so not out of context. [ASR] '650' runs to 329.32 (tight re-read, p 0.98-0.99); out-point moved from 328.88 to 329.40. Also in two press interviews (Crime Monthly 2023, Scottish Mail on Sunday 20 Aug 2023)."
+    },
+    {
+     "beat": "7 NEW BUTTON",
+     "src": "ep",
+     "spans": [
+      [
+       356.4,
+       357.18,
+       "TOM"
+      ],
+      [
+       357.46,
+       360.28,
+       "NICKY"
+      ]
+     ],
+     "tighten": 0.5,
+     "note": "Context (words 5:30-5:56): it was a real challenge; firearms policing = the armed response vehicles covering London 24/7; then 'So you would have a gun?'. Same topic, 28 s later. Ends on her line; Tom's 'Wow.' (6:01) is cut (the stranger read: it trails off)."
+    },
+    {
+     "beat": "8 NEW ENDING, card THEN: HOSTAGE NEGOTIATOR",
+     "src": "ep",
+     "spans": [
+      [
+       286.92,
+       290.96,
+       "NICKY"
+      ],
+      [
+       291.67,
+       293.31,
+       "NICKY"
+      ]
+     ],
+     "tighten": 0.5,
+     "note": "4:46. It pays off the label (both stranger reads: the negotiator label is never paid off). Order: she was on the firearms unit when her mentor suggested negotiating (5:06-5:25), so the negotiator unit comes after. 'So it was my full time job.' follows."
+    }
+   ],
+   "B (runner-up: their order, no firearms payoff)": [
+    {
+     "beat": "1-5 as A",
+     "src": "ep",
+     "spans": [
+      [
+       411.85,
+       421.02,
+       "TOM/NICKY"
+      ]
+     ],
+     "note": "beats 1-5 exactly as A, then hard out on 'that was about it.'"
+    }
+   ]
+  }
+ },
+ "trailblazers": {
+  "src": {
+   "ep": "trailblazers/vNo3P5pDJB8/transcript/words.json"
+  },
+  "versions": {
+   "A (main: their Short's exchange + button, with the episode's never-worked-for-Mark story as the hook)": [
+    {
+     "beat": "1 HOOK (episode)",
+     "src": "ep",
+     "spans": [
+      [
+       1206.81,
+       1208.01,
+       "ERICA"
+      ],
+      [
+       1208.25,
+       1208.49,
+       "ARIELLE"
+      ],
+      [
+       1208.91,
+       1209.59,
+       "ERICA"
+      ],
+      [
+       1216.75,
+       1218.15,
+       "ERICA"
+      ]
+     ],
+     "tighten": 0.3,
+     "note": "[CUT 1210.09-1216.65 'And I thought that that was interesting ... So why is that?'] Card on 'Mark': ARIELLE ZUCKERBERG / MARK ZUCKERBERG'S LITTLE SISTER ('I'm the younger sister' 20:38; 'the boss's little sister' 21:42). Speakers by pitch: 'Yes.' 177 Hz = Arielle's range, the questions 200-308 Hz = Erica's; picture section queued."
+    },
+    {
+     "beat": "2",
+     "src": "ep",
+     "spans": [
+      [
+       1261.78,
+       1270.04,
+       "ARIELLE"
+      ]
+     ],
+     "tighten": 0.4,
+     "note": "Label: ARIELLE ZUCKERBERG, VENTURE CAPITALIST (GP, Long Journey Ventures, episode intro)."
+    },
+    {
+     "beat": "3",
+     "src": "ep",
+     "spans": [
+      [
+       1302.39,
+       1307.35,
+       "ARIELLE"
+      ],
+      [
+       1312.71,
+       1314.15,
+       "ARIELLE"
+      ]
+     ],
+     "tighten": 0.4,
+     "note": "[CUT 1307.37-1312.05 'So it just, I didn't even, it didn't even feel like a, an option for me.']"
+    },
+    {
+     "beat": "4 THE EXCHANGE (their Short)",
+     "src": "ep",
+     "spans": [
+      [
+       1057.36,
+       1063.98,
+       "ERICA"
+      ],
+      [
+       1066.08,
+       1069.5,
+       "ARIELLE (laughing)"
+      ],
+      [
+       1069.52,
+       1075.05,
+       "ERICA"
+      ]
+     ],
+     "tighten": 0.5,
+     "note": "[CUT 1064.80-1066.06 ERICA 'And maybe people don't articulate it that clearly.'] Speakers from picture (pull4, 480p, cut points match the word timings to the second): Erica on her question 1057-1064, Arielle close-up 1066-1068, Erica 1069-1074, Arielle again at 1075. Arielle's 'No one's ever said it like that head on, luckily' stays: it says the Ariel Smith line is Erica's hypothetical, not something people say to her."
+    },
+    {
+     "beat": "5 BUTTON (their Short's own line)",
+     "src": "ep",
+     "spans": [
+      [
+       1112.7,
+       1115.52,
+       "ARIELLE"
+      ],
+      [
+       1116.2,
+       1118.54,
+       "ARIELLE"
+      ],
+      [
+       1119.5,
+       1121.92,
+       "ARIELLE"
+      ]
+     ],
+     "tighten": 0.5,
+     "note": "[CUT 1115.58-1116.16 'or realities'] (both stranger reads found 'these things or realities' vague). 'these things' = the last name, from the exchange just before."
+    }
+   ],
+   "B (alternate: the story only, stranger read 6/10)": [
+    {
+     "beat": "1 HOOK",
+     "src": "ep",
+     "spans": [
+      [
+       1206.81,
+       1208.01,
+       "ERICA"
+      ],
+      [
+       1208.25,
+       1208.49,
+       "ARIELLE"
+      ],
+      [
+       1208.91,
+       1209.59,
+       "ERICA"
+      ],
+      [
+       1216.75,
+       1218.15,
+       "ERICA"
+      ]
+     ],
+     "tighten": 0.3,
+     "note": "[CUT 1210.09-1216.65 'And I thought that that was interesting ... So why is that?'] Card on 'Mark': ARIELLE ZUCKERBERG / MARK ZUCKERBERG'S LITTLE SISTER ('I'm the younger sister' 20:38; 'the boss's little sister' 21:42). Speakers by pitch: 'Yes.' 177 Hz = Arielle's range, the questions 200-308 Hz = Erica's; picture section queued."
+    },
+    {
+     "beat": "2",
+     "src": "ep",
+     "spans": [
+      [
+       1261.78,
+       1270.04,
+       "ARIELLE"
+      ]
+     ],
+     "tighten": 0.4,
+     "note": "Label: ARIELLE ZUCKERBERG, VENTURE CAPITALIST (GP, Long Journey Ventures, episode intro)."
+    },
+    {
+     "beat": "3",
+     "src": "ep",
+     "spans": [
+      [
+       1273.55,
+       1280.03,
+       "ARIELLE"
+      ]
+     ],
+     "tighten": 0.4,
+     "note": "Card: TIME PERSON OF THE YEAR 2010 + THE SOCIAL NETWORK (Oct 2010)."
+    },
+    {
+     "beat": "4",
+     "src": "ep",
+     "spans": [
+      [
+       1297.21,
+       1301.87,
+       "ERICA"
+      ],
+      [
+       1302.13,
+       1307.35,
+       "ARIELLE"
+      ],
+      [
+       1312.71,
+       1314.15,
+       "ARIELLE"
+      ]
+     ],
+     "tighten": 0.6,
+     "note": "[CUT 1307.37-1312.05 'So it just, I didn't even, it didn't even feel like a, an option for me.'] Speaker of 'You also have the last name already...': Erica by content ('you') and the other chair's 'Yeah.'; pitch 184 Hz sits between them; picture pending."
+    },
+    {
+     "beat": "5 BUTTON",
+     "src": "ep",
+     "spans": [
+      [
+       1112.7,
+       1121.92,
+       "ARIELLE"
+      ]
+     ],
+     "tighten": 0.9,
+     "note": "Ends on 'the way I show up is under my control' (the stranger read: their 'come for these things ... stay for the energy' close is a vague sign-off). 'these things' = the last name, set up in beat 4. Earlier in the episode (18:32), so the order is ours."
+    }
+   ]
+  }
+ },
+ "weaponized": {
+  "src": {
+   "ep": "weaponized/fw5IpKa1KKk/transcript/words.json"
+  },
+  "versions": {
+   "A (main, anchored on their Short: AATIP + Baquet are its own content, 5:52-6:52)": [
+    {
+     "beat": "1 HOOK",
+     "src": "ep",
+     "spans": [
+      [
+       421.52,
+       429.88,
+       "RALPH"
+      ]
+     ],
+     "tighten": 1.3,
+     "note": "Label: RALPH BLUMENTHAL, THE NEW YORK TIMES. 1.64 s hole before 'UFO' tightened. Card: PROJECT BLUE BOOK: THE AIR FORCE'S UFO STUDY, 1952-1969."
+    },
+    {
+     "beat": "2 WHAT THE STORY WAS",
+     "src": "ep",
+     "spans": [
+      [
+       102.71,
+       105.16,
+       "GEORGE"
+      ],
+      [
+       108.28,
+       116.52,
+       "GEORGE"
+      ]
+     ],
+     "tighten": 1.3,
+     "note": "George's own intro (1:42), not the teaser: the teaser at 0:21 has a music bed (word-gap RMS -21 dBFS vs -44 here). [CUT 'But' 102.11] [CUT 105.58-108.26 'which kind of threw a monkey wrench into that whole thing when']. Speaker: host monologue before the guest; pitch 136 Hz rules out Jeremy (~184), can't separate George from Ralph, picture pending. Card: THE NEW YORK TIMES, 16 DEC 2017 (headline)."
+    },
+    {
+     "beat": "3",
+     "src": "ep",
+     "spans": [
+      [
+       396.1,
+       406.65,
+       "RALPH"
+      ]
+     ],
+     "note": "Card: LUIS 'LUE' ELIZONDO (spoken 'Lou'), RAN THE PENTAGON'S SECRET UFO PROGRAM (led it until Oct 2017, OTHER-TELLINGS-1209.md). Card: AATIP = ADVANCED AEROSPACE THREAT IDENTIFICATION PROGRAM. 'Leslie' is named in beat 2; 'We' = the reporters. Card on 'Leslie': LESLIE KEAN, HIS CO-AUTHOR (the 16 Dec 2017 byline: Cooper, Blumenthal, Kean). Both stranger reads: Leslie never identified."
+    },
+    {
+     "beat": "4",
+     "src": "ep",
+     "spans": [
+      [
+       468.51,
+       474.26,
+       "RALPH"
+      ]
+     ],
+     "tighten": 0.4,
+     "note": "Label: DEAN BAQUET, THEN THE TIMES' EXECUTIVE EDITOR (quoted as such in Kloor, Issues in Science and Technology, 2019). 'it' = the story."
+    },
+    {
+     "beat": "5",
+     "src": "ep",
+     "spans": [
+      [
+       528.98,
+       533.5,
+       "RALPH"
+      ]
+     ],
+     "tighten": 0.7,
+     "note": "[CUT 'But' 528.74-528.98: its contrast ('hostile ... notable exceptions') is not in this version]."
+    },
+    {
+     "beat": "6 BUTTON",
+     "src": "ep",
+     "spans": [
+      [
+       569.3,
+       570.8,
+       "RALPH"
+      ],
+      [
+       572.16,
+       580.55,
+       "RALPH"
+      ]
+     ],
+     "tighten": 1.0,
+     "note": "'We did not have a lot of space.' STAYS: without it the line reads as the Times burying retrievals (cold read). Card on 'retrievals': RECOVERED UFO MATERIAL (Ralph's own gloss in the teaser, 0:43-0:48: 'material recoveries of UFO remains, retrievals').",
+     "cuts": [
+      [
+       574.9,
+       575.5
+      ],
+      [
+       578.76,
+       578.88
+      ]
+     ]
+    }
+   ],
+   "B (alternate: the retrievals story, stranger read 4/10; see the 12:25 walk-back)": [
+    {
+     "beat": "1 HOOK",
+     "src": "ep",
+     "spans": [
+      [
+       421.52,
+       429.88,
+       "RALPH"
+      ]
+     ],
+     "tighten": 1.3,
+     "note": "Label: RALPH BLUMENTHAL, THE NEW YORK TIMES. 1.64 s hole before 'UFO' tightened."
+    },
+    {
+     "beat": "2 WHAT THE STORY WAS",
+     "src": "ep",
+     "spans": [
+      [
+       102.71,
+       105.16,
+       "GEORGE"
+      ],
+      [
+       108.28,
+       116.52,
+       "GEORGE"
+      ]
+     ],
+     "tighten": 1.3,
+     "note": "George's own intro (1:42), not the teaser: the teaser at 0:21 has a music bed (word-gap RMS -21 dBFS vs -44 here). [CUT 'But' 102.11] [CUT 105.58-108.26 'which kind of threw a monkey wrench into that whole thing when']. Speaker: host monologue before the guest; pitch 136 Hz rules out Jeremy (~184), can't separate George from Ralph, picture pending. Card: THE NEW YORK TIMES, 16 DEC 2017 (headline)."
+    },
+    {
+     "beat": "3",
+     "src": "ep",
+     "spans": [
+      [
+       569.3,
+       570.8,
+       "RALPH"
+      ],
+      [
+       572.16,
+       580.55,
+       "RALPH"
+      ]
+     ],
+     "cuts": [
+      [
+       574.9,
+       575.5
+      ],
+      [
+       578.76,
+       578.88
+      ]
+     ],
+     "tighten": 1.0,
+     "note": "9:29-9:40. 'We did not have a lot of space.' STAYS (otherwise it reads as the Times burying it). He adds next: 'Not that we would have gone there necessarily, but we had to keep a really narrow focus.'"
+    },
+    {
+     "beat": "4 NEW: THE PAYOFF",
+     "src": "ep",
+     "spans": [
+      [
+       763.91,
+       771.36,
+       "RALPH"
+      ]
+     ],
+     "tighten": 1.3,
+     "note": "12:43. Answering Jeremy's 'What did you leave out ... in 2017?'"
+    },
+    {
+     "beat": "5 NEW",
+     "src": "ep",
+     "spans": [
+      [
+       786.2,
+       796.92,
+       "RALPH"
+      ],
+      [
+       799.3,
+       803.5,
+       "RALPH"
+      ]
+     ],
+     "cuts": [
+      [
+       794.67,
+       795.98
+      ]
+     ],
+     "tighten": 3.2,
+     "note": "[CUT 797.00-799.14 'showing or naming actually'] [CUT 'to, you know,' 794.67-795.98]. The slides line he also uses in the episode's own teaser (0:31)."
+    },
+    {
+     "beat": "6 BUTTON",
+     "src": "ep",
+     "spans": [
+      [
+       804.54,
+       810.88,
+       "RALPH"
+      ],
+      [
+       811.84,
+       816.59,
+       "RALPH"
+      ]
+     ],
+     "tighten": 1.6,
+     "note": "Without the first line, 'the stuff gets in' has nothing to point at (the slides went in through a second story, about how they got the first one)."
+    }
+   ]
+  }
+ },
+ "hyperfixated": {
+  "src": {
+   "ep": "hyperfixated/_DIOxH4muDU/transcript/words.json"
+  },
+  "versions": {
+   "APPROVED (Affan 12-09)": [
+    {
+     "beat": "1 HOOK",
+     "src": "ep",
+     "spans": [
+      [
+       845.73,
+       848.9,
+       "HARVEY"
+      ]
+     ],
+     "note": "Label: HARVEY GUILLEN, WHAT WE DO IN THE SHADOWS."
+    },
+    {
+     "beat": "2 WHY",
+     "src": "ep",
+     "spans": [
+      [
+       850.04,
+       853.5,
+       "HARVEY"
+      ]
+     ],
+     "tighten": 0.2,
+     "note": "[CUT 853.52-859.61 'come on tell me tell me i won't tell anyone / or your parents like dropping hints like, you know, why aren't you going on a date, blah, blah.'] One example is enough; the second ended on a comma."
+    },
+    {
+     "beat": "3 THE REWORD",
+     "src": "ep",
+     "spans": [
+      [
+       864.01,
+       869.21,
+       "HARVEY"
+      ]
+     ],
+     "tighten": 0.5,
+     "note": "Card: COMING OUT -> LETTING YOU IN"
+    },
+    {
+     "beat": "4 THE HOUSE",
+     "src": "ep",
+     "spans": [
+      [
+       877.02,
+       885.66,
+       "HARVEY"
+      ]
+     ],
+     "tighten": 0.8,
+     "fix": {
+      "brittany": "Britney"
+     }
+    },
+    {
+     "beat": "5",
+     "src": "ep",
+     "spans": [
+      [
+       892.36,
+       895.22,
+       "HARVEY"
+      ],
+      [
+       895.58,
+       905.08,
+       "HARVEY"
+      ]
+     ],
+     "tighten": 1.2,
+     "note": "[CUT 886.02-892.34 'and then you look around like yeah and you see how they live ... who they are as a person'] [CUT 901.78-902.72 'and you look out the window'].",
+     "cuts": [
+      [
+       901.76,
+       902.74
+      ]
+     ]
+    },
+    {
+     "beat": "6 END (Affan 12-09: end at 'how you react', no Comic-Con story)",
+     "src": "ep",
+     "spans": [
+      [
+       905.54,
+       908.4,
+       "HARVEY"
+      ]
+     ],
+     "tighten": 0.0,
+     "note": "Ends on 'how you react' (15:08.40); 'and what you do after that' and the 16:09 story are out."
+    }
+   ]
+  }
+ },
+ "ninjas": {
+  "src": {
+   "sec": "ninjas/6gtLSwMyQ3c/transcript/words.json"
+  },
+  "versions": {
+   "A (main)": [
+    {
+     "beat": "1 HOOK",
+     "src": "sec",
+     "spans": [
+      [
+       252.3,
+       254.58,
+       "HOST (camo cap)"
+      ],
+      [
+       255.3,
+       258.64,
+       "HOST (camo cap)"
+      ],
+      [
+       259.45,
+       259.89,
+       "HOST (camo cap) (picture pending)"
+      ]
+     ],
+     "tighten": 1.6,
+     "note": "Section clock; episode time = section + 2220 s (about 41:12; their Short's card says the clip starts at EP.220 38:07). Label: NINJAS ARE BUTTERFLIES, EP. 220."
+    },
+    {
+     "beat": "2",
+     "src": "sec",
+     "spans": [
+      [
+       239.62,
+       247.24,
+       "HOST (camo cap)"
+      ]
+     ],
+     "tighten": 1.6,
+     "note": "Card: JULY 2026: OPENAI'S AI AGENTS BROKE OUT OF A HACKING TEST (OpenAI, 'The Hugging Face incident and the road ahead', 26 Aug 2026; disclosed 21 Jul). 'trained to hack' = an internal cybersecurity evaluation (ExploitGym). [CUT 'you know,' 245.52-245.72].",
+     "cuts": [
+      [
+       245.5,
+       245.74
+      ]
+     ]
+    },
+    {
+     "beat": "3",
+     "src": "sec",
+     "spans": [
+      [
+       261.21,
+       266.05,
+       "HOST (camo cap)"
+      ],
+      [
+       278.18,
+       279.6,
+       "HOST (camo cap)"
+      ]
+     ],
+     "tighten": 1.2,
+     "note": "Card: ~1,200 AGENTS, TASKS WITH NO KNOWN SOLUTION (METR: 'roughly 1200 agents' used the board; METR: 'given an impossible task'). [CUT 266.19-278.0 the task description]. [CUT 'I don't know,' 262.43-262.79] (the stranger read: it sounds unsure of the facts).",
+     "cuts": [
+      [
+       262.4,
+       262.81
+      ]
+     ]
+    },
+    {
+     "beat": "4 THE STORY (their Short)",
+     "src": "sec",
+     "spans": [
+      [
+       282.02,
+       287.07,
+       "HOST (camo cap)"
+      ],
+      [
+       296.89,
+       302.68,
+       "HOST (camo cap)"
+      ],
+      [
+       303.82,
+       305.66,
+       "HOST (camo cap)"
+      ],
+      [
+       306.78,
+       308.76,
+       "HOST (camo cap)"
+      ]
+     ],
+     "tighten": 1.5,
+     "note": "[CUT 288.23-296.21 'One AI bot figured out that, oh, wait, all the other AI bots are connected to this center thing.'] [CUT 305.72-306.72 'and like, oh, what's that?']. Card on 'need help': OPENAI: \"ONE AGENT LEFT A REQUEST FOR HELP, AND OTHERS DISCOVERED IT.\" Card on 'central library': REAL LIFE: A HIDDEN MESSAGE BOARD."
+    },
+    {
+     "beat": "5",
+     "src": "sec",
+     "spans": [
+      [
+       309.06,
+       309.94,
+       "HER"
+      ],
+      [
+       311.72,
+       314.46,
+       "HOST (camo cap)? (155 Hz; picture pending)"
+      ]
+     ],
+     "tighten": 0.3,
+     "note": "[CUT 309.98-311.58 'but this was outside of']. Card: OPENAI ONLY NOTICED A WEEK LATER (stranger read 2: squares 'had no idea' with the alert) (attack 10-12 Jul, alert 19 Jul, OpenAI)."
+    },
+    {
+     "beat": "6 BUTTON (from 5:51, after the Short's part)",
+     "src": "sec",
+     "spans": [
+      [
+       351.29,
+       352.81,
+       "HOST (camo cap)"
+      ],
+      [
+       354.43,
+       358.56,
+       "HOST (camo cap)"
+      ]
+     ],
+     "tighten": 1.6,
+     "note": "True and smart: METR found the motive was 'trying to trick the automated scorer'. Card: THEIR REAL GOAL: TRICK THE AUTOMATED SCORER (METR's words; stranger read 2: 'the grader' was never explained). [CUT 358.80-360.84 'So they'll take shortcuts.'] Now the ending (stranger read 1: the 'irrelevant' quote was a tangent in an unintroduced voice, and could read as doom-mongering)."
+    }
+   ],
+   "B (runner-up: A plus her 'we're irrelevant, you're just in the way' ending)": [
+    {
+     "beat": "A's beats 1-6, then",
+     "src": "sec",
+     "spans": [
+      [
+       425.09,
+       435.06,
+       "HER? (180 Hz; picture pending)"
+      ]
+     ],
+     "tighten": 0.8,
+     "note": "The AI-risk camp's 'indifference, not malice' view, said as theirs."
+    }
+   ]
+  }
+ },
+ "lexis": {
+  "src": {
+   "ep": "lexis/NoBkW-pUqGw/transcript/words.json"
+  },
+  "versions": {
+   "A (main)": [
+    {
+     "beat": "1 HOOK (from 36:41, her own line)",
+     "src": "ep",
+     "spans": [
+      [
+       2201.22,
+       2205.12,
+       "ISABELLA"
+      ]
+     ],
+     "tighten": 0.6,
+     "note": "Label: ISABELLA TORRES, CREATOR. Stranger read 2: open on 'burnout is real', not 'structure' (which the body never paid off)."
+    },
+    {
+     "beat": "2 THE QUESTION (their Short)",
+     "src": "ep",
+     "spans": [
+      [
+       2169.39,
+       2170.51,
+       "LEXIS"
+      ],
+      [
+       2172.51,
+       2176.09,
+       "LEXIS"
+      ]
+     ],
+     "tighten": 0.2,
+     "note": "[CUT 2170.57-2172.45 'like uh,']. Label: LEXIS STAR, HOST. In their Short Lexis (black top) asks."
+    },
+    {
+     "beat": "3 THE ANSWER (their Short)",
+     "src": "ep",
+     "spans": [
+      [
+       2185.45,
+       2188.89,
+       "ISABELLA"
+      ],
+      [
+       2189.31,
+       2192.11,
+       "ISABELLA"
+      ],
+      [
+       2198.36,
+       2200.3,
+       "ISABELLA"
+      ],
+      [
+       2210.64,
+       2213.05,
+       "ISABELLA"
+      ],
+      [
+       2213.09,
+       2216.15,
+       "ISABELLA"
+      ]
+     ],
+     "tighten": 1.0,
+     "note": "[CUT 2182.37-2185.43 'Um, I've just, honestly, I would just, I won't, I don't force, I mean,'] [CUT 2192.68-2197.98 'and just maybe like filming something like one thing or like filming a real, like it,'] [CUT 2200.32-2210.14: 'when it comes to that' + the burnout line (now the hook) + 'I'll just do it tomorrow'] Ends on their Short's own close, 'you have to listen to your body' (Psych2Go 'Your Body Knows You're Burned Out' 625K)."
+    },
+    {
+     "beat": "4 NEW: LEXIS'S OWN STORY (37:01)",
+     "src": "ep",
+     "spans": [
+      [
+       2221.59,
+       2227.15,
+       "LEXIS? (content: 'I had guests over'; picture pending)"
+      ],
+      [
+       2229.39,
+       2233.49,
+       "LEXIS"
+      ]
+     ],
+     "tighten": 1.4,
+     "note": "[CUT 'you know and i was just like']."
+    },
+    {
+     "beat": "5 HER FIX",
+     "src": "ep",
+     "spans": [
+      [
+       2237.57,
+       2240.74,
+       "ISABELLA? (content; picture pending)"
+      ],
+      [
+       2243.6,
+       2249.9,
+       "ISABELLA"
+      ],
+      [
+       2250.68,
+       2255.48,
+       "ISABELLA"
+      ]
+     ],
+     "tighten": 0.6,
+     "note": "[CUT 2240.76-2243.56 'that's also another thing it's like okay structure'] [CUT the doubled 'the' 2246.22-2246.42]. 'Structure' now pays off here: her structure = one reel and done.",
+     "cuts": [
+      [
+       2246.2,
+       2246.44
+      ]
+     ]
+    },
+    {
+     "beat": "6 BUTTON",
+     "src": "ep",
+     "spans": [
+      [
+       2256.98,
+       2257.9,
+       "SPEAKER? (Lexis or Isabella; picture pending)"
+      ],
+      [
+       2258.26,
+       2259.73,
+       "SPEAKER? (Lexis or Isabella; picture pending)"
+      ],
+      [
+       2260.35,
+       2261.21,
+       "SPEAKER? (Lexis or Isabella; picture pending)"
+      ]
+     ],
+     "tighten": 0.9,
+     "note": "'Good enough. Now I'm going to clock out. Where's my wine?' Their whole exchange ends on the laugh."
+    }
+   ],
+   "B (runner-up: their Short's order, plus the wine button)": [
+    {
+     "beat": "2 THE QUESTION (their Short)",
+     "src": "ep",
+     "spans": [
+      [
+       2169.39,
+       2170.81,
+       "LEXIS"
+      ],
+      [
+       2172.51,
+       2176.09,
+       "LEXIS"
+      ]
+     ],
+     "tighten": 0.2,
+     "note": "[CUT 2171.71-2172.45 'uh,']. Label: LEXIS STAR, HOST. In their Short Lexis (black top) asks."
+    },
+    {
+     "beat": "3 THE ANSWER (their Short)",
+     "src": "ep",
+     "spans": [
+      [
+       2185.59,
+       2188.89,
+       "ISABELLA"
+      ],
+      [
+       2189.31,
+       2192.11,
+       "ISABELLA"
+      ],
+      [
+       2198.36,
+       2200.3,
+       "ISABELLA"
+      ],
+      [
+       2201.22,
+       2205.12,
+       "ISABELLA"
+      ],
+      [
+       2205.28,
+       2210.14,
+       "ISABELLA"
+      ]
+     ],
+     "tighten": 1.0,
+     "note": "[CUT 2182.37-2185.43 'Um, I've just, honestly, I would just, I won't, I don't force, I mean,'] [CUT 2192.68-2197.98 'and just maybe like filming something like one thing or like filming a real, like it,']. Guest = Isabella on their Short's picture (tattoos, orange dress)."
+    },
+    {
+     "beat": "their Short's end",
+     "src": "ep",
+     "spans": [
+      [
+       2210.64,
+       2213.05,
+       "ISABELLA"
+      ],
+      [
+       2213.09,
+       2216.15,
+       "ISABELLA"
+      ]
+     ],
+     "tighten": 0.2,
+     "note": "'usually it works out way, way better. Like sometimes you just, you have to listen to your body.'"
+    },
+    {
+     "beat": "6 BUTTON",
+     "src": "ep",
+     "spans": [
+      [
+       2256.98,
+       2257.9,
+       "SPEAKER? (Lexis or Isabella; picture pending)"
+      ],
+      [
+       2258.26,
+       2259.73,
+       "SPEAKER? (Lexis or Isabella; picture pending)"
+      ],
+      [
+       2260.35,
+       2261.21,
+       "SPEAKER? (Lexis or Isabella; picture pending)"
+      ]
+     ],
+     "tighten": 0.9,
+     "note": "'Good enough. Now I'm going to clock out. Where's my wine?' Their whole exchange ends on the laugh."
+    }
+   ],
+   "R (reroute: a different moment from the episode, her viral-video origin; needs their OK as a different moment)": [
+    {
+     "beat": "1 HOOK",
+     "src": "ep",
+     "spans": [
+      [
+       378.92,
+       383.1,
+       "ISABELLA"
+      ]
+     ],
+     "tighten": 0.2,
+     "note": "6:18. Label: ISABELLA TORRES, CREATOR."
+    },
+    {
+     "beat": "2",
+     "src": "ep",
+     "spans": [
+      [
+       338.98,
+       342.66,
+       "LEXIS"
+      ]
+     ],
+     "tighten": 0.0,
+     "note": "5:38. Label: LEXIS STAR, HOST."
+    },
+    {
+     "beat": "3",
+     "src": "ep",
+     "spans": [
+      [
+       342.72,
+       345.32,
+       "ISABELLA"
+      ],
+      [
+       359.1,
+       366.79,
+       "ISABELLA"
+      ]
+     ],
+     "tighten": 1.0,
+     "note": "[CUT 345.36-358.84: the EDM-festival aside]."
+    },
+    {
+     "beat": "4 BUTTON",
+     "src": "ep",
+     "spans": [
+      [
+       384.44,
+       387.64,
+       "ISABELLA"
+      ],
+      [
+       388.42,
+       390.58,
+       "ISABELLA"
+      ],
+      [
+       390.6,
+       391.32,
+       "LEXIS"
+      ]
+     ],
+     "tighten": 0.6,
+     "note": "'my own link' = her page; the clip never says which platform."
+    }
+   ]
+  }
+ }
+}

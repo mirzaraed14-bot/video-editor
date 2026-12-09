@@ -142,3 +142,7 @@
 - [Faces never flashed out](feedback-faces-never-flashed-out.md) — no preset washes a face or whitens dark skin; skin organic, apart from the backdrop (12-03)
 - [Never ask to lift blocks](feedback-never-ask-to-lift-blocks.md) — YouTube/IG blocks are ours: hub probes + clears itself, a block never stops outreach at zero; never ask Affan to "lift" (12-08)
 - [No STOP jargon](feedback-no-stop-jargon.md) — never say "STOP 1/STOP 2" to him: "the raw cut" / "the full edit"; the pause after the raw cut stays (12-08)
+- [AW Shorts SOP](feedback-aw-shorts-sop.md) — 9 Dec: 7 mandatory rules (SOP.md): 2+ voices, no source 80 %+, HD on camera, unique description, 5/2 niche, spoken open/end, pitch format
+- [Gmail connector wraps links](reference-gmail-connector-wraps-links.md) — links typed into connector drafts save as unsigned google.com/url "Redirect Notice"; retype in Gmail web, check FULL_CONTENT (12-08)
+- [Broken premise = a stop](feedback-premise-conflict-is-a-stop.md) — GTA 51: his main claim vs its own source → his call BEFORE delivery, never a delivery-note item (12-09)
+- [Afterhours faceless Shorts](project-afterhours-faceless-shorts.md) — 9 Dec: AW-system faceless GTA 6 Shorts on Afterhours; own logs in presets/youtube-shorts/afterhours-faceless/

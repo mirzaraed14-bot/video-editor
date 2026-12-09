@@ -29,6 +29,17 @@ The pitch then opens with the max-effort statement.
 - An honest "nothing passed today" beats a pitch with an open line nobody named.
 - The caps guarantee line still follows [feedback-no-false-completion-line]: never typed with a line open.
 
+## The SOP comes first (Affan, 9 Dec 2026: [SOP.md](SOP.md), "Mandatory Shorts Production Rules")
+Before the Instagram filter and before any gate, the idea must pass SOP rules 1, 2, 3 and 5. **A fail on rule 1, 3 or 5
+kills the idea.** The 11 Nov exception below covers our experience gates only, not the SOP.
+- [ ] **Rule 1, two sources (Affan 9 Dec ~10:00: "And as far as the reused content goes I just like at least we should have two source video stitched together it shouldn't just be 1 video that's all"; the hub reads the kill rule as AT LEAST 2 SOURCE VIDEOS, and the 80 % / 2-voice parts below as notes; SOP.md row 1):** no single source video carries 80 % or more of the dialogue, and at least 2 different people
+      speak on camera. Write the seconds per source.
+- [ ] **Rule 2, one premise:** the premise in one line. Every beat escalates it or pays it off. No filler clips of the same person.
+- [ ] **Rule 3, HD on camera (Affan 9 Dec ~10:25: "and the source videos need to be quality also"; every source video, the second one included):** every spoken line comes from an HD video of that speaker on camera that exists on YouTube
+      (cutaways over the line are fine). No print quote cards, no audio-only sources, nothing under 720p, no still photo overlays.
+- [ ] **Rule 5, niche 5/2:** HP, MJ or IShowSpeed, or one of the 2 test slots in 7 (cinema or respect stories close to that
+      audience). Never finance or unrelated gaming streamers. Write the last 6 uploads plus this one (7), with the date of the list.
+
 ## The first filter: Instagram proof (Affan, 11 Nov; it comes BEFORE the gates)
 "Your first line of defense of filtrating all these ideas … is: has some variant of it gone viral on Instagram … even if it
 doesn't pass our gates it's still a very strong contender … our gates are not set in stone, it's just what our experience
@@ -138,6 +149,11 @@ news or source quality had been checked. Each one then failed a line here.
 - [ ] Title in the AW style: role + verb + reversal + emoji.
 
 ## 6. The pitch itself (only after 1-5 pass)
+- [ ] **SOP rule 7 format (9 Dec), with zero placeholders and no vague summaries:**
+  - the Title;
+  - the Single Premise in one line;
+  - the exact HD YouTube link for every beat;
+  - the cut-by-cut spoken sequence with in and out timestamps, ready to hand straight to an editor.
 - [ ] Locked prediction with a named biggest failure, plus the 5K and 5M pre-mortems.
 - [ ] Cost to build, and what's already on disk.
 - [ ] One recommendation, with the evidence for each section above in one line each.

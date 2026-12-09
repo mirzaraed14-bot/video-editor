@@ -1,6 +1,32 @@
 # RUN: tyso-sal-monopoly-puns
 
 ## ▶ STATUS: resume here (2026-12-08, build session, Sonnet 5.5)
+- **MUSIC PASS fix: SFX LIFT (2026-12-08, coordinator follow-up).** Same takes and placement; only each cue's gain changed (`work/music/sfx_lift.py` -> `sfx_lift.json`,
+  `premix_sfxlift.wav`; voice.wav + 16 cues rebuilt, unchanged gains null vs premix.wav at -96 dBFS). Target cue >= bed +6 dB, cap cue <= voice peak -8 dB.
+  3 cap hits: 0.03 s hook (+5.5 over bed), 14.51 s pin drop (+4.0), 32.37 s BALTIC (+2.9). Planned min/median over bed +2.9/+6.0; under voice peak min/median 8.0/11.7.
+  Re-mastered once: -12.0 LUFS / -1.8 dBTP (mp4 -12.1 / -1.7), floor worst 12.08 / median 13.24 / best 15.44 LU. Video stream md5 525d51e1... equal, lag 0.0 ms. No ASR (voice untouched).
+  NEW sample md5 a3d6e7a1880c4a9dfba70fe8ff13dffb; NEW review md5 e0e42e11f449429e7e83f5f5769479f7 (qc_ba 12 PASS + the known frame-150 tie).
+  OLD (pre-lift, overwritten in Exports, kept in outputs/*.pre-sfxlift.mp4): sample 10b4b42bbc0b20cbae58ae7d9ae9e099, review f4293f068d7610bb7788fb36791d7855.
+- **MUSIC PASS 2026-12-08 (Affan via the Onyx hub; build only, nothing sent): 50 Cent "P.I.M.P. (instrumental)" as a quiet bed under v5.**
+  Song: `E:\C shit\Telegram Desktop\50cent --- P.I.M.P. ( instrumental ).mp3` -> `assets/audio/50cent_PIMP_instrumental.mp3` (md5 86e5b667...). In-point
+  **3.144 s** (`workflows/music-onset.py --json`: sustained entrance 3.16 s incl. 16 ms pre-roll). Vocal check on the WHOLE song (288 s, GPU lock,
+  `work/music/song_scan.py` -> `song_scan.json`): silero VAD 0 regions; faster-whisper medium only a 'Thank you for watching' hallucination at 280-288 s;
+  the 3.1-46.3 s stretch used is clean. **Stem proof:** `yt/work/premix.wav` re-mastered with the kit chain = `yt/work/mix.wav` bit-exact (residual -240 dBFS),
+  and the v5 file's audio vs `mix.wav` = -63 dBFS residual (AAC noise; `mix.v4c.wav` would be -33): the v5 final = premix/mix of 13:46:27-28. v5's own stems used.
+  Recipe: `work/music/music_mix.py` (lebatard's master + carve, goodnight's voice-tracking level; other jobs untouched): carve 1-4 kHz -4.8/-3/-3/-4.8 dB,
+  bed 3 s loudness 13 LU under the VOICE's own 3 s loudness (2 s smoothing, gain curve -25.4..-15.7 dB), no ducking, no fade-in, 2 s tail fade, summed with the
+  no-bed premix, ONE master (-12 LUFS, limiter), then lowered locally until the worst speech window cleared 12 LU (2 passes). Gate measured on the MASTERED
+  WAVs (voice = same-gain no-bed master, bed = music master - that), native 0.1 s grid, 354 speech windows: **voice-to-bed worst 12.08 / median 13.22 / best 15.45 LU**.
+  - Sample: `outputs/tyso-sal-monopoly-puns.yt.v5.music.mp4` = `X:\Claude Projects\Exports	yso-sal-monopoly-puns.yt.v5.music.mp4`, md5 10b4b42bbc0b20cbae58ae7d9ae9e099;
+    -12.1 LUFS / -1.7 dBTP; video stream md5 525d51e1c19f59d4e49e6110a3312486 = v5's (1294 frames); audio lag vs the no-music file 0.0 ms (xcorr 0.976); AAC 384k requested.
+  - Review: `review-ba/tyso-sal-monopoly-puns.review-ba.music.mp4` (+ `outputs/` and `X:\Claude Projects\Exports\` copies), md5 f4293f068d7610bb7788fb36791d7855, 72.17 s,
+    built with `build_ba.py review-ba/ba.music.json --no-copy` (ours = the music sample; log `build_ba.music.log`, `qc_ba.music.txt`, `frame-sheet.music.jpg`,
+    `ba-report.music.json`). BEFORE half audio bit-identical to the v5 review (0-24.6 s residual -240 dBFS), picture stream md5 7249b608... = v5's; bed only under OUR half.
+    qc_ba: 12 PASS + the same 1 FAIL as v4/v5 (their held frame 150 tie, B10: their source, unchanged; the kit has no margin rule), so NOT literally ALL PASS.
+  - SFX vs bed (report only, nothing re-levelled; `work/music/sfx_vs_bed.py` -> `sfx_vs_bed.json`): all 16 cues are < 6 dB over the bed on the 50 ms / 400 ms
+    RMS read (cue 50 ms vs bed 50 ms: -8.3..+12.6 dB; vs bed 400 ms: -5.0..+7.5 dB; the bed is bass-heavy, cues are crisp highs). Worst: 14.51 s pin drop -8.3,
+    32.37 s BALTIC blade -4.0, 38.01 s PARAMOUNT -4.3, 5.66 s SAL tag -3.7. Decide with Affan whether to lift the cues or lower the bed.
+  - Untouched: v5 final (771c8864...), v5 review (a2c851a7...), all older files.
 - **v5 DONE, NOT SENT: the SOUND LAYER rebuilt after Affan's "sfx are still cheap sounding despite having epidemic sound" (via the
   Onyx hub).** Picture, cut, captions and graphics are v4's, byte for byte (video stream md5 525d51e1c19f59d4e49e6110a3312486 =
   v4.final's, 1294 frames). Sample `X:\Claude Projects\Exports\tyso-sal-monopoly-puns.yt.v5.final.mp4` = `outputs/...sample-yt.v5.final.mp4`

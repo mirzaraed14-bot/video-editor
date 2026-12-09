@@ -1,0 +1,25 @@
+1. **Vogue France “In The Bag” and hearing loss**
+
+   - **Paris Jackson — Vogue France, Instagram Reel — October 2025; exact posting day UNVERIFIED.** The Reel URL is linked from coverage of the Vogue France post, but Instagram wouldn’t open in my search, so I couldn’t verify the post’s date or inspect it directly: [Vogue France Instagram Reel](https://www.instagram.com/reel/DPoaDUVjCm3/) — **medium confidence** that this is the real, on-topic post; **UNVERIFIED** for direct access and exact date. [Celebrity Insider coverage, dated October 11, 2025](https://celebrityinsider.org/paris-jackson-reveals-her-daily-essentials-and-a-personal-health-struggle-575702/).
+
+   - **Paris Jackson — Celebrity Insider report — October 11, 2025.** The outlet reports her remark that studio exposure to loud speakers as a child left her with hearing loss above average for her age. It also says the phone wallpaper showed **her dog Kai** edited to resemble Radiohead’s *The Bends* cover—not her father. This is coverage of the Vogue video, not an independent confirmation of her hearing status: [Celebrity Insider](https://celebrityinsider.org/paris-jackson-reveals-her-daily-essentials-and-a-personal-health-struggle-575702/) — **high confidence** that the article is real and on topic.
+
+   - **Another on-camera hearing-loss mention, 2024–2026: none found.** In the searches I ran, I found no other interview or video where Paris discusses this hearing loss. The October 2025 Vogue segment is the only on-camera mention I could locate; that doesn’t rule out an unindexed post.
+
+2. **“His songs are signs”**
+
+   - **Paris Jackson — *Good Guys* with Josh Peck — November 30, 2026.** The episode is listed as “Paris Jackson: Driving fast, Opening acts and Wiki Feet?!” The episode listing confirms the interview and date, but I couldn’t verify the specific “songs as signs” passage from an opened transcript or confirm an official on-camera YouTube URL. **UNVERIFIED** for the exact passage and video version: [Good Guys episode on Apple Podcasts](https://podcasts.apple.com/es/podcast/paris-jackson-driving-fast-opening-acts-and-wiki-feet/id1640156422?i=1000804819116) — **high confidence** for the episode’s identity and date; **low confidence** for the unverified passage/video details.
+
+   - **Other on-camera tellings of the same idea: none found.** I found no other interview or video, before or after that episode, where she describes Michael’s songs playing in public as signs or warnings. For comparison, the transcript of her 2026 *Call Her Daddy* appearance has no matching “song comes on” passage: [Call Her Daddy transcript](https://singjupost.com/transcript-of-paris-jackson-interview-on-call-her-daddy-podcast/) — **medium confidence** as a transcript source; absence in this transcript does not establish that she never said it elsewhere.
+
+3. **“He taught us a bit about conspiracies” audio**
+
+   - **Paris Jackson — interview with Sonia Lowe, recorded in 2012; later published via Jacksonology TV, with the upload date not verified here.** A 2025 YouTube Short uses the line, and 7NEWS identifies the underlying interview as a 2012 conversation with Sonia Lowe. I couldn’t open or confirm the exact original Jacksonology video URL, so that source URL remains **UNVERIFIED**: [7NEWS report identifying the interview and quoting Paris](https://7news.com.au/entertainment/celebrity/michael-jacksons-daughter-paris-addresses-child-abuse-allegations-c-1190195.amp) — **high confidence** for the interview attribution and quote; **UNVERIFIED** for the original video URL.
+
+   - **Short — publisher listed as javari kailee — June 12, 2025.** The Short is titled “Paris Jackson remembers her father”; its listing shows a 2025-06-12 publication date. It is a clip of the earlier interview, not the interview’s original source: [YouTube Short](https://www.youtube.com/watch?v=0T6T-yGpQEs) — **high confidence** that the URL and topic match; the view count varies over time.
+
+4. **Saffron oil and perfume memory**
+
+   - **Paris Jackson — *Vogue Beauty Secrets* — July 10, 2026.** She says the saffron oil reminds her of her father because they lived in the Middle East and he used local perfumes. Vogue’s article is dated July 10; its video page gives a release date of July 8, so the publication date differs between Vogue pages: [Vogue article](https://www.vogue.com/article/beauty-secrets-paris-jackson), [Vogue video and transcript](https://www.vogue.com/video/watch/beauty-secrets-paris-jackson) — **high confidence** that both URLs are real and on topic.
+
+   - **Another on-camera telling of this scent memory: none found.** I found no separate interview or video repeating the saffron/perfume memory; the Vogue Beauty Secrets segment is the only match I could locate in 2024–2026. [Vogue video and transcript](https://www.vogue.com/video/watch/beauty-secrets-paris-jackson) — **high confidence** for the original account.

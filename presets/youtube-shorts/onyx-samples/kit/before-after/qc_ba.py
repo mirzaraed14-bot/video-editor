@@ -80,7 +80,7 @@ def main():
         for k in ks:
             fin = frame(F, n0 + k, f"crop={SCR_W}:{SCR_H}:{x0}:{PH_Y + BEZEL}")
             errs = {dd: float(np.mean((fin - frame(src, k + dd, f"scale={SCR_W}:{SCR_H}:flags=lanczos", pre=f"fps={fn}/{fd},")) ** 2)) for dd in (-1, 0, 1) if k + dd >= 0}
-            if min(errs, key=errs.get) != 0:
+            if errs.get(0, 1e9) > min(errs.values()) * 1.01 + 0.05:      # a tie with a neighbouring frame (static footage, 24 -> 29.97 near-duplicates) is not an offset
                 bad.append((k, {dd: round(v) for dd, v in errs.items()}))
         chk(f"picture frame match, {name} ({len(ks)} checkpoints)", not bad, "all best offset 0" if not bad else str(bad))
     cues = rep["cues"]

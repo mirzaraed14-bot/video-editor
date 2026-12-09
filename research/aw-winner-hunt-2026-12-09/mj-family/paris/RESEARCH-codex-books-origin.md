@@ -1,0 +1,27 @@
+## 1. On-camera tellings, oldest first
+
+1. **Paris Jackson — Good Morning America / ABC News; interviewer: UNVERIFIED.** The official video page says she recalled that five toys meant reading five books. Its video asset filename suggests a **July 14, 2020** recording; the page was published **March 31, 2021**. The recording date and interviewer aren’t explicitly identified on the page. [Official GMA video page](https://www.goodmorningamerica.com/video/76787920) — **Confidence: high** the URL is real and on topic; **UNVERIFIED** recording date and interviewer.
+
+2. **Paris Jackson — *No Filter with Naomi*; interviewer: Naomi Campbell; published March 30, 2021.** Jackson said that if she and her brothers wanted five toys from FAO Schwarz or Toys “R” Us, they had to read five books. [Official Naomi Campbell YouTube video](https://www.youtube.com/watch?v=GPhmZWah1b4) — **Confidence: high** the URL is real and on topic from its official-channel listing; **UNVERIFIED** here because the web tool could not open the video page.
+
+3. **Paris Jackson — *Wild Ride! with Steve-O*, episode 123; interviewer: Steve-O; published September 8, 2022.** Jackson described using books as currency: five toys meant reading five books, and she’d be quizzed. [Steve-O’s official YouTube episode](https://www.youtube.com/watch?v=rI4AkTc-wOc) — **Confidence: high** the URL is real and on topic from its official-channel listing; **UNVERIFIED** here because the web tool could not open the video page. The episode date and host are also listed by [Apple Podcasts](https://podcasts.apple.com/us/podcast/paris-jackson-loves-responding-to-haters/id1503236243?i=1000578806164).
+
+I found no 2012 on-camera telling of the **books-for-toys rule**. Oprah’s June 10, 2012 *Oprah’s Next Chapter* episode does show Paris discussing her love of *The Chronicles of Narnia* and reading the series in about a week, but that segment doesn’t establish the toy rule. [OWN’s official clip](https://www.youtube.com/watch?v=osEz65neO9Q) — **Confidence: high** for the clip’s date and subject from the official-channel listing; **UNVERIFIED** here because the video page could not be opened.
+
+## 2. The early-May 2026 news wave
+
+1. **Earliest article I located: Soy Carmín, April 28, 2026, 14:45.** It reported the books-as-currency story, but **doesn’t identify or link the interview or video it drew from**. So I can’t verify which specific interview set off the wave from that article alone. [Soy Carmín article](https://www.soycarmin.com/en/paris-jackson-reveals-the-strict-rule-her-father-michael-jackson-gave-her-to-succeed-t202604280057.html) — **Confidence: high** the article is real and on topic; **low** on whether it was the first report anywhere.
+
+2. **Likely source interview for the widely circulated wording: *Wild Ride! with Steve-O* (September 8, 2022), but the link is not proved by the first article.** A later article explicitly attributes the “five toys / five books / quiz” account to Paris’s 2022 Steve-O appearance. [Nicki Swift’s attribution](https://www.nickiswift.com/2184714/prince-paris-blanket-facts-about-michael-jackson-kids-childhoods-neverland/) and [the episode video](https://www.youtube.com/watch?v=rI4AkTc-wOc). **Confidence: medium** that this is the source of the widely reused clip; **UNVERIFIED** as the source actually used by Soy Carmín or the first May clips.
+
+3. **A later report traces its own account to Soy Carmín.** HOLA’s April 30 article says the five-toys/five-books claim was reported by Soy Carmín; its separate reference to Naomi Campbell concerns Jackson’s “cultured/educated” remarks, not proof that the Naomi interview supplied the “books as currency” quote. [HOLA article](https://www.hola.com/us/celebrities/20260430898956/michael-jacksons-parenting-rule-paris-jackson-discipline/) — **Confidence: high** the article is real and on topic.
+
+## 3. Prince or Bigi describing the same rule on camera?
+
+1. **I found no verifiable on-camera account from Prince or Bigi describing the same one-book-per-toy rule.** The clips and sourced quotations I located attribute that rule to Paris. That’s a search result, not proof that neither brother has ever said it. [Paris’s 2021 GMA clip](https://www.goodmorningamerica.com/video/76787920), [Paris’s 2022 Steve-O episode](https://www.youtube.com/watch?v=rI4AkTc-wOc) — **Confidence: medium** in “not found”; a universal negative is **UNVERIFIED**.
+
+## 4. Is the “Toys ‘R’ Us … five books … I will test you” wording from 2012?
+
+1. **I found that wording in Paris’s *Evening Standard* interview published April 15, 2021, not in the 2012 Oprah interview.** The Standard interview quotes the full Toys “R” Us / five books / test-you line. It is a written interview, so it does not itself count as an on-camera telling. [The Standard interview](https://www.standard.co.uk/lifestyle/paris-jackson-interview-wilted-album-es-magazine-b929647.html) — **Confidence: high**.
+
+2. **The 2012 Oprah material supports the Narnia anecdote, not the toy rule.** Paris said she read a Narnia book a day for about a week; the available transcript doesn’t contain the five-toys/five-books test rule. The episode aired June 10, 2012. [OWN’s clip](https://www.youtube.com/watch?v=osEz65neO9Q), [episode date listing](https://www.tvmaze.com/episodes/656151/oprahs-next-chapter-1x22-paris-jackson-and-50-cent) — **Confidence: high** on the date and Narnia discussion; **UNVERIFIED** here for direct video playback.

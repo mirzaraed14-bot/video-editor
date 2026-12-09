@@ -31,3 +31,5 @@ failed criterion threw away MJ, Speed and Bieber moments he wanted to see.
   [[feedback-no-audio-only-podcasts]].
 
 Related: [[feedback-max-effort-every-asset]], [[feedback-replicate-winners]].
+
+**9 Dec 2026 (the hub's reading, his to correct):** his AW Shorts SOP (rules 1, 3, 5) counts as a hard stop. This ruling covers our own gates, not his SOP. See [[feedback-aw-shorts-sop]].

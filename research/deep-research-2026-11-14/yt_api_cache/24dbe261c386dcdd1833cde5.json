@@ -1,15 +1,33 @@
 {
   "kind": "youtube#playlistItemListResponse",
-  "etag": "bDLUMt1KEQeRuy8g4emG1kc_dHU",
-  "nextPageToken": "EAAaHlBUOkNESWlFRVU0TTBSRFJrWTNOek5CTlVSQ09VWQ",
+  "etag": "VBnq5SsWnTRMuf_yc77oJT8iwjU",
+  "nextPageToken": "EAAaHlBUOkNESWlFRUV5TUVOQ1JqUkJSa1pFTjBKQ1EwVQ",
   "items": [
     {
       "kind": "youtube#playlistItem",
-      "etag": "9mLQH6a8cSMd6SDHYYxOTJN0LQQ",
-      "id": "VVVZWVRKclAzWE1UVVI2TEl0ejNUdUx3LlFJcDhySGVSaVpJ",
+      "etag": "P7WKKiUwGyX0OBOZVBPzqadtrKA",
+      "id": "VVVZWVRKclAzWE1UVVI2TEl0ejNUdUx3LjlhYVY4dDBSckJR",
       "contentDetails": {
-        "videoId": "QIp8rHeRiZI",
-        "videoPublishedAt": "2026-12-04T13:40:34Z"
+        "videoId": "9aaV8t0RrBQ",
+        "videoPublishedAt": "2026-12-08T13:41:20Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "_Z0pcUud_xJArW8Lv_fDpwYNtXA",
+      "id": "VVVZWVRKclAzWE1UVVI2TEl0ejNUdUx3LkNXNTVRNlpvUEp3",
+      "contentDetails": {
+        "videoId": "CW55Q6ZoPJw",
+        "videoPublishedAt": "2026-12-07T13:40:30Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "ML4MS2FCxsEx0wyH_uK-da6rNZI",
+      "id": "VVVZWVRKclAzWE1UVVI2TEl0ejNUdUx3LnRWekk3cEpOeGxF",
+      "contentDetails": {
+        "videoId": "tVzI7pJNxlE",
+        "videoPublishedAt": "2026-12-06T13:40:37Z"
       }
     },
     {
@@ -434,28 +452,10 @@
         "videoId": "PxxR4cFkCfE",
         "videoPublishedAt": "2026-09-23T13:40:51Z"
       }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "ihDEDVlP41dcJhoVjXzVLTpndOM",
-      "id": "VVVZWVRKclAzWE1UVVI2TEl0ejNUdUx3LnFoenNfYU9neTNB",
-      "contentDetails": {
-        "videoId": "qhzs_aOgy3A",
-        "videoPublishedAt": "2026-09-19T13:40:34Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "-H2hJIY2y5WtDn78ejInDub6aas",
-      "id": "VVVZWVRKclAzWE1UVVI2TEl0ejNUdUx3LmdpVEhWRHUtNF93",
-      "contentDetails": {
-        "videoId": "giTHVDu-4_w",
-        "videoPublishedAt": "2026-09-18T13:40:35Z"
-      }
     }
   ],
   "pageInfo": {
-    "totalResults": 286,
+    "totalResults": 288,
     "resultsPerPage": 50
   }
 }

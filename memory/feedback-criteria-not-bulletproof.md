@@ -19,3 +19,5 @@ Affan, 30 Nov 2026 (aw30-mjspeed, after I returned "no pick" on MJ / Speed / Bie
 - **Hard stops stay hard:** minors, censor words, facts, source quality, YouTube rules, re-cutting someone else's edit. These are safety rules, not taste.
 - **Never open with "no pick" just because nothing clears our bar.** Bring the best proven moments ranked, with sequences, and let him choose.
 - This narrows [[feedback-no-below-bar-pitches]] and [[feedback-checklist-shape-is-a-gate]]. Those were about safety ticks hiding a weak idea. This one is about not over-trusting our own predictive score.
+
+**9 Dec 2026 (the hub's reading, his to correct):** his AW Shorts SOP (rules 1, 3, 5) counts as a hard stop. This ruling covers our own gates, not his SOP. See [[feedback-aw-shorts-sop]].

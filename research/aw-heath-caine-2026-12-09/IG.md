@@ -1,0 +1,37 @@
+# Instagram log (aw-heath-caine, 9 Dec 2026), read-only in Affan's Chrome, pace.sh instagram before EVERY load
+Kept here (the brief: write only in my own folder), not in the shared deep-research IG-SEARCH-LOG.md.
+Post numbers = likes / comments / reposts / shares, read from the post page's second <section>.
+
+| # | time (machine clock) | kind | query or post | result |
+|---|---|---|---|---|
+| 1 | 9 Dec 03:4x-03:5x | keyword grid | q=michael caine heath ledger | 24 tiles. Seen in the grid: a Caine interview with a TDK poster behind ("Well the first time I saw it"), Caine at the TDK world premiere 15 Jul 2008, two "forgot his lines" text reels, Morgan Freeman, film clips |
+| 2 | 9 Dec 03:4x-03:5x | post | Bk7Mv36Hepe (@the_film_critic) | 621 / 2 / 13 / (no shares shown), 25 Aug 2018, 45 s: "Michael Caine talking about the first time he saw Heath Ledger as The Joker on the set" (TDK-poster interview) |
+| 3 | 9 Dec 03:4x-03:5x | post | DgbMLc5hmC7 (@syfy, verified) | **78.9K / 304 / 1,506 / 5,108**, 1 Dec 2026 23:46 UTC, 70 s, 1080x1920: "The late legendary actor reflects on working with Heath Ledger and Christian Bale in this 2008 interview for The Dark Knight." Caine, dark textured backdrop. Top comment: "Two great actors gone but forever remembered" |
+| 4 | 9 Dec 03:4x-03:5x | post | DS6msidDF58 (@madeofchaos.official) | 2,094 / 13 / 40 / 173, 31 Dec 2025, 19 s: text reel "so stunned he completely forgot his lines" (penthouse party) |
+| 5 | 9 Dec 03:4x-03:5x | keyword grid | q=christian bale heath ledger | 24 tiles: Heath's own interview, Bale+Pattinson, "Christian Bale reflects on how talented Heath Ledger was as the Joker" (Df8AemkEv9T), "CHRISTIAN BALE FIGHTS BACK TEARS DURING HEATH LEDGER TRIBUTE" (DSVMyg9Dr3W), Bale at extratv, BTS stills, syfy Caine |
+| 6 | 9 Dec 03:4x-03:5x | post | DSVMyg9Dr3W (@thedarkknighttrilogycollection) | **200K / 376 / 2,555 / 5,846**, 16 Dec 2025, 13 s: Bale visibly emotional at the 2012 MTV Movie Awards when the trilogy montage reached Heath's Joker, on stage with Gary Oldman and Joseph Gordon-Levitt |
+| 7 | 9 Dec 03:4x-03:5x | post | Df8AemkEv9T (@espn + 2 collaborators) | **80.2K / 595 / 1,870 / 8,153**, 19 Nov 2026 ("20 November" on the page), 87 s: "CHRISTIAN BALE REFLECTS ON HOW TALENTED HEATH LEDGER WAS AS THE JOKER": Bale on a stadium-backdrop set (The Pat McAfee Show look). Comments: "The best Batman and the best joker", "Forever a legend" |
+| 8 | 9 Dec 03:4x-03:5x | keyword grid | q=christopher nolan heath ledger | 24 tiles: Heath's own 2008 interview (DTyZv-qDGUv), green-screen BTS of the Joker, Nolan at the 2024 Golden Globes "The only time I've ever been on this stage..." (C11uTQEvBf3), Tom Cruise / Joker comparison, "This tribute Nolan did for Batman and Joker" |
+| 9 | 9 Dec 03:4x-03:5x | post | C11uTQEvBf3 (@filmaesthete) | **76.8K / 108 / 8 / 11**, 8 Jan 2024, 12 s: "Christopher Nolan remembering Heath Ledger" at the 2024 Golden Globes ("The only time I've ever been on this stage...") |
+| 10 | 9 Dec 03:4x-03:5x | keyword grid | q=heath ledger oscar family | 24 tiles: the 2009 Oscars presentation with Jolie/Pitt and Adrien Brody reaction shots (CJRonMAAeNi, CRTtiAEFCuH), Heath portraits, Joaquin Phoenix's 2020 speech |
+| 11 | 9 Dec 03:4x-03:5x | post | CJRonMAAeNi (@retrodrug) | 18.8K / 31 / - / -, 26 Dec 2020, 17 s: "Heath Ledger wins supporting actor (after he died), at the 2009 oscars, one of the saddest moments" |
+| 12 | 9 Dec 03:5x | keyword grid | q=michael caine joker forgot his lines | No results (too long a phrase) |
+| 13 | 9 Dec 03:5x | keyword grid | q=heath ledger joker michael caine | 24 tiles: green-screen Joker BTS, Heath's own interview (DTyZv-qDGUv, "One of Heath Ledger's last interviews" DY2g437zEyQ), ESPN Bale (Df8AemkEv9T again), Bale at extratv, Aaron Eckhart "I was in hospital", "Sir Michael Caine literally forgot his line..." (DLkbwmMKD47), syfy Caine again |
+| 14 | 9 Dec 03:5x | post | DLkbwmMKD47 (@cinema.defined) | 19.9K / 56 / 174 / 743, 1 Jul 2025, 13 s: text reel, Caine forgot his lines at the penthouse-party rehearsal |
+| 15 | 9 Dec 04:0x | keyword grid | q=maggie gyllenhaal heath ledger | No results (4 words) |
+| 16 | 9 Dec 04:0x | keyword grid | q=heath ledger scared | 24 tiles, no alt text; opened the newest (row 17) |
+| 17 | 9 Dec 04:0x | post | DgmXo5mS_k_ (@scrolltillregret_) | 6 Dec 2026, a general TDK post; not a beat. Not used |
+| 18 | 9 Dec 04:1x | keyword grid | q=maggie gyllenhaal heath | 24 tiles (screenshot): tile 1 = the Joker/Rachel scene over Gyllenhaal on a talk-show couch; tile 3 = text reel "When Heath Ledger grabbed Maggie Gyllenhaal's face, it wasn't part of the script" |
+| 19 | 9 Dec 04:1x | post | DaLD4CnuNTC (@thedrewbarrymoreshow, official) | **459K / 1,672 / 7,583 / 16.5K**, 29 Jun 2026: "@mgyllenhaal on Heath Ledger's incredible performance in The Dark Knight." Top comment: "I miss Heath..." |
+| 20 | 9 Dec 04:1x | keyword grid | q=bale heath ledger gq | No results |
+| 21 | 9 Dec 04:1x | keyword grid | q=nolan golden globes heath | 24 tiles (screenshot): tile 4 = C11uTQEvBf3 again (Nolan "The only time I've ever been on this stage", 76.8K, row 9); the rest are 2027 Globe nominations news, a green-screen Joker BTS, a "When Heath Ledger won the Oscar" text tile. No second posting of the 2024 speech in the top 24 |
+| 22 | 9 Dec 05:1x | post | DTyZv-qDGUv (@asylum.entertainment) | 1,252 / 7 / 29 / 95, 21 Jan 2026: TDK behind-the-scenes post. Small |
+| 23 | 9 Dec 05:1x | post | DY2g437zEyQ (@lifestyleyouneed) | 27 May 2026, "Heath Ledger's portrayal of the Joker..." Section read "12 / 45" (likes hidden). Not used |
+| 24 | 9 Dec 05:1x | keyword grid | q=heath ledger joker interview | 24 tiles (screenshot): Heath's 2007 grey-shirt interview x3, "HEATH LEDGER ON CREATING THE JOKER IN THE DARK KNIGHT" (Happy Sad Confused), the ESPN Bale reel again, Michael Jai White "On-Set Revelation", "One of Heath Ledger's last interviews" |
+| 25 | 9 Dec 05:1x | post | DT2xpmgETn3 (@joshuahorowitz, the interviewer) | 5,537 / 99 / 146 / 630, 23 Jan 2026: "In 2007 I interviewed Heath Ledger ... one of the only times he talked about his process of creating the Joker". YouTube twin: `vdS6d3fPJak` (Josh Horowitz Clips, 606,757) |
+| 26 | 9 Dec 05:5x | reel | DcAcc9kSMIX (@the_nano_story_teller) | 18.1K / 216 / 419 / 1,618, 14 Aug 2026, 39 s: "When Heath Ledger was cast as the Joker ... many Batman fans were furious" over "One of Heath Ledger's last interviews" (the 2007 junket). Proof the 2007 interview footage carries a reel |
+| 27 | 9 Dec 05:5x | reel | DWnLeEOkZTS (@djg_official) | 2,053 / 35 / 45 / 98, 2 Apr 2026, 27 s: "Heath Ledger became the Joker not just played him" (2007 junket). Small |
+| 28 | 9 Dec 06:0x | keyword grid | q=heath ledger most fun character | **No results** (Instagram returned none for this phrasing) |
+| 29 | 9 Dec 06:0x | keyword grid | q=heath ledger last interview joker | 24 tiles: the 2007 I'm Not There junket fills most of the grid (5+ tiles), plus "Heath Ledger's father looking through his son's Joker diary", "On January 22, 2008 Heath Ledger died in his apartment in NYC" text tile |
+| 30 | 9 Dec 06:0x | reel | CMsW3lBBnHr (@ledgersbitch) | 789 likes / 15 comments, 9,205 views, 21 Mar 2021, 29 s: 2007 junket edit. Small |
+| 31 | 9 Dec 06:0x | reel | B1R8afpIxG- (@retroliquor) | 8,701 likes / 48 comments, 17 Aug 2019, 60 s: "Heath Ledger giving his last interview for the movie I'm Not There, before passing away just a few weeks later" (the same 2007 junket) |

@@ -1699,3 +1699,33 @@ Source files: research/aw-theory-book-2026-12-05/notes/IG-LOG.md, redo/IG-SPEED-
 | Tue 8 Dec PKT | aw-gambon-felton (IG helper 2) | keyword grid | q=michael gambon tribute | grid, 15 tiles |
 | Tue 8 Dec PKT | aw-gambon-felton (IG helper 2) | post | Cxvny8lokzA (@bifa_film) | 39K likes / 111 comments, 28 Sep 2023; obituary, not ours |
 | Tue 8 Dec PKT | aw-gambon-felton (IG helper 2) | keyword grid | q=radcliffe gambon laugh | Chrome error page, no content; STOPPED, BLOCKED flag written |
+| Wed 9 Dec ~18:25 | aw-hunt teardown (Prince/Bigi) | kw "prince jackson roof" | No results | - |
+| 9 Dec | aw-hunt teardown | kw "michael jackson snickers" | 24 tiles | read as "sneakers" (Nike x MJ shoe posts, Jaafar Jordans): no roof/Snickers post. No proof |
+| 9 Dec | aw-hunt teardown | kw "prince jackson sunrise" | 24 tiles | top DXu0umJEWlP (see next row); also DXgIexRCAQH (kingpopedits ABC, 13.2K per 23 Nov) |
+| 9 Dec | aw-hunt teardown | post DXu0umJEWlP (@sunriseon7 + 2) | /p/ | Prince on Sunrise, the HUG line ("I hadn't seen my dad in a long time"): 90.3k likes / 527 / 2,303 reposts / 5,765 shares, 2026-04-29, 27.3 s, 1080x1920. NOT the roof memory |
+| 9 Dec | aw-hunt teardown | kw "prince jackson stars dad" | No results | - |
+| 9 Dec | aw-hunt teardown | kw "prince jackson human being" | No results | - |
+| 9 Dec | aw-hunt teardown | kw "prince jackson kiis" | No results | - |
+| 9 Dec | aw-hunt teardown | kw "michael jackson was human" | No results | - |
+| 9 Dec | aw-hunt teardown | kw "prince jackson emotional" | 15 tiles | Dgd_VnxRIWd, DbTq_VRyW5G (Film Family), DXgIexRCAQH (ABC), Dc_fVN4Mnct (AW's own IG, KIIS studio, caption "WE ALMOST NEVER"), DaUqYr5Cm7X, DAJlhWoRFBx (Prince first interview, child) ... no roof / "bled, cried" post |
+| 9 Dec | aw-hunt teardown | post DaUqYr5Cm7X (@musicaentrelineas_) | /p/ | Prince on REAL 92.3 about losing his father (Spanish caption): 231 likes / 190, 2026-07-03, 30.9 s, 720x1280. Not proof |
+| Wed 9 Dec ~18:51 | aw-hunt teardown (Prince/Bigi) | YouTube (Chrome, read-only, after pace.sh youtube) "prince jackson snickers roof" | 23 results | no roof/Snickers telling. Fan compilation "Michael Jackson, the father, according to his son, Prince Jackson" (Fresh eyes on Michael Jackson, 1:01:47, 47K, ~6 mo) not read; Sunrise uNF0GMRPO1w 161K; evolution Shorts dvtlSd63soU 246K (21h) |
+| Wed 9 Dec ~19:04 | aw-hunt teardown (Prince/Bigi) | YouTube (Chrome, read-only, after the 2nd pace.sh youtube slot; page video muted and paused) "prince jackson he was a human being bled cried" | 15 Shorts + 11 videos read | the KIIS beat: King Of Pop Edits Short "He Bled & Cried Just Like Us" 117K (7 mo) is still the top Short; BigBoyTV 180K (other sitting); KIIS 6mbkmGadUsk 732K, its caption snippet at 15:31 reads "at the end of the day he was a human being and he bled he cried". Nearby, not this beat: MJ & Prince "Father and Son Evolution" Short 252K (22 h), "Evolution (1997-2026)" 70K (1 d). No other telling found |
+| 9 Dec | onyx-samples-1209 proof | kw "policewomen 1980s" | No results | - |
+| 9 Dec | onyx-samples-1209 proof | kw "police skirts" | 24 tiles | no captions on grid; DdWonfPqWE_ opened, unrelated (BMW ad) |
+| 9 Dec | onyx-samples-1209 proof | kw "hostage negotiator" | 24 tiles | DXsDA1GkkKc (@60dayhustle + @thefbinegotiator, Chris Voss promo): 37k likes / 2,693 / 525 reposts / 11.6k shares, 2026-05-06 |
+| 9 Dec | onyx-samples-1209 proof | kw "zuckerberg sister" | 24 tiles | mostly 2019 Randi items; DeNi2Lok11o (@californiapost, Arielle secret DJ): 82 likes / 5 / 3, 2026-10-08 |
+| 9 Dec | onyx-samples-1209 proof | kw "ralph blumenthal" | 24 tiles | top DgpxhVShDvK is Senator Blumenthal (wrong man), 653 likes |
+| 9 Dec | onyx-samples-1209 proof | kw "pentagon ufo" | No results | - |
+| 9 Dec | onyx-samples-1209 proof | kw "coming out letting in" | 24 tiles | 4 words, none opened |
+| 9 Dec | onyx-samples-1209 proof | kw "harvey guillen" | 24 tiles | DboHOr2xa6P Harvey comedy skit 667k likes, not the beat |
+| 9 Dec | onyx-samples-1209 proof | kw "david buss" | 24 tiles | DVNaMDOiOAL (@toxicmasculinityclub): 30 likes, no proof |
+| 9 Dec | onyx-samples-1209 proof | kw "female hierarchy" | 24 tiles | DgqwV7PtpoK unrelated horror video |
+| 9 Dec | onyx-samples-1209 proof | kw "ai shutdown" | 24 tiles | Dc1Q7JdRdd_ (@caelindra, Musk AI control petition): 142 likes / 14 / 16 / 57 |
+| 9 Dec | onyx-samples-1209 proof | kw "lexis burnout" | No results | - |
+| 9 Dec | onyx-samples-1209 proof | kw "burnout body" | 24 tiles | C50HhSBxENq (@ghallfitness, 2024-04-16): 555k likes / 6,568 / 42 / 345 |
+| 9 Dec | aw mj-family P1 books phase 2 | kw "paris jackson books" | 24 tiles | DIhsi53vJuw (@michaeljacksonforever, 2025-04-16): 113k likes / 1,097 / 137 / 10k (books as currency, Steve-O set); BqviO8qD6L8 969 likes (home video) |
+| 9 Dec | aw mj-family P1 books phase 2 | kw "michael jackson kids read five books toys" | No results | - |
+| 9 Dec | aw mj-family P1 books phase 2 | kw "paris jackson toys books" | No results | - |
+| 9 Dec | aw mj-family P1 books phase 2 | kw "paris jackson spoiled" | No results | - |
+| 9 Dec | aw mj-family P1 books phase 2 | kw "michael jackson books" | 24 tiles | DUoSGeBDxI8 (@_.billie.jean.babe._, 2026-02-11): 62.7k likes / 463 / 1,885 / 11.1k (books rule) |

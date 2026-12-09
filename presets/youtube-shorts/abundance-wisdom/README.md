@@ -282,6 +282,9 @@ by Anchor keys alone, so re-sliding Position later keeps it. Procedure + proof: 
 
 ## 11. Endings
 
+**From 9 Dec 2026, [SOP.md](SOP.md) rules 3 and 6 decide the ending:** end directly on the spoken payoff. No still photo,
+and no face-cam outro. The 2026-09-20 measurement below describes the old reference Short and is kept for the record.
+
 The reference short ends on a **still photo** (a Higgsfield-enhanced PNG, 2048×2048, placed at 95 %
 scale, x 449) held for 3 s under the closing captions — not on footage.
 

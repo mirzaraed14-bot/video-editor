@@ -1,0 +1,76 @@
+[youtube] Extracting URL: vB1Ri3Fy9XE
+[youtube] vB1Ri3Fy9XE: Downloading webpage
+[youtube] vB1Ri3Fy9XE: Downloading tv samsung player API JSON
+[youtube] vB1Ri3Fy9XE: Downloading visionos player API JSON
+[youtube] vB1Ri3Fy9XE: Downloading player 65ba00d2-main
+[youtube] [jsc:deno] Solving JS challenges using deno
+WARNING: [youtube] [jsc] Error solving n challenge request using "deno" provider: Error running deno process (returncode: 1): [0m[1m[31merror[0m: Uncaught (in promise) TypeError: a.addOnDisposeCallback is not a function
+    at [0m[1m[3mObject.g.V[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m4254[0m:[0m[33m7[0m)
+    at new [0m[1m[3mZC[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m20884[0m:[0m[33m7[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m94176[0m:[0m[33m13[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m132401[0m:[0m[33m3[0m)
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6289[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6295[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/research/onyx-samples-1209/[0m[0m[36m$deno$stdin.js[0m:[0m[33m59[0m:[0m[33m36[0m.
+         input = NChallengeInput(player_url='https://www.youtube.com/s/player/65ba00d2/player_ias.vflset/en_US/base.js', challenges=['NXpSvci9E2j-jdl4', 'wcd4RaWrIo629QH2'])
+         Please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+WARNING: [youtube] vB1Ri3Fy9XE: n challenge solving failed: Some formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
+[youtube] vB1Ri3Fy9XE: Downloading m3u8 information
+[info] vB1Ri3Fy9XE: Downloading 1 format(s): 397
+[info] vB1Ri3Fy9XE: Downloading 2 time ranges: 324.0-330.0, 355.0-363.0
+[download] Destination: X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1209\100q\vB1Ri3Fy9XE\pic\vB1Ri3Fy9XE_324.mp4
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'https://rr8---sn-jtcxg-3ipee.googlevideo.com/videoplayback?expire=1796854084&ei=43wZa9W2O-Snp-oPmO2B0Ag&ip=103.244.175.64&id=o-AO4SZx8ce9y8QzIw7xQXWMT5AoceluImCGymlBgGUzKK&itag=397&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=401&met=1796832483%2C&mh=1M&mm=31%2C29&mn=sn-jtcxg-3ipee%2Csn-ojnpo5-5u&ms=au%2Crdu&mv=m&mvi=8&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=617625&bui=AZIlyChe9TiRVbD26Jxba3zBJp6lcLdIhTORdyt6WTVnD9axtAMtjCnNHyinzWAcJTSVwO2WE35VWdPQ&spc=nfZ8ZirxSLHh5KlTjpbbe3Ma4VXCSa8I_fJ2Nx9jd1EWT8L5ryDARnvYMuvH&vprv=1&svpuc=1&mime=video%2Fmp4&rqh=1&gir=yes&clen=47718406&dur=2503.440&lmt=1794513022483212&mt=1796832063&fvip=5&epbp=1&keepalive=yes&fexp=51565116%2C52390982&c=VISIONOS&txp=443G234&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRQIgSOmCV9JJwfNgpfd3S7NtzaUd8IpaDNOD8WuXtedIoVECIQCKSgdOEJFJFze_IN048mQi43Qf5fbpPJsqop0W0KBOTA%3D%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgPALVMmDlETBPBpPjD_nkDBXLvm1ZtIR3WaYXOFUdVIoCIQDt4T6qmEfT7vusz1ICk9Lm8t6Q9DsORRkKhg-t7pOoUg%3D%3D':
+  Metadata:
+    major_brand     : dash
+    minor_version   : 0
+    compatible_brands: iso6av01mp41
+    creation_time   : 2026-11-12T19:47:53.000000Z
+  Duration: 00:41:43.44, start: 0.000000, bitrate: 152 kb/s
+  Stream #0:0[0x1](und): Video: av1 (libdav1d) (Main) (av01 / 0x31307661), yuv420p(tv, bt709), 854x480 [SAR 1:1 DAR 427:240], 382 kb/s, 25 fps, 25 tbr, 12800 tbn (default)
+    Metadata:
+      creation_time   : 2026-11-12T19:47:53.000000Z
+      handler_name    : ISO Media file produced by Google Inc.
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+Output #0, mp4, to 'file:X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1209\100q\vB1Ri3Fy9XE\pic\vB1Ri3Fy9XE_324.mp4.part':
+  Metadata:
+    major_brand     : dash
+    minor_version   : 0
+    compatible_brands: iso6av01mp41
+    encoder         : Lavf63.1.101
+  Stream #0:0(und): Video: av1 (Main) (av01 / 0x31307661), yuv420p(tv, bt709), 854x480 [SAR 1:1 DAR 427:240], q=2-31, 382 kb/s, 25 fps, 25 tbr, 12800 tbn (default)
+    Metadata:
+      creation_time   : 2026-11-12T19:47:53.000000Z
+      handler_name    : ISO Media file produced by Google Inc.
+Press [q] to stop, [?] for help
+frame=   26 fps=0.0 q=-1.0 size=       0KiB time=-00:00:00.52 bitrate=N/A speed=N/A elapsed=0:00:00.52    frame=   76 fps= 73 q=-1.0 size=       0KiB time=00:00:01.48 bitrate=   0.3kbits/s speed=1.42x elapsed=0:00:01.03    frame=  136 fps= 88 q=-1.0 size=       0KiB time=00:00:03.88 bitrate=   0.1kbits/s speed= 2.5x elapsed=0:00:01.55    frame=  171 fps= 83 q=-1.0 size=       0KiB time=00:00:05.28 bitrate=   0.1kbits/s speed=2.56x elapsed=0:00:02.06    frame=  172 fps= 66 q=-1.0 size=       0KiB time=00:00:05.32 bitrate=   0.1kbits/s speed=2.05x elapsed=0:00:02.59    [out#0/mp4 @ 000001ca3b6fcf00] video:140KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.880290%
+frame=  189 fps= 66 q=-1.0 Lsize=     141KiB time=00:00:06.00 bitrate= 192.4kbits/s speed=2.11x elapsed=0:00:02.84    
+[download] 100% of  140.90KiB in 00:00:09 at 15.55KiB/s
+[download] Destination: X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1209\100q\vB1Ri3Fy9XE\pic\vB1Ri3Fy9XE_355.mp4
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'https://rr8---sn-jtcxg-3ipee.googlevideo.com/videoplayback?expire=1796854084&ei=43wZa9W2O-Snp-oPmO2B0Ag&ip=103.244.175.64&id=o-AO4SZx8ce9y8QzIw7xQXWMT5AoceluImCGymlBgGUzKK&itag=397&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=401&met=1796832483%2C&mh=1M&mm=31%2C29&mn=sn-jtcxg-3ipee%2Csn-ojnpo5-5u&ms=au%2Crdu&mv=m&mvi=8&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=617625&bui=AZIlyChe9TiRVbD26Jxba3zBJp6lcLdIhTORdyt6WTVnD9axtAMtjCnNHyinzWAcJTSVwO2WE35VWdPQ&spc=nfZ8ZirxSLHh5KlTjpbbe3Ma4VXCSa8I_fJ2Nx9jd1EWT8L5ryDARnvYMuvH&vprv=1&svpuc=1&mime=video%2Fmp4&rqh=1&gir=yes&clen=47718406&dur=2503.440&lmt=1794513022483212&mt=1796832063&fvip=5&epbp=1&keepalive=yes&fexp=51565116%2C52390982&c=VISIONOS&txp=443G234&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRQIgSOmCV9JJwfNgpfd3S7NtzaUd8IpaDNOD8WuXtedIoVECIQCKSgdOEJFJFze_IN048mQi43Qf5fbpPJsqop0W0KBOTA%3D%3D&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRQIgPALVMmDlETBPBpPjD_nkDBXLvm1ZtIR3WaYXOFUdVIoCIQDt4T6qmEfT7vusz1ICk9Lm8t6Q9DsORRkKhg-t7pOoUg%3D%3D':
+  Metadata:
+    major_brand     : dash
+    minor_version   : 0
+    compatible_brands: iso6av01mp41
+    creation_time   : 2026-11-12T19:47:53.000000Z
+  Duration: 00:41:43.44, start: 0.000000, bitrate: 152 kb/s
+  Stream #0:0[0x1](und): Video: av1 (libdav1d) (Main) (av01 / 0x31307661), yuv420p(tv, bt709), 854x480 [SAR 1:1 DAR 427:240], 382 kb/s, 25 fps, 25 tbr, 12800 tbn (default)
+    Metadata:
+      creation_time   : 2026-11-12T19:47:53.000000Z
+      handler_name    : ISO Media file produced by Google Inc.
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+Output #0, mp4, to 'file:X:\Claude Projects\video-editor-client\video-editor\research\onyx-samples-1209\100q\vB1Ri3Fy9XE\pic\vB1Ri3Fy9XE_355.mp4.part':
+  Metadata:
+    major_brand     : dash
+    minor_version   : 0
+    compatible_brands: iso6av01mp41
+    encoder         : Lavf63.1.101
+  Stream #0:0(und): Video: av1 (Main) (av01 / 0x31307661), yuv420p(tv, bt709), 854x480 [SAR 1:1 DAR 427:240], q=2-31, 382 kb/s, 25 fps, 25 tbr, 12800 tbn (default)
+    Metadata:
+      creation_time   : 2026-11-12T19:47:53.000000Z
+      handler_name    : ISO Media file produced by Google Inc.
+Press [q] to stop, [?] for help
+frame=    0 fps=0.0 q=-1.0 size=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.52    frame=   31 fps= 30 q=-1.0 size=       0KiB time=-00:00:03.08 bitrate=N/A speed=N/A elapsed=0:00:01.04    frame=   91 fps= 59 q=-1.0 size=       0KiB time=-00:00:00.68 bitrate=N/A speed=N/A elapsed=0:00:01.55    frame=  142 fps= 69 q=-1.0 size=       0KiB time=00:00:01.36 bitrate=   0.3kbits/s speed=0.659x elapsed=0:00:02.06    frame=  143 fps= 56 q=-1.0 size=       0KiB time=00:00:01.40 bitrate=   0.3kbits/s speed=0.543x elapsed=0:00:02.57    frame=  167 fps= 54 q=-1.0 size=       0KiB time=00:00:02.36 bitrate=   0.2kbits/s speed=0.762x elapsed=0:00:03.09    frame=  167 fps= 46 q=-1.0 size=       0KiB time=00:00:02.36 bitrate=   0.2kbits/s speed=0.652x elapsed=0:00:03.62    frame=  213 fps= 52 q=-1.0 size=       0KiB time=00:00:04.20 bitrate=   0.1kbits/s speed=1.02x elapsed=0:00:04.13    frame=  260 fps= 56 q=-1.0 size=       0KiB time=00:00:06.08 bitrate=   0.1kbits/s speed=1.31x elapsed=0:00:04.64    frame=  260 fps= 50 q=-1.0 size=       0KiB time=00:00:06.08 bitrate=   0.1kbits/s speed=1.18x elapsed=0:00:05.15    frame=  261 fps= 46 q=-1.0 size=       0KiB time=00:00:06.12 bitrate=   0.1kbits/s speed=1.08x elapsed=0:00:05.67    frame=  291 fps= 47 q=-1.0 size=       0KiB time=00:00:07.32 bitrate=   0.1kbits/s speed=1.18x elapsed=0:00:06.19    [out#0/mp4 @ 0000026315611dc0] video:245KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.598736%
+frame=  308 fps= 46 q=-1.0 Lsize=     247KiB time=00:00:08.00 bitrate= 252.9kbits/s speed=1.19x elapsed=0:00:06.70    
+[download] 100% of  246.94KiB in 00:00:10 at 22.69KiB/s

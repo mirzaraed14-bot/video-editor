@@ -1,0 +1,9 @@
+commit headroom 11548 MB
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done X:/Claude Projects/video-editor-client/video-editor/research/aw-winner-hunt-2026-12-09/mj-one-act/scenes/asr/WY2Gnd9qGH4_tii_sly_pianist.wav 79
+done X:/Claude Projects/video-editor-client/video-editor/research/aw-winner-hunt-2026-12-09/mj-one-act/scenes/asr/E0493kSnXb4_tii_legends_md.wav 33
+done X:/Claude Projects/video-editor-client/video-editor/research/aw-winner-hunt-2026-12-09/mj-one-act/scenes/asr/iHGycMj0hdE_tucker_cv_a.wav 504

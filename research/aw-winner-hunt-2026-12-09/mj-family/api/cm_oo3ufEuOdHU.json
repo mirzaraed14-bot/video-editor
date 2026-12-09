@@ -1,0 +1,420 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "9sq90bX7RBZ90cmWeCZgpSyrav4",
+  "nextPageToken": "Z2V0X3JhbmtlZF9zdHJlYW1zLS1Dbk1JZ0FRVkY3ZlJPQnBwQ21VSTJGOFFnQVFZQnlKYmh5QXpLZTFySEdidVN2UU1WUjAyQkNyOEtFNklLWnl5TkFxdGgxbUJYS1lnUFd4ZnVDUmNBLXh6SUhBTTV5WmhZTVlrUUJMRDBGZlo4dXdpSU90X21UNDd5X1JiMDhzRHhsbTJBVVZnZTAzVTBwQkV5bFNOQ1kzY0FSQU1FZ1VJdXlBWUFCSUZDTUFnR0FBU0JRaW9JQmdBRWdVSWlDQVlBQklGQ0ljZ0dBQVNCUWlHSUJnQUVnY0loU0FRREJnQkVnVUlpU0FZQUJJSENJUWdFQXNZQVZBQVdBRQ==",
+  "pageInfo": {
+    "totalResults": 12,
+    "resultsPerPage": 12
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "PRAu7Yr2nMBLvcIHknG00KJBHfA",
+      "id": "Ugx43kcyYDy7CTVDAgt4AaABAg",
+      "snippet": {
+        "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+        "videoId": "oo3ufEuOdHU",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "MTj1DY6YgJfJCVKP0bz63-Tt6Y8",
+          "id": "Ugx43kcyYDy7CTVDAgt4AaABAg",
+          "snippet": {
+            "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+            "videoId": "oo3ufEuOdHU",
+            "textDisplay": "Janet and Michael definitely take after their mom's gentle spirit",
+            "textOriginal": "Janet and Michael definitely take after their mom's gentle spirit",
+            "authorDisplayName": "@kayliathequeen9612",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/eXTVHQo_MEoWgVAhhqSoMYc9VAY6t3xZsqTsn2BzX7zXJHKd9FI1kE2WAgKKPYRvyaiZbuWBWw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@kayliathequeen9612",
+            "authorChannelId": {
+              "value": "UCpE_MyP4vuHa9Ur-9cD1o0w"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 6084,
+            "publishedAt": "2026-04-30T01:05:37Z",
+            "updatedAt": "2026-04-30T01:05:37Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 26,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "jedBHtNKxJ6HQAx12a_NvbHomk8",
+      "id": "UgztiWo778WiqY2auBp4AaABAg",
+      "snippet": {
+        "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+        "videoId": "oo3ufEuOdHU",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "88G6HTSl4TNntItG9DPr6TGz4Ns",
+          "id": "UgztiWo778WiqY2auBp4AaABAg",
+          "snippet": {
+            "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+            "videoId": "oo3ufEuOdHU",
+            "textDisplay": "Joe Jackson  looks like a Disney cartoon come to life",
+            "textOriginal": "Joe Jackson  looks like a Disney cartoon come to life",
+            "authorDisplayName": "@ItsBudgiecat",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kVNjiUFSyUA284OoO64ZHVdmOLdwtlR5ktkVq5gLelVQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@ItsBudgiecat",
+            "authorChannelId": {
+              "value": "UCCBlBChSbpX9yHfWA8APmmA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 3228,
+            "publishedAt": "2026-04-30T03:45:08Z",
+            "updatedAt": "2026-04-30T03:45:08Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 22,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "iIa5BpYJAMrYC441QvjrMAu9lNQ",
+      "id": "UgyHFZn-DZIpIUpjm8h4AaABAg",
+      "snippet": {
+        "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+        "videoId": "oo3ufEuOdHU",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "zJfXCYx4K3kLe7-uV_btANUwjLM",
+          "id": "UgyHFZn-DZIpIUpjm8h4AaABAg",
+          "snippet": {
+            "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+            "videoId": "oo3ufEuOdHU",
+            "textDisplay": "He gave us Michael, show him his respect. That’s his father and he believed in him and helped him become the great star in the history of the planet…",
+            "textOriginal": "He gave us Michael, show him his respect. That’s his father and he believed in him and helped him become the great star in the history of the planet…",
+            "authorDisplayName": "@OfficialHollisJordan",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/s9IFAD3Wvq0JdsA6pQInLXDJFmtj-_RE5U7bGPR5xb84GSBSAud9TNAw_6b2D8p_eOp9SuEe=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@OfficialHollisJordan",
+            "authorChannelId": {
+              "value": "UCLu_--5gAdvYQvcFXoZ61TQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 5387,
+            "publishedAt": "2026-04-29T03:25:52Z",
+            "updatedAt": "2026-04-29T03:25:52Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 479,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "hVvxy9I6MBHRX-zdp8TsT4S_FTU",
+      "id": "UgwL4Qj7zwxKyNpyDhZ4AaABAg",
+      "snippet": {
+        "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+        "videoId": "oo3ufEuOdHU",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Os1y6NrTFzB5Dui1ZJlPQ4aNf3c",
+          "id": "UgwL4Qj7zwxKyNpyDhZ4AaABAg",
+          "snippet": {
+            "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+            "videoId": "oo3ufEuOdHU",
+            "textDisplay": "His last words ring so true, “if world was to understand what he was trying to do, i think world would be a better place”!! His father does not seem such a bad character after all like they portrayed in the movie",
+            "textOriginal": "His last words ring so true, “if world was to understand what he was trying to do, i think world would be a better place”!! His father does not seem such a bad character after all like they portrayed in the movie",
+            "authorDisplayName": "@aadi19ninty6",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/1jBq9ASsUSDIKDdAJxkMQj5KX5nMHW7UKYIZ9XoXyPRHUAtAKG5EVZEf-BcZmYMNEk-CYJTfHfM=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@aadi19ninty6",
+            "authorChannelId": {
+              "value": "UCqKHWDqr2H8WZmvPHYKOKbg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 23,
+            "publishedAt": "2026-05-05T10:34:10Z",
+            "updatedAt": "2026-05-05T10:34:10Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "rgcsuSmnKAyr7J67H01uO37KUTc",
+      "id": "UgzfQVf-XANbovXdisF4AaABAg",
+      "snippet": {
+        "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+        "videoId": "oo3ufEuOdHU",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "V-hTajDYmSDznMzRMLXnhlIdH30",
+          "id": "UgzfQVf-XANbovXdisF4AaABAg",
+          "snippet": {
+            "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+            "videoId": "oo3ufEuOdHU",
+            "textDisplay": "\" if the world realize what he's tryina do it would be a better world \"",
+            "textOriginal": "\" if the world realize what he's tryina do it would be a better world \"",
+            "authorDisplayName": "@thelordverse",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/UtwCPexK1Qwbay-1KhfBjf3KpZ9dzRs14hlDWIcAxWEZVqRk26kvfkkhnqux342Nlxf0av0cz9U=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@thelordverse",
+            "authorChannelId": {
+              "value": "UCurXASlC1C7NrPErhYJq1Fw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 878,
+            "publishedAt": "2026-04-30T01:34:26Z",
+            "updatedAt": "2026-04-30T01:34:26Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 14,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "WDTRFYxd4wkolpL_rI_qbu4Yshk",
+      "id": "UgzgCan0v5k_-v-oftN4AaABAg",
+      "snippet": {
+        "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+        "videoId": "oo3ufEuOdHU",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "bJpq03SpL6AuXStzthtMAcAd-Tg",
+          "id": "UgzgCan0v5k_-v-oftN4AaABAg",
+          "snippet": {
+            "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+            "videoId": "oo3ufEuOdHU",
+            "textDisplay": "Crazy there are really people out there who sympathize with MJ’s dad and not the kid who was robbed of a childhood and grew up clearly coping with childhood trauma",
+            "textOriginal": "Crazy there are really people out there who sympathize with MJ’s dad and not the kid who was robbed of a childhood and grew up clearly coping with childhood trauma",
+            "authorDisplayName": "@mattriarchal",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_m5DHdJOQs40hzoitGNZg5x-fmV6OYmJoszNAslGR0idT_rVnRjRUDprHsTC8XFm7CrIA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@mattriarchal",
+            "authorChannelId": {
+              "value": "UCWvMICAdx541ISawvklu5dA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 953,
+            "publishedAt": "2026-05-03T04:29:12Z",
+            "updatedAt": "2026-05-03T04:29:12Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 61,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "xgBGQPzomZXcZvCi2MulY6iLYj4",
+      "id": "UgxoZZoyAUpjoMVeCQR4AaABAg",
+      "snippet": {
+        "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+        "videoId": "oo3ufEuOdHU",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "acEyxyYRWwJh46hEuRmvdED-o14",
+          "id": "UgxoZZoyAUpjoMVeCQR4AaABAg",
+          "snippet": {
+            "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+            "videoId": "oo3ufEuOdHU",
+            "textDisplay": "DADDY WAS HARDCORE BUT THOSE KIDS MADE IT",
+            "textOriginal": "DADDY WAS HARDCORE BUT THOSE KIDS MADE IT",
+            "authorDisplayName": "@TRACECTRACY-ll7fw",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_ntgPrUcHyzZ9-vVtMugfOvEyfrYUXSF9CNTYHBl3ld87eoFostv-kIwHbSagae3U3GEw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@TRACECTRACY-ll7fw",
+            "authorChannelId": {
+              "value": "UC5-Ew5Xx9boiL1o9V5pzBZA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2304,
+            "publishedAt": "2026-04-29T18:41:18Z",
+            "updatedAt": "2026-04-29T18:41:18Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 61,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "ToR3h-JIbdx5p_7Ds5IbcEgJ5T8",
+      "id": "UgxSK-kGU9lebDdzywt4AaABAg",
+      "snippet": {
+        "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+        "videoId": "oo3ufEuOdHU",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "OioUqIpg_sSOd8dD--CoBeak77Y",
+          "id": "UgxSK-kGU9lebDdzywt4AaABAg",
+          "snippet": {
+            "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+            "videoId": "oo3ufEuOdHU",
+            "textDisplay": "That’s a brilliant response from Katherine, no PR training needed just a natural because she is good energy.",
+            "textOriginal": "That’s a brilliant response from Katherine, no PR training needed just a natural because she is good energy.",
+            "authorDisplayName": "@Matron3121",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lo6ZJrTzWojD_FcZDBr-KwxCJ8GiEBRKO11XbR0muF1w=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Matron3121",
+            "authorChannelId": {
+              "value": "UCYJB4zaZRNMJMcXsJh7HWZQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 858,
+            "publishedAt": "2026-04-29T14:36:15Z",
+            "updatedAt": "2026-04-29T14:36:15Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 9,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "7H9fQz-vr00Fdb9KKplqlBIIbdE",
+      "id": "UgzKp_kd_ozrMDYtxoh4AaABAg",
+      "snippet": {
+        "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+        "videoId": "oo3ufEuOdHU",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "AjHWSMYTYCeSirbA92cJMWZ-zk4",
+          "id": "UgzKp_kd_ozrMDYtxoh4AaABAg",
+          "snippet": {
+            "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+            "videoId": "oo3ufEuOdHU",
+            "textDisplay": "Love for MJ mother ❤",
+            "textOriginal": "Love for MJ mother ❤",
+            "authorDisplayName": "@donniesitepuchannel7514",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/IkG5zLOXPagQBw0875JXAe30PwfSTljMxcPFEyrsYaLjhaKARg-piPaPZRm7aGPU1gz2thLuGA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@donniesitepuchannel7514",
+            "authorChannelId": {
+              "value": "UCIRS9Rppl9lvp2TOVLj7pSQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 13,
+            "publishedAt": "2026-06-28T06:07:33Z",
+            "updatedAt": "2026-06-28T06:07:33Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "pVEG8ONazV-64mN0vfMe_sAMQlY",
+      "id": "UgxVTyw4eqastdbnUTd4AaABAg",
+      "snippet": {
+        "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+        "videoId": "oo3ufEuOdHU",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "P8LKFR30njjdMPEwC7e1X8nUYEk",
+          "id": "UgxVTyw4eqastdbnUTd4AaABAg",
+          "snippet": {
+            "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+            "videoId": "oo3ufEuOdHU",
+            "textDisplay": "Love momma Katherine. She's so sweet 🎉",
+            "textOriginal": "Love momma Katherine. She's so sweet 🎉",
+            "authorDisplayName": "@precioussoulmj_777",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mKQmY_kIoguABYYkkx39tILTiOorALTfWRQcSIHkVwFYU=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@precioussoulmj_777",
+            "authorChannelId": {
+              "value": "UCN7E1RVqn8guD6YuOlGOJGA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1940,
+            "publishedAt": "2026-04-28T19:46:40Z",
+            "updatedAt": "2026-04-28T19:46:40Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 19,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "YxE0EkSOihpUQw6ZzxDukdk1zbw",
+      "id": "UgyfsTi9EJ7wpjfQeE94AaABAg",
+      "snippet": {
+        "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+        "videoId": "oo3ufEuOdHU",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "kQxEY0vKtuLKtTJhpfB30wwloWo",
+          "id": "UgyfsTi9EJ7wpjfQeE94AaABAg",
+          "snippet": {
+            "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+            "videoId": "oo3ufEuOdHU",
+            "textDisplay": "Michael has mom's voice ❤❤",
+            "textOriginal": "Michael has mom's voice ❤❤",
+            "authorDisplayName": "@J.D.Leo7",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/73zsFyFcoG7BhgD3xZ2eT4kt4R6ZyecCgr7OFp4x9Z3TSSvxiUvaAvOH662ipYRyL6fv4FtjgQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@J.D.Leo7",
+            "authorChannelId": {
+              "value": "UCWwjOZ9fQ6pQNkN-mtwF70g"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 77,
+            "publishedAt": "2026-05-01T12:51:34Z",
+            "updatedAt": "2026-05-01T12:51:34Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "_hGI_z7rhAM5zdF4SXOyOyShXC0",
+      "id": "UgwV1mWitC4u46IMsyp4AaABAg",
+      "snippet": {
+        "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+        "videoId": "oo3ufEuOdHU",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "eTIBtHpGYp3jnfzsYSrfSzoPJJo",
+          "id": "UgwV1mWitC4u46IMsyp4AaABAg",
+          "snippet": {
+            "channelId": "UC8o71NhfigFzdqQ9ldaWAmA",
+            "videoId": "oo3ufEuOdHU",
+            "textDisplay": "His discipline with Michael was what made Michael who he was \nThank you Joe❤",
+            "textOriginal": "His discipline with Michael was what made Michael who he was \nThank you Joe❤",
+            "authorDisplayName": "@1mExcellent",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/VkDN7AykETSQOEZzyr_OzFQ6feksdlTLOqTQsXNCHOgy3-kqQ7Ln_qRALrn0YlH0FgBEwXD80Q=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@1mExcellent",
+            "authorChannelId": {
+              "value": "UCPy8BR8xgtDGAjHeCYTb-yQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-12-01T08:40:57Z",
+            "updatedAt": "2026-12-01T08:40:57Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    }
+  ]
+}
+

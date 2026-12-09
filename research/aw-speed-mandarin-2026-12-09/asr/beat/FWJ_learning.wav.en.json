@@ -1,0 +1,53 @@
+{
+"src": "asr/beat/FWJ_learning.wav",
+"lang": "en",
+"detected": "en",
+"model": "medium",
+"segments": [
+{
+"start": 0.0,
+"end": 2.52,
+"text": "What the fuck? I'm on Chinese!",
+"avg_logprob": -0.845,
+"no_speech_prob": 0.507,
+"words": [
+{
+"w": " What",
+"s": 0.0,
+"e": 1.12,
+"p": 0.21
+},
+{
+"w": " the",
+"s": 1.12,
+"e": 1.4,
+"p": 0.97
+},
+{
+"w": " fuck?",
+"s": 1.4,
+"e": 1.62,
+"p": 0.2
+},
+{
+"w": " I'm",
+"s": 1.7,
+"e": 2.0,
+"p": 0.77
+},
+{
+"w": " on",
+"s": 2.0,
+"e": 2.16,
+"p": 0.44
+},
+{
+"w": " Chinese!",
+"s": 2.16,
+"e": 2.52,
+"p": 0.48
+}
+]
+}
+]
+}

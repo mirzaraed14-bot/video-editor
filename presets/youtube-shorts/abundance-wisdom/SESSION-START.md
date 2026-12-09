@@ -2,6 +2,16 @@
 
 Written 2026-10-18 when the long working session was retired. One page so a new session starts cheap.
 
+## The SOP (Affan, 9 Dec 2026): [SOP.md](SOP.md), read it first
+Seven mandatory rules. For a build:
+- **Rule 1:** at least 2 people speak on camera, and no single source is 80 % or more of the dialogue. Measure it with
+  `source_share.py <readback.tsv>`.
+- **Rule 3:** every spoken line comes from an HD video of that speaker on camera (cutaways over it are fine). No still photo
+  overlays, no print quote cards, no audio-only sources.
+- **Rule 6:** open cold inside the spoken hook and end on the spoken payoff. No face-cam outro, no text gimmick on the hook.
+- **Rule 4:** every title-and-tags file gets a `## Description` of 1-2 sentences written for that Short, plus 3-5 hashtags.
+  Never use the Fair Use text.
+
 ## Ground rules (Affan is on paid usage credits)
 - **Quote the cost before each job and stay inside it.** Batch steps into few tool calls; no advisor calls, no subagents
   and no full-size image reads on routine passes; read only the PLAYBOOK section you need.

@@ -1,0 +1,21 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "M-gJi81ld-TqkTid2axkkqC0Qd4",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "quOv-IxWhyOvamzgVKbYypCTRJg",
+      "id": "UC9qRE5Fj2T3RQaHJ3hMi1hQ",
+      "statistics": {
+        "viewCount": "2349600",
+        "subscriberCount": "2040",
+        "hiddenSubscriberCount": false,
+        "videoCount": "82"
+      }
+    }
+  ]
+}

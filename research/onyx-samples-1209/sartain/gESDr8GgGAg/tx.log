@@ -1,0 +1,163 @@
+[transcribe] NVIDIA GPU: NVIDIA GeForce RTX 3060 Ti
+[transcribe] loading whisperx large-v3 (cuda, float16)
+C:\Users\affan\.cache\video-editor\whisperx-venv\Lib\site-packages\pyannote\audio\core\io.py:48: UserWarning: 
+torchcodec is not installed correctly so built-in audio decoding will fail. Solutions are:
+* use audio preloaded in-memory as a {'waveform': (channel, time) torch.Tensor, 'sample_rate': int} dictionary;
+* fix torchcodec installation. Error message was:
+
+Could not load libtorchcodec. Likely causes:
+          1. FFmpeg is not properly installed in your environment. We support
+             versions 4, 5, 6 and 7.
+          2. The PyTorch version (2.8.0+cu128) is not compatible with
+             this version of TorchCodec. Refer to the version compatibility
+             table:
+             https://github.com/pytorch/torchcodec?tab=readme-ov-file#installing-torchcodec.
+          3. Another runtime dependency; see exceptions below.
+        The following exceptions were raised as we tried to load libtorchcodec:
+        
+[start of libtorchcodec loading traceback]
+FFmpeg version 7: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core7.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+FFmpeg version 6: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core6.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+FFmpeg version 5: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core5.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+  warnings.warn(
+2026-12-09 20:28:25 - whisperx.vads.pyannote - INFO - Performing voice activity detection using Pyannote...
+Lightning automatically upgraded your loaded checkpoint from v1.5.4 to v2.6.6. To apply the upgrade to your files permanently, run `python -m lightning.pytorch.utilities.upgrade_checkpoint C:\Users\affan\.cache\video-editor\whisperx-venv\Lib\site-packages\whisperx\assets\pytorch_model.bin`
+[transcribe] loading wav2vec2 alignment model (en)
+[transcribe] gESDr8GgGAg.mkv
+C:\Users\affan\.cache\video-editor\whisperx-venv\Lib\site-packages\pyannote\audio\utils\reproducibility.py:74: ReproducibilityWarning: TensorFloat-32 (TF32) has been disabled as it might lead to reproducibility issues and lower accuracy.
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+See https://github.com/pyannote/pyannote-audio/issues/1370 for more details.
+
+  warnings.warn(
+[transcribe] wrote C:/Users/affan/AppData/Local/Temp/video-editor/gESDr8GgGAg/words.json
+[transcribe] ⚠ long-span word 'what' 13.06-14.42 (1.36s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'be.' 54.74-56.56 (1.82s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'pedantic.' 58.52-59.24 (0.72s) — low-prob (p0.37) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'So' 91.39-92.04 (0.64s) — low-prob (p0.43) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'off,' 95.48-97.68 (2.20s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'Claude.' 112.97-113.67 (0.70s) — low-prob (p0.41) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word "We'll" 117.59-118.89 (1.30s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'conspiratorial' 192.46-193.49 (1.02s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'really' 218.08-219.14 (1.06s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word "Don't" 371.37-371.99 (0.62s) — low-prob (p0.41) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'anything.' 386.14-386.90 (0.76s) — low-prob (p0.31) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'friends' 394.75-396.23 (1.48s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'with' 492.69-493.27 (0.58s) — low-prob (p0.38) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'Yeah.' 505.45-507.02 (1.56s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'Blue,' 507.04-507.60 (0.56s) — low-prob (p0.38) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'there' 521.36-523.10 (1.74s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'completely' 594.82-596.14 (1.32s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'beautiful.' 647.85-648.89 (1.04s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'take.' 669.15-670.13 (0.98s) — low-prob (p0.39) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'world.' 678.88-680.42 (1.54s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word '2014' 754.76-755.44 (0.68s) — low-prob (p0.46) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'quote' 800.69-801.75 (1.06s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'divisive' 817.50-818.02 (0.52s) — low-prob (p0.48) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'Turks,' 853.24-854.25 (1.02s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'And' 943.49-944.85 (1.36s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'that' 1251.23-1252.95 (1.72s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'Thomas.' 1258.17-1259.19 (1.02s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'non-voluntarily' 1343.83-1344.73 (0.90s) — low-prob (p0.42) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'vol-so.' 1349.35-1350.47 (1.12s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'maybe' 1374.49-1376.17 (1.68s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'manosphere' 1380.60-1381.98 (1.38s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word "There's" 1453.61-1454.17 (0.56s) — low-prob (p0.47) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word "it's" 1466.76-1467.38 (0.62s) — low-prob (p0.47) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'buddy' 1527.37-1528.53 (1.16s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'discussion.' 1619.87-1621.47 (1.60s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'charismatic,' 1821.57-1822.85 (1.28s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word "there's" 1908.64-1909.48 (0.84s) — low-prob (p0.43) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'when' 1918.20-1918.72 (0.52s) — low-prob (p0.30) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'through.' 1933.93-1935.17 (1.24s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'think-' 2188.24-2188.90 (0.66s) — low-prob (p0.33) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'example,' 2199.45-2200.69 (1.24s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'situation.' 2303.36-2304.40 (1.04s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'conversation' 2458.58-2459.64 (1.06s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'chat?' 2493.63-2495.01 (1.38s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'Just' 2499.69-2500.84 (1.14s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'Okay.' 2568.80-2569.86 (1.06s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'education.' 2630.05-2631.07 (1.02s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'months.' 2771.42-2773.08 (1.66s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word "It's" 2971.74-2972.34 (0.60s) — low-prob (p0.29) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'that...' 3083.95-3084.49 (0.54s) — low-prob (p0.45) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'socioeconomic' 3128.38-3129.20 (0.82s) — low-prob (p0.48) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'finance.' 3277.50-3278.88 (1.38s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'capitalist' 3279.54-3281.06 (1.52s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'and' 3285.10-3285.82 (0.72s) — low-prob (p0.28) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'Yes.' 3295.34-3296.62 (1.28s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'Hey,' 3304.14-3305.24 (1.10s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'appreciate' 3320.91-3321.53 (0.62s) — low-prob (p0.50) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'director.' 3365.64-3366.88 (1.24s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'Seneca' 3420.93-3422.83 (1.90s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'philosopher.' 3435.58-3436.86 (1.28s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word "can't" 3440.52-3441.22 (0.70s) — low-prob (p0.32) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'Yeah,' 3444.40-3445.52 (1.12s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'just' 3487.47-3488.51 (1.04s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'case.' 3575.93-3576.45 (0.52s) — low-prob (p0.37) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'murphy' 3616.09-3617.49 (1.40s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'environment,' 3654.70-3655.82 (1.12s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'situations,' 3673.32-3674.58 (1.26s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'so' 3918.00-3919.28 (1.28s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'biology.' 3926.20-3927.41 (1.20s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'Yeah,' 3975.74-3978.84 (3.10s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'Yeah,' 3992.84-3993.96 (1.12s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'difference.' 4071.94-4073.16 (1.22s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'anthracite.' 4200.38-4201.46 (1.08s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'produced.' 4229.51-4230.05 (0.54s) — low-prob (p0.43) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'alive' 4241.47-4242.59 (1.12s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'Kelly.' 4302.26-4303.43 (1.16s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'important,' 4359.85-4361.07 (1.22s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word "Haidt's" 4430.58-4431.20 (0.62s) — low-prob (p0.44) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'different' 4450.35-4450.90 (0.56s) — low-prob (p0.36) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'Microplastics,' 4460.67-4461.21 (0.54s) — low-prob (p0.35) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'lumpy.' 4565.11-4566.23 (1.12s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'Yeah.' 4593.34-4594.38 (1.04s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'intervene' 4765.13-4766.13 (1.00s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'assessments.' 4799.09-4800.35 (1.26s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'acculturated?' 4802.49-4804.17 (1.68s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'thing.' 4804.57-4805.73 (1.16s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'enough.' 4912.02-4912.70 (0.68s) — low-prob (p0.46) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'epigenetics.' 5058.06-5058.58 (0.52s) — low-prob (p0.27) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'definitely' 5060.40-5060.92 (0.52s) — low-prob (p0.41) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'days.' 5085.32-5086.44 (1.12s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'Yeah.' 5151.96-5153.10 (1.14s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'like' 5163.25-5165.11 (1.86s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'perfect.' 5191.17-5192.47 (1.30s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'Yeah.' 5206.23-5207.41 (1.18s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'month.' 5214.64-5215.74 (1.10s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word "what'd" 5259.38-5260.06 (0.68s) — low-prob (p0.32) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'be.' 5274.74-5275.56 (0.82s) — low-prob (p0.30) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'you' 5278.48-5279.03 (0.54s) — low-prob (p0.45) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'interesting.' 5357.44-5358.82 (1.38s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'advancements' 5368.35-5369.57 (1.22s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'diagnosis,' 5387.31-5390.18 (2.86s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'when' 5456.47-5456.97 (0.50s) — low-prob (p0.40) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'Rollo.' 5518.32-5519.48 (1.16s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'then' 5617.56-5618.72 (1.16s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'transparent.' 5646.19-5647.57 (1.38s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word "don't" 5690.79-5692.27 (1.48s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word "It's" 5704.16-5705.26 (1.10s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'definitely' 5706.18-5706.74 (0.56s) — low-prob (p0.22) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'sycophantically' 5779.67-5781.53 (1.86s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'AI' 5799.92-5800.94 (1.02s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'Like,' 5878.53-5880.03 (1.50s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'aggressively' 5880.15-5881.19 (1.04s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'aggressively' 5886.02-5887.08 (1.06s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'apologize' 5962.95-5963.57 (0.62s) — low-prob (p0.44) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'things.' 5986.04-5987.16 (1.12s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'going' 5990.86-5991.51 (0.64s) — low-prob (p0.41) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'championship.' 5992.81-5995.43 (2.62s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'up,' 6007.10-6008.24 (1.14s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'right.' 6179.57-6180.30 (0.72s) — low-prob (p0.44) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word '191' 6414.02-6414.52 (0.50s) — low-prob (p0.33) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word "there's" 6419.84-6420.64 (0.80s) — low-prob (p0.46) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'definitely' 6533.15-6533.69 (0.54s) — low-prob (p0.49) word stretched over a pause, check the audio before keeping
+[transcribe] ⚠ long-span word 'bit,' 6610.88-6612.06 (1.18s) — possible merged repeat, check the audio before keeping
+[transcribe] ⚠ long-span word 'stones.' 6613.76-6614.86 (1.10s) — possible merged repeat, check the audio before keeping
+[transcribe] persisted canonical transcript → /x/Claude Projects/video-editor-client/video-editor/research/onyx-samples-1209/sartain/gESDr8GgGAg/transcript/words.json
+/tmp/video-editor/gESDr8GgGAg/words.json

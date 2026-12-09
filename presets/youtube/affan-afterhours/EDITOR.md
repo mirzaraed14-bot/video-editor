@@ -25,6 +25,7 @@ A video where he WATCHES clips and reacts or talks off the cuff (first: `gta6-np
 
 ## 1. The channel
 - **Affan Afterhours** — https://www.youtube.com/@AffanAfterhours · GTA 6 commentary, the creator on camera.
+- **🔒 A BROKEN PREMISE IS A STOP (9 Dec 2026, video 51).** If the video's central claim is contradicted by its own source (51: he said "$40 on top of the base game", the post said "included with the base game, or standalone $39.99"; viewers caught it in the comments), message him at once with his exact words next to the source's exact words and get his call before the build is delivered. Never just an item in DELIVERY.md. Smaller fact flags stay in the delivery note. LESSONS.md 9 Dec.
 - **🔒 BRAND DIRECTION (Affan, 5 Dec 2026): people watch for HIM.** Sit-down GTA 6 commentary in the Moist Critical / Some Ordinary Gamers mould: his own take, entertaining, never an overreaction act. Topics people are intensely curious about, found with clever angles (the lore-eggs video 49 is his model). MrBeast-style challenges are DROPPED (video 46 parked), even if one would pop. Every pitch names the topic's proof of interest AND his take on it. His words: `X:\Claude Projects\GTA 6\FEEDBACK.md` 2026-12-05.
 - 14 long-forms + ~43 Shorts (table: `research/afterhours-channel-audit/channel-table.txt`). Long-form peak was
   Aug 31 – Sep 12 (Fuel System 172k / 2.2k comments, RISKIEST 35k, CAN'T 17.7k, DIRTIEST 13.6k, Crime System 10.7k);

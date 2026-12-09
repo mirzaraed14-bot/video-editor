@@ -1,0 +1,8 @@
+Narrow lookup (search the live web: Reddit r/LivestreamFail, r/IShowSpeed, X/Twitter posts, fan wikis, news, the ishowspeed.me site). Put the source URL next to EVERY claim.
+
+1. IShowSpeed's 7 December 2026 Shanghai livestream is YouTube video FWJVFJXMqPU ("irl stream in China Shanghai", 5:39:54). Find any link or post that gives a TIMESTAMP inside that VOD (a youtube.com/watch?v=FWJVFJXMqPU&t=... link, a youtu.be/FWJVFJXMqPU?t=... link, or a written "at 2:13:00") for each of these moments: (a) the fencing bout with Jackson Wang; (b) table tennis with Xu Xin; (c) "Super Idol" with Tian Yiming; (d) the Ronaldo statue; (e) any moment where Speed talks about or shows his Balun shoes after the opening speech. If there is a list of the stream's moments in order (a recap with times), give it.
+2. Speed's 2025 China tour: on which date and in which livestream (YouTube video ID if you can find it) did Speed play table tennis with Jackson Wang in Shanghai? Was there a bet, and who won? Give a timestamp inside that VOD if any post gives one.
+3. The fencing bout on 7 Dec 2026: what was the stake or bet (one Short title claims "20% of his shoe brand"), what was the score, who won? Only report what a source states; say UNVERIFIED otherwise.
+4. Speed's "HUGE ANNOUNCEMENT." stream (YouTube nOi0TmZw6uM, 26:51, about 2-3 Dec 2026): what did he say in it about Balun (why he made it, his story, price, quotes)? Any recap with timestamps?
+
+Rules: say CONFIRMED only if two independent sources agree, SINGLE-SOURCE otherwise, UNVERIFIED if not found. Never invent a timestamp or video ID. Quotes under 25 words. List what you could not find.

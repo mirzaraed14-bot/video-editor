@@ -1,0 +1,861 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "Ra0Av8P4u1sIKCdW5J10CkYMM9I",
+  "nextPageToken": "Z2V0X3JhbmtlZF9zdHJlYW1zLS1Dc1FCQ0lBRUZSZTMwVGdhdVFFS3RBRUkyRjhRZ0FRWUJ5S3BBWHRIQnNrb1VDandVSV9Mb2NpUkZKdWM1cFkxc094QlBrVmtCS053Z2dKQ3dUSFRQSEs2dDVXVEpKWUZCVXpoSV9ScG9EVlQ0RTJzZTgwbW1WWndUWld2cjA3Z0VTVk9QWksxWWFGTW9xelZpQXlrYkxXa3dWdGNIaExWUEZjQXFXcEJXUEdFRlNlSVlvM1lQbk02WXFqT1Qwbm1tbGs2RXFyZWh6bmJ1dTlOTElPNXBJUUdhcnFXS1lGRVMxeU9qbkp4RDI3bmkyeERuRjlpVHJpNlFrQWFraFNoM1VtUlBSY1FHUklGQ0xzZ0dBQVNCd2lISUJBQkdBQVNCUWlvSUJnQUVnVUlpQ0FZQUJJRkNJa2dHQUFTQlFpR0lCZ0FFZ1VJd0NBWUFCSUhDSVVnRUJrWUFWQUFXQUU=",
+  "pageInfo": {
+    "totalResults": 25,
+    "resultsPerPage": 25
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "2AVkEMDZC1WtXvpcFLrD8TUuVJI",
+      "id": "UgwKAYVQRd569zqWOBR4AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "dQMV0lC-QZQuIt5o6GRcoP7QXnM",
+          "id": "UgwKAYVQRd569zqWOBR4AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "The world lost two legends! 🕊️💔",
+            "textOriginal": "The world lost two legends! 🕊️💔",
+            "authorDisplayName": "@OneGloveHQ",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/6dx2orcy4XlAx6iMk2b6bIBi5YItFQZVXXTJteh5WyM55uaVaDjBQO5kTLKmeUAHl4RjS5on2_U=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@OneGloveHQ",
+            "authorChannelId": {
+              "value": "UCmoq6BEQ1ey_5wBA5kdiwcQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 999,
+            "publishedAt": "2026-07-15T13:17:35Z",
+            "updatedAt": "2026-07-15T13:17:35Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 17,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "tooVAHUPOTvHElyVMMlqekZmuJw",
+      "id": "UgzXdyoPtR-7KHHHog54AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "QYQqcX0OvVuGDAmuXu_fuvXfgBg",
+          "id": "UgzXdyoPtR-7KHHHog54AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "Prince knew that it was the system that took out Michael Jackson.",
+            "textOriginal": "Prince knew that it was the system that took out Michael Jackson.",
+            "authorDisplayName": "@kunklorddave6916",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/tstf4E5jtgZU6_xYoaWIkxp8kw-53NMolscS-ZdNfOlxxBQDA9Y46myNnvHKfkuGNT-1Wmm9iJg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@kunklorddave6916",
+            "authorChannelId": {
+              "value": "UCUyJ7BsXOWwOwCDBFyTJ9oQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1867,
+            "publishedAt": "2026-07-16T08:25:40Z",
+            "updatedAt": "2026-07-16T08:25:40Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 65,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "8w7NgGn6dBhmoJG9G_K04Xb3_Vk",
+      "id": "UgwAK1Az-W_3HE_dS6t4AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "nMHttHjqXoC5uaNolMiHV2WoEnc",
+          "id": "UgwAK1Az-W_3HE_dS6t4AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "Because they really had love and admired each other",
+            "textOriginal": "Because they really had love and admired each other",
+            "authorDisplayName": "@jazzyshaz11",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/26NuSf_BHYUCt7lQYEwWRphItP7Wao9oQHFjbDDohUCRH-wWBcOGpY3gV_i7rfy33XKjjFw7syA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@jazzyshaz11",
+            "authorChannelId": {
+              "value": "UCnyTa21hpGTKrR_pRXOm3jQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 902,
+            "publishedAt": "2026-07-17T23:46:39Z",
+            "updatedAt": "2026-07-17T23:46:39Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 4,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "GlhkeOC6VKGIXM6NPsY7o_ZXX64",
+      "id": "UgzeIcYibmyMHnsFA-14AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "WOWHQ8UeJNu7XYFGq2OE4B6v0AE",
+          "id": "UgzeIcYibmyMHnsFA-14AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "They were rivalry but they always respect each other",
+            "textOriginal": "They were rivalry but they always respect each other",
+            "authorDisplayName": "@BrendaMosley-p1x",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nWyPWxkLouOOka6GuHM8izDlE_yXnC5xTup5HP8T7CMeTZxq27qge_MoyYv6lzf2FRtw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@BrendaMosley-p1x",
+            "authorChannelId": {
+              "value": "UCTbA0ce8ca_oArLiiprCbtw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 652,
+            "publishedAt": "2026-07-17T01:33:16Z",
+            "updatedAt": "2026-07-17T01:33:16Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 5,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "eGZmSNpRXf-UVkABS5LylqVfins",
+      "id": "UgweQm-eupK6heusBQ94AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "ETJzbMQgwcBhbaI46hV9qAcz810",
+          "id": "UgweQm-eupK6heusBQ94AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "The two best guys  i grew  up with. There will never be know one to compare to them . Rest in peace my brothers.",
+            "textOriginal": "The two best guys  i grew  up with. There will never be know one to compare to them . Rest in peace my brothers.",
+            "authorDisplayName": "@mr.b6869",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kzQre-heEwrTG7Xrvj3w8-zdNxBJgb0tvu_amyh38=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@mr.b6869",
+            "authorChannelId": {
+              "value": "UC-tddGFKZOUq1YgkDXhu2-g"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 475,
+            "publishedAt": "2026-07-20T03:35:06Z",
+            "updatedAt": "2026-07-20T03:35:06Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "TeXbAfIKW3dPu6dfZkCI2Mgf3k4",
+      "id": "UgwO6EA1JzzuCGBJ7zp4AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "DDq4k35cqo3kLk82X3qJ40UxabU",
+          "id": "UgwO6EA1JzzuCGBJ7zp4AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "They had a friendly adversarial relationship where respect enabled them to admire each others' accomplishments. \nNow both of them have died....",
+            "textOriginal": "They had a friendly adversarial relationship where respect enabled them to admire each others' accomplishments. \nNow both of them have died....",
+            "authorDisplayName": "@hevenlyt7404",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lyMUYLBYWgpOW2Zp_UfNrq-u6RJoD4iPSLIdHGr9k=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@hevenlyt7404",
+            "authorChannelId": {
+              "value": "UCLRVi-UDzgaBs98uFMjyHZg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 226,
+            "publishedAt": "2026-07-20T03:24:50Z",
+            "updatedAt": "2026-07-20T03:24:50Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 3,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "NPi_tvSLmphi_kUCgbVerbgQXB4",
+      "id": "UgwZeiE5qD-XYXXkJuN4AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "bHae85gKfdYL2lsFCyhmwOFhMVQ",
+          "id": "UgwZeiE5qD-XYXXkJuN4AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "He is his rival, not his enemy! R.I.P. Michael Jackson R.I.P. Prince two legends💔🕊",
+            "textOriginal": "He is his rival, not his enemy! R.I.P. Michael Jackson R.I.P. Prince two legends💔🕊",
+            "authorDisplayName": "@anto_dog139",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/Yq0ua4DwUiyk_wMW1C1mewPKIMUV81NKbwejlxjK84yNna9XuDCoQWiN_LyDNl4yDDWmUcRrsw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@anto_dog139",
+            "authorChannelId": {
+              "value": "UCShtqcc1m1iBWVUbRQYzGdA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 338,
+            "publishedAt": "2026-07-15T23:25:12Z",
+            "updatedAt": "2026-07-15T23:25:12Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 9,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Fm_vyeQam5qBylimWKeEw3j0XTE",
+      "id": "Ugw1eBgeGQSnggRZrcB4AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Rz0hHKDbNB_ntXdJP677EJ1Y4bc",
+          "id": "Ugw1eBgeGQSnggRZrcB4AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "Bless both of them and Rest in Peace. Miss both. ❤❤",
+            "textOriginal": "Bless both of them and Rest in Peace. Miss both. ❤❤",
+            "authorDisplayName": "@PatMoyer-du2op",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l1zU22StKNf871dicTQBDk4x19Yspedvo2dT3lgfSr6SUuLOsP9TA7e55SMaN_kxlqmQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@PatMoyer-du2op",
+            "authorChannelId": {
+              "value": "UCfG0E6FHlc3VabHCOTVIvFw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 278,
+            "publishedAt": "2026-07-16T02:45:06Z",
+            "updatedAt": "2026-07-16T02:45:06Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "2eSy1etQ3JVQVvFYTbK7Uiqll4M",
+      "id": "UgyTWI_ZSI6Xs5Vof2V4AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "dN8ikmFY-bHIsNNcvAnf3kCwDX4",
+          "id": "UgyTWI_ZSI6Xs5Vof2V4AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "He understood how artist were taken advantage by greedy people in the industry without respect treating them as commodity not as human music genuises❤❤❤❤",
+            "textOriginal": "He understood how artist were taken advantage by greedy people in the industry without respect treating them as commodity not as human music genuises❤❤❤❤",
+            "authorDisplayName": "@accomplishedcleverangel2594",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lImVEFshLCzwKPwsKil_wI44W3fLO5VgHisdM_-Jtm5ZMsPSMXFTRot9-tSU3zW38Ftw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@accomplishedcleverangel2594",
+            "authorChannelId": {
+              "value": "UCn1c3fp9qsDe9Lj155XxjNA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 74,
+            "publishedAt": "2026-07-20T12:03:30Z",
+            "updatedAt": "2026-07-20T12:03:30Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "ricftZricFgD2oo8yViBPftGFDc",
+      "id": "UgzLYR5N9UfNGKdlBhR4AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "3CZVX0j3_N-P0zXBcNHlvDdfuAQ",
+          "id": "UgzLYR5N9UfNGKdlBhR4AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "I cried and was deeply depressed for months.😢",
+            "textOriginal": "I cried and was deeply depressed for months.😢",
+            "authorDisplayName": "@namewithheldnamewithheld2725",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nYMhBcgoeAu2SO2VL0kYE95BH7ksv16Q8z4UCqsVjJOGun=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@namewithheldnamewithheld2725",
+            "authorChannelId": {
+              "value": "UCpivKoj5OOflrbRGMd4u-bw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 84,
+            "publishedAt": "2026-07-17T06:57:00Z",
+            "updatedAt": "2026-07-17T06:57:00Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "kHdKsbKhasTyHSfxOuOj8j-q_TU",
+      "id": "UgwIYXzas5gmORB6tBt4AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "A2HTuaDrSwMhGApDbgsDAjmRexg",
+          "id": "UgwIYXzas5gmORB6tBt4AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "Only if prince and Michael came together and made a hit song. Our legends has no business being dead",
+            "textOriginal": "Only if prince and Michael came together and made a hit song. Our legends has no business being dead",
+            "authorDisplayName": "@Lovely_day_lovely_day",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/vnCpTYRdIj7iTcSoJqmacvxvxCfZWdmInd8p_TuSwj1KgFvRSlzlkXCmcuWldYJ8IBgRjTY-=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Lovely_day_lovely_day",
+            "authorChannelId": {
+              "value": "UCeyvhPkJXd4_1rzIKppwCjw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 126,
+            "publishedAt": "2026-07-15T17:54:28Z",
+            "updatedAt": "2026-07-15T17:54:28Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 3,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "HE4dEdqz6Je_WGVzEgZDPC-czbM",
+      "id": "UgyEi9NBl8uRK9u59IJ4AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "lfippRKiVjcjLWM6r0r83wd2PhE",
+          "id": "UgyEi9NBl8uRK9u59IJ4AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "RIP Michael  and Prince❤",
+            "textOriginal": "RIP Michael  and Prince❤",
+            "authorDisplayName": "@stephaniebrooks8044",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kNZCHzrpC9wqYYV7xgL7mk2Q1gEw0FVqccSVkzzTobzpk=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@stephaniebrooks8044",
+            "authorChannelId": {
+              "value": "UCUISgfZbn4Dl2n9IbcmrOhA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 127,
+            "publishedAt": "2026-07-20T01:01:09Z",
+            "updatedAt": "2026-07-20T01:01:09Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "whT7PJ9IUqU7urcRZ6efV6Q1gvM",
+      "id": "UgynOqjwdZLEJ0k8pyN4AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "eafgMg8G9ixdZRZ3Rx23Zd33-OQ",
+          "id": "UgynOqjwdZLEJ0k8pyN4AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "I miss them both!  Michael and Prince!!",
+            "textOriginal": "I miss them both!  Michael and Prince!!",
+            "authorDisplayName": "@RRivas-gp6co",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kMYxzuoALeklp701_RTTqcGyDmQBNx8RUq7hexDYiJAbjeefA32v6O8iwKUH_tJvomYg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@RRivas-gp6co",
+            "authorChannelId": {
+              "value": "UCClBm1r83R0ui14LnXCa3gQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 40,
+            "publishedAt": "2026-08-03T02:59:44Z",
+            "updatedAt": "2026-08-03T02:59:44Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "IdEcO1pSz2S_Tu0ra5EjrIrczro",
+      "id": "UgwvKliFgBhLNGUknHV4AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "wG_B2a9J8g2DWstc9yJDF4y5PXA",
+          "id": "UgwvKliFgBhLNGUknHV4AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "Even somebody who was nearly his rival in music was a truly good friend to Michael",
+            "textOriginal": "Even somebody who was nearly his rival in music was a truly good friend to Michael",
+            "authorDisplayName": "@Leslie-y3w",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_m0TWGDJ1pPXYKd1OWZSHyNjjQEhHTuPiVpVP_rKDXXx93mplIIvtbIMrbtzIhsrc4YVA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Leslie-y3w",
+            "authorChannelId": {
+              "value": "UCGGw5W5GumU94tD8hJIS-4g"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 38,
+            "publishedAt": "2026-07-18T23:48:43Z",
+            "updatedAt": "2026-07-18T23:48:43Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "bkMeu1Zz9JEnm1Lbq8tvTC142pU",
+      "id": "UgzD-b18NkcFUuuWiq14AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "tVuAVlhP9326nJ5VgMOooK8XnBc",
+          "id": "UgzD-b18NkcFUuuWiq14AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "Very sad time for Prince to head of his friend Michael. I believe they were truly kindred spirits that really cared about there friendship❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤",
+            "textOriginal": "Very sad time for Prince to head of his friend Michael. I believe they were truly kindred spirits that really cared about there friendship❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤",
+            "authorDisplayName": "@elainedavis8657",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kZXsYKO3hpTukFtfwaYcEKq5v1b4gmk6U_7YnO-Vc=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@elainedavis8657",
+            "authorChannelId": {
+              "value": "UC7eBNADdWkfhAQx8TnVQUdw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 71,
+            "publishedAt": "2026-07-18T20:24:28Z",
+            "updatedAt": "2026-07-18T20:24:28Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "5RgNj7P1Pldns8n50_X0APRBp1Q",
+      "id": "Ugz0QkbyYDjeVhjnnah4AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "2AqIhqWLy48gOZM9icfVl4I_1zQ",
+          "id": "Ugz0QkbyYDjeVhjnnah4AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "TWO VERY BLESSED AND TALENTED MEN, THEY ARE TRULY MISSED 👼🏽👼🏽👼🏽👼🏽🙏🏽",
+            "textOriginal": "TWO VERY BLESSED AND TALENTED MEN, THEY ARE TRULY MISSED 👼🏽👼🏽👼🏽👼🏽🙏🏽",
+            "authorDisplayName": "@MSDUCK528",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/n3FBo0_6CQJcMOIoUO0PexdZsFwsBYRompV-6SOYjTRV3JsKggsGfTeW00aWvaBqGTf8nHRXJw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@MSDUCK528",
+            "authorChannelId": {
+              "value": "UCIURuue9Ak2btjy58D5ys3Q"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 36,
+            "publishedAt": "2026-07-21T08:32:14Z",
+            "updatedAt": "2026-07-21T08:32:14Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "rCeLMJTMde-lEDxqxkKw_CtsdrE",
+      "id": "UgxLcEGURnh3OYS5PMd4AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "i-SUgmz3Ow7csc6KNFO_KYAUZKY",
+          "id": "UgxLcEGURnh3OYS5PMd4AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "I think the reason he reacted that way was he knew what was happening in the industry,and he knew he'd be next.",
+            "textOriginal": "I think the reason he reacted that way was he knew what was happening in the industry,and he knew he'd be next.",
+            "authorDisplayName": "@eclipsedeucy1144",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l_dXal-0h8_Ss_StX0nEquzD3PZ0s4vOILe9fn-M8=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@eclipsedeucy1144",
+            "authorChannelId": {
+              "value": "UCRAMcTumuh9btfs7XqpEKJw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 7,
+            "publishedAt": "2026-08-11T18:46:42Z",
+            "updatedAt": "2026-08-11T18:46:42Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "J2F8_AnZsjzgsmItRPDnfa2EzTU",
+      "id": "UgyOaRRArWQ2xEOy8TZ4AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "HDYWkfOjlC70ml1k7tPEMuXCSYo",
+          "id": "UgyOaRRArWQ2xEOy8TZ4AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "Even though michael and prince were rivals, they werent enemies, they were rivals who respected eachother, Rip both, and i will never forget these legends in the 1960s",
+            "textOriginal": "Even though michael and prince were rivals, they werent enemies, they were rivals who respected eachother, Rip both, and i will never forget these legends in the 1960s",
+            "authorDisplayName": "@MariaGutierrez-cm3rz",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/P0u8kAt8-K648GzozrglsA4Hc2mXlFSIYpErDDBBAEtdyHHhSCAm5TVSfowhyjhM-1lDtdleOQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@MariaGutierrez-cm3rz",
+            "authorChannelId": {
+              "value": "UCEXOUw_BhxDi8SLGaSptowQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 55,
+            "publishedAt": "2026-07-16T02:20:57Z",
+            "updatedAt": "2026-07-16T02:20:57Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "VjrlertUKV5Pb9r-ISoTwDjXjNE",
+      "id": "UgwFxhroWyRYp5_kGrt4AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "2LyabsuWXoLd4s4N_cIx2YsWsdE",
+          "id": "UgwFxhroWyRYp5_kGrt4AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "RIP MICHAEL AND PRINCE....",
+            "textOriginal": "RIP MICHAEL AND PRINCE....",
+            "authorDisplayName": "@melissaeady9460",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lJOu3xS_rjqShVn2_NVcFTixPypLRrsS_PE6qv4-pATKW5=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@melissaeady9460",
+            "authorChannelId": {
+              "value": "UCIUud6wnyQX_1rN_BmWPPsA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 17,
+            "publishedAt": "2026-07-21T11:48:37Z",
+            "updatedAt": "2026-07-21T11:48:37Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "COo7D-0Ac6vs-ecUUZ4Gd25nkkY",
+      "id": "UgzPm1TcENbCaUf1n3J4AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Er4Za8Yeb_XHx72EmD3WAEhWmTs",
+          "id": "UgzPm1TcENbCaUf1n3J4AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "I miss them both😇💡✝️💜💯🙏✍🏻",
+            "textOriginal": "I miss them both😇💡✝️💜💯🙏✍🏻",
+            "authorDisplayName": "@AngelSchleicher-t1t",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lE-2v4pt1Am5Vt4Pedf4xjFjaVCExlg_cJVl7OY2xcwvV1BhXRzUSHIHLwFa5dONFuTw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@AngelSchleicher-t1t",
+            "authorChannelId": {
+              "value": "UC3edkCzroVI7cF0ebxURSLA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 22,
+            "publishedAt": "2026-07-19T01:56:16Z",
+            "updatedAt": "2026-07-19T01:56:16Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "IkNsr4qwgCRZR_llGZ65Jx8CmfE",
+      "id": "Ugyv7GRTjy6yEoxiJkx4AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "A55lFmmsqIA7Goh-nGs0pUx0tCc",
+          "id": "Ugyv7GRTjy6yEoxiJkx4AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "They were the Professor Xavier and Magneto of MUSIC!!! Frenamies till the end....BOTH will be missed!!!!",
+            "textOriginal": "They were the Professor Xavier and Magneto of MUSIC!!! Frenamies till the end....BOTH will be missed!!!!",
+            "authorDisplayName": "@IamDacaah888",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/2rWgGVNfQkgZ-qnjoLOkDZCzFv9YDB4igaaKWsZ8zg54SKP8UkNcxccMJ43nb-RoLYDG9ol0wjw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@IamDacaah888",
+            "authorChannelId": {
+              "value": "UClSElrjl8qniggLG-LuTNTg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 11,
+            "publishedAt": "2026-07-20T06:13:31Z",
+            "updatedAt": "2026-07-20T06:13:31Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "IsS3YKlQlyf6R1O3vLHU3i2U9bY",
+      "id": "UgyAA5LhOBHRPO8OI6V4AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "wuWOX8DWtJlt3GnmrscSh9GcPd8",
+          "id": "UgyAA5LhOBHRPO8OI6V4AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "Love you both thank you for embrasing us with your presence your music your songs and performances.  Beautiful People ❤️",
+            "textOriginal": "Love you both thank you for embrasing us with your presence your music your songs and performances.  Beautiful People ❤️",
+            "authorDisplayName": "@HMK-f9e",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mhOsVvyiOR2DKy9B1rrzX-He2qQZ1jqeEpHRZoUYxTFaBeYJh5jM0kO6i-v0IKU5wb0w=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@HMK-f9e",
+            "authorChannelId": {
+              "value": "UCIRIGVP5X3YHghEf0lprF7A"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 37,
+            "publishedAt": "2026-07-16T04:11:08Z",
+            "updatedAt": "2026-07-16T04:11:08Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "tyWgQzU0GL1uRlURvfQIBcbeaRE",
+      "id": "UgwfdOQbPuZzZ9aW2qF4AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "3Lzbr07j31Cu7RcLcvKLKLiwdJY",
+          "id": "UgwfdOQbPuZzZ9aW2qF4AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "Two of the worlds icons gone, you 2 are soarly missed R.I.H but y'all's legacy will live on 😭😭😭😭😭😭😭",
+            "textOriginal": "Two of the worlds icons gone, you 2 are soarly missed R.I.H but y'all's legacy will live on 😭😭😭😭😭😭😭",
+            "authorDisplayName": "@susansiffel4641",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k0WLVjeYdTlj48x41DfLeXATvT9n7kF4YqkHvRlII=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@susansiffel4641",
+            "authorChannelId": {
+              "value": "UCPBbWeYmCKCBl0TCeFZumHg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 7,
+            "publishedAt": "2026-07-23T00:17:49Z",
+            "updatedAt": "2026-07-23T00:17:49Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "fFpNK9fP0fD_ACXZzbgUX0KLZpk",
+      "id": "UgyuuUPgE4K2uUam_Bp4AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "4qvu0HkzeoerCEswhHQFcizPxq0",
+          "id": "UgyuuUPgE4K2uUam_Bp4AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "He knew Sony records murdered Michael. \nHe knew he was next",
+            "textOriginal": "He knew Sony records murdered Michael. \nHe knew he was next",
+            "authorDisplayName": "@jeffgarner9274",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l3nhW6OgdzfZ2uk69_HvVl489-93T-dQQMq1bb3Po=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@jeffgarner9274",
+            "authorChannelId": {
+              "value": "UCu3qsNBu8PEQRhZpUv3clhQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 9,
+            "publishedAt": "2026-07-21T08:25:27Z",
+            "updatedAt": "2026-07-21T08:25:27Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "VWVyADZ0KaDBZ22EXTuH0Ah013g",
+      "id": "Ugxb8vNskd37SnhSDW14AaABAg",
+      "snippet": {
+        "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+        "videoId": "TKLnb8F-kFc",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "xKGZEGFUNELcktYgQ7SrUxKhdD4",
+          "id": "Ugxb8vNskd37SnhSDW14AaABAg",
+          "snippet": {
+            "channelId": "UCmoq6BEQ1ey_5wBA5kdiwcQ",
+            "videoId": "TKLnb8F-kFc",
+            "textDisplay": "He probably knew he was gonna be next 😢",
+            "textOriginal": "He probably knew he was gonna be next 😢",
+            "authorDisplayName": "@Tracey-o2v",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nU2YD2Z--lTM_gdrvauZL95c14lMizI3TCYnoHVH-z3cvFi5RKknXfib9wghzEocwihg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Tracey-o2v",
+            "authorChannelId": {
+              "value": "UCnpjbgjpTtS4daUvpt-Ncyw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 12,
+            "publishedAt": "2026-07-27T06:46:35Z",
+            "updatedAt": "2026-07-27T06:46:35Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    }
+  ]
+}

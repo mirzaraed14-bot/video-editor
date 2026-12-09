@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "vD2mGp_qFcKiRtqPzxWaHHWM82Y",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "-hMfk9am1Y5VGDonsO3zbITmDu8",
+      "id": "UC9qRE5Fj2T3RQaHJ3hMi1hQ",
+      "snippet": {
+        "title": "Affan Afterhours",
+        "description": "",
+        "customUrl": "@affanafterhours",
+        "publishedAt": "2025-11-15T02:09:31.706545Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/6yvtLyI6nJyWQGNs4k-_z7MStpl1VUi8UOJysbxbU5hGYKjkSsWBYxEKx2_EZfdbLbJv1hbGZQ=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/6yvtLyI6nJyWQGNs4k-_z7MStpl1VUi8UOJysbxbU5hGYKjkSsWBYxEKx2_EZfdbLbJv1hbGZQ=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/6yvtLyI6nJyWQGNs4k-_z7MStpl1VUi8UOJysbxbU5hGYKjkSsWBYxEKx2_EZfdbLbJv1hbGZQ=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Affan Afterhours",
+          "description": ""
+        },
+        "country": "PK"
+      },
+      "statistics": {
+        "viewCount": "2349600",
+        "subscriberCount": "2040",
+        "hiddenSubscriberCount": false,
+        "videoCount": "82"
+      }
+    }
+  ]
+}

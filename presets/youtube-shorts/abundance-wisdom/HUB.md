@@ -12,6 +12,7 @@ files in `X:\Claude Projects\Abundance Wisdom\` (ENGINE, RESULTS, the newest HAN
 3. **His notes:** every row of the job's review BRIEF is checked by eye on the final, his main complaint first.
 4. **Tech:** sha256 at every path, ffprobe, ebur128, the YAVG stray-frame scan, a contact sheet, detail frames, and a PSNR diff against the previous version plus an audio md5.
 5. **Creative-editing asks (7 Dec, Speed + MJ v2: "literally none", the lens "cheap AF"):** when he asks for creative editing on top of the base, the review copy must show visibly new moves he has already approved from real-speed clips; a new effect he has not seen move never goes in first. A pending overlay slot is never black: it keeps the base picture and is named on the first line of the hand-off.
+6. **SOP (Affan 9 Dec, [SOP.md](SOP.md)):** rule 1 = `source_share.py` on the delivered readback (no source video at 80 % or more of the dialogue, 2+ people speak on camera); rule 3 = every spoken line comes from an HD video of that speaker on camera (cutaways fine), no still overlay, print quote card or sub-720p source; rule 6 = the first frame is inside the spoken hook, the last word is the payoff, no face-cam outro; rule 4 = the title file has a `## Description`.
 
 ## ▶ HOUSE STYLE (Affan 2026-11-12 ~19:45)
 **The build template is `projects/mj-son-step-outside/` ("Jafaar") exactly as shipped**: its Topaz, head tracks, zoom,
@@ -27,6 +28,458 @@ Near-done jobs are NOT rebuilt for it; the style applies from their next step. T
 - snape-prank-build (`local_055879e1…`, building now);
 - the HP fork (`local_7f87fba7…`, Hagrid raw cut).
 Jermaine is still unbuilt, so its build takes this style.
+
+## ▶ AW SHORTS SOP (Affan 9 Dec 2026): [SOP.md](SOP.md), 7 mandatory rules; a fail on rule 1, 3 or 5 kills a pitch
+Two sources (no source at 80 %+, 2+ people on camera), one premise, every line from HD video of the speaker on camera (no still overlays, print quote cards or audio-only sources),
+a 1-2 sentence description with 3-5 hashtags and no Fair Use text, 5 of every 7 in HP / MJ / IShowSpeed (2 test slots, adjacent
+cinema or respect stories only), cold spoken open and spoken payoff end, and the pitch format (title, premise, YouTube links,
+timed cut-by-cut). Wired into PITCH-CHECKLIST (first section + § 6), SESSION-START, README § 11 and gate item 6.
+
+## ▶ 9 Dec (hub, ~03:32 PKT): GEMINI STRESS TEST, 3 Opus research sessions STARTED on his ask
+- **His words (typed in this hub chat, 9 Dec):** he sent 3 screenshots of Gemini ("Neon") sequences and asked us to "see if you
+  can come up with better sequences ... or if you fail to do so say to me that I have failed", to find the word-for-word moments
+  for the Speed one, to "double dabble a little bit more research into the 1st and 2nd sequence", and to "Deploy three sessions
+  for research ... then report back into this main session". Verbatim in `research/aw-stress-test-2026-12-09/BRIEF-COMMON.md`.
+- **Gemini's sequences, copied from his screenshots:** `GEMINI-SEQUENCE.md` in each folder (they had no URLs). The shared brief covers:
+  - two jobs: verify every Gemini quote by ear in an HD on-camera source, then beat it, or open with "I failed to beat Gemini on this one";
+  - the SOP and the max-effort gate;
+  - titles of 5 words max, plus an SOP description;
+  - API cap 12 each, pace.sh, Instagram via his Chrome, gpu.lock, silence, research only.
+- **Sessions (Opus, the hub's checkout, research only):**
+  - `aw-heath-caine` `local_0589d501-4487-4d84-a5c0-482bf77b9a1e`, `research/aw-heath-caine-2026-12-09/`: the cinema test slot. Caine died 1 Dec
+    (`research/aw-caine-tribute/`), and the Caine Short "He Saw Her On TV" exists. Risks: Gemini's Nolan line and Caine's payoff may be invented; "seen it".
+  - `aw-rickman-rowling` `local_616da1c6-6d0f-4d1f-9b0f-f00c70bd8ee5`, `research/aw-rickman-rowling-2026-12-09/`: HP pillar. Cut 4
+    repeats AW's own "Radcliffe Thought Snape HATED Him" (12 Nov, 37,248 by 2 Dec). It overlaps HP Trio x Rickman (Rickman 2015,
+    Return to Hogwarts). Cut 5's speaker is to be verified.
+  - `aw-speed-mandarin` `local_e643271d-624d-4c1c-b053-50e393fa204a`, `research/aw-speed-mandarin-2026-12-09/`: Speed pillar. The
+    session finds every real moment word for word (Mandarin + English), plus real critics or the cut 2 / cut 6 options are dropped.
+    Events of 7 Dec (time words), minors in crowds.
+- **Flags at start:** no `youtube.BLOCKED`, no `instagram.BLOCKED`.
+- **~03:40 PKT API:** aw-heath-caine reported `yt_api.py` refused its label (the hub had not registered it). The hub added all three labels to `SESSIONS` at cap 25 each, following the 4 Dec three-session precedent (Pacific 8 Dec had 7 of 95 searches used). Each session was told, with a reminder that every yt-dlp call goes through pace.sh.
+- **~04:10 PKT, pace.sh starvation:** aw-speed-mandarin waited 30+ min. Sessions that run a queue call pace.sh again the moment a pull releases the lock, and win the mkdir before a 5-second poller. heath-caine and rickman-rowling were told to sleep 20 s between pulls (round-robin). pace.sh itself is unchanged. If this repeats, add a fairness gap to pace.sh (a waiter ticket).
+- **~05:00 PKT, starvation again:** aw-rickman-rowling had waited since 04:31 (3 pulls left). The waiters were rickman 04:31, two others from 04:38 and 04:55, and an Onyx session (`projects/howiemandel-dane-cook-double-life/`, `ep_missing`), which held the lock. heath-caine and speed-mandarin were asked to start no new pulls until 05:30 PKT. **To do once no pace.sh is running: a first-in-first-out ticket queue in pace.sh.** Write it to a new file and swap it in, because editing a running bash script in place can make the waiters run garbage. Whole-video pulls checked: every `_full`/`_whole` file is a clip of 21-120 s, so none breaks the 2-min section rule.
+- **~05:09 PKT, pace.sh is now FIRST COME, FIRST SERVED (hub).** aw-heath-caine starved too (waiting since 04:38).
+  - **How it works:** every call drops a ticket (`<kind>.queue/<arrival ns>_<pid>`), and only the oldest live ticket may take the lock. Tickets whose process is dead, or that are older than 4 h, are cleaned up.
+  - **Install:** written as a new file, tested in the scratchpad (a stale ticket was skipped; order A B C D held; the queue emptied), then swapped in with `mv`, so the running waiters kept the old file. Backup: `projects/_onyx-batch2-2026-10/pace.sh.bak-2026-12-09`. The head of the queue polls at 5 s, the same as the old waiters, so the old waiters still get a fair chance.
+  - **For testing:** `PACE_BASE` overrides the lock folder. `lock.sh` callers have no ticket and race as before.
+  - **Sessions told:** one waiter per session at a time; the 05:30 hold stands.
+  - **Heath × Caine early finding (its VERIFY.md):** Gemini's cuts 1 and 4 are an E! News narrator reading Caine's 2025 memoir, not Caine. Cut 2 is print with the speakers swapped. Cut 3 was not found.
+- **~06:16 PKT RICKMAN × ROWLING VERDICT: "Beat Gemini" (on order and build-ability, not topic). Hub gate = PASS as text, NO PICK at 500K (P ≈ 10 %), with ONE open item.** Files: `research/aw-rickman-rowling-2026-12-09/VERDICT.md`, `VERIFY.md`, `IG.md`.
+  - **Gemini as written can't be built.** Cuts 1-3 have no on-camera original: they are print or a phone interview. Cut 4 is CLOSE (HSC `OYJ7W0mJZUA` 36:24-36:32), but it is AW's own 12 Nov hook. Cut 5 is stitched, with invented phrases. Rickman's "small piece of information" line exists only inside third-party Shorts.
+  - **Ours (~23.3 s, 4 sources, 4 people, largest share 45 %), title "Rickman Never Told His DIRECTOR 💔":**
+    1. Columbus GQ `xtWjPRzwClU` 4:04.4-4:08.4
+    2. Radcliffe RtH `MU_w8a7Oj_o` 0:48.96-0:50.46
+    3. Rickman BUILD `BeaEBW4Ekrc` 1:09.3-1:16.6
+    4. Radcliffe 2011 `7BdVHWz1DPU` 17:22.5-17:27.3
+    5. Rowling 2011, same video, 17:30.8-17:36.6, ending on "Lily"
+
+    **The hub re-read all 5 rows' words in the session's word files: all match.** A ~36 s variant adds Rickman's vow (wide shot, under cutaways). That is Affan's call.
+  - **Gate:** SOP 1/2/3/5/6/7 pass. Title: 5 words, 31 characters. Description: 2 sentences + 4 hashtags. Max effort: 14 sources heard, 9 IG phrasings, 3 advisor calls, 3 Sonnet cold-read passes. **Named as not done:** no other HP topic was researched, IG views were not read, no Topaz test.
+  - **Open item (the payoff picture):** Rowling 2011 (720p) is CLEARLY softer than the Prince anchor before any upscale. PITCH-CHECKLIST § 2 says clearly below = kill, unless the 2 s Topaz test passes. That test is the first build step, before anything else.
+  - **Other risks:** seen-it (four 5-7M Shorts; 3 of 4 sources appear in 7.2M Shorts); Rowling politics in real comments; RtH music under the voice (needs separation); post ≥7 days from HP Trio × Rickman.
+  - **Machine:** 11/25 searches; pulls through pace.sh; Chrome tab closed.
+- **~06:30 PKT SPEED MANDARIN VERDICT: "Beat Gemini". Hub gate = PASS as text, NO PICK at 500K (lock 85K, range 15K-700K, P ≈ 6 %), with open items.** Files: `research/aw-speed-mandarin-2026-12-09/VERDICT.md`, `VERIFY.md`, `HEARD.md`, `IG-LOG.md`.
+  - **Gemini's 7 verdicts (cut 6 had two options):** 4 CLOSE, 1 PARAPHRASED/STITCHED, 2 NOT FOUND.
+    - The critics' lines and the podcast clip don't exist.
+    - "Three months" is only in a subtitle; by ear it is "last month".
+    - "Trading language lessons" comes from the Unc reunion, not the street.
+    - The World Cup upload is 608p.
+  - **Ours: "Speed Refused Translation In Chinese 😤", 39.2 s, 9 cuts, from Speed's own two streams** (`FWJVFJXMqPU` 7 Dec Shanghai and `g4TDjwPRArg` 31 Mar 2025 Chengdu; 1080p, no overlays). The arc:
+    1. Cold open: "不用翻译！我可以说中文！" ("No translating! I can speak Chinese!")
+    2. The tower promise ("so I can talk to you directly, no translation").
+    3. 2025: the translation glasses.
+    4. The Unc reunion: Unc asks "you teach me Ing-ge-li-shi".
+    5. The end: "No, he's speaking English!"
+  - **Gate:** SOP 1 passes **on a thin margin**. FWJ is 77.1 %, g4TD 22.9 %, and the voices are Speed, Unc and the 2025 demonstrator. Trimming the 2025 beats can fail it (the floor is in the VERDICT). Both sources are Speed's own streams, not two interviews: that is the letter of rule 1, and Affan may read it more strictly. SOP 2-7 pass. Title: 5 words, 36 characters. Max effort: 10 uploads in 15 sections, 2 models, 33 IG searches, 3 variants, advisor before and on the final, 2 Sonnet cold reads (13 + 8 fixes).
+  - **The hub's check:** the key words are in HEARD.md with both models' confidences: 翻 0.70/0.77, 译 1.00/1.00; "speaking English" 0.99/0.96. Weak words are named. The Mandarin was not heard by the hub (silence rule).
+  - **Open items:**
+    - Minors were checked at 1 fps only: a native-resolution pass is needed before build. In beat 4, a young woman with braids reads as an adult, but her age is unverified.
+    - Beat 4 is 5-9 dB hotter than the rest, so it goes through the static gain.
+    - The "Shanghai, this week" label is true only for posts up to Sun 13 Dec.
+  - **Biggest risk:** a late third telling. Undercover Panda's narrator Short `zST57dTAHJ4` (563,940) took the turn-down on 7 Dec. The twist was already told twice (5,012 and 1,237), and it has no IG proof.
+- **~06:55 PKT HEATH × CAINE VERDICT: "Beat Gemini" ONLY IF a rule 3 ruling is a yes. Hub gate: words PASS; NO PICK at 500K (centre 55K, range 18K-200K, P ≈ 5 %); RULE 3 RULING GOES TO AFFAN.** Files: `research/aw-heath-caine-2026-12-09/VERDICT.md`, `VERIFY.md`, `VARIANTS.md`, `SEEN-IT.md`, `IG.md`.
+  - **Gemini, by ear:** none of its 4 cuts holds.
+    - Cut 1 is paraphrased and stitched.
+    - Cut 2 is print only, with the speakers swapped.
+    - Cut 3 (Nolan) was not found.
+    - Cut 4 is the WRONG SPEAKER: an E! narrator reads Caine's 2025 memoir.
+
+    So Gemini's arc can't be built either way.
+  - **Ours: "Heath Heard Michael Caine's Verdict 💔", 24.95 s, rule 1 at 46.1 / 30.3 / 23.6 %, 4 voices (Josh Horowitz, Heath, Bale, Nolan).**
+    1. Josh, as a voice over Heath listening: `vdS6d3fPJak` 0:07.05-0:13.40.
+    2. Heath, "It was one of the goals, yeah": 0:23.05-0:24.35.
+    3. Bale, GQ, "dull by comparison": `qxcjVZ9vdAk` 0:30.25-0:36.15.
+    4. Heath, "the most fun I've had with a character I probably will ever have": `vdS6d3fPJak` 0:57.50-1:01.35.
+    5. Nolan, 2024 Globes, "our dear friend Heath Ledger": `v-Ns_7eDiIs` 0:14.25-0:21.80.
+
+    **The hub re-read all 5 lines in the session's word files: all match.**
+  - **Rule 3 question (Affan's call):** `vdS6d3fPJak` is Josh Horowitz's own 1080 upload of a **2007 SD tape**, and Heath's 11.5 s run on it.
+    - A full 9:16 crop is soft. A zoom-out on blurred fill gives a clean 218-280 px face.
+    - **Hub's reading: allowed only as a zoom-out on fill, and only if the anchor test passes at the raw cut, never as a full crop** (PITCH-CHECKLIST § 2, "just below = test a zoom-out on blurred fill").
+    - **Precedent:** Neverland's Oprah 1993 (64.9 % of that cut) is the same kind of source, a 1440x1080 upscale of an old tape. A "no" here fails it too.
+  - **Cut 1, Josh as a voice over Heath:** the hub reads it as passing rule 3. Josh is on camera in the same video, and a cutaway over a line is allowed.
+  - **Not max effort yet, one item:** the Topaz Iris + Proteus anchor test on the Heath span is the first job of the raw cut.
+  - **Biggest risk:** the cold open is an off-camera interviewer naming Caine, in a week with 9 "Caine scared of the Joker" Shorts (3,978,407 views since 1 Dec). The Caine-wife Short sat at 42,383 on day 6.
+  - **Runner-up ending:** Kate Ledger at the 2009 Oscars, "We really wish you were" (`AhuT4HgJizo`). Its only HD copy has burned-in captions. `Jrt2xoy5UHo` gets probed at the raw cut if the ruling is yes.
+  - **Machine:** 20/25 searches. Wave 5 started 05:25:57, before the hold message landed (logged in its README). No flags. Chrome tab closed.
+- **~07:15 PKT ALL THREE STRESS-TEST VERDICTS ARE IN, sent to Affan as `research/aw-stress-test-2026-12-09/RESULTS.md`, with the Heath and Rowling face sheets.**
+  - **No pick at 500K** (P ≈ 10 %, 6 %, 5 %).
+  - **Beat Gemini:** Rickman (on the telling; Gemini-fixed has the same ceiling) and Speed (Gemini-fixed has no turn, and its street clip is a 720p burned-subtitle edit). Heath only if Affan says yes to old SD tape as a smaller window.
+  - **No session searched for a DIFFERENT topic.** RESULTS.md says so.
+  - **The hub read every line in the word files** (5 + 9 + 5). Two Speed notes for the build: beat 8 "Ing-ge-li-shi" is weak (large-v3 hears 英文); beat 9's out-point lands 80 ms into a faint sound after "English!".
+  - **Topaz vs the 14 Nov rule** (no AI upscale on a real face from a soft source, memory `feedback-sourced-stills-must-be-hq`): Rowling 2011 and Heath 2007 are soft real faces. The PITCH-CHECKLIST § 2 Topaz test needs Affan's yes; the default is a smaller window on a blurred fill. Asked in RESULTS.md.
+  - **AW uploads re-read (hub, 1 playlistItems + 1 videos call):**
+    - 8 Dec 12:34Z Draco Malfoy Kept MESSING Up This Scene 😅 (the Gambon job) 23,340
+    - 8 Dec 03:36Z Why Michael Jackson ACTUALLY Built Neverland 🥹 56,339
+    - 7 Dec IShowSpeed & Michael Jackson Are The Same 🏆 32,944
+    - 5 Dec Why Speed Left His Mom's House 💔 27,176
+    - 4 Dec The Tour Michael Jackson Never Played 💔 23,920
+    - 4 Dec Nick Eh 30's Final Day In GTA VI 💔 2,113
+    - 3 Dec How Michael Caine Found His Wife 💖 42,413
+
+    **So Gambon and Neverland are POSTED: update their open items.**
+  - **Rule 5:** last 6 = 5 pillar + Nick (off). Heath × Caine = 5 / 2, OK only if it is the next off-pillar post.
+- **~07:30 PKT AFFAN ASKED: "why can't you find something ... at least like do 70% or 80%" for 500K** (with a Studio screenshot of 18 Shorts, 17 Nov to 8 Dec).
+  - **Studio views (his screenshot):**
+    - Oldman MEDIOCRE 1,332,882; MJ BEST Dad 647,036; Goodbye GTA 5 370,029
+    - Radcliffe HATED His Acting 150,268; NickEh30 Family Friendly 145,781; Neverland 64,973 (<1 day, "Potential limitation" notice)
+    - FIRED Father 54,301; Daughter Said THIS 51,020; Caine Wife 42,485; Bonnie 39,986; MJ Father's Cycle 33,483; Speed & MJ 33,390
+    - Speed Mom 27,233; GOTY 27,198; Draco 25,906 (<1 day); MJ Tour 24,011; Buffett 16,060; Nick GTA VI 2,132
+  - **Base rate (hub):** 500K+ = Oldman, Best Dad and Son Saw His Dad (570,655 in the 26 Nov read). That is **3 of the ~39 Shorts posted 26 Oct to 8 Dec (≈ 8 %)**, so the 5-10 % locks match the channel.
+  - **Same shape, different result:** Oldman's verdict on his own work = 1.33M; Radcliffe's verdict on his own work = 150K.
+  - **The hub's answer:** an honest 70-80 % for ONE Short isn't possible here. A batch can get there: 5 picks at about 20-25 % each give roughly 70 % that at least one clears 500K (arithmetic, not a prediction). That needs picks from the lanes that have won here (MJ family love 🥹, HP famous face judging their own work), each with outside 1M+ proof and a fresh angle.
+  - **Offered:** a "winner hunt" research run. Not started without his yes.
+  - **The Fair Use paragraph is still in every description in his screenshot,** Draco and Neverland included (SOP rule 4, Studio upload defaults).
+- **~08:20 PKT WINNER HUNT STARTED on his go.** Affan, verbatim: "Yes start the winter hunt and don't stop until you give me at least 70% success rate based on our previous shorts and and all all the research that we have done".
+  - **Folder:** `research/aw-winner-hunt-2026-12-09/`, holding `BRIEF.md`, `CALIBRATION.md` and `aw_uploads_2026-12-09.json` (301 uploads, views read 9 Dec, 7 units).
+  - **Measured:** MJ Shorts hit 30/76 in Jan-Nov 2026, by month Jun 60 %, Jul 53 %, Sep 25 %, Oct 30 %, Nov 18 % (falling). HP 1/4, Speed 0/4 in 2026, other 1/18 in Sep-Nov. **Correction:** the hub's "about 1 in 12" was only the last 6 weeks; the channel ran 33-47 % in Jun-Jul.
+  - **Advisor (before launch), applied:**
+    - per-pick p is the main measure and the batch number comes second (six average MJ picks already reach 74 % by count; November ran 11 → 2 hits);
+    - the rubric's adjustments are hub judgment until a teardown measures them;
+    - the teardown compares Jun-Jul to Sep-Nov: shape, length, cadence, age effect, single-source clips, build changes.
+  - **Sessions:** teardown (files only) + mj-family + mj-kids + hp-speed. API labels `aw-hunt-teardown` 2, `aw-hunt-mj-family` / `aw-hunt-mj-kids` / `aw-hunt-hp-speed` 16 each. Pacific 8 Dec had 47/95 used.
+  - **Started ~08:30 PKT:**
+    - teardown `local_9fb12673-a4d8-453e-bfeb-d5053e00ac30`
+    - mj-family `local_d3ebbc69-9f2d-4550-85c9-27435432e2f2`
+    - mj-kids `local_3fcd6fdb-e019-421e-bcd4-3b452ccccaf0`
+    - hp-speed `local_24f4addd-4324-4570-b6de-772f96f4826a`
+  - **Next for the hub:**
+    1. Paste TEARDOWN.md's rubric into CALIBRATION.md and send it to the lanes.
+    2. Re-score each SHORTLIST.
+    3. Pick the batch (per-pick p first, then the batch number, plus one pick of margin).
+    4. Phase 2 verdicts, gated.
+    5. Report to Affan.
+- **~09:35 PKT TEARDOWN DONE** (`research/aw-winner-hunt-2026-12-09/teardown/TEARDOWN.md`, `SHAPES-APPENDIX.md`). CALIBRATION.md now carries the MEASURED rubric, and the three lanes were told and re-aimed.
+  - **MJ lane halved:** Apr-Jul 22/44 (50 %) → Aug-Nov 8/32 (25 %). Hits at 1M+: 13 → 3.
+  - **Cause: FOLLOW-UPS of earlier AW Shorts collapsed** (9/16 = 56 % → 3/19 = 16 %; blind pass 6/8 → 1/10). Meanwhile their share rose from 16/44 to 19/32. **First tellings held** (11/25 → 5/12).
+  - **In each follow-up run, the later Shorts did worse:** death aftermath 2.02M → 120K; birthdays 6.06M → 144K; Paris 1.54M → 35K; the 🥹 run 573K → 33K.
+  - **Best cell since Aug: a FIRST telling where one of MJ's CHILDREN speaks on camera, 5/7 (p 50 %).** First telling with no child: 0/5 (10 %). Follow-up: 15 %.
+  - **No effect:** length, cadence, posting hour, title emoji; age doesn't explain the fall; the code pipeline didn't lower the rate (the first code-built Short, Mother Refused, made 2,020,800).
+  - **SOP rule 1 finding for Affan (not a proposal):** AW's numbers show no view gain from more sources (1-2 files 3/6; 3 files 2/7; 4+ 3/12, confounded). Rule 1(a) would have blocked Mother Refused (2.02M, one source). The rule's YPP/reuse purpose can't be measured in views.
+  - **Peers:** chrisstory's MJ Shorts still ran 4/7 at 1M+ in Nov, so the topic isn't dead.
+  - **LESSON to carry into PITCH-CHECKLIST after the hunt:** follow-up runs decay; prefer first tellings; his kids on camera is the strongest cell.
+- **~09:50 PKT mj-family shortlist (phase 1, scored before TEARDOWN landed):** `research/aw-winner-hunt-2026-12-09/mj-family/SHORTLIST.md`.
+  - **Hub re-score on the measured rubric:**
+    - C1 "Janet Danced With Michael Again" (2009 VMA "Scream" tribute + Piers 2011; outside 17.7M / 5.4M / 4.8M / 1.7M / 1.3M): about **20-25 %**, not 33.
+    - C3 "His Brothers Went Back Home" (Lionsgate 1.36M; our 17 Nov cold reads said 100-140K): about **18-20 %**. C3 stays with mj-family; mj-kids drops its A10.
+    - C2, C4, C5, C6: benched (rule 1 / 3 doubts, SD, minors).
+  - **Lane read:** death aftermath is mostly mined (5 AW Shorts 20-29 Oct; follow-ups 0/4 since 25 Oct).
+  - **Told:** phase 2 holds; re-aim at first tellings with the kids on camera about the wider family; cheap probes on C1 only (HD VMA copy, a second voice).
+- **~10:05 PKT AFFAN: PER-VIDEO 70 %, not batch; GTA 6 allowed; RULE 1 RELAXED.** Verbatim in `research/aw-winner-hunt-2026-12-09/BRIEF.md` § UPDATE. Key words: "I want to test out the videos that from you have 70% success rate at least for 500,000 views ... if you give me an 80% video and if it actually does well well you're then proven right" and "at least we should have two source video stitched together it shouldn't just be 1 video that's all".
+  - **Rule 1, hub reading:** the kill rule is AT LEAST 2 SOURCE VIDEOS. The 80 % share and the 2+ voices are notes. Written into SOP.md row 1, PITCH-CHECKLIST § SOP and memory `feedback-aw-shorts-sop`.
+  - **Stevie × Michael** (2 source videos, one speaker) would pass under this reading, BUT it stays HELD until Affan confirms the reading. He hasn't answered it yet, so don't release it to a build (advisor, 11:10).
+  - **The hunt now targets each pick's own p ≥ 70 %, honestly scored** (he is testing our calibration). Today's best measured cell is 5/7 raw, 50 % shrunk. All three lanes were told.
+  - **GTA 6 is in scope** as a test slot. AW GTA so far: GOTY 27,198; Family Friendly 145,781; Nick final day 2,132; Goodbye GTA 5 370,029.
+- **~10:20 PKT mj-kids shortlist** (`research/aw-winner-hunt-2026-12-09/mj-kids/SHORTLIST.md`): **no proven kids' first telling AW hasn't told.** Proven candidates score 13-21 % on the teardown numbers.
+  - C1 "Michael Would Give You Anything": Tucker's Rolls-Royce + Jaafar's candy machine; outside 30.9M / 8.0M / 7.4M and 19.6M / 8.9M / 4.9M; 16-21 %.
+  - C2-C4: 10-23 %.
+  - C5 Bigi at Heal LA ("our father would be very proud"): the 50 % cell, but no outside proof and the lines are unheard.
+  - API: 16/16 used today. No flags.
+- **Phase 2 assigned (hub):**
+  - mj-kids → C5 Bigi only: find the original, hear the lines, outside proof, a 2nd source, then a VERDICT if it survives.
+  - mj-family → check whether PRINCE speaks on camera in ET `8Ys5IngU6wg` (Gary house). If so, C3 moves to the 50 % cell.
+  - teardown → OUTSIDE-PROOF.md: measured hit rate by outside proof (none / 1M+ / 5M+ / 10M+), first telling vs follow-up. This is the only honest route above 50 %.
+- **~10:35 PKT hp-speed shortlist** (`research/aw-winner-hunt-2026-12-09/hp-speed/SHORTLIST.md`): **THIN. Benched, no phase 2.**
+  - HP: nothing clears rules 1 + 3 on evidence. H1 "Jason Isaacs SAVED Lucius Malfoy" is 23-26 % by the rubric, 10-15 % by the session's read; its sitting is unnamed.
+  - Speed: S1 "Speed's Dad Rode 12 Hours" (outside 50,876,499) is 18-21 %.
+  - The Watkins pitch now has outside proof (`3dtCJePCUII` 1,695,829), but only 15-18 %.
+  - Reopen list: H1, S1, Radcliffe GoF hair (8,260,794, no sitting found).
+  - **Standing rule from it:** check every HP pick against Fabian's last 14 days (10 of his Shorts at 1M+ since 10 Nov).
+- **~10:50 PKT mj-family shortlist v2 (re-aimed): only C3 can reach the 50 % cell.** C3 "Michael's Son Saw His Roots": the Gary house, Apr 2026, ET `8Ys5IngU6wg` 1080p, with Prince on camera at ~140 s and probably 160-173 s.
+  - **Hub coding:** a first telling (AW never told the Gary visit), but Prince talks about the uncles and the legacy, not about his dad. So **15-50 %, with p set after his lines are heard**.
+  - **Phase 2 assigned:** hear Prince's lines, build a Prince-framed cut with 2+ source videos, flag minors, then the full VERDICT.
+  - **The rest benched:** C1 Janet VMA (10-15 % + 8), C2, C4, C5, C6.
+  - **Re-aim otherwise dry:** the kids on the death and Prince on Joe are already told. Paris with La Toya (`xuaOG9Dxw_0` 1,288,265, no spoken story) is the best unproven lead.
+- **~10:25 PKT AFFAN:** "keep going, tell me when you hit 70% atleast" + "and the source videos need to be quality also".
+  - Rule 3 reading: EVERY source video HD and crisp, the second one included. Written into SOP.md row 3, PITCH-CHECKLIST and memory. Heath's old SD tape stays out unless he says otherwise.
+  - **Teardown asked for PEERS.md:** chrisstory's MJ Shorts ran 4/7 at 1M+ in Nov while AW ran 2/11 at 500K. Same stories with different packaging, or different stories? Only measured levers count.
+  - **Early OUTSIDE-PROOF read:** from Aug to mid-Oct, no logged same-moment clip had reached 1M (the biggest was 280K). The 20 Oct-9 Dec half is pending.
+- **~11:00 PKT OUTSIDE-PROOF.md DONE: the files cannot support 70 % per video.**
+  - A same-moment 1M+ telling logged before the post: 2/8 vs 6/24 without, 25 % either way, tied up with November.
+  - The strict lever (a whole same-moment Short at 1M+) ran 0/2: JEALOUS, GANGSTER.
+  - Hindsight lift: a dated 1M+ telling existed → 6/15 vs 2/14.
+  - Best cell, shrunk: 54 % (first telling + child); 57 % with a 1M+ telling (n = 3).
+  - Written into CALIBRATION.md. PEERS.md (chrisstory vs AW) is next.
+- **~11:10 PKT ADVISOR: a stop point, not a keep-hunting point.**
+  - The 70 % ceiling comes from the cell's n, not from the candidates. **Tell Affan now.**
+  - Ceiling = 50-54 % (57 % is hindsight only). Every VERDICT p = the cell value only; proof and HD are unmeasured notes.
+  - PEERS findings = things to test, not a p boost.
+  - Teardown asked for the 7 cell members by date and outcome: Nov was 2/11, so 50 % may be stale.
+  - Corrected to Affan: (a) my "60-70 % with outside proof" line is withdrawn; (b) the Aug to mid-Oct stories DID have 1M+ tellings
+    elsewhere (unlogged), they just weren't logged; (c) Stevie stays held until he confirms the rule 1 reading.
+- **~11:30 PKT PEERS.md DONE: THE BIGGEST FINDING OF THE HUNT.**
+  - chrisstory's MJ Shorts ran 16/22 at 500K+ (73 %) vs AW's 7/29, in the same weeks. Their non-MJ Shorts ran 26 %.
+  - **The lever is "MJ + ONE ACT":** one specific thing Michael did (a kind act 7/10, a scene from his life 7/8), plain title, about 23 s,
+    no family member. Wholesome Wendy: 13/13.
+  - **AW has never made one.** Same-week example: on 21 Sep they posted Closed a McDonald's 6.10M and Replanted Flowers 6.63M; ours were
+    Lisa Marie FAKE 18K and Police 12K.
+  - **AW p is UNTESTED.** It's a test cell, logged in CALIBRATION.md.
+- **Hub action:** the benched hp-speed session is re-tasked as the "MJ ONE ACT" lane (`research/aw-winner-hunt-2026-12-09/mj-one-act/`),
+  research only. It must fit the SOP: 2+ quality source videos, spoken open and close, HD on camera, verified true, never told by AW.
+- **~11:45 PKT teardown addendum (the best cell's 7 members):**
+  - The 50 % holds (Aug-Sep 3/5, Oct-Nov 2/2; both misses are the oldest) but it's thin: none since 10 Nov.
+  - Paris 4/5, Prince 1/2, Bigi never tried.
+  - Follow-ups with a child went 1/5, so "first telling" does half the work.
+  - In CALIBRATION.md. The teardown's job is done.
+- **~12:00 PKT mj-kids round 2** (SHORTLIST.md § Round 2): no kids pick above 50 % flat.
+  - **R2 "The Night Michael Jackson Swore"** (Paris, Zane Lowe 2196-2330 s: the lantern night, a spooked Michael, the crash, "shit, I f***ed myself up", beeped) is new to every bank. Proof: only IG 27.8k likes. The 2nd source is open: the fan upscale is OUT.
+  - **Benched:**
+    - R1 "Paris Slammed Her Dad's Movie": straddles the child cell and the conflict row, and the event order rules out a happy ending.
+    - R3 Moonwalk: a re-list of a NO PICK.
+    - R4 Prince's Thriller prank: a paraphrase only, music baked in.
+    - R5.
+  - **Phase 2 order (hub):** R2 first (Paris 4/5, plus the peers' "scene from his life" shape), then C5 Bigi, then the 6 unmined Paris files.
+- **~12:20 PKT mj-family C3 phase 2 DONE** (`research/aw-winner-hunt-2026-12-09/mj-family/c3-gary-house/VERDICT.md`). Prince is confirmed on camera and rule 1 is met.
+  - **Coded a FOLLOW-UP** (our 15 Nov card already ended on Prince's payoff; same Lionsgate push as "Siblings Saw Him AGAIN"). **Benched at ~20 %**, centre ~150K.
+  - Against it too: Prince's face is soft at a 9:16 crop, and there's a music bed under every line.
+  - C1 Janet stays at ~20-25 % (no native-HD MTV copy; no child speaks on it).
+- **The mj-family lane is re-tasked** to the MJ ONE ACT hunt, SCENES FROM HIS LIFE (`mj-one-act/SHORTLIST-scenes.md`). hp-speed keeps KIND ACTS (`mj-one-act/SHORTLIST.md`).
+- **~12:45 PKT ONE ACT scenes shortlist** (`mj-one-act/SHORTLIST-scenes.md`): no pick ready yet, and none has two HD sources.
+  - **Lead:** Russell Crowe on Graham Norton's own channel (`SA1AQ0m1lkU`, 1080p, 2,505,478): Michael prank-called his hotel room in funny voices, and they never met. ~24 s; no peer Short of it exists.
+  - **Hub rulings:**
+    - Crowe's first-person telling counts as verified; frame the Short as his story.
+    - Rule 3 is per source video, so Graham's question is fine.
+    - Phase 2: hear it and find the 2nd HD source.
+  - **Then:** This Is It "Michael stops his musicians" (native HD, Michael on camera; SLY 8.62M), and the Tucker interview `iHGycMj0hdE`.
+  - **Killed:** Kobe (it's Jordan), Jordan moonwalk (SD), MSG 2001 (SD), Diana, Culkin, Akon (already told).
+- **~13:05 PKT AFFAN (verbatim):** "keep going, tell me when you hit atleast 70% and i want you to say it to me otherwise keep searching for all 3 ideas for today".
+  - **Reading:** THREE ideas for today, each honestly at 70 %+. Keep searching and report only when one is there; never inflate.
+  - **Three ONE ACT lanes now run:**
+    - hp-speed: kind acts;
+    - mj-family: life scenes, Crowe phase 2 then This Is It;
+    - teardown (re-tasked; yt_api CAP raised 2 → 16): peer winners' acts with first-party HD witnesses → `mj-one-act/SHORTLIST-peers.md`.
+  - **The kids lane** runs R2 Paris then Bigi.
+  - **Usage:** weekly 45 %, resets 14 Dec. Hub context 59 %.
+- **~13:30 PKT ONE ACT kind-acts shortlist** (`mj-one-act/SHORTLIST.md`): **no pick.**
+  - Fiddes A1-A3 (one 1.58 Mbps sitting; AW's two Fiddes Shorts ran 281K and 90K): benched.
+  - Ruffin's funeral: big proof, but no HD teller, and the facts are soft (UPI: he offered to pay but didn't attend).
+  - **KEY:** the peers' kind acts are 3D ANIMATIONS with no named witness, so the 73 % may be a format effect AW can't use.
+    hp-speed is now tagging the format of chrisstory's 22 + Wendy's 13. The teardown lane was told.
+- **~14:00 PKT FORMAT.md: the ONE ACT lever COLLAPSES.** All 35 of the peers' MJ one-act Shorts are 3D animation (real footage n = 0;
+  "dramatized for entertainment"), so their 73 % doesn't transfer to AW's real-footage format. Real-footage one-act ideas score in AW's
+  own cells (10-24 %).
+  - **Ops note:** hp-speed fetched 37 static i.ytimg hq2.jpg thumbnails by curl inside ONE pace.sh youtube slot. There was no block or
+    flag. **Hub ruling:** thumbnail-CDN stills are OK only that way (one paced slot, ≤ 40 images, no other endpoints); videos still go
+    through yt-dlp only.
+  - **Re-aim (hub):** every lane now hunts the ONLY measured 50 % cell, a FIRST telling with one of his CHILDREN on camera (Paris 4/5).
+    - mj-kids: R2 Paris swear story, then the on-disk Paris files.
+    - mj-family: NEW Paris sittings (API).
+    - teardown: Prince and Bigi first tellings.
+    - hp-speed: benched.
+    - Crowe and This Is It: parked at 10-24 %.
+  - **Honest outlook for Affan:** no idea on file can reach 70 %. The best three today will be about 50 % each.
+- **~14:20 PKT ONE ACT peers shortlist** (`mj-one-act/SHORTLIST-peers.md`, written before the re-aim reached that lane): **no pick.**
+  - The best real-footage lead is **"Michael Jackson's Free Super Bowl" (1993)**: no fee, the NFL gave Heal the World $100K plus an ad. HD witnesses: director Don Mischer (Rich Eisen) and Michael Irvin (ESPN). SLY: 6.6M / 3.3M.
+  - Ryan White and Rio 1996: weak sources.
+  - Dirty Diana (Wendy 42M): no HD witness.
+  - **PARKED with Crowe and This Is It** at AW's own cells (10-24 %).
+  - The lane's "needs Affan's yes to pull HLS" is wrong: pace.sh pulls need no extra yes. Moot now, since the lane is re-aimed to Prince and Bigi.
+- **~14:30 PKT API:** the Pacific day (9 Dec) is at 85/95. Every hunt lane spent its 16.
+  - The last 10 are split: mj-family cap 21, teardown cap 20, 1 spare.
+  - After that, the lanes research in Claude in Chrome (read-only, own tab), per Affan's 30 Nov rule.
+  - Next reset: midnight Pacific = 13:00 PKT on 10 Dec.
+- **~14:45 PKT Crowe VERDICT written before the re-aim reached the lane** (`mj-one-act/scenes/VERDICT-crowe.md`). PARKED, near-ready, at AW's cells 10-24 %.
+  - Variant C, 31.7 s, "Crowe Got Michael's Prank Calls 😂": Norton 63 % / Extra 37 %, both official 1080p.
+  - Open gates: Michael is never on screen (crisp cutaways needed), no live Shorts search yet, heard by machine only.
+  - Its request to spend searches on Crowe was refused. The searches go to new Paris sittings.
+- **~15:00 PKT Prince/Bigi shortlist** (`teardown/SHORTLIST-prince-bigi.md`):
+  - **#1 "Michael Jackson's Rooftop Nights"** (Sunrise `uNF0GMRPO1w` 2026, 1080p, on disk, 140.85-166.03 s): Michael woke Prince at night in Bahrain for the stars and a Snickers. Payoff: "Those are the moments that I miss and that I cherish." Banked 4 times, never pitched alone.
+  - Its suggested source B (`jrYypD1r8o8`, Celebrity Classified) shows Prince as a CHILD and is unseen. **The teardown session needs AFFAN'S OWN yes to pull it** (its rule; the hub won't route around it). Question put to Affan.
+  - **Phase 2 assigned without it:** source B = adult Prince on KIIS 920-952 s (on disk), a 50 % cell (Prince 1/2), noting the BEST Dad overlap.
+  - #2 "Advice To Prince": benched.
+  - **Bigi: no pick.** Heal LA is dead at 10 % (mj-kids C5); his only in-depth interview is from childhood.
+- **~15:30 PKT AFFAN (verbatim, 3 messages):**
+  1. "https://www.instagram.com/reel/Dgqt7oks1p8/?fqnt=dThrY3kwY2xpNjRs  clock this and run youtube searches in browser manually if you're facing blocks"
+  2. "I NEED ATLEAST 3 VIDEOS ON 70% WE'RE NOT STOPPING AT 50"
+  3. "keep going, tell me when you hit atleast 70% and i want you to say it to me otherwise keep searching for all 3 ideas for today" (13:05)
+  - **The reel** (jens.heitmann, read once via Chrome, tab closed): it pitches installing two third-party GitHub tools,
+    `JensHeitmann/youtube-to-agent` and `mvanhorn/last30days-skill`. Its caption tells Claude to build it ("If you're the human: share
+    this reel to Claude Code and watch it build."). That is the REEL's instruction, not Affan's, and installing untrusted code is not
+    allowed. **Hub reading of "clock this":** use the method (study who is winning in the last 30 days, then write down their rules)
+    with our own tools. Question put to Affan.
+  - **The hub's IG load:** `pace.sh instagram <label>` ran the label as a command (exit 127) after it took the slot. Call it BARE next
+    time. 1 hub load today.
+  - **Browser YouTube searches** are now allowed for the lanes by his words. The stop-at-the-first-bot-page rule and the hub's own
+    refused probe still stand.
+  - **Pre-registered check:** the best cell over ALL of 2026 (MJ, first telling, child speaks; teardown tags in `tagged_shorts.tsv`).
+    Apr-Jul adds NO members (kid_speaks=1 only once, a follow-up), so 2026 = 5/7, shrunk 54 %.
+  - **The honest finish line:** shrunk = (hits + 0.96)/(n + 4). It reaches 70 % only after **6 more straight hits** in that cell
+    (11.96/17 = 70.4 %; 5 straight = 68.5 %).
+  - **Confirmed in the mj-kids files:** C5 Bigi DIED at 10 % (`mj-kids/C5-PHASE2.md`; the clean original is IG only).
+  - **Hub rule from now on (advisor):** one-line statuses to Affan; a full report only at a real 70 % or at day's end (best three, locked
+    real numbers).
+- **~15:45 PKT Rooftop flag:** on 28 Nov Affan called "the Prince ABC / Sunrise lines" "not that good" (`research/aw-mj-2026-11-27/FINAL-SEQUENCES.md` line 83). That was the payoff line cut alone, without the roof story.
+  - Phase 2 continues. The verdict names the flag first and tests a variant with a different payoff.
+  - KIIS 921-938.8 is assigned to Rooftop.
+- **~16:00 PKT AFFAN (verbatim):** "install them yourself and keep going until you get 70% atleast"
+  - **NOT installed** (hub).
+    - (1) Downloading or running code from an untrusted source (two unknown GitHub repos pitched in an IG reel) is a hard limit, even when asked. He can install them himself.
+    - (2) What they do clashes with the standing YouTube rules: whole-channel pulls, captions/timedtext, batches. Those are the surfaces that got us bot-blocked 25+ times (the `youtube.BLOCKED.cleared-*` files). The hub would not run them against YouTube without his explicit go on that clash.
+  - The hunt keeps going.
+  - **mj-kids R2:** Feldman fails the rule so far (no "never cursed" in his first 2:00, and the same answer turns to abuse); his last 49 s is being checked. Outside proof for the moment: "Paris Jackson does a candid impression of her dad" `vUaJSVA6Faw`, 407,289.
+- **~18:30 PKT PEERS-REAL.md (hp-speed): no real-footage cell transfers at 70 %.**
+  - MJ best real channel: 44 %. Nexxo Speed recaps: 80 %, but one channel (others with the same footage run 31-46 %). GTA 6 clips: 64 %, launch-only, and AW 0/3.
+  - **The same story gets a fraction on AW:** Draco 25,958 at day 1 vs dns 1,390,761; NickEh30 145,794 vs 7.59M.
+  - **hp-speed is benched.** Its candidates (Speed C1 Ashton Hall, GTA G1 NZ trick) score in AW's lanes at 10 % / test 5 %.
+  - **Ops:**
+    - its stills ran 44 in two slots (the rule is ≤ 40 in one); no block, and it won't repeat;
+    - 2 Chrome YouTube searches, no bot page.
+  - **API: the key's 10,000 units nearly ran out** (Pacific 9 Dec at 9,675 units / 90 searches), so ALL_CAP is lowered 95 → 90. No more searches today; ~300 units are left for metadata.
+- **~18:45 PKT mj-family (b)+(c), done before the re-aim reached it. All PARKED at AW cells 10-24 %.**
+  - This Is It: musical director Michael Bearden (Go with Elmo Lovano `PAPOXWBMIjI`, 2024, 1080p) confirms first-hand the "let it simmer" stop ("he pulled me to the side"). SLY re-cuts: 8.62M / 5.39M.
+  - Bonus: Orianthi's audition ("hi, I'm Michael").
+  - Tucker TV: Kimmel `678dOm3sOw4` 720p, one source. Spider-Man mall: Ellen `foZY3pcFfGE` 720p, one source.
+  - Spike Lee: Michael's real voice ("everybody hung up on Mike"), parked.
+  - Its search request was refused (quota). The lane is re-aimed to new Paris sittings.
+- **~19:05 PKT Afterhours Editor** (`local_92846f3a-4253-4101-9307-cd7c8f83e70e`) got `presets/youtube-shorts/afterhours-faceless/FROM-AW-HUB.md`: the AW method, the build chain with AW-only items marked, and the GTA read. **Standing:** when the AW method changes, send it a one-line note. No AW logs go there, and nothing GTA comes here.
+- **~19:30 PKT AFFAN (verbatim):** "What's the verdict then give me some text sequences you've been on this for hours now Didn't we even come close to 70% like 68% or 65%?"
+  - **Answer: no.** Nothing reached 65-68 %. The best is the 50 % cell (54 % shrunk).
+  - **Sent:**
+    - Rooftop Nights A1 / D2 (`teardown/VERDICT-rooftop-nights.md`, locked 50 %, NOT max effort yet: nothing heard by ear, Demucs open, the 28 Nov note);
+    - R2 Paris swore, draft (Call Her Daddy fallback RULED IN by the hub, VERDICT pending);
+    - Crowe Variant C as the backup (10-24 %).
+  - The opening states what was done and what wasn't.
+- **~20:00 PKT R2 VERDICT written** (`research/aw-winner-hunt-2026-12-09/mj-kids/VERDICT-R2.md`): "The Night Michael Jackson SWORE 😭", V1, 30.31 s, **p 50 % locked** (Paris 4/5).
+  - Zane Lowe 80.7 % (0.7 over the 80 % NOTE). V3 (25.79 s, 77.4 %) is the swap.
+  - NOT max effort yet: no human ear; an unknown voiced sound at 27.35-28.35; 4 ear checks open.
+  - Keep it clear of the Paris fee-ruling news.
+  - Sent to Affan with Rooftop A1 for his pick.
+- **~20:15 PKT mj-family Paris sittings** (`mj-family/SHORTLIST-paris.md`): no pick clears every gate.
+  - **P1 "Michael Paid Kids In Books"** (Steve-O #123, 2022, 1080p, 28:55-29:18): "five toys, read five books, and I will quiz you" → Narnia in a week → "I got seven toys". Never told by AW. **Phase 2 assigned:** find a 2nd quality source, then the VERDICT (50 % cell).
+  - Benched: P2 hearing loss (harm shape, single source) and P3 signs.
+  - Crowe file correction: Crowe is the only usable witness (Spike Lee out, Fiddes drop).
+- **~20:50 PKT AFFAN (verbatim):** "can you break down why this has a 50% chance of going viral? amd also where is an ishowspeed and harrypotter short Like I'm having a hard time understanding why these will go viral or have a 50% chance of going viral The only one I think is strong is the swearing one Apart from that I maybe I'm wrong but I just don't see these shores going viral Oh my I don't understand why you didn't clip ishow speed he's been he's been he he is everywhere on social media so we have to find a creative angle on him So was it Harry Potter the movie is coming out We need to take advantage of it"
+  - **Answered:**
+    - the 50 % is a TYPE average: 5 of 7 raw (71 %), discounted for the small sample to 50-54 %. Paris 4/5, Prince 1/2;
+    - it can't rank stories within the type, and his doubt on Rooftop matches Prince's 1/2 and his 28 Nov note;
+    - Crowe isn't in the type (10-24 %);
+    - Speed and HP were benched for low AW odds (Speed 0 of 4 in 2026; HP 1 of 4).
+  - **Draco** `C_omxYl_9N0` = 27,051 at ~1.3 days (`videos` call, 20:53 PKT).
+  - **hp-speed lane REOPENED:** Speed creative angle (stream event + famous second person), and HP on the HBO 25 Dec peg (adult cast only, minors rule). p at the lane values (10 / 15 %), browser only until 13:00 PKT 10 Dec.
+  - **Not a build OK** for the swearing Short: asked him.
+- **~21:10 PKT AFFAN (verbatim), replying to a screenshot of R2 V1:** "build this one And yeah the reason I want a speed short and Harry Potter short today guaranteed at at a high success rate chance per cent is just because the the hype we have to take advantage like speed launch this big shoe brand he's touring in China again people are going crazy over the fact he learns he has learned Chinese and Mandarin he is speaking all these languages there are so many crazy moments he met UNK again like all these moments we have to look at his latest stuff we can't go back to the Ronaldo and everything like that **** is done and dusted we don't have to look at that And same goes with the with the new Harry Potter movie like I would say today we try to make the short on the new Harry Potter cast rather than the old one and see what we can pull from there"
+  - **R2 V1 BUILD OK** (30.31 s; he saw the 80.7 % note and V3). Relayed verbatim to mj-kids, which writes the BUILD-BRIEF and starts ONE Sonnet xhigh build: the raw cut first, then the pause for his review.
+  - **Speed:** the hp-speed lane is re-aimed to SPEED ONLY, his latest ~2 weeks: the shoe launch, the China tour, languages, Uncle Goose. Reuse `research/aw-speed-mandarin-2026-12-09/` (its Unc beat is locked 85K as a late third telling).
+  - **HP:** a NEW session, [aw-hp-newcast](#local_3d49c6b4-333b-4105-b0fa-0a16a0da7ddf) (`local_3d49c6b4-333b-4105-b0fa-0a16a0da7ddf`), on the NEW HBO cast (25 Dec premiere). yt_api label `aw-hp-newcast`, 20 searches, from the 13:00 PKT 10 Dec reset.
+  - **Minors:** his 9 Dec words are read as the go for the new child leads' official press, trailer and premiere footage. Other children are still flagged.
+  - **His "guaranteed high rate":** told him honestly that AW's record can't promise it (Speed 0/4, HP 1/4); the hype is unmeasured, so we post and measure.
+- **~21:30 PKT R2 BUILD-BRIEF written** (`projects/mj-paris-night-he-swore/BUILD-BRIEF.md` + `RUN.md`). The app refused the build start on a peer-begun turn, so it waits as card `task_fb7588e3` in mj-kids' transcript (Sonnet xhigh).
+  - It starts on Affan's click, or on his "go" here, via proposal_id.
+  - Swears stay audible at the raw cut with beep markers; the beeps go in at the full edit.
+  - Label: `HIS DAUGHTER PARIS`. The emoji is left to the title step (his screenshot showed 😱, the VERDICT has 😭).
+- **~21:45 PKT P1 BOOKS VERDICT** (`research/aw-winner-hunt-2026-12-09/mj-family/VERDICT-books.md`): "Michael Jackson's Kids EARNED Toys 📚", V-B, 21.23 s, Steve-O 2022 + Jack Osbourne 26 May 2026 (`-kXLpqK0MaM` 642.6-653.6). Paris on camera for every word. **p 50 % (cell).**
+  - **Hub rulings:** V-B (her sentences stay whole); the books hook; rule 1 met (2 HD sittings, the same reading as R2, which Affan approved).
+  - The men's "Shit." / "Really?" are cut (Steve-O's voice, not hers).
+  - **Notes:** the hook is a known moment (603,865 Short, 733,271 compilation; IG 113K likes), so "seen it" is the main risk.
+  - **Open:** the Steve-O sharpness anchor; the advisor-before step was missed (overloaded), but the final advisor and a cold read ran.
+  - **~21:55 PKT:** the Steve-O anchor is DONE: freckles, irises and nose rings resolve at full size on beats 1/4/5/6, and it's on par with R2 and Osbourne at delivery scale, no AI. The file's first line stays "NOT max effort yet: advisor-before MISSED" (gate item I), which is honest. Every other gate item is done.
+- **~22:05 PKT hp-speed SHORTLIST-2** (`research/aw-winner-hunt-2026-12-09/hp-speed/SHORTLIST-2.md`).
+  - **Speed:**
+    - S1 Jackson Wang fencing, Shanghai 7 Dec (`FWJVFJXMqPU`, 1080p60, + Kelly Clarkson `gCiOuJ9OeO4`). Peers ≤ 41K. **Phase 2 assigned.**
+    - S2 Orton (Speed Goes Pro ep 5 + the WrestleMania RKO) is the backup; check that it's recent.
+    - S3 Obama is parked (no Obama telling).
+  - **HP:** none tonight. The H1 Frost and H2 Essiedu leads are forwarded to aw-hp-newcast. HP stops in the hp-speed lane.
+  - **~22:15 PKT SPEED-LATEST.md:** (1) the Jackson Wang rematch (table tennis 2025 → sabre 7 Dec; Speed gave him Balun shoes) is the VERDICT pick; (2) Balun, his shoe launched 2 Dec at $60, is the fallback.
+    - Already taken: Super Idol, Unc and the tower speech.
+    - Hub: yes to paced pulls ≤ 2:00 + ASR. The 2010 YOG footage stays out (minor).
+- **~22:30 PKT aw-hp-newcast SHORTLIST** (`research/aw-hp-newcast-2026-12-09/SHORTLIST.md`).
+  - **#1 C1 "Be nice to the crew":**
+    - Dominic's 8 Dec line about Radcliffe's 2025 letter (ET Short `F10Zl6Gp3gc`, heard; captions and logo burned in, so a clean source is needed);
+    - Radcliffe's Nov 2026 "no advice" (`jo9Pcia-YuQ`);
+    - ScreenRant "the crew became my best friends".
+    - p 15 %. Notes: Fabian's same pair 720,778 (19 Nov); ET IG 4.4M; ET YT 501K at 18 h.
+  - **Hub:** C1 → VERDICT with a clean source A and a premise true to the dates. C2 McTeer is checked for #2; C4 Frost/Coltrane is weak.
+  - **Rule breach seen in the shared youtube.lock owner** (not an AW session): 22:16 `yt-dlp --write-auto-subs`, a 4-URL batch into `research/onyx-samples-1209/sartain/subs/`, plus an earlier `--flat-playlist` (pid 196176). Raised with Onyx Editor `local_c15be84c`. No block so far.
+  - **~22:35 PKT Onyx Editor:** the caption batch is stopped after 1 of 4 files and the slot released. From now on the Onyx side runs one URL per slot, no captions or timedtext, no listings; the Sartain hunt moves to paced audio pulls + local ASR (≤ 3 URLs).
+- **~22:45 PKT aw-hp-newcast C1 source B HEARD:** AP `jo9Pcia-YuQ` 1080p, Steps carpet: "truly in the business of not giving Dominic advice … I don't want to haunt this poor child through interviews … So I have no advice for him." Quiet (-29.1 LUFS, needs about +12 dB).
+  - **Corrections** (the hub repeated both to Affan at ~22:30 and corrects them now): Dominic lists FOUR pieces of advice, not one, and the crew line can't be placed IN the letter ("he told him").
+  - The ET question stays in the cut. A + B meet rule 1; C (ScreenRant crew line) is the upgrade. The burned-in ET source is still the blocker.
+- **~23:15 PKT HP C1 VERDICT** (`research/aw-hp-newcast-2026-12-09/VERDICT.md`): "What Radcliffe Told New Harry", 3 cuts, 25.70 s.
+  - **Sources:** AP `jo9Pcia-YuQ` 46 % / ET `F10Zl6Gp3gc` 54 %.
+  - **Locked:** p 15 % (HP cell); centre 50K at day 7; 80 % range 15K-650K.
+  - **Review:** advisor before (22:33) and final (22:58); Sonnet cold read + delta read.
+  - **Hub rulings:** Option 1 (refusal first, no date claim on the crew advice); the ET crop y0-1000 at 1:1 on blurred fill with the logo blur-boxed passes rule 3, with a frame proof.
+  - **Open (NOT max effort yet):** C (the ScreenRant crew line) unheard; API checks after 13:00 PKT 10 Dec; the 2 s anchor test.
+  - Sent to Affan.
+  - **~23:30 PKT:** ET's own edit cuts to Arabella and Alastair listening (12.71-14.37, mouths closed) under "he just sort of said to have fun and". **Hub: keep them** (the source's in-sync cutaway, like R2's Zane). The "on camera for every word" condition is amended.
+    - The window proof passed: 417 frames, the card never above y1012.
+    - Out at 21.08 (no flash); 25.68 s.
+    - No Frost or Essiedu video found for H1/H2.
+  - **~23:50 PKT:** the McTeer hunt is stopped (soft three-shot, ~1.8x blow-up fails rule 3). C4 stays a weak #2; C1 is the pick.
+  - **HUB TO-DO after 13:00 PKT 10 Dec (the API reset):** message aw-hp-newcast `local_3d49c6b4-333b-4105-b0fa-0a16a0da7ddf` to run its API checks (Fabian's uploads since 15:59, freshness of the join). It can't wake itself.
+- **~00:15 PKT 10 Dec AFFAN (verbatim):** "show me text sequence for both" → (both sequences sent) → "Paris + Harry Potter give me the raw cuts".
+  - **Started (Sonnet, shared checkout, share premiere.lock):**
+    - [paris-swore-raw-build](#local_643099a8-c199-4399-a034-82e6d5ff823f) `local_643099a8-c199-4399-a034-82e6d5ff823f`, from `projects/mj-paris-night-he-swore/BUILD-BRIEF.md`;
+    - [hp-newharry-raw-build](#local_a5d330ba-0b22-41df-b24d-2340ca469895) `local_a5d330ba-0b22-41df-b24d-2340ca469895`, from `research/aw-hp-newcast-2026-12-09/VERDICT.md`, job `projects/hp-radcliffe-told-new-harry/`.
+  - mj-kids was asked to dismiss its card `task_fb7588e3`.
+- **~00:35 PKT 10 Dec SPEED FENCING VERDICT** (`research/aw-winner-hunt-2026-12-09/hp-speed/VERDICT.md`): "Speed Fenced An Olympic Hopeful 🤺", Variant A, 39.4 s, 12 beats (Kelly `gCiOuJ9OeO4` + stream `FWJVFJXMqPU`).
+  - **NO PICK at 500K:** lock 60K, 8K-600K, P ≈ 5 %.
+  - **The heard story:** "prepping for London Olympics"; an off-mic voice asks for a 20 % Balun stake, Speed says "hell no" to 20/15/10 and 没有 to 5; Wang leads 5-4, then "I got out of bounds, so you won"; Speed wins 5-4.
+  - **Hub rulings:** SOP 3 pass (1080p60 band); rule 1 default 87.3 % vs A-long 77.2 % is Affan's call; mild swears kept.
+  - **Open:** 3 ear checks, IG for the haggle, peers as titles only, the native-res minors pass. Sent to Affan.
+  - The native-res minors pass came back PASS (adults only). Affan's answer to "Build the Speed fencing raw cut too?" was "no …", so **Speed is SKIPPED**; the lane is parked.
+- **~02:00 PKT 10 Dec AFFAN (verbatim, start):** "no i think We should definitely look at Robert Downey Junior right now also an Avengers doomsday in general because that's how the Michael Jackson boom happened on my channel …"
+  - **Started** [aw-rdj-doomsday](#local_8b8b6406-c5c7-40ff-a40a-c94860ff8621) `local_8b8b6406-c5c7-40ff-a40a-c94860ff8621` (Opus + Fable advisor, research only), folder `research/aw-rdj-doomsday-2026-12-10/`.
+  - `yt_api.py`: label aw-rdj-doomsday, 20 searches, from the 13:00 PKT reset.
+  - Milestones: a SHORTLIST within hours, then the VERDICT; nothing is built before Affan's OK. This is an off-pillar test cell (untested).
+- **~01:55 PKT the HP raw cut is built and proven offline** but not placed: the machine rebooted at 01:36, and Premiere came back with no project open. A watcher places it once Affan opens ABW11. The Paris build will need the same.
+- **Next:** each report gets the hub gate (the SOP, max effort, verified words), then goes to Affan as "beat Gemini" or "failed to beat Gemini".
+
+
+## ▶ 9 Dec (hub, ~03:25 PKT): SOP ADOPTED; the in-flight Shorts checked against it
+- **His paste (this hub chat, 9 Dec, no words of his own around it):** "@AbundanceWisdom — Mandatory Shorts Production Rules
+  (Dec 2026 SOP)", 7 rules. Saved verbatim in `SOP.md` with the hub's reading of each rule and the older rulings it touches.
+- **Written:** `SOP.md`; `source_share.py` (A1 seconds per media file, the rule 1 measure); PITCH-CHECKLIST (SOP section ahead of
+  the Instagram filter, rule 7 format in § 6); SESSION-START (rules 1, 3, 4, 6 for builds); README § 11 pointer (no still
+  ending); gate item 6 above; descriptions in `projects/gambon-felton-ferrari/TITLE-AND-TAGS.md` and
+  `projects/neverland-wasnt-for-us/TITLE-AND-TAGS.md`; memory `feedback-aw-shorts-sop` (+ pointer lines in the Paris and
+  criteria memories).
+- **Rule 1, measured from the readbacks (A1 dialogue seconds):**
+  - **Gambon × Felton** (final, his re-cut 48.650 s): Felton, Happy Sad Confused `4Jbm-PimVL0` (gff_A120 + gff_A228 +
+    gff_r5split) 37.217 s = **76.5 %**; Radcliffe, GQ `J4TfbOV7pLE` 5.933 s = 12.2 %; Gambon, The Jonathan Ross Show
+    `dDGyEsj4vls` 5.500 s = 11.3 %. **PASS**, 3 people on camera, 3.5 points under the line. Rule 6 PASS: opens on "DO YOU
+    HAVE ANY IDEA" at 0.000, ends on Gambon's "FANTASTIC" at 48.650; he deleted the Gambon photo himself.
+  - **Neverland** (raw-cut readback 40.550 s): Oprah 1993 `jKlqIh4STt8` 26.317 s = 64.9 %; Call Her Daddy `jR8-dzLECUE`
+    14.233 s = 35.1 %; 4 voices (Cooper, Paris, Oprah, Michael). **PASS.** Rule 3 note: the Oprah copy is a 1993 broadcast
+    upscaled to 1440x1080, Michael 0.24-0.67x the Prince anchor (soft, not 360p).
+  - **Speed + MJ** (delivered readback 47.667 s): Michael, Private Home Movies 2003 (`smj_phm`, on disk) 23.867 s = 50.1 %;
+    Speed, the Aspire interview (`smj_p4`, P4) 23.800 s = 49.9 %. **PASS**, 2 people.
+  - **HP Trio × Rickman:** beats 1-5 Return to Hogwarts (Dan, Rupert, Emma) 31.3 s + Rickman 2015 20.3 s of 51.617 s =
+    about 61 / 39 % (DELIVERY-STOP1; the current readback holds the Rickman half only). **PASS.** Rule 3: the TV-filmed
+    upload is a timing reference only; the final needs the clean HD copy (`CLEAN-SOURCE.md`).
+  - **Stevie × Michael** (raw cut 43.95 s, A1 29.950 s): every spoken second is Stevie at the 2009 memorial broadcast; beat 5
+    (Rock Hall) is him singing. **ON HOLD on the hub's reading, his call.** The memorial is 29.950 of 43.95 s = 68 %, under
+    the 80 % line, but only one person speaks, and the hub reads rule 1's "2 to 3 distinct spoken perspectives" as 2+
+    people. Nothing more is built until he rules; one word ("build Stevie") lifts the hold. Not deleted.
+- **Rule 5, the last 7 uploads** (`research/aw-mj-viral-2026-12-02/api/uploads.json`, read as of 2 Dec; nothing newer read, no API
+  spent): Buffett (off), Bonnie Wright (HP), MJ Cycle (MJ), NickEh30 GTA 6 (off), MJ Daughter (MJ), Radcliffe (HP), GTA 6 GOTY
+  (off) = 4 pillar / 3 off, and the 3 off are the kinds the SOP names. The finished, unposted queue (Gambon, Neverland) is all
+  pillar.
+- **Rule 4:** no Fair Use text in any file of ours (grep of every `.md`), so it is pasted at upload or sits in YouTube Studio's
+  upload defaults. The hub cannot reach Studio; Affan deletes it there.
+- **Not done (on purpose):** no session stopped, archived or messaged; no delivered final reworked; no API call.
+- **Asked of Affan:** does GTA 6 itself (not a streamer) still get AW Shorts, or is it out under rule 5? Until he answers:
+  no new GTA 6, NickEh30 or Buffett pitches on AW.
 
 ## ▶ 8 Dec (hub, ~17:05 PKT): GAMBON × FELTON full edit REVIEW v2 HUB-GATED = PASS; ~17:08 he made it the FINAL (Final Renders)
 - **~17:08 PKT FINAL, his words** (build transcript `eaf2a500-…`, 12:07:45 UTC, origin human): "put in final renders". The build copied v2 unchanged to `E:\Shorts\Abudance Wisdom Shorts Exports\Final Renders\Dumbledore Saved Draco's Worst Take.mov`. The hub hashed it: sha256 3a080b29…2055, the gated v2 byte for byte (`logs/deliver_final_renders.log`). He did not answer the split-layout question, so side by side ships. Nothing posted. Title and tags are not asked for yet.

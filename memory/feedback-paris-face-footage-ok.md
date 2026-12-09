@@ -13,3 +13,5 @@ In his walkthrough over the "Michael Did The Opposite" raw cut Affan said: "I th
 **Why:** the hub's "no frame of Paris at 14" was a default ("his call to change it"); he changed it. Same family of calls as [[feedback-minors-rule-hp-film-ok]]: a public figure's own footage is his decision, not a blocker.
 
 **How to apply:** on MJ Shorts look for the face version of Paris's 2012 interview first (HD copy `projects/mj-the-dad-he-never-had/sources/9Cnw4Hn6KL0/`); audio-only plus an adult-Michael cutaway is the fallback, not the default. Also his repeated complaint ("don't do this, I've told you multiple times"): a line must never end before its last word ("dad not LIKE HIM"). Check the last word of every span; see [[feedback-natural-speech-whole-lines]].
+
+**9 Dec 2026, AW Shorts only:** his SOP rule 3 bans audio-only sources, so this fallback no longer applies on AW Shorts. A line whose source has no picture of the speaker is cut or swapped for an on-camera telling. See [[feedback-aw-shorts-sop]].

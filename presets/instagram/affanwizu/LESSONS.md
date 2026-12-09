@@ -3,6 +3,19 @@
 Format: *lesson → change made → file*. Newest first. A lesson that repeats becomes a rule in
 `deep-talks-style.md` / `roman-urdu.md` / `PLAYBOOK.md`.
 
+## 2026-12-10: a session ended mid-transcription (ABW11 Sequence 39)
+- **Lesson:** the session ended while `run_all.sh` was running.
+  - Three windows failed on `mkl_malloc` under memory pressure.
+  - The dead redecode left the shared `.asr-lock` directory behind (made at 00:35). Every later decoder would have waited on it forever.
+  - The words and 3 of 5 windows were already on disk.
+- **Change:** on resume, first list the processes for whisper / redecode / transcribe / codeswitch / probe.
+  - If none is running, `rmdir` the lock and re-run `run_all.sh`. It skips finished work: words.json exists, and windows already in redecode.txt are skipped.
+  - Never clear the lock while a decoder is alive: it may be another session's.
+- **Also:** codeswitch dropped 19.4-34.8 entirely, so those lines were timed from the windows. Two codeswitch-only ENGLISH warnings were dismissed:
+  - "you know" at 36.0: no window heard it.
+  - "even you ne universities": a mis-split of "universities".
+- **File:** `projects/abw11-seq39-short/RUN.md`.
+
 ## 2026-12-08 (2): "Sequence 38" again, a different cut (ABW11)
 - **Lesson:** a second "caps" on the same tab, hours after delivery, was a NEW cut: 18 clips of C1526 (38.55 s). The version delivered earlier had 15 clips of C1527. This is the second time a tab name hid another reel (MJ, 11-08).
 - **Change:** promoted to a PLAYBOOK § 1 rule. Read every sequence into a scratch folder and diff it against the job. If it differs, open a new job named after the source. The delivered `abw11-seq38-short` stays as it shipped.
