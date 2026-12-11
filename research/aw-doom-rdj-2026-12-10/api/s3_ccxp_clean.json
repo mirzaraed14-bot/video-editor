@@ -1,0 +1,110 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "9WXQMbrQt2vyAmGDsqxGhuO0a3Y",
+  "regionCode": "PK",
+  "pageInfo": {
+    "totalResults": 2,
+    "resultsPerPage": 2
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "UBcrsvM5ARYS18eplB_pjT8x9nE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "J9A6gCvqPGU"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-04T00:06:46Z",
+        "channelId": "UCxJ5tax906ZNGXhSniJNyKQ",
+        "title": "Avengers: Doomsday CCXP Brazil Panel | Full Video",
+        "description": "Avengers: Doomsday brought Robert Downey Jr., Simu Liu, Rebecca Romjin, Letitia Wright, Anthony Mackie, Rebecca Romjin, ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/J9A6gCvqPGU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/J9A6gCvqPGU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/J9A6gCvqPGU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/J9A6gCvqPGU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/J9A6gCvqPGU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/J9A6gCvqPGU/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Brandon Davis",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-04T00:06:46Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "9b4EUFdV66s8awCwD3YZK63cdsU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "1CRzcNZdF8A"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-05T19:43:01Z",
+        "channelId": "UCgE3lBv9MNFq2kc7JIL_JTg",
+        "title": "Avengers Doomsday: Global Press Tour - Brazil Highlights | Robert Downey Jr, Pedro Pascal #shorts",
+        "description": "Highlights from the Palco Omelete and CCXP Thunder Stage Panel for 'Avengers: Doomsday' in Brazil. Starring Chris Hemsworth ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/1CRzcNZdF8A/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/1CRzcNZdF8A/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/1CRzcNZdF8A/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/1CRzcNZdF8A/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/1CRzcNZdF8A/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/1CRzcNZdF8A/sardefault.jpg",
+            "width": 608,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Our Movie Guide",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-05T19:43:01Z"
+      }
+    }
+  ]
+}
+

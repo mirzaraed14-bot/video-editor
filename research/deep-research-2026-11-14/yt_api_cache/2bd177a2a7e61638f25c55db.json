@@ -1,0 +1,48 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "vhbAyIWFgLLOPPi5GLu_tmjPsYg",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "jgDg9thuDBT_zYJVb9HFxKn4KDE",
+      "id": "UCv1m-dQwHQuWJSuaDxbn6fg",
+      "snippet": {
+        "title": "Zack D. Games",
+        "description": "The official first channel for your awesome and cool zack d content. Here, you’ll find miscellaneous gaming content! ",
+        "customUrl": "@zackdgames",
+        "publishedAt": "2026-01-08T21:20:00.400988Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/w_93ojKLjOxCRsykkTcJJG1-2piIb7AJLKRxv0vcEM7jYwWcir3YWoz5R6s7_daTjOQoQI2Ezwo=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/w_93ojKLjOxCRsykkTcJJG1-2piIb7AJLKRxv0vcEM7jYwWcir3YWoz5R6s7_daTjOQoQI2Ezwo=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/w_93ojKLjOxCRsykkTcJJG1-2piIb7AJLKRxv0vcEM7jYwWcir3YWoz5R6s7_daTjOQoQI2Ezwo=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Zack D. Games",
+          "description": "The official first channel for your awesome and cool zack d content. Here, you’ll find miscellaneous gaming content! "
+        }
+      },
+      "statistics": {
+        "viewCount": "0",
+        "subscriberCount": "0",
+        "hiddenSubscriberCount": false,
+        "videoCount": "0"
+      }
+    }
+  ]
+}

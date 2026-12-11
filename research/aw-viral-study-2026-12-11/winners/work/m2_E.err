@@ -1,0 +1,30 @@
+432 52.3 GB
+0
+20
+40
+60
+80
+100
+120
+140
+160
+180
+200
+220
+240
+260
+280
+300
+320
+340
+360
+380
+400
+420
+Traceback (most recent call last):
+  File "X:\Claude Projects\video-editor-client\video-editor\research\aw-viral-study-2026-12-11\winners\work\match2.py", line 62, in <module>
+    print(('HIT ' if int(x['views'])>=5e5 else '    ')+x['id'],x['date'],x['dur'],x['views'],x['title'][:42],(t[1],t[2],t[3].split('/')[-1],t[4],t[5],f'{t[6]}x{t[7]}') if t else '-',sep=' ; ')
+  File "C:\Users\affan\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f631' in position 40: character maps to <undefined>

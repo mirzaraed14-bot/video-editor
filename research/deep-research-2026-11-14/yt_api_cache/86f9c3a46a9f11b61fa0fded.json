@@ -1,11 +1,575 @@
 {
   "kind": "youtube#playlistItemListResponse",
-  "etag": "ElKVZll1_z3UkULrXAzHaFekV_g",
-  "nextPageToken": "EAAaHlBUOkNESWlFRU0yTXpFNFJEWXlRak14UTBWQk1qQQ",
+  "etag": "_cpYdU_2m--9sGkunZvJJcVJWKs",
+  "nextPageToken": "EAAaHlBUOkNESWlFREExTWtRME9VTkVSRVk1UXpNNE1VWQ",
   "items": [
     {
       "kind": "youtube#playlistItem",
-      "etag": "dN8T0LkSs0qzspYCXv4XP8kzWA4",
+      "etag": "vAS9gpEKTQsSqkZ05Ex65gDnIww",
+      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLlU1bmgxMjNKdXlJ",
+      "snippet": {
+        "publishedAt": "2026-12-11T09:00:17Z",
+        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
+        "title": "Catherine O'Hara Said Goodbye To John Candy 🥹❤️",
+        "description": "Subscribe #shorts",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/U5nh123JuyI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/U5nh123JuyI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/U5nh123JuyI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/U5nh123JuyI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/U5nh123JuyI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Fabian",
+        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
+        "position": 0,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "U5nh123JuyI"
+        },
+        "videoOwnerChannelTitle": "Fabian",
+        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "WjPGWB4U2li6871LbQC1oQWLbSc",
+      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLjJKa2FVZVBTZFhB",
+      "snippet": {
+        "publishedAt": "2026-12-11T05:00:09Z",
+        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
+        "title": "Jason Isaacs Hit Tom Felton With Lucius's Real Cane 😳🐍",
+        "description": "Subscribe #shorts",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/2JkaUePSdXA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/2JkaUePSdXA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/2JkaUePSdXA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/2JkaUePSdXA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/2JkaUePSdXA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Fabian",
+        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
+        "position": 1,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "2JkaUePSdXA"
+        },
+        "videoOwnerChannelTitle": "Fabian",
+        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "SFXeKSkeHgcXr2iMjxIlw4vbWNw",
+      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLm1pUWFWbFo3TUxr",
+      "snippet": {
+        "publishedAt": "2026-12-11T01:00:14Z",
+        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
+        "title": "Macaulay Culkin Thanked The Manager Who Stuck Around 🥹❤️",
+        "description": "Subscribe #shorts",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/miQaVlZ7MLk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/miQaVlZ7MLk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/miQaVlZ7MLk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/miQaVlZ7MLk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/miQaVlZ7MLk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Fabian",
+        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
+        "position": 2,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "miQaVlZ7MLk"
+        },
+        "videoOwnerChannelTitle": "Fabian",
+        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "abYN2OVczdeo5fE-hEaDqoqKczA",
+      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLmw2Tmx2WXFFTy0w",
+      "snippet": {
+        "publishedAt": "2026-12-10T21:00:24Z",
+        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
+        "title": "SNL's Hagrid Comforted Daniel Radcliffe 😂❤️",
+        "description": "Subscribe #shorts",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/l6NlvYqEO-0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/l6NlvYqEO-0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/l6NlvYqEO-0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/l6NlvYqEO-0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/l6NlvYqEO-0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Fabian",
+        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
+        "position": 3,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "l6NlvYqEO-0"
+        },
+        "videoOwnerChannelTitle": "Fabian",
+        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "q37JCGUjaT5XiCPN8XPgp1AFRqE",
+      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLnZxQWNpYmp6LUJV",
+      "snippet": {
+        "publishedAt": "2026-12-10T17:00:01Z",
+        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
+        "title": "Ashley Olsen Found Mary-Kate In Their Baby Photo 🥹❤️",
+        "description": "Subscribe #shorts",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vqAcibjz-BU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vqAcibjz-BU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vqAcibjz-BU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vqAcibjz-BU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/vqAcibjz-BU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Fabian",
+        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
+        "position": 4,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "vqAcibjz-BU"
+        },
+        "videoOwnerChannelTitle": "Fabian",
+        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "U1agV3XuZkjDyUP9lnn3ahbsn9Y",
+      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLl93Uk9QYmJRMzZR",
+      "snippet": {
+        "publishedAt": "2026-12-10T13:00:29Z",
+        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
+        "title": "Andrew Garfield Lied To Everyone About Spider-Man 🤫😂",
+        "description": "Subscribe #shorts",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/_wROPbbQ36Q/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/_wROPbbQ36Q/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/_wROPbbQ36Q/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/_wROPbbQ36Q/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/_wROPbbQ36Q/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Fabian",
+        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
+        "position": 5,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "_wROPbbQ36Q"
+        },
+        "videoOwnerChannelTitle": "Fabian",
+        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "SBYVtvyA-IhANYIA80SH_XxwSQ8",
+      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLlczSjY4VHBIT3hn",
+      "snippet": {
+        "publishedAt": "2026-12-10T09:00:12Z",
+        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
+        "title": "John Stamos Got Upstaged By Little Stephanie 😂❤️",
+        "description": "Subscribe #shorts",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/W3J68TpHOxg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/W3J68TpHOxg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/W3J68TpHOxg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/W3J68TpHOxg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/W3J68TpHOxg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Fabian",
+        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
+        "position": 6,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "W3J68TpHOxg"
+        },
+        "videoOwnerChannelTitle": "Fabian",
+        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "H-4mWCNX8X2ouTjGz5SZriQNhVQ",
+      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLng5cGtnNHZKdjFB",
+      "snippet": {
+        "publishedAt": "2026-12-10T05:00:31Z",
+        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
+        "title": "Daniel Radcliffe Picked a Critic as His Love Interest 😳🎭",
+        "description": "Subscribe #shorts",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/x9pkg4vJv1A/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/x9pkg4vJv1A/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/x9pkg4vJv1A/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/x9pkg4vJv1A/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/x9pkg4vJv1A/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Fabian",
+        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
+        "position": 7,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "x9pkg4vJv1A"
+        },
+        "videoOwnerChannelTitle": "Fabian",
+        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "nYEsJhtZkmpJT_ww5y6Lr9y7MGQ",
+      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLnl3TXlRQ1pTaHQ0",
+      "snippet": {
+        "publishedAt": "2026-12-10T01:00:11Z",
+        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
+        "title": "Macaulay Culkin Gave His Son The Word He Never Got 🥹❤️",
+        "description": "Subscribe #shorts",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ywMyQCZSht4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ywMyQCZSht4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ywMyQCZSht4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ywMyQCZSht4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ywMyQCZSht4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Fabian",
+        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
+        "position": 8,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "ywMyQCZSht4"
+        },
+        "videoOwnerChannelTitle": "Fabian",
+        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "Cr43Jv-rTb1dqCGiWpbsv0Tj9zw",
+      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLlp6azRkaUxXdG13",
+      "snippet": {
+        "publishedAt": "2026-12-09T21:00:09Z",
+        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
+        "title": "Ke Huy Quan Proved His Wife Right 🥹❤️",
+        "description": "Subscribe #shorts",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Zzk4diLWtmw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Zzk4diLWtmw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Zzk4diLWtmw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Zzk4diLWtmw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Zzk4diLWtmw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Fabian",
+        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
+        "position": 9,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Zzk4diLWtmw"
+        },
+        "videoOwnerChannelTitle": "Fabian",
+        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "JxpLhKUCVzogJEsKL0-uKwnr9G4",
+      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLkI2UXcwTm5aZEpn",
+      "snippet": {
+        "publishedAt": "2026-12-09T17:00:27Z",
+        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
+        "title": "Mark Ruffalo Spoiled Infinity War 💀😂",
+        "description": "Subscribe #shorts",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/B6Qw0NnZdJg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/B6Qw0NnZdJg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/B6Qw0NnZdJg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/B6Qw0NnZdJg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/B6Qw0NnZdJg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Fabian",
+        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
+        "position": 10,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "B6Qw0NnZdJg"
+        },
+        "videoOwnerChannelTitle": "Fabian",
+        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "fx0Bpr70DhzR7DT0HmcvkxwmgJI",
+      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLmdXXzM4YUFPNDVJ",
+      "snippet": {
+        "publishedAt": "2026-12-09T13:00:03Z",
+        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
+        "title": "Daniel Radcliffe Got Turned Down By His Son 😂❤️",
+        "description": "Subscribe #shorts",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/gW_38aAO45I/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/gW_38aAO45I/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/gW_38aAO45I/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/gW_38aAO45I/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/gW_38aAO45I/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Fabian",
+        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
+        "position": 11,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "gW_38aAO45I"
+        },
+        "videoOwnerChannelTitle": "Fabian",
+        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "jrctXB5EpDFUzC3qg3E_iFWj9Kg",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLlFfOXdhcDdYbDRB",
       "snippet": {
         "publishedAt": "2026-12-09T09:00:04Z",
@@ -41,7 +605,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 0,
+        "position": 12,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "Q_9wap7Xl4A"
@@ -52,7 +616,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "XXUj8Ti6RSS4MAvX1Iycwk7p8ME",
+      "etag": "hTkMQlxvIGxBB7nwU-KhWrXBavg",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLlZnalVuU1hRRUUw",
       "snippet": {
         "publishedAt": "2026-12-09T05:00:06Z",
@@ -88,7 +652,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 1,
+        "position": 13,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "VgjUnSXQEE0"
@@ -99,7 +663,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "7Eub2jJ7-8DNPnJbKCKvTcT8VIg",
+      "etag": "W3w64u8zkmedur4XjSO8TJ-mStQ",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLkVlRE0xaUlxQ2dj",
       "snippet": {
         "publishedAt": "2026-12-09T01:00:06Z",
@@ -135,7 +699,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 2,
+        "position": 14,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "EeDM1iIqCgc"
@@ -146,7 +710,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "6aBgTYimunzf4a1ga8HhZ7ZrSIc",
+      "etag": "eluh26jXcI80hZjtU_6HeNvioz4",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLlVyUlNzTmFFRnFn",
       "snippet": {
         "publishedAt": "2026-12-08T21:00:27Z",
@@ -182,7 +746,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 3,
+        "position": 15,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "UrRSsNaEFqg"
@@ -193,7 +757,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "4NHwhVYfCJFKbinGhRAYYHzyjIc",
+      "etag": "rx8WqP6KHwlyYLA5Rv_q2tT9-eY",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLkN0bE1ybWVDaE1Z",
       "snippet": {
         "publishedAt": "2026-12-08T17:00:04Z",
@@ -229,7 +793,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 4,
+        "position": 16,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "CtlMrmeChMY"
@@ -240,7 +804,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "fD_cszFnQkGVsXH38bg700yEcGE",
+      "etag": "skGBw_PYrfv87bXmdCgQGagyy9k",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLlBDcDRmN3prMVJR",
       "snippet": {
         "publishedAt": "2026-12-08T13:00:16Z",
@@ -276,7 +840,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 5,
+        "position": 17,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "PCp4f7zk1RQ"
@@ -287,7 +851,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Txf-xKrmY0kj2fnj6HzYXfgLbxc",
+      "etag": "Ga5sbvFbar6peDCYN88fT9lOj0E",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLjFEMFBRTGwzTXYw",
       "snippet": {
         "publishedAt": "2026-12-08T09:00:16Z",
@@ -323,7 +887,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 6,
+        "position": 18,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "1D0PQLl3Mv0"
@@ -334,7 +898,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "4FtPN3YM89CqKAIBsgCTjyt5csI",
+      "etag": "oagSZTu7NMTXl7_S4mmkvNsT_CY",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLk1aUnNEUUpIb3VF",
       "snippet": {
         "publishedAt": "2026-12-08T05:00:19Z",
@@ -370,7 +934,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 7,
+        "position": 19,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "MZRsDQJHouE"
@@ -381,7 +945,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "lwEe1rO2WkR2B_Pqs9OVVs6_ucw",
+      "etag": "PhK21GbP1KgbTa0QvzpZmM9Ye9g",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLnI3cmhBUnk1MlhZ",
       "snippet": {
         "publishedAt": "2026-12-08T01:00:30Z",
@@ -417,7 +981,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 8,
+        "position": 20,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "r7rhARy52XY"
@@ -428,7 +992,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "bOVteJx0Vo524IHW95y4vARDN9Q",
+      "etag": "gAZJYYlRrJqsnuBN4efvoz_SKyY",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLldyUUFoX0UxZEpF",
       "snippet": {
         "publishedAt": "2026-12-07T21:00:17Z",
@@ -464,7 +1028,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 9,
+        "position": 21,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "WrQAh_E1dJE"
@@ -475,7 +1039,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "OgvxOhREzZxX9hONt6pCd7Ihcjg",
+      "etag": "bVta1HnyndY20xrqV7O2fbMYTNM",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLkdvUThiRGt1cjlj",
       "snippet": {
         "publishedAt": "2026-12-07T17:00:07Z",
@@ -511,7 +1075,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 10,
+        "position": 22,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "GoQ8bDkur9c"
@@ -522,7 +1086,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "jEzcMNnJK48dyGCAdJyZQ6r57gA",
+      "etag": "bBxtbSKEguvhiIU0RghO-iytHM0",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLlBJSFlBNjVYdlUw",
       "snippet": {
         "publishedAt": "2026-12-07T13:00:04Z",
@@ -558,7 +1122,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 11,
+        "position": 23,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "PIHYA65XvU0"
@@ -569,7 +1133,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "BQgXCk4AH9b6FZN6gAV6WElFNfk",
+      "etag": "pNFu9Po4qJilZwbkjMyJP18hz8Q",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLkRISWUtQi1od1Fn",
       "snippet": {
         "publishedAt": "2026-12-07T09:00:13Z",
@@ -605,7 +1169,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 12,
+        "position": 24,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "DHIe-B-hwQg"
@@ -616,7 +1180,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "s__mxIfqc5jSpure0xY--y_Gntg",
+      "etag": "sQzh0Pj6i-MbP0k_pyAAbjkPB8I",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLlpLRVRfdV94Wlc4",
       "snippet": {
         "publishedAt": "2026-12-07T05:00:23Z",
@@ -652,7 +1216,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 13,
+        "position": 25,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "ZKET_u_xZW8"
@@ -663,7 +1227,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "XsP6pvc0NmsJg9kArjTlcE7Iois",
+      "etag": "j5skNFX67VrbdHzrnL52mvl36Vo",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLnBfWU9WQVRYdjJz",
       "snippet": {
         "publishedAt": "2026-12-07T01:00:08Z",
@@ -699,7 +1263,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 14,
+        "position": 26,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "p_YOVATXv2s"
@@ -710,7 +1274,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "FWYr7Pqvia8jMx1wla0zPwF2Hjs",
+      "etag": "rlSyBmW4DLJJ9NEaZsLcZ5THqj4",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLlNNS2hHMTA0dVdj",
       "snippet": {
         "publishedAt": "2026-12-06T21:00:08Z",
@@ -746,7 +1310,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 15,
+        "position": 27,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "SMKhG104uWc"
@@ -757,7 +1321,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "zmbv2hPx0QVyaEvzEjZvWYxRJAU",
+      "etag": "5HnCHsBBlx9A4IHSvBD5JtnOhXs",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLmJyczh3cExfRWd3",
       "snippet": {
         "publishedAt": "2026-12-06T17:00:27Z",
@@ -793,7 +1357,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 16,
+        "position": 28,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "brs8wpL_Egw"
@@ -804,7 +1368,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "gRh0sa6CH5_j71Kqh3tRDstK2ns",
+      "etag": "eagTdg9djQh-abvGpDy_kaGpLd4",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLnRoeGlIbGsxOXNn",
       "snippet": {
         "publishedAt": "2026-12-06T13:00:20Z",
@@ -840,7 +1404,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 17,
+        "position": 29,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "thxiHlk19sg"
@@ -851,7 +1415,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "5KZozNz7e6XWW4Ul18GAH1HdcHQ",
+      "etag": "lgjeT6pOFKpy9Otx5MndhEeS8j4",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLk1YS0xYZW51QVVn",
       "snippet": {
         "publishedAt": "2026-12-06T09:00:16Z",
@@ -887,7 +1451,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 18,
+        "position": 30,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "MXKLXenuAUg"
@@ -898,7 +1462,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "MQguELXMsZUQ99pYuZAo6GPWZQQ",
+      "etag": "ivZH65UMem8Jy5-mIewrImnUamM",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLndvdlZ4Qm00NllV",
       "snippet": {
         "publishedAt": "2026-12-06T05:00:11Z",
@@ -934,7 +1498,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 19,
+        "position": 31,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "wovVxBm46YU"
@@ -945,7 +1509,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "xpn4CBCIirSUw6S0YAA5gAWN64U",
+      "etag": "XZTuu0y15XgoeB5MDIzJRpc2d78",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLnZ4NmFkakFOSkM4",
       "snippet": {
         "publishedAt": "2026-12-06T01:00:15Z",
@@ -981,7 +1545,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 20,
+        "position": 32,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "vx6adjANJC8"
@@ -992,7 +1556,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "yI_eoTRbgEe3aYGwYIdJQg6qJIU",
+      "etag": "R057JvU1GiewRQ9G6SJflRuTtZo",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLk5mckN5T1gyeHhv",
       "snippet": {
         "publishedAt": "2026-12-05T21:00:03Z",
@@ -1028,7 +1592,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 21,
+        "position": 33,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "NfrCyOX2xxo"
@@ -1039,7 +1603,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "9eCpCINIu_FJzTTFCfZo99ALZl8",
+      "etag": "IEB4jXUrmgK8ZvNXvZLaG76LW00",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLlltZE82ejYwVjFN",
       "snippet": {
         "publishedAt": "2026-12-05T17:00:16Z",
@@ -1075,7 +1639,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 22,
+        "position": 34,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "YmdO6z60V1M"
@@ -1086,7 +1650,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "V0_NmeJqBds5IXornQ14D8Dtcws",
+      "etag": "EVVF9eSXz4tm241zrmHtKF-VdcY",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLkE0UklVOFR6VThV",
       "snippet": {
         "publishedAt": "2026-12-05T13:00:26Z",
@@ -1122,7 +1686,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 23,
+        "position": 35,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "A4RIU8TzU8U"
@@ -1133,7 +1697,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "mqGqbA3BFzH3wkxXD5BJSjzPkR4",
+      "etag": "J1_VQ1JOK6yhpj-FNL3qniAikio",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLnMtSHR1R3g5bkcw",
       "snippet": {
         "publishedAt": "2026-12-05T09:00:06Z",
@@ -1169,7 +1733,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 24,
+        "position": 36,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "s-HtuGx9nG0"
@@ -1180,7 +1744,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "nwCE2mwGzWGbmnCC7pxewKZWe_c",
+      "etag": "Tb-rdLc2SJ9fguGA1JXpfAIUvFE",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLlJBWHZyYTNCS2lJ",
       "snippet": {
         "publishedAt": "2026-12-05T05:00:08Z",
@@ -1216,7 +1780,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 25,
+        "position": 37,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "RAXvra3BKiI"
@@ -1227,7 +1791,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "YaFqMm63wCLYEXiV1eRTonLusgk",
+      "etag": "20jvQe2VJNhtkGnL6eggGIaLfU0",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLmJXeTdXUHl6M2g4",
       "snippet": {
         "publishedAt": "2026-12-05T01:00:07Z",
@@ -1263,7 +1827,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 26,
+        "position": 38,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "bWy7WPyz3h8"
@@ -1274,7 +1838,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "-Ec9nOqWSJvyGwZmOCAx0DNqjQo",
+      "etag": "3tBLe-PY6NaNIPTUcHfL95fZnhI",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLmVYdGY3bXoxSTRn",
       "snippet": {
         "publishedAt": "2026-12-04T21:00:30Z",
@@ -1310,7 +1874,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 27,
+        "position": 39,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "eXtf7mz1I4g"
@@ -1321,7 +1885,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "x2xpimggAysbsw2V2cTvyIhue2I",
+      "etag": "qgGJKRHkpastRw-N2tqGxCVs0pQ",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLkRvYUdqdXlhZ3lR",
       "snippet": {
         "publishedAt": "2026-12-04T17:00:03Z",
@@ -1357,7 +1921,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 28,
+        "position": 40,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "DoaGjuyagyQ"
@@ -1368,7 +1932,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "hu-ao4qIs0OL7Tug6lwbzkSKkYs",
+      "etag": "R5xAec33v9DkFycT5LD_zDaWFn8",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLksyYTlab1paR284",
       "snippet": {
         "publishedAt": "2026-12-04T13:00:18Z",
@@ -1404,7 +1968,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 29,
+        "position": 41,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "K2a9ZoZZGo8"
@@ -1415,7 +1979,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "hbC576-fXmjDyJTSpRWoec3y-jI",
+      "etag": "E63-YTZGIWWsez9RMHYE1FcYp_0",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLjBJT2FNeTlrQlFz",
       "snippet": {
         "publishedAt": "2026-12-04T09:00:10Z",
@@ -1451,7 +2015,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 30,
+        "position": 42,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "0IOaMy9kBQs"
@@ -1462,7 +2026,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "5Nl2Q_mH1yLrwsxHBTPxubvuO4w",
+      "etag": "cC1mZUEyz7BGvcfhNiFimAtUkAE",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLkowQ1ktRXNnc09z",
       "snippet": {
         "publishedAt": "2026-12-04T05:00:03Z",
@@ -1498,7 +2062,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 31,
+        "position": 43,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "J0CY-EsgsOs"
@@ -1509,7 +2073,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "0uePzOmyHxAILTHT4liZI3OZVQ8",
+      "etag": "EkaRwJzzaeeuT67rhNd-8eybIDw",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLmJfYVFqSENuUTFV",
       "snippet": {
         "publishedAt": "2026-12-04T01:00:24Z",
@@ -1545,7 +2109,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 32,
+        "position": 44,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "b_aQjHCnQ1U"
@@ -1556,7 +2120,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "aw48N40atw-0Q6oswqN94PTh06s",
+      "etag": "j57UffOc_GZRef4ZHHh1Znw2kyU",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLjU3REVKVkpQY1p3",
       "snippet": {
         "publishedAt": "2026-12-03T21:00:13Z",
@@ -1592,7 +2156,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 33,
+        "position": 45,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "57DEJVJPcZw"
@@ -1603,7 +2167,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "XAOReUimvCT5tDIk1E9xUuN_AA4",
+      "etag": "xucHmvJosoMSJTy_gAYlcDgEKaU",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLjVJN1I3czQ3X1dF",
       "snippet": {
         "publishedAt": "2026-12-03T17:00:11Z",
@@ -1639,7 +2203,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 34,
+        "position": 46,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "5I7R7s47_WE"
@@ -1650,7 +2214,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "DToIb0kMTuf1veDh7Vjk51P6g-8",
+      "etag": "6yH5GOtiTh_YJpIhgW3qtHhtJEA",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLkpKVW1UN01Xay1n",
       "snippet": {
         "publishedAt": "2026-12-03T13:00:17Z",
@@ -1686,7 +2250,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 35,
+        "position": 47,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "JJUmT7MWk-g"
@@ -1697,7 +2261,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "oB2NWyXA2ioGV89ELFOmzQ-OwX4",
+      "etag": "JNO9_LSZ1SkqUaHoYEtLy-0D8eo",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLnQtVnhFUmtKX1B3",
       "snippet": {
         "publishedAt": "2026-12-03T09:00:35Z",
@@ -1733,7 +2297,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 36,
+        "position": 48,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "t-VxERkJ_Pw"
@@ -1744,7 +2308,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "gJXAI9XlSLx9iK2PJsYBvquc758",
+      "etag": "2-fIUXVUIg92F_hlz2PV7F_Dj04",
       "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLjlQOGRJeXNVYWtv",
       "snippet": {
         "publishedAt": "2026-12-03T05:00:11Z",
@@ -1780,7 +2344,7 @@
         },
         "channelTitle": "Fabian",
         "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 37,
+        "position": 49,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "9P8dIysUako"
@@ -1788,574 +2352,10 @@
         "videoOwnerChannelTitle": "Fabian",
         "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
       }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "rcw-8CPa2_Aa5QR12_NKrNiQPuU",
-      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLjlmR1RZeU1RTWs4",
-      "snippet": {
-        "publishedAt": "2026-12-03T01:00:37Z",
-        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
-        "title": "Jamie Lee Curtis Called Disney For Lindsay Lohan 📞❤️",
-        "description": "Subscribe #shorts",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/9fGTYyMQMk8/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/9fGTYyMQMk8/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/9fGTYyMQMk8/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/9fGTYyMQMk8/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/9fGTYyMQMk8/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Fabian",
-        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 38,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "9fGTYyMQMk8"
-        },
-        "videoOwnerChannelTitle": "Fabian",
-        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "-gKEPzzWRExfU7AGnK4mWd49wr0",
-      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLkNKRmxucjMtNXN3",
-      "snippet": {
-        "publishedAt": "2026-12-02T21:00:31Z",
-        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
-        "title": "John Stamos Grabbed The Wrong Shirt 🥹🖤",
-        "description": "Subscribe #shorts",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/CJFlnr3-5sw/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/CJFlnr3-5sw/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/CJFlnr3-5sw/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/CJFlnr3-5sw/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/CJFlnr3-5sw/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Fabian",
-        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 39,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "CJFlnr3-5sw"
-        },
-        "videoOwnerChannelTitle": "Fabian",
-        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "qKhJ69NHGlDXvi36p7UqbXjr4Xc",
-      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLkEzQ1Z2cFFzcmNn",
-      "snippet": {
-        "publishedAt": "2026-12-02T17:00:18Z",
-        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
-        "title": "Spielberg Gave Drew Barrymore's Daughter Gertie's Line 🥹👽",
-        "description": "Subscribe #shorts",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/A3CVvpQsrcg/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/A3CVvpQsrcg/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/A3CVvpQsrcg/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/A3CVvpQsrcg/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/A3CVvpQsrcg/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Fabian",
-        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 40,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "A3CVvpQsrcg"
-        },
-        "videoOwnerChannelTitle": "Fabian",
-        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "8R4a9qUDsxh0QxgV3zK2UqvobXA",
-      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLlptTjdST1NrV09j",
-      "snippet": {
-        "publishedAt": "2026-12-02T13:00:01Z",
-        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
-        "title": "Chunk Grew Up To Be Data's Lawyer 🥹❤️",
-        "description": "Subscribe #shorts",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/ZmN7ROSkWOc/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/ZmN7ROSkWOc/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/ZmN7ROSkWOc/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/ZmN7ROSkWOc/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/ZmN7ROSkWOc/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Fabian",
-        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 41,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "ZmN7ROSkWOc"
-        },
-        "videoOwnerChannelTitle": "Fabian",
-        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "zvWp8cItQHNP8xeD7bUwCQEWS3Y",
-      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLllfWkNwMVVZYnNJ",
-      "snippet": {
-        "publishedAt": "2026-12-02T09:00:25Z",
-        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
-        "title": "Alexa PenaVega's Son Chose Sharkboy Over Spy Kids 😂❤️",
-        "description": "Subscribe #shorts",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/Y_ZCp1UYbsI/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/Y_ZCp1UYbsI/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/Y_ZCp1UYbsI/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/Y_ZCp1UYbsI/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/Y_ZCp1UYbsI/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Fabian",
-        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 42,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "Y_ZCp1UYbsI"
-        },
-        "videoOwnerChannelTitle": "Fabian",
-        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "OByAWhjauOKcdhAcpPsyOIkSmOo",
-      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLjU2d2VXUVdDWURR",
-      "snippet": {
-        "publishedAt": "2026-12-02T05:00:06Z",
-        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
-        "title": "Jodie Foster Threw Kristen Stewart A Mariachi Party 🥹❤️",
-        "description": "Subscribe #shorts",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/56weWQWCYDQ/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/56weWQWCYDQ/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/56weWQWCYDQ/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/56weWQWCYDQ/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/56weWQWCYDQ/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Fabian",
-        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 43,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "56weWQWCYDQ"
-        },
-        "videoOwnerChannelTitle": "Fabian",
-        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "0vUCQfieEdLlYE52V3-Is1ey_4k",
-      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLmVqdl94TC1vZ0Fv",
-      "snippet": {
-        "publishedAt": "2026-12-02T01:00:08Z",
-        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
-        "title": "Emilio Estevez Scolded The Mighty Ducks Kid 😳❤️",
-        "description": "Subscribe #shorts",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/ejv_xL-ogAo/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/ejv_xL-ogAo/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/ejv_xL-ogAo/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/ejv_xL-ogAo/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/ejv_xL-ogAo/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Fabian",
-        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 44,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "ejv_xL-ogAo"
-        },
-        "videoOwnerChannelTitle": "Fabian",
-        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "Xuh6uGajYHOuZS76xkx-haERkKw",
-      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLmN1Rmg1ZTRObmNz",
-      "snippet": {
-        "publishedAt": "2026-12-01T21:00:38Z",
-        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
-        "title": "John Ritter Walked Into Kaley Cuoco's Dressing Room 🥹❤️",
-        "description": "Subscribe #shorts",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/cuFh5e4Nncs/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/cuFh5e4Nncs/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/cuFh5e4Nncs/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/cuFh5e4Nncs/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/cuFh5e4Nncs/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Fabian",
-        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 45,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "cuFh5e4Nncs"
-        },
-        "videoOwnerChannelTitle": "Fabian",
-        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "0FDXXaP_Dp5zNAfVVlMjcs9iCKE",
-      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLjRxbHEwMkJKWTc4",
-      "snippet": {
-        "publishedAt": "2026-12-01T17:00:14Z",
-        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
-        "title": "Spielberg Made The Jurassic Park Kid A Promise 🥹🦖",
-        "description": "Subscribe #shorts",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/4qlq02BJY78/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/4qlq02BJY78/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/4qlq02BJY78/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/4qlq02BJY78/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/4qlq02BJY78/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Fabian",
-        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 46,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "4qlq02BJY78"
-        },
-        "videoOwnerChannelTitle": "Fabian",
-        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "ECbhfrV3ByMXyS6MW_83bLHcFj0",
-      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLnVnMWllQ3pLcmtN",
-      "snippet": {
-        "publishedAt": "2026-12-01T13:00:36Z",
-        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
-        "title": "Kristin Chenoweth Let Young Ariana Grande Backstage 🥹💗",
-        "description": "Subscribe #shorts",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/ug1ieCzKrkM/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/ug1ieCzKrkM/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/ug1ieCzKrkM/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/ug1ieCzKrkM/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/ug1ieCzKrkM/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Fabian",
-        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 47,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "ug1ieCzKrkM"
-        },
-        "videoOwnerChannelTitle": "Fabian",
-        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "lgZ3OZehBKhjh8WzUBmi7wGW1UE",
-      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLjRibTFvNWxLYlN3",
-      "snippet": {
-        "publishedAt": "2026-12-01T09:00:13Z",
-        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
-        "title": "Ralphie's Director Picked Him And Said Nothing 🎄😳",
-        "description": "Subscribe #shorts",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/4bm1o5lKbSw/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/4bm1o5lKbSw/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/4bm1o5lKbSw/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/4bm1o5lKbSw/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/4bm1o5lKbSw/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Fabian",
-        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 48,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "4bm1o5lKbSw"
-        },
-        "videoOwnerChannelTitle": "Fabian",
-        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "hmi0eNuw7fVrW9LNpak9DBWl1bI",
-      "id": "VVVJQTBVOVJGbHAtUlptcW44SWJPUTNBLmVDU0V2ck04cGF3",
-      "snippet": {
-        "publishedAt": "2026-12-01T05:00:24Z",
-        "channelId": "UCIA0U9RFlp-RZmqn8IbOQ3A",
-        "title": "Brandy Ran Away From Whitney Houston 😳❤️",
-        "description": "Subscribe #shorts",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/eCSEvrM8paw/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/eCSEvrM8paw/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/eCSEvrM8paw/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/eCSEvrM8paw/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/eCSEvrM8paw/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Fabian",
-        "playlistId": "UUIA0U9RFlp-RZmqn8IbOQ3A",
-        "position": 49,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "eCSEvrM8paw"
-        },
-        "videoOwnerChannelTitle": "Fabian",
-        "videoOwnerChannelId": "UCIA0U9RFlp-RZmqn8IbOQ3A"
-      }
     }
   ],
   "pageInfo": {
-    "totalResults": 466,
+    "totalResults": 478,
     "resultsPerPage": 50
   }
 }

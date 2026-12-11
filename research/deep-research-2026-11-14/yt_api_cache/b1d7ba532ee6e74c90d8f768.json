@@ -1,0 +1,56 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "dkZF2SqbX2LnjZ7oS1ZXIK57ToY",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "JpTobmndy7zJZqvgCifsqd5zJKc",
+      "id": "UCd4b1gxOxjl3cD6DEBeo6dw",
+      "snippet": {
+        "title": "FOX Soul",
+        "description": "The feel-good network that feeds your soul. 💜\n\nFOX SOUL is home to authentic voices, meaningful conversations, faith-based programming, compelling films, and stories that inform, inspire, and empower our community.\n\nSubscribe and join the FOX SOUL community! ✨\n",
+        "customUrl": "@foxsoul",
+        "publishedAt": "2019-06-21T00:48:39Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/Vvn3-d3BniLJWdT4oeOzRLZBDQ4sEiX3Y2cNy7UvssHjb4GU4BFkD81Y7obw7BW2FIMFpd6j_Q=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/Vvn3-d3BniLJWdT4oeOzRLZBDQ4sEiX3Y2cNy7UvssHjb4GU4BFkD81Y7obw7BW2FIMFpd6j_Q=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/Vvn3-d3BniLJWdT4oeOzRLZBDQ4sEiX3Y2cNy7UvssHjb4GU4BFkD81Y7obw7BW2FIMFpd6j_Q=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "FOX Soul",
+          "description": "The feel-good network that feeds your soul. 💜\n\nFOX SOUL is home to authentic voices, meaningful conversations, faith-based programming, compelling films, and stories that inform, inspire, and empower our community.\n\nSubscribe and join the FOX SOUL community! ✨\n"
+        },
+        "country": "US"
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUd4b1gxOxjl3cD6DEBeo6dw"
+        }
+      },
+      "statistics": {
+        "viewCount": "198887649",
+        "subscriberCount": "458000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "8276"
+      }
+    }
+  ]
+}

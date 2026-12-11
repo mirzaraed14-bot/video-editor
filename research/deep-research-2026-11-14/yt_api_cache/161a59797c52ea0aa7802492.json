@@ -1,0 +1,55 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "umom27eHPCMPz-mmfSuT2kX6iOk",
+  "regionCode": "PK",
+  "pageInfo": {
+    "totalResults": 1000000,
+    "resultsPerPage": 1
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "yhveTqkWcA24WlHH85NMiDQxQqA",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "8AEplEIz-QM"
+      },
+      "snippet": {
+        "publishedAt": "2026-11-16T01:17:09Z",
+        "channelId": "UCiPcQsk-4CtvNt9Kd6-0GUw",
+        "title": "💀 Coach O Reveals The CRAZY Story Of How LSU Got Joe Burrow 😭🦞 #NFL #Shorts",
+        "description": "Coach O reveals the WILD story behind how Joe Burrow ended up at LSU! Before becoming a Heisman Trophy winner, ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/8AEplEIz-QM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/8AEplEIz-QM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/8AEplEIz-QM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/8AEplEIz-QM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/8AEplEIz-QM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Fourth & Goal",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-11-16T01:17:09Z"
+      }
+    }
+  ]
+}

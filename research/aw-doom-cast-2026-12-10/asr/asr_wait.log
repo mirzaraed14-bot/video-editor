@@ -1,0 +1,335 @@
+[2026-12-10 21:06:28] headroom 2639 MB < 10.5 GB, waiting
+[2026-12-10 21:16:52] headroom 5378 MB < 10.5 GB, waiting
+[2026-12-10 21:27:16] headroom 7879 MB < 10.5 GB, waiting
+[2026-12-10 21:29:21] headroom 14491 MB: running
+commit headroom 15275 MB
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/DiODwf61k74.wav 105
+done asr/Ov8Ff8MM864.wav 210
+[2026-12-10 21:42:49] asr rc=0
+[2026-12-10 21:43:54] headroom 9650 MB < 10.5 GB, waiting
+[2026-12-10 21:44:57] headroom 11003 MB: running
+commit headroom 16485 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/gU5VcG971TA.wav 89
+[2026-12-10 21:45:34] asr rc=0
+[2026-12-10 21:45:49] headroom 15854 MB: running
+commit headroom 17368 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/gU5V_tail.wav 40
+[2026-12-10 21:47:09] asr rc=0
+[2026-12-10 21:59:26] headroom 17568 MB: running
+commit headroom 17488 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/MOOVyP9d5eY.wav 42
+[2026-12-10 21:59:51] asr rc=0
+[2026-12-10 22:11:38] headroom 17504 MB: running
+commit headroom 17455 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/h_3lA_1800.wav 205
+[2026-12-10 22:12:07] asr rc=0
+[2026-12-10 22:22:06] headroom 17548 MB: running
+commit headroom 17504 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/h_3lA_1920.wav 221
+[2026-12-10 22:22:33] asr rc=0
+[2026-12-10 22:33:20] headroom 17564 MB: running
+commit headroom 17558 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/io2b_0.wav 302
+[2026-12-10 22:33:51] asr rc=0
+[2026-12-10 22:40:31] headroom 17525 MB: running
+commit headroom 17475 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/h_3lA_800.wav 342
+[2026-12-10 22:41:00] asr rc=0
+[2026-12-10 22:47:19] headroom 17434 MB: running
+commit headroom 17339 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/io2b_end.wav 275
+[2026-12-10 22:47:49] asr rc=0
+[2026-12-10 22:54:28] headroom 17636 MB: running
+commit headroom 17599 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/qIRSIKKkmYo.wav 208
+[2026-12-10 22:54:54] asr rc=0
+[2026-12-10 22:57:37] headroom 17517 MB: running
+commit headroom 17416 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/gU5V_tail3.wav 40
+[2026-12-10 22:58:31] asr rc=0
+[2026-12-10 23:01:29] headroom 16933 MB: running
+commit headroom 16966 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/8OJUyhSK8uY.wav 452
+[2026-12-10 23:01:59] asr rc=0
+[2026-12-10 23:11:26] headroom 16946 MB: running
+commit headroom 16903 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/XULbPyAxmDI.wav 212
+[2026-12-10 23:11:51] asr rc=0
+[2026-12-10 23:15:34] headroom 17184 MB: running
+commit headroom 17172 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/t70D_end.wav 231
+[2026-12-10 23:16:01] asr rc=0
+[2026-12-10 23:19:35] headroom 15302 MB: running
+commit headroom 15513 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/t70D_2618.wav 225
+[2026-12-10 23:20:04] asr rc=0
+[2026-12-10 23:22:46] headroom 13770 MB: running
+commit headroom 13807 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/io2b_780.wav 332
+[2026-12-10 23:23:08] asr rc=0
+[2026-12-10 23:30:32] headroom 15880 MB: running
+commit headroom 15453 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/feige_439.wav 281
+[2026-12-10 23:31:06] asr rc=0
+[2026-12-10 23:37:47] headroom 10335 MB < 10.5 GB, waiting
+[2026-12-10 23:40:54] headroom 11816 MB: running
+commit headroom 11773 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/z5rj_99.wav 448
+[2026-12-10 23:41:32] asr rc=0
+[2026-12-11 03:45:36] headroom 10997 MB: running
+commit headroom 11120 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/sfx_s0-120.wav 206
+[2026-12-11 03:45:52] asr rc=0
+[2026-12-11 03:46:22] headroom 10814 MB: running
+commit headroom 10950 MB
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/hems_open.wav 9
+done asr/hems_hewas.wav 10
+done asr/hems_hewas_z.wav 10
+[2026-12-11 03:46:49] asr rc=0
+[2026-12-11 03:55:53] headroom 13638 MB: running
+commit headroom 13700 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/sfx_s120-240.wav 270
+[2026-12-11 03:56:28] asr rc=0
+[2026-12-11 04:10:09] headroom 13385 MB: running
+commit headroom 13381 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/feige_319.wav 304
+[2026-12-11 04:10:28] asr rc=0
+[2026-12-11 04:10:31] headroom 13270 MB: running
+commit headroom 13243 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/shanghai.wav 48
+[2026-12-11 04:10:44] asr rc=0
+[2026-12-11 15:40:04] headroom 27448 MB: running
+commit headroom 27469 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/feige_225.wav 240
+[2026-12-11 15:40:37] asr rc=0
+[2026-12-11 15:41:24] headroom 26133 MB: running
+commit headroom 25955 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/feige_beat.wav 43
+[2026-12-11 15:41:48] asr rc=0
+[2026-12-11 15:58:59] headroom 20465 MB: running
+commit headroom 20460 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/mckA.wav 240
+[2026-12-11 15:59:19] asr rc=0
+[2026-12-11 15:59:42] headroom 18604 MB: running
+commit headroom 18458 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/mck_beat.wav 29
+[2026-12-11 15:59:57] asr rc=0
+[2026-12-11 16:03:26] headroom 17318 MB: running
+commit headroom 17289 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/mck_0.wav 240
+[2026-12-11 16:05:03] asr rc=0
+[2026-12-11 16:05:09] headroom 15596 MB: running
+commit headroom 15956 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/mck_120.wav 301
+[2026-12-11 16:07:12] asr rc=0
+[2026-12-11 16:15:42] headroom 11837 MB: running
+commit headroom 15888 MB
+FFmpeg version 4: Could not find module 'X:\Caches\dot-cache\video-editor\whisperx-venv\Lib\site-packages\torchcodec\libtorchcodec_core4.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done asr/mck_short.wav 109
+[2026-12-11 16:18:22] asr rc=0

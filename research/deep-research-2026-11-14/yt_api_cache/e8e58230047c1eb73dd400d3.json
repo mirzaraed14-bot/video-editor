@@ -1,0 +1,51 @@
+{
+  "kind": "youtube#playlistItemListResponse",
+  "etag": "0gKqVYp1U_BN3BlollRDITCTh2Q",
+  "items": [
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "uCedMQKsfsuD9KBR6_MOrXPwJ1w",
+      "id": "VVVBSFZpaGxZQkdUNFNseW56c2ZXZUxBLmF1QmlXdTR6VUhv",
+      "snippet": {
+        "publishedAt": "2008-01-10T23:20:32Z",
+        "channelId": "UCAHVihlYBGT4SlynzsfWeLA",
+        "title": "ITV Ventures™",
+        "description": "ITV Ventures™ brief overview.\r\nhttp://www.itvleaders.com/105677",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/auBiWu4zUHo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/auBiWu4zUHo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/auBiWu4zUHo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "itvthismorning",
+        "playlistId": "UUAHVihlYBGT4SlynzsfWeLA",
+        "position": 0,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "auBiWu4zUHo"
+        },
+        "videoOwnerChannelTitle": "itvthismorning",
+        "videoOwnerChannelId": "UCAHVihlYBGT4SlynzsfWeLA"
+      },
+      "contentDetails": {
+        "videoId": "auBiWu4zUHo",
+        "videoPublishedAt": "2008-01-10T23:20:32Z"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 50
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "7kYJYfCOs_K_DdFKb2NGNMZftVU",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "O9k-HU3T2DuzFilLvH_f_DyUXfs",
+      "id": "UC2_OoaptaLg1WQYSVWeoS4A",
+      "snippet": {
+        "title": "Terry Phan",
+        "description": "",
+        "customUrl": "@artofwaryt",
+        "publishedAt": "2012-01-19T15:38:30Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_nPPI54H3DtkQKfFw9jlPwEGbunzp2tD0AiI_2q-Y_afDc=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_nPPI54H3DtkQKfFw9jlPwEGbunzp2tD0AiI_2q-Y_afDc=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_nPPI54H3DtkQKfFw9jlPwEGbunzp2tD0AiI_2q-Y_afDc=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Terry Phan",
+          "description": ""
+        }
+      },
+      "statistics": {
+        "viewCount": "30",
+        "subscriberCount": "0",
+        "hiddenSubscriberCount": false,
+        "videoCount": "4"
+      }
+    }
+  ]
+}

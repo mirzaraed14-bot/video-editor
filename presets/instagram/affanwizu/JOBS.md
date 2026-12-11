@@ -15,3 +15,4 @@ Cost: these jobs run inside one long caption session, so a per-job % is not mete
 | 2026-12-08 | ABW11 · Seq 38 | `abw11-seq38-short` | normal ("caps", a talk); 7.8 s empty timeline gap captioned blank | 41 | delivered |
 | 2026-12-08 | ABW11 · Seq 38 (re-cut, C1526) | `abw11-c1526-short` | normal ("caps", a talk) | 38 | delivered |
 | 2026-12-10 | ABW11 · Seq 39 | `abw11-seq39-short` | normal ("caps", a talk) | 46 | delivered |
+| 2026-12-11 | **ABW12** · Seq 01 | `abw12-seq01-short` | normal ("caps", a rant with a live phone call) | 94 | delivered |

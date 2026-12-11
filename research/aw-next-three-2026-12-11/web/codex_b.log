@@ -1,0 +1,134 @@
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.174.0
+--------
+workdir: X:\Claude Projects\video-editor-client\video-editor\research\aw-next-three-2026-12-11
+model: gpt-6-luna
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a26537-74b1-74c1-9658-6f2408f4eeb5
+--------
+user
+Search the live web and put a source URL next to every claim. If you cannot verify something, say so plainly. Do not guess URLs, video IDs or timestamps.
+
+1. The Carol Burnett Show episode with the Jackson 5 as guests (about January to March 1975). Give the season, episode number and air date, the list of segments they did ("Yakety Yak" with Randy, the family introduction "I'm the oldest Jackson / the swingingest / the dancingest / the skinniest Jackson / the cutest", the talk with Carol and Randy about Rodney Allen Rippy, little Janet with Randy). Then the best-quality OFFICIAL or near-official uploads of those segments online (the show's official YouTube channel, Shout! Studios, Tubi, Pluto and so on) with exact URLs and quality.
+2. Janet Jackson on her brother Michael teasing her when she was a child: the names she says he used ("pig, horse, cow, slaughterhog", "Dunk" short for donkey). List every ON-CAMERA telling with date, programme and exact video URL: Dateline NBC February 2011, Piers Morgan Tonight February 2011, the 2022 "Janet Jackson" documentary, Oprah, and any other. Quote her exact words from a transcript or article. Was the last thing Michael said to her "I love you too, Dunk"? Source it. Is there any public account of Michael apologising or of her saying she forgave him?
+3. Michael Jackson and shops closed for him: (a) the supermarket or shopping mall closed so he could shop, shown in "Michael Jackson's Private Home Movies" (2003): place, date, whose shop; (b) toy stores closed at night for him and his children: any first-hand account (Prince, Paris, Bigi, store staff, bodyguards) with the store name, date and URL; (c) any ON-CAMERA words by Michael himself on why he could not go shopping, with video URL.
+
+Answer format: plain markdown, every row with its URL.
+
+codex
+I’ll check the episode and clip sources first, then trace Janet’s accounts and the shopping stories back to interviews, transcripts, or the documentary itself. I’ll attach a link to each factual row and mark anything I can’t verify.
+web search: 
+web search: Carol Burnett Show Jackson 5 January 1975 episode Yakety Yak Randy episode air date ...
+web search: 
+web search: Janet Jackson Dateline NBC February 2011 "Dunk" Michael Jackson transcript ...
+web search: 
+web search: site:youtube.com "The Carol Burnett Show" Jackson 5 "Yakety Yak" Randy ...
+web search: 
+web search: Carol Burnett Show Jackson 5 "Yakety Yak" ...
+web search: 
+web search: Janet Jackson "last thing" "I love you too Dunk" Michael interview video ...
+web search: 
+web search: "I love you too, Dunk" Dateline NBC Janet interview February 2011 video ...
+web search: 
+web search: Michael Jackson "It's my dream to go into a supermarket" video official ...
+web search: 
+web search: site:youtube.com/@CarolBurnettShow Jackson 5 Carol Burnett 1975 ...
+web search: 
+web search: "slaughterhog" Janet Jackson transcript interview ...
+web search: 
+web search: Janet Jackson on Oprah interview 2009 Michael "Dunk" video Oprah Winfrey Show Janet ...
+web search: 
+web search: Janet Jackson "Michael used to tease me" interview 2011 Today Meredith Vieira transcript ...
+web search: 
+web search: "Private Home Movies" Michael Jackson supermarket YouTube full official Fox ...
+web search: 
+web search: site:accessonline.com "I love you too, Dunk" Janet ...
+codex
+## 1. *The Carol Burnett Show* and the Jackson 5
+
+**Episode:** It aired **January 25, 1975**. In the usual original-season numbering it is **Season 8, Episode 16**; PBS labels its *Carol’s Favorites* listing **Original Show #816, Season 3, Episode 312**. Those are different cataloging schemes for the same broadcast. [IMDb episode listing](https://www.imdb.com/title/tt0536663/), [PBS listing](https://www.pbs.org/video/original-show-816-original-airdate-january-25-1975-RKcatu/)
+
+| Segment or detail | What I could verify |
+|---|---|
+| Family introduction | The PBS transcript introduces Jackie, Jermaine, Tito, Marlon, Michael, then Randy as the group’s newest member. I couldn’t verify the quoted sequence “oldest / swingingest / dancingest / skinniest / cutest Jackson” in the PBS transcript for this episode. [PBS transcript](https://www.pbs.org/video/original-show-816-original-airdate-january-25-1975-RKcatu/) |
+| Carol and Randy; Rodney Allen Rippy | Carol asks Randy if he is happy working with his brothers. Randy answers, “Heck no! Without them, I coulda been Rodney Allen Rippy.” [PBS transcript](https://www.pbs.org/video/original-show-816-original-airdate-january-25-1975-RKcatu/) |
+| “Yakety Yak” | It appears in the Jackson 5’s vocal-groups tribute medley, rather than as a separate standalone number. [PBS transcript](https://www.pbs.org/video/original-show-816-original-airdate-january-25-1975-RKcatu/) |
+| Little Janet with Randy | In a Sonny and Cher bit, Janet interrupts Carol and Randy, says it is her part, and sings with Randy. [PBS transcript](https://www.pbs.org/video/original-show-816-original-airdate-january-25-1975-RKcatu/) |
+
+The best official stream I found is the **complete 51:58 PBS episode**, which includes these segments. PBS does not state the playback resolution on the listing, so I can’t verify a pixel quality; I found no official standalone uploads of these particular segments. [PBS full episode and listing](https://www.pbs.org/video/original-show-816-original-airdate-january-25-1975-RKcatu/)
+
+## 2. Janet Jackson on Michael teasing her
+
+Her documented wording varies by appearance. In a 2008 *Larry King Live* transcript, she explains that “Dunk” came from “a donkey,” says her body was shaped like one, and lists the names as: **“Dunk, pig, cow, slaughter hog, horse.”** [CNN transcript, February 28, 2008](https://transcripts.cnn.com/show/lkl/date/2008-02-28/segment/01)
+
+| Appearance | What it verifies and video link |
+|---|---|
+| *Larry King Live*, February 28, 2008 | Janet gives the donkey explanation and the list above. I found the CNN transcript, but could not verify a playable exact video URL for this interview. [CNN transcript](https://transcripts.cnn.com/show/lkl/date/2008-02-28/segment/01) |
+| ABC News interview with Robin Roberts, November 2009 | A contemporary review says the interview mentioned Michael calling her “Dunk”; I couldn’t verify a direct video URL or a transcript of the exchange. [TVWeek review](https://www.tvweek.com/open-mic/2009/11/abc-news-interview-of-janet-jackson-enough-to-make-you-cringe/) |
+| *The Graham Norton Show*, 2010 | The BBC’s official YouTube clip has Janet discussing the nickname “Dunk,” described as coming from “donkey.” It does not establish the full list of names. [BBC video](https://www.youtube.com/watch?v=iKPzlVKy1ns) |
+| *Today* interview, February 11, 2011; later aired in a *Dateline NBC* special | Janet is reported as saying the last exchange was, “I said ‘I love you,’ he said, ‘I love you too, Dunk.’” The report attributes that exchange to her *Today* interview; I could not verify a direct, playable interview URL. [Contemporaneous report quoting her](https://www.mjjcommunity.com/threads/janet-addresses-michael-and-murrays-trial.105992/) |
+| *Piers Morgan Tonight*, February 15, 2011 | CNN’s transcript confirms the interview date, but contains no mention of “Dunk” or the animal names. I can’t verify this as a telling of the teasing story. [CNN transcript](https://transcripts.cnn.com/show/pmt/date/2011-02-15/segment/01) |
+| *JANET JACKSON.*, 2022 documentary | Janet says, “There were times when Mike used to tease me and call me names,” then lists “Pig, horse, slaughter hog, cow.” The *Washington Post* quotes the scene; the episode is listed on Apple TV. [Washington Post review](https://www.washingtonpost.com/arts-entertainment/2022/01/30/janet-jackson-michael-timberlake-super-bowl/), [Apple TV episode listing](https://tv.apple.com/us/episode/part-2/umc.cmc.7c2t8tef15kgy2565dhgt2tg6?showId=umc.cmc.6gausu71vvh4p7a5x63de25a6) |
+| Oprah | I could not verify an Oprah interview in which Janet tells this teasing story, or an exact video URL for such a telling. |
+
+The “I love you too, Dunk” line is reported as Janet’s account of their last exchange; the source I found is a contemporary report quoting her, not a transcript or direct interview video. [Quoted report](https://www.mjjcommunity.com/threads/janet-addresses-michael-and-murrays-trial.105992/)
+
+I found **no public account in the sources checked** of Michael apologizing for the teasing or Janet explicitly saying she forgave him. In the 2022 account, she says she laughed too, but that the teasing hurt “down inside.” [*Washington Post* review quoting the documentary](https://www.washingtonpost.com/arts-entertainment/2022/01/30/janet-jackson-michael-timberlake-super-bowl/)
+
+## 3. Michael Jackson and shopping
+
+| Question | What I could verify |
+|---|---|
+| **(a) Supermarket in *Private Home Movies*** | In the segment, Jackson says a friend “owns this mall,” that it was closed for him, and that friends and cousins posed as shoppers and bag boys. The footage is labeled 2003 in a transcript of the special. I could not verify the store’s name, precise location, or owner from the footage. A later article claims it was a Publix in Florida, but I could not corroborate that claim in the footage or a primary source. [Full-special transcript](https://mjfa.forumotion.com/t66-the-private-homevideos-2003), [full-special reupload, labeled “upscaled to 4K” by uploader](https://www.youtube.com/watch?v=-L1R3qTolKA), [article claiming Publix, Florida](https://los40.com/2026/02/21/el-supermercado-normal-que-michael-jackson-alquilo-para-sentirse-como-cualquiera/) |
+| **(b) Toy stores closed for Michael and his children** | Prince Jackson publicly recalled that his father would shut down a toy store while the children shopped, but his post did not name the store or give a date. [Prince’s quoted Instagram post](https://www.hola.com/us/celebrities/20211223307783/prince-jackson-buys-christmas-toys-for-kids/) Michael’s former bodyguards are quoted saying they arranged for **FAO Schwarz** to close so the children could shop undisturbed; the article does not give a specific shopping date. [Bodyguards’ account](https://mumbaimirror.indiatimes.com/others/sunday-read/being-a-father-was-the-most-normal-thing-about-him/articleshow/36563705.html) A separate contemporaneous report says Michael and his three children shopped at FAO Schwarz at the Forum Shops at Caesars Palace in Las Vegas on **February 13, 2007**, and that the store was closed for privacy; that report is not a named first-hand account. [TMZ report, February 14, 2007](https://www.tmz.com/2007/02/14/jacko-and-tots-in-vegas-toy-binge/) |
+| **First-hand account of another closed toy-store visit** | In court testimony, Macaulay Culkin recalled Michael closing **FAO Schwarz on Fifth Avenue in New York** late at night while Culkin was about 17 or 18 and Michael was in town with Prince. Culkin did not give a specific date. [Trial transcript](https://vindicatemj.wordpress.com/wp-content/uploads/2013/07/macaulay-culkins-testimony-may-11-2005.pdf#page=40) |
+| **(c) Michael on why he couldn’t shop normally** | In the *Private Home Movies* segment, he says it was his dream to shop “like everybody else,” but “I can’t do it,” because people crowd around for autographs, signatures, and pictures. [Transcript](https://mjfa.forumotion.com/t66-the-private-homevideos-2003), [video of the full special](https://www.youtube.com/watch?v=-L1R3qTolKA). The uploader describes that copy as upscaled to 4K; I can’t independently verify its resolution or its official status. |
+tokens used
+132,259
+## 1. *The Carol Burnett Show* and the Jackson 5
+
+**Episode:** It aired **January 25, 1975**. In the usual original-season numbering it is **Season 8, Episode 16**; PBS labels its *Carol’s Favorites* listing **Original Show #816, Season 3, Episode 312**. Those are different cataloging schemes for the same broadcast. [IMDb episode listing](https://www.imdb.com/title/tt0536663/), [PBS listing](https://www.pbs.org/video/original-show-816-original-airdate-january-25-1975-RKcatu/)
+
+| Segment or detail | What I could verify |
+|---|---|
+| Family introduction | The PBS transcript introduces Jackie, Jermaine, Tito, Marlon, Michael, then Randy as the group’s newest member. I couldn’t verify the quoted sequence “oldest / swingingest / dancingest / skinniest / cutest Jackson” in the PBS transcript for this episode. [PBS transcript](https://www.pbs.org/video/original-show-816-original-airdate-january-25-1975-RKcatu/) |
+| Carol and Randy; Rodney Allen Rippy | Carol asks Randy if he is happy working with his brothers. Randy answers, “Heck no! Without them, I coulda been Rodney Allen Rippy.” [PBS transcript](https://www.pbs.org/video/original-show-816-original-airdate-january-25-1975-RKcatu/) |
+| “Yakety Yak” | It appears in the Jackson 5’s vocal-groups tribute medley, rather than as a separate standalone number. [PBS transcript](https://www.pbs.org/video/original-show-816-original-airdate-january-25-1975-RKcatu/) |
+| Little Janet with Randy | In a Sonny and Cher bit, Janet interrupts Carol and Randy, says it is her part, and sings with Randy. [PBS transcript](https://www.pbs.org/video/original-show-816-original-airdate-january-25-1975-RKcatu/) |
+
+The best official stream I found is the **complete 51:58 PBS episode**, which includes these segments. PBS does not state the playback resolution on the listing, so I can’t verify a pixel quality; I found no official standalone uploads of these particular segments. [PBS full episode and listing](https://www.pbs.org/video/original-show-816-original-airdate-january-25-1975-RKcatu/)
+
+## 2. Janet Jackson on Michael teasing her
+
+Her documented wording varies by appearance. In a 2008 *Larry King Live* transcript, she explains that “Dunk” came from “a donkey,” says her body was shaped like one, and lists the names as: **“Dunk, pig, cow, slaughter hog, horse.”** [CNN transcript, February 28, 2008](https://transcripts.cnn.com/show/lkl/date/2008-02-28/segment/01)
+
+| Appearance | What it verifies and video link |
+|---|---|
+| *Larry King Live*, February 28, 2008 | Janet gives the donkey explanation and the list above. I found the CNN transcript, but could not verify a playable exact video URL for this interview. [CNN transcript](https://transcripts.cnn.com/show/lkl/date/2008-02-28/segment/01) |
+| ABC News interview with Robin Roberts, November 2009 | A contemporary review says the interview mentioned Michael calling her “Dunk”; I couldn’t verify a direct video URL or a transcript of the exchange. [TVWeek review](https://www.tvweek.com/open-mic/2009/11/abc-news-interview-of-janet-jackson-enough-to-make-you-cringe/) |
+| *The Graham Norton Show*, 2010 | The BBC’s official YouTube clip has Janet discussing the nickname “Dunk,” described as coming from “donkey.” It does not establish the full list of names. [BBC video](https://www.youtube.com/watch?v=iKPzlVKy1ns) |
+| *Today* interview, February 11, 2011; later aired in a *Dateline NBC* special | Janet is reported as saying the last exchange was, “I said ‘I love you,’ he said, ‘I love you too, Dunk.’” The report attributes that exchange to her *Today* interview; I could not verify a direct, playable interview URL. [Contemporaneous report quoting her](https://www.mjjcommunity.com/threads/janet-addresses-michael-and-murrays-trial.105992/) |
+| *Piers Morgan Tonight*, February 15, 2011 | CNN’s transcript confirms the interview date, but contains no mention of “Dunk” or the animal names. I can’t verify this as a telling of the teasing story. [CNN transcript](https://transcripts.cnn.com/show/pmt/date/2011-02-15/segment/01) |
+| *JANET JACKSON.*, 2022 documentary | Janet says, “There were times when Mike used to tease me and call me names,” then lists “Pig, horse, slaughter hog, cow.” The *Washington Post* quotes the scene; the episode is listed on Apple TV. [Washington Post review](https://www.washingtonpost.com/arts-entertainment/2022/01/30/janet-jackson-michael-timberlake-super-bowl/), [Apple TV episode listing](https://tv.apple.com/us/episode/part-2/umc.cmc.7c2t8tef15kgy2565dhgt2tg6?showId=umc.cmc.6gausu71vvh4p7a5x63de25a6) |
+| Oprah | I could not verify an Oprah interview in which Janet tells this teasing story, or an exact video URL for such a telling. |
+
+The “I love you too, Dunk” line is reported as Janet’s account of their last exchange; the source I found is a contemporary report quoting her, not a transcript or direct interview video. [Quoted report](https://www.mjjcommunity.com/threads/janet-addresses-michael-and-murrays-trial.105992/)
+
+I found **no public account in the sources checked** of Michael apologizing for the teasing or Janet explicitly saying she forgave him. In the 2022 account, she says she laughed too, but that the teasing hurt “down inside.” [*Washington Post* review quoting the documentary](https://www.washingtonpost.com/arts-entertainment/2022/01/30/janet-jackson-michael-timberlake-super-bowl/)
+
+## 3. Michael Jackson and shopping
+
+| Question | What I could verify |
+|---|---|
+| **(a) Supermarket in *Private Home Movies*** | In the segment, Jackson says a friend “owns this mall,” that it was closed for him, and that friends and cousins posed as shoppers and bag boys. The footage is labeled 2003 in a transcript of the special. I could not verify the store’s name, precise location, or owner from the footage. A later article claims it was a Publix in Florida, but I could not corroborate that claim in the footage or a primary source. [Full-special transcript](https://mjfa.forumotion.com/t66-the-private-homevideos-2003), [full-special reupload, labeled “upscaled to 4K” by uploader](https://www.youtube.com/watch?v=-L1R3qTolKA), [article claiming Publix, Florida](https://los40.com/2026/02/21/el-supermercado-normal-que-michael-jackson-alquilo-para-sentirse-como-cualquiera/) |
+| **(b) Toy stores closed for Michael and his children** | Prince Jackson publicly recalled that his father would shut down a toy store while the children shopped, but his post did not name the store or give a date. [Prince’s quoted Instagram post](https://www.hola.com/us/celebrities/20211223307783/prince-jackson-buys-christmas-toys-for-kids/) Michael’s former bodyguards are quoted saying they arranged for **FAO Schwarz** to close so the children could shop undisturbed; the article does not give a specific shopping date. [Bodyguards’ account](https://mumbaimirror.indiatimes.com/others/sunday-read/being-a-father-was-the-most-normal-thing-about-him/articleshow/36563705.html) A separate contemporaneous report says Michael and his three children shopped at FAO Schwarz at the Forum Shops at Caesars Palace in Las Vegas on **February 13, 2007**, and that the store was closed for privacy; that report is not a named first-hand account. [TMZ report, February 14, 2007](https://www.tmz.com/2007/02/14/jacko-and-tots-in-vegas-toy-binge/) |
+| **First-hand account of another closed toy-store visit** | In court testimony, Macaulay Culkin recalled Michael closing **FAO Schwarz on Fifth Avenue in New York** late at night while Culkin was about 17 or 18 and Michael was in town with Prince. Culkin did not give a specific date. [Trial transcript](https://vindicatemj.wordpress.com/wp-content/uploads/2013/07/macaulay-culkins-testimony-may-11-2005.pdf#page=40) |
+| **(c) Michael on why he couldn’t shop normally** | In the *Private Home Movies* segment, he says it was his dream to shop “like everybody else,” but “I can’t do it,” because people crowd around for autographs, signatures, and pictures. [Transcript](https://mjfa.forumotion.com/t66-the-private-homevideos-2003), [video of the full special](https://www.youtube.com/watch?v=-L1R3qTolKA). The uploader describes that copy as upscaled to 4K; I can’t independently verify its resolution or its official status. |
+exit 0

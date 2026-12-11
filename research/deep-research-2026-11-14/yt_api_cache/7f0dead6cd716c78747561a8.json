@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "kwmYcjnRkG1YfxlIeTqMMLo43Us",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "q4UCae2tFHo0wBpvK0zgGfDxnzA",
+      "id": "UClBWUacoEffhFMKMNn7u8cg",
+      "snippet": {
+        "title": "John Scott",
+        "description": "Storyteller\n",
+        "customUrl": "@heyjohnscott",
+        "publishedAt": "2022-08-20T10:59:10.87175Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/jrD4RYJUvSKbnSUdruKW47YalxVdeMPts-G9N3lvpDHa8FSlS9eBe5W32DZ_XMWwIpm26hyZyw=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/jrD4RYJUvSKbnSUdruKW47YalxVdeMPts-G9N3lvpDHa8FSlS9eBe5W32DZ_XMWwIpm26hyZyw=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/jrD4RYJUvSKbnSUdruKW47YalxVdeMPts-G9N3lvpDHa8FSlS9eBe5W32DZ_XMWwIpm26hyZyw=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "John Scott",
+          "description": "Storyteller\n"
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "393703915",
+        "subscriberCount": "435000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "144"
+      }
+    }
+  ]
+}

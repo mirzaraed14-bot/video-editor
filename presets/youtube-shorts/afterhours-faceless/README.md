@@ -4,7 +4,11 @@ Faceless GTA 6 Shorts on **Affan Afterhours** (his face-led GTA 6 long-form chan
 Shorts system on his ask of 9 Dec ("exactly in the abundant system style with all the updated style instructions … keep blogs
 separately log it separately"). **Logs live HERE only** (JOBS / LESSONS / research); nothing GTA goes into the AW folders.
 
-## ▶ STATUS: resume here (2026-12-09 ~20:15 PKT)
+## ▶ STATUS: resume here (2026-12-10 ~17:10 PKT)
+- **Short A is built and delivered for his review** (`X:\Claude Projects\Exports\ahf-gta6-crime-calls.final.mp4`, 45.67 s, not posted). Job log and open calls: `projects/ahf-gta6-crime-calls/RUN.md`. Code build, newest working example: `projects/ahf-gta6-crime-calls/build/`.
+- Short B: not part of this build; see JOBS F1-B (post before Fri 11 Dec 05:30 PKT).
+
+### Earlier (9 Dec)
 - **Port: done** (this README, PLAYBOOK.md, LESSONS.md, JOBS.md). AW files referenced, never edited.
 - **10 Dec: Affan picked A first ("A first (crime)") = his go on A.** Build: a new Sonnet session on SEQUENCES rev 3.5 § A-1, recommended defaults (JOBS F1-A). B still waits; its deadline is Fri 11 Dec 05:30 PKT.
 - **22:10 PKT: rev 3.5, word-for-word script of A-1 and B-1 added** to SEQUENCES (§ Word-for-word script); B beat 4 starts "The Game Award…", not "And the…". Still waiting on his OK and which first.

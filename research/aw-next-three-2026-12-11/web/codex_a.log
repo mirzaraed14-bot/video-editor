@@ -1,0 +1,124 @@
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.174.0
+--------
+workdir: X:\Claude Projects\video-editor-client\video-editor\research\aw-next-three-2026-12-11
+model: gpt-6-luna
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a26537-74b1-7fa1-9497-33ce661b8453
+--------
+user
+Search the live web and put a source URL next to every claim. If you cannot verify something, say so plainly. Do not guess URLs, video IDs or timestamps.
+
+TASK A (most important). I need VIDEO sources (YouTube preferred, 720p or better, the speaker visible on camera) in which one of these people tells, in his own words, how Daniel Radcliffe nearly did not become Harry Potter:
+ 1. Daniel Radcliffe himself: his parents turned the film down at first (they were told it meant six films in Los Angeles), the theatre night where producer David Heyman saw him, the screen tests, and being told he had the part while in the bath.
+ 2. David Heyman (producer): seeing the boy behind him at the theatre, "Stones in His Pockets", and persuading the parents.
+ 3. Alan Radcliffe (father) or Janet Hirshenson (casting director), or J.K. Rowling on watching the screen test.
+ I already have Chris Columbus telling it on GQ (27 Aug 2025, youtube xtWjPRzwClU), so do not list that one.
+For each: exact URL, channel, upload date, length, picture quality if stated, roughly where in the video it is told (if known), and the words as quoted by any article or transcript. Also say where the real 2000 screen-test footage of Radcliffe can be seen officially (Warner Bros. / Harry Potter channel / HBO Max reunion).
+Also list any contradictions between tellings (for example who said no first, how long it took).
+
+TASK B. List up to 8 OTHER true stories with the same shape, for a 50-60 second video: a world-famous person (think Titanic, Home Alone, Harry Potter, Friends, Marvel, Star Wars, the Beatles, Princess Diana, Muhammad Ali, Ronaldo, Messi; NOT Michael Jackson), one real event, something to lose, told on camera by someone who was actually there, in an HD video that is online. One plain sentence for each, who tells it, exact video URL, and any proof that the story has gone viral (view counts with URL). Prefer stories told by TWO people who were both there, in two separate videos. Leave out: Robert Downey Jr., Emma Watson, Rupert Grint, Patrick Stewart, Heath Ledger, Michael Caine, Robert Pattinson.
+
+Answer format: plain markdown, tables where useful, every row with its URL.
+
+codex
+I’ll search the web for primary video sources and corroborating transcripts/articles, then check each video’s date, length, and visibility details where those are published. I’ll keep claims tied to direct URLs and mark anything I can’t verify.
+web search: 
+web search: Daniel Radcliffe parents turned down Harry Potter six films Los Angeles bath screen test interview video ...
+web search: 
+web search: David Heyman interview "Stones in His Pockets" Daniel Radcliffe video ...
+web search: 
+web search: site:youtube.com/watch Titanic Kate Winslet Leonardo DiCaprio story on set interview views ...
+web search: 
+web search: site:youtube.com/watch "Friends" Jennifer Aniston David Schwimmer "pivot" story interview views ...
+web search: 
+web search: site:youtube.com/watch "Daniel Radcliffe" "bath" "Harry Potter" interview parents six films ...
+web search: 
+web search: official Warner Bros Harry Potter screen test Daniel Radcliffe trio first screen test YouTube Warner Bros Entertainment ...
+web search: 
+web search: "at the time the deal was" "six films" Radcliffe video ...
+web search: 
+web search: 
+web search: 
+web search: CNN Larry King Special Harry Potter Final Chapter Daniel Radcliffe parents audition theater 2011 video YouTube ...
+web search: 
+web search: "Home Alone" "Chris Columbus" story "YouTube" interview Kevin McCallister real story ...
+web search: 
+web search: site:youtube.com/watch Beatles Paul McCartney Ringo Starr rooftop concert tells story interview views ...
+web search: 
+web search: youtube Jennifer Aniston David Schwimmer Friends reunion interview "first time" audience story view count ...
+web search: 
+web search: Friends The Reunion Jennifer Aniston David Schwimmer crush clip YouTube HBO Max official ...
+web search: 
+web search: 
+web search: 
+web search: Warner Bros "Ultimate Edition" "Screen Test, Trio Casting and Finding Harry Potter" ...
+web search: 
+web search: Harrison Ford "I know" improvised line Empire Strikes Back MTV interview ...
+codex
+# Task A — Radcliffe almost missed Harry Potter
+
+These are the on-camera sources I could verify. **I did not find a verifiable on-camera interview with David Heyman, Alan Radcliffe, or Janet Hirshenson that tells this story in their own words.** The strongest sources are Daniel Radcliffe himself and his conversation with J.K. Rowling.
+
+| Video and URL | Channel / upload date / length | Quality and where the story appears | What they say |
+|---|---|---|---|
+| [Daniel Radcliffe Answers the Web’s Most Searched Questions](https://www.wired.com/video/watch/autocomplete-interviews-daniel-radcliffe-answers-the-web-s-most-searched-questions) | WIRED; released **Feb. 7, 2019**; length not stated on the page. | Radcliffe is on camera. Resolution is not stated. The casting story is in the transcript’s final section, under “How Daniel Radcliffe was discovered”; the transcript has no timecodes. | Radcliffe says the theatre story is true but incomplete: producers had already asked him to audition, and his parents had said no because the plan was “seven films” in LA. He says the plan changed to two London films before the theatre encounter and his parents reconsidered. [WIRED video and transcript](https://www.wired.com/video/watch/autocomplete-interviews-daniel-radcliffe-answers-the-web-s-most-searched-questions) |
+| [A Conversation between JK Rowling and Daniel Radcliffe](https://www.youtube.com/watch?v=7BdVHWz1DPU) | YouTube channel HarryPotterAdmirer; uploaded **Sept. 22, 2013**; length not stated in the search result. This is a re-upload, not an official-channel upload; the conversation was a *Deathly Hallows: Part 2* DVD/Blu-ray extra. | Both are on camera. Resolution is not stated. Their casting discussion occurs in the conversation; I could not verify a timestamp. | Radcliffe says his parents understood the initial plan as “six films” in America, then describes David Heyman and Steve Kloves being in the row ahead at *Stones in His Pockets*. Rowling says the first time she saw Radcliffe was on his audition tape, which she found “incredibly moving,” and recalls telling Heyman it was “like watching my son onscreen.” [Transcript of the DVD-extra clip](https://www.snitchseeker.com/harry-potter-news/video-j-k-rowling-and-daniel-radcliffe-discuss-harry-potters-casting-to-film-85739/) |
+| [Larry King Special: Harry Potter: The Last Chapter](https://www.danieljradcliffe.nl/2011/07/video-larry-king-special-harry-potter.html) | The page identifies the CNN special; it aired **July 10, 2011**. The page does not establish the video’s current uploader or length. | The page embeds video, but I could not verify its resolution or a timestamp. CNN’s transcript places the account in the interview with Radcliffe: theatre, parents agreeing to let him audition, and the bath phone call. | Radcliffe says he was at the theatre with his parents when Heyman and Steve Kloves sat in front of them; his parents reconsidered after the encounter. He says he was “in the bath” when his father came in and told him he had the part. [CNN transcript](https://transcripts.cnn.com/show/lkl/date/2011-07-15/segment/01) |
+
+**Corrections to the familiar shorthand:** Radcliffe’s own accounts say his parents initially refused permission to audition; describing this as their turning down an actual offer is less precise. He says they had already been approached before the theatre night, so that night was a turning point, not necessarily the first approach. [WIRED transcript](https://www.wired.com/video/watch/autocomplete-interviews-daniel-radcliffe-answers-the-web-s-most-searched-questions), [Rowling–Radcliffe transcript](https://www.snitchseeker.com/harry-potter-news/video-j-k-rowling-and-daniel-radcliffe-discuss-harry-potters-casting-to-film-85739/)
+
+**The main discrepancy is the initial film count:** Radcliffe says **six** in the Rowling conversation and in a 2009 *Daily Beast* interview, but says **seven** in the WIRED interview. A 2011 *Marie Claire* article quoting him also says he thought it was six. The sources do not resolve why his later retelling differs. [Rowling–Radcliffe transcript](https://www.snitchseeker.com/harry-potter-news/video-j-k-rowling-and-daniel-radcliffe-discuss-harry-potters-casting-to-film-85739/), [Daily Beast interview](https://www.thedailybeast.com/daniel-radcliffe-dark-prince/), [Marie Claire article](https://www.marieclaire.co.uk/news/celebrity-news/daniel-radcliffe-s-parents-turned-down-first-harry-potter-role-151728), [WIRED transcript](https://www.wired.com/video/watch/autocomplete-interviews-daniel-radcliffe-answers-the-web-s-most-searched-questions)
+
+**Screen-test footage:** Warner Bros released the trio’s first screen test in 2011; CBS described the release and embedded the clip. [CBS report](https://www.cbsnews.com/news/watch-the-harry-potter-trios-first-screen-test/) I found a current YouTube copy, but it is on a fan channel, so I can’t present that as an official Warner Bros upload. [Fan-channel copy](https://www.youtube.com/watch?v=F7KbQLJLBAo) The footage is also available in *Harry Potter 20th Anniversary: Return to Hogwarts*: TV Guide lists a “Screen Test” clip, and Warner Bros Discovery’s press release confirms the reunion special. [TV Guide clip listing](https://www.tvguide.com/movies/harry-potter-20th-anniversary-return-to-hogwarts/2060138254/), [Warner Bros Discovery press release](https://press.wbd.com/us/media-release/hbo-max/official-trailer-harry-potter-20th-anniversary-return-hogwarts-revealed)
+
+# Task B — Other true stories for a 50–60 second video
+
+I found four candidates with direct video links and view counts available in the live search results. Those counts are snapshots and can change. The pages I checked do **not** state resolution, so I can’t certify that each stream is 720p or better from the available metadata.
+
+| Story in one sentence | On-camera source and video | Viral evidence |
+|---|---|---|
+| **Friends:** Jennifer Aniston and David Schwimmer say they had mutual crushes during the show’s first season but did not act on them, since one or both were in relationships. | Both actors in [“Ross and Rachel \| Friends: The Reunion”](https://www.youtube.com/watch?v=Pto9L7kjuSM), HBO Max. [Coverage and context](https://www.latimes.com/entertainment-arts/tv/story/2021-05-27/friends-the-reunion-hbo-jennifer-aniston-david-schwimmer-rachel-ross) | **3,233,598 views** at the time of search. [YouTube video page](https://www.youtube.com/watch?v=Pto9L7kjuSM) |
+| **Titanic:** Kate Winslet and James Cameron revisit her first meeting with Leonardo DiCaprio and the chemistry they needed to build for the film. | Both were there; [“Titanic: 25th Anniversary Exclusive! Behind The Scenes”](https://www.youtube.com/watch?v=QV3CAvAgono), Paramount Movies. The video description says they discuss their first meeting and on-set chemistry. | **1,395,273 views** at the time of search. [YouTube video page](https://www.youtube.com/watch?v=QV3CAvAgono) |
+| **Star Wars:** Harrison Ford explains the choice behind Han Solo’s “I know” reply to Leia’s “I love you,” a risky change to the scene’s planned response. | Ford’s on-camera account: [MTV News interview](https://www.youtube.com/watch?v=1Qy8RBp7Xt0). Lucasfilm’s account of the decision: [“Defining Moments: ‘I Know’”](https://www.lucasfilm.com/news/defining-moments-i-know/). | **178,745 views** at the time of search. [YouTube video page](https://www.youtube.com/watch?v=1Qy8RBp7Xt0) |
+| **Muhammad Ali:** George Foreman recalls losing to Ali in the “Rumble in the Jungle,” a title fight he entered as the undefeated champion. | Foreman was in the fight; [“George Foreman: Was Rumble in the Jungle fixed?”](https://www.youtube.com/watch?v=dOFFI0o0DaQ), Graham Bensinger. | **513,918 views** at the time of search. [YouTube video page](https://www.youtube.com/watch?v=dOFFI0o0DaQ) |
+
+I couldn’t verify a separate on-camera Ali telling of that same fight in this search, so I’m not presenting it as a two-teller pair. Foreman’s account is also available in a [60 Minutes Archive interview](https://www.youtube.com/watch?v=l06vf8oNoLI).
+tokens used
+128,930
+# Task A — Radcliffe almost missed Harry Potter
+
+These are the on-camera sources I could verify. **I did not find a verifiable on-camera interview with David Heyman, Alan Radcliffe, or Janet Hirshenson that tells this story in their own words.** The strongest sources are Daniel Radcliffe himself and his conversation with J.K. Rowling.
+
+| Video and URL | Channel / upload date / length | Quality and where the story appears | What they say |
+|---|---|---|---|
+| [Daniel Radcliffe Answers the Web’s Most Searched Questions](https://www.wired.com/video/watch/autocomplete-interviews-daniel-radcliffe-answers-the-web-s-most-searched-questions) | WIRED; released **Feb. 7, 2019**; length not stated on the page. | Radcliffe is on camera. Resolution is not stated. The casting story is in the transcript’s final section, under “How Daniel Radcliffe was discovered”; the transcript has no timecodes. | Radcliffe says the theatre story is true but incomplete: producers had already asked him to audition, and his parents had said no because the plan was “seven films” in LA. He says the plan changed to two London films before the theatre encounter and his parents reconsidered. [WIRED video and transcript](https://www.wired.com/video/watch/autocomplete-interviews-daniel-radcliffe-answers-the-web-s-most-searched-questions) |
+| [A Conversation between JK Rowling and Daniel Radcliffe](https://www.youtube.com/watch?v=7BdVHWz1DPU) | YouTube channel HarryPotterAdmirer; uploaded **Sept. 22, 2013**; length not stated in the search result. This is a re-upload, not an official-channel upload; the conversation was a *Deathly Hallows: Part 2* DVD/Blu-ray extra. | Both are on camera. Resolution is not stated. Their casting discussion occurs in the conversation; I could not verify a timestamp. | Radcliffe says his parents understood the initial plan as “six films” in America, then describes David Heyman and Steve Kloves being in the row ahead at *Stones in His Pockets*. Rowling says the first time she saw Radcliffe was on his audition tape, which she found “incredibly moving,” and recalls telling Heyman it was “like watching my son onscreen.” [Transcript of the DVD-extra clip](https://www.snitchseeker.com/harry-potter-news/video-j-k-rowling-and-daniel-radcliffe-discuss-harry-potters-casting-to-film-85739/) |
+| [Larry King Special: Harry Potter: The Last Chapter](https://www.danieljradcliffe.nl/2011/07/video-larry-king-special-harry-potter.html) | The page identifies the CNN special; it aired **July 10, 2011**. The page does not establish the video’s current uploader or length. | The page embeds video, but I could not verify its resolution or a timestamp. CNN’s transcript places the account in the interview with Radcliffe: theatre, parents agreeing to let him audition, and the bath phone call. | Radcliffe says he was at the theatre with his parents when Heyman and Steve Kloves sat in front of them; his parents reconsidered after the encounter. He says he was “in the bath” when his father came in and told him he had the part. [CNN transcript](https://transcripts.cnn.com/show/lkl/date/2011-07-15/segment/01) |
+
+**Corrections to the familiar shorthand:** Radcliffe’s own accounts say his parents initially refused permission to audition; describing this as their turning down an actual offer is less precise. He says they had already been approached before the theatre night, so that night was a turning point, not necessarily the first approach. [WIRED transcript](https://www.wired.com/video/watch/autocomplete-interviews-daniel-radcliffe-answers-the-web-s-most-searched-questions), [Rowling–Radcliffe transcript](https://www.snitchseeker.com/harry-potter-news/video-j-k-rowling-and-daniel-radcliffe-discuss-harry-potters-casting-to-film-85739/)
+
+**The main discrepancy is the initial film count:** Radcliffe says **six** in the Rowling conversation and in a 2009 *Daily Beast* interview, but says **seven** in the WIRED interview. A 2011 *Marie Claire* article quoting him also says he thought it was six. The sources do not resolve why his later retelling differs. [Rowling–Radcliffe transcript](https://www.snitchseeker.com/harry-potter-news/video-j-k-rowling-and-daniel-radcliffe-discuss-harry-potters-casting-to-film-85739/), [Daily Beast interview](https://www.thedailybeast.com/daniel-radcliffe-dark-prince/), [Marie Claire article](https://www.marieclaire.co.uk/news/celebrity-news/daniel-radcliffe-s-parents-turned-down-first-harry-potter-role-151728), [WIRED transcript](https://www.wired.com/video/watch/autocomplete-interviews-daniel-radcliffe-answers-the-web-s-most-searched-questions)
+
+**Screen-test footage:** Warner Bros released the trio’s first screen test in 2011; CBS described the release and embedded the clip. [CBS report](https://www.cbsnews.com/news/watch-the-harry-potter-trios-first-screen-test/) I found a current YouTube copy, but it is on a fan channel, so I can’t present that as an official Warner Bros upload. [Fan-channel copy](https://www.youtube.com/watch?v=F7KbQLJLBAo) The footage is also available in *Harry Potter 20th Anniversary: Return to Hogwarts*: TV Guide lists a “Screen Test” clip, and Warner Bros Discovery’s press release confirms the reunion special. [TV Guide clip listing](https://www.tvguide.com/movies/harry-potter-20th-anniversary-return-to-hogwarts/2060138254/), [Warner Bros Discovery press release](https://press.wbd.com/us/media-release/hbo-max/official-trailer-harry-potter-20th-anniversary-return-hogwarts-revealed)
+
+# Task B — Other true stories for a 50–60 second video
+
+I found four candidates with direct video links and view counts available in the live search results. Those counts are snapshots and can change. The pages I checked do **not** state resolution, so I can’t certify that each stream is 720p or better from the available metadata.
+
+| Story in one sentence | On-camera source and video | Viral evidence |
+|---|---|---|
+| **Friends:** Jennifer Aniston and David Schwimmer say they had mutual crushes during the show’s first season but did not act on them, since one or both were in relationships. | Both actors in [“Ross and Rachel \| Friends: The Reunion”](https://www.youtube.com/watch?v=Pto9L7kjuSM), HBO Max. [Coverage and context](https://www.latimes.com/entertainment-arts/tv/story/2021-05-27/friends-the-reunion-hbo-jennifer-aniston-david-schwimmer-rachel-ross) | **3,233,598 views** at the time of search. [YouTube video page](https://www.youtube.com/watch?v=Pto9L7kjuSM) |
+| **Titanic:** Kate Winslet and James Cameron revisit her first meeting with Leonardo DiCaprio and the chemistry they needed to build for the film. | Both were there; [“Titanic: 25th Anniversary Exclusive! Behind The Scenes”](https://www.youtube.com/watch?v=QV3CAvAgono), Paramount Movies. The video description says they discuss their first meeting and on-set chemistry. | **1,395,273 views** at the time of search. [YouTube video page](https://www.youtube.com/watch?v=QV3CAvAgono) |
+| **Star Wars:** Harrison Ford explains the choice behind Han Solo’s “I know” reply to Leia’s “I love you,” a risky change to the scene’s planned response. | Ford’s on-camera account: [MTV News interview](https://www.youtube.com/watch?v=1Qy8RBp7Xt0). Lucasfilm’s account of the decision: [“Defining Moments: ‘I Know’”](https://www.lucasfilm.com/news/defining-moments-i-know/). | **178,745 views** at the time of search. [YouTube video page](https://www.youtube.com/watch?v=1Qy8RBp7Xt0) |
+| **Muhammad Ali:** George Foreman recalls losing to Ali in the “Rumble in the Jungle,” a title fight he entered as the undefeated champion. | Foreman was in the fight; [“George Foreman: Was Rumble in the Jungle fixed?”](https://www.youtube.com/watch?v=dOFFI0o0DaQ), Graham Bensinger. | **513,918 views** at the time of search. [YouTube video page](https://www.youtube.com/watch?v=dOFFI0o0DaQ) |
+
+I couldn’t verify a separate on-camera Ali telling of that same fight in this search, so I’m not presenting it as a two-teller pair. Foreman’s account is also available in a [60 Minutes Archive interview](https://www.youtube.com/watch?v=l06vf8oNoLI).
+exit 0

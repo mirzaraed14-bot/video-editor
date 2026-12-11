@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "jJiIENWVNJHF7MNos7XQ8VLl2SY",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "0fZLmwrCD4XBFKchWmN0iCDK0Ck",
+      "id": "UC-zqeLUMPk4u4bCgo9DVlJQ",
+      "snippet": {
+        "title": "LudClips",
+        "description": "Ludwig Fan Clips Channel\nNOT affiliated with Ludwig or anyone in any videos posted.\nEmail to request video takedowns or discuss concerns.\n",
+        "customUrl": "@ludwigclip",
+        "publishedAt": "2026-04-27T05:44:43.873426Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ElVxARc8RnWJmJ-3IuznoimfhUtthOUnWDVac8Zn63J2K7tM1DYr-fofk8wNlKIMG22peIDsCg=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ElVxARc8RnWJmJ-3IuznoimfhUtthOUnWDVac8Zn63J2K7tM1DYr-fofk8wNlKIMG22peIDsCg=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ElVxARc8RnWJmJ-3IuznoimfhUtthOUnWDVac8Zn63J2K7tM1DYr-fofk8wNlKIMG22peIDsCg=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "LudClips",
+          "description": "Ludwig Fan Clips Channel\nNOT affiliated with Ludwig or anyone in any videos posted.\nEmail to request video takedowns or discuss concerns.\n"
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "7230",
+        "subscriberCount": "1",
+        "hiddenSubscriberCount": false,
+        "videoCount": "5"
+      }
+    }
+  ]
+}

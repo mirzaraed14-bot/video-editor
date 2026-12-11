@@ -3,6 +3,17 @@
 Format: *lesson → change made → file*. Newest first. A lesson that repeats becomes a rule in
 `deep-talks-style.md` / `roman-urdu.md` / `PLAYBOOK.md`.
 
+## 2026-12-11: a live phone call in the reel, part of it sped up 4x (ABW12 Sequence 01)
+- **New project:** ABW12 holds the reels from here on (Sequence 01 first). Same caption route.
+- **A phone held to the mic is speech too.** transcript_check flagged DROP 66-77 s, and caption_qa failed a blank cue there (UNCAPTIONED 1.64 s).
+  - The band-limited phone voice decodes to nothing inside the cut, because the snippet is 2 s long and quiet.
+  - Decoded from the RAW around the clip's in point (+14 dB, 250-3600 Hz band), it was the PTA caller-tune message, "social media ka zimmadarana istemal ...".
+- **Change:** for phone or speaker audio in a cut, decode the raw with 10 s of context before calling it ring tone, then map it back.
+  - A clip with `sp` other than 1 in `sequence.json` stores `i0` in SPED time: raw second = `i0 * sp` (97.338 at 4x = 389.35).
+  - The 4x stretch has no readable words, so it gets a blank cue.
+- **Names:** "dhoonde" = Doomsday (the Avengers film), "chhabri bana" = chhapri pana, "baldu mai" = world mai. Venue names get one web check (Raiha CineGold Plex, Bahria Town Karachi).
+- **File:** `projects/abw12-seq01-short/RUN.md`.
+
 ## 2026-12-10: a session ended mid-transcription (ABW11 Sequence 39)
 - **Lesson:** the session ended while `run_all.sh` was running.
   - Three windows failed on `mkl_malloc` under memory pressure.

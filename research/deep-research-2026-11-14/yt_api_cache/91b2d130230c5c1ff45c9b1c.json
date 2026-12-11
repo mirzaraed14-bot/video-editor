@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "l4qqg7TvTJopmlUf72urin3gCqM",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "koxc3yrgnVTq3A3pHBKBYtDvkpo",
+      "id": "UCnnrLDosqnpRPQ_TH3uXnnQ",
+      "snippet": {
+        "title": "Deep Pocket Monster",
+        "description": "A Pokémon channel where every video is worth watching. The best challenges and the most fun you’ll find. Don’t miss out, and you might even win something too. For business stuff, please reach out to business@deeppocketmonster.com",
+        "customUrl": "@deeppocketmonster",
+        "publishedAt": "2020-11-24T07:59:49.75578Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/K6xGObnL27BQpd-AFzYvpu_0Hz8KsxY_y64oFrUs9vEwDSsDumuqKBwR7G3pMibNT2MNNTYo=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/K6xGObnL27BQpd-AFzYvpu_0Hz8KsxY_y64oFrUs9vEwDSsDumuqKBwR7G3pMibNT2MNNTYo=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/K6xGObnL27BQpd-AFzYvpu_0Hz8KsxY_y64oFrUs9vEwDSsDumuqKBwR7G3pMibNT2MNNTYo=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Deep Pocket Monster",
+          "description": "A Pokémon channel where every video is worth watching. The best challenges and the most fun you’ll find. Don’t miss out, and you might even win something too. For business stuff, please reach out to business@deeppocketmonster.com"
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "454120037",
+        "subscriberCount": "2460000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "376"
+      }
+    }
+  ]
+}

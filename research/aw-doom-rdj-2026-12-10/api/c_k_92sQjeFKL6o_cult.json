@@ -1,0 +1,45 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "U8pLf5jd8g0itlqzWk_DqP4-dqk",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 20
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "7lpFPMm2QrZXkZUuan1yulqJTVY",
+      "id": "Ugy6dwilhY8YhhBkivJ4AaABAg",
+      "snippet": {
+        "channelId": "UCa6vGFO9ty8v5KZJXQxdhaw",
+        "videoId": "92sQjeFKL6o",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "p5b4SN6J5h-sHjb_VjxZ-7x5CXA",
+          "id": "Ugy6dwilhY8YhhBkivJ4AaABAg",
+          "snippet": {
+            "channelId": "UCa6vGFO9ty8v5KZJXQxdhaw",
+            "videoId": "92sQjeFKL6o",
+            "textDisplay": "“Indoctrinated in to a cult”… weird that Jimmy says that. Definitely wasn’t joking around",
+            "textOriginal": "“Indoctrinated in to a cult”… weird that Jimmy says that. Definitely wasn’t joking around",
+            "authorDisplayName": "@ziyamc4847",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l9VvTLSnjQOxqAm2xKzuVQRuTJzIjtlxCQNBU0na-hLaQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@ziyamc4847",
+            "authorChannelId": {
+              "value": "UC9hIDO2g2_3q7R05Hlpmfnw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 0,
+            "publishedAt": "2022-11-13T16:03:03Z",
+            "updatedAt": "2022-11-13T16:03:03Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    }
+  ]
+}
+

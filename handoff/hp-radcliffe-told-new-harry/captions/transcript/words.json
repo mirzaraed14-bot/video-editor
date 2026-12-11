@@ -1,0 +1,773 @@
+{
+ "_about": "timeline seconds; wav2vec2 forced alignment per piece on renders/dialogue.wav (captions/words_gff.py)",
+ "clips": [
+  {
+   "duration": 23.5167,
+   "words": [
+    {
+     "w": "Daniel",
+     "start": 0.04,
+     "end": 0.301,
+     "score": 0.72,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "Radcliffe",
+     "start": 0.321,
+     "end": 0.602,
+     "score": 0.35,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "sent",
+     "start": 0.622,
+     "end": 0.783,
+     "score": 0.98,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "me",
+     "start": 0.823,
+     "end": 0.904,
+     "score": 0.85,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "a",
+     "start": 0.944,
+     "end": 0.964,
+     "score": 0.99,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "letter",
+     "start": 1.004,
+     "end": 1.245,
+     "score": 0.85,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "when",
+     "start": 1.285,
+     "end": 1.406,
+     "score": 0.89,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "I",
+     "start": 1.426,
+     "end": 1.466,
+     "score": 0.5,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "was",
+     "start": 1.506,
+     "end": 1.586,
+     "score": 0.93,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "first",
+     "start": 1.627,
+     "end": 2.269,
+     "score": 0.67,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "cast",
+     "start": 2.45,
+     "end": 2.932,
+     "score": 0.87,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "and",
+     "start": 3.092,
+     "end": 3.173,
+     "score": 0.93,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "then",
+     "start": 3.193,
+     "end": 3.333,
+     "score": 0.85,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "had",
+     "start": 3.373,
+     "end": 3.534,
+     "score": 0.56,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "a",
+     "start": 3.574,
+     "end": 3.635,
+     "score": 0.7,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "sort",
+     "start": 3.655,
+     "end": 3.775,
+     "score": 0.43,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "of",
+     "start": 3.815,
+     "end": 3.896,
+     "score": 0.42,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "bit",
+     "start": 3.916,
+     "end": 3.996,
+     "score": 0.47,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "of",
+     "start": 4.036,
+     "end": 4.096,
+     "score": 0.17,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "back",
+     "start": 4.137,
+     "end": 4.277,
+     "score": 0.92,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "and",
+     "start": 4.317,
+     "end": 4.398,
+     "score": 0.9,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "forth",
+     "start": 4.418,
+     "end": 4.618,
+     "score": 0.87,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "since",
+     "start": 4.639,
+     "end": 4.799,
+     "score": 0.51,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "then",
+     "start": 4.819,
+     "end": 4.96,
+     "score": 0.66,
+     "piece": "a0+a1"
+    },
+    {
+     "w": "I'm",
+     "start": 5.04,
+     "end": 5.161,
+     "score": 0.46,
+     "piece": "a2+a3"
+    },
+    {
+     "w": "really",
+     "start": 5.241,
+     "end": 5.502,
+     "score": 0.79,
+     "piece": "a2+a3"
+    },
+    {
+     "w": "truly",
+     "start": 5.603,
+     "end": 5.884,
+     "score": 0.82,
+     "piece": "a2+a3"
+    },
+    {
+     "w": "in",
+     "start": 5.904,
+     "end": 5.965,
+     "score": 0.75,
+     "piece": "a2+a3"
+    },
+    {
+     "w": "the",
+     "start": 6.005,
+     "end": 6.065,
+     "score": 1.0,
+     "piece": "a2+a3"
+    },
+    {
+     "w": "business",
+     "start": 6.085,
+     "end": 6.387,
+     "score": 0.9,
+     "piece": "a2+a3"
+    },
+    {
+     "w": "of",
+     "start": 6.427,
+     "end": 6.487,
+     "score": 0.75,
+     "piece": "a2+a3"
+    },
+    {
+     "w": "not",
+     "start": 6.567,
+     "end": 6.728,
+     "score": 0.94,
+     "piece": "a2+a3"
+    },
+    {
+     "w": "giving",
+     "start": 6.748,
+     "end": 6.969,
+     "score": 0.92,
+     "piece": "a2+a3"
+    },
+    {
+     "w": "Dominic",
+     "start": 6.989,
+     "end": 7.371,
+     "score": 0.89,
+     "piece": "a2+a3"
+    },
+    {
+     "w": "advice",
+     "start": 7.411,
+     "end": 7.713,
+     "score": 1.0,
+     "piece": "a2+a3"
+    },
+    {
+     "w": "because",
+     "start": 7.833,
+     "end": 7.974,
+     "score": 0.46,
+     "piece": "a4+a5"
+    },
+    {
+     "w": "then",
+     "start": 7.994,
+     "end": 8.094,
+     "score": 1.0,
+     "piece": "a4+a5"
+    },
+    {
+     "w": "if",
+     "start": 8.154,
+     "end": 8.194,
+     "score": 1.0,
+     "piece": "a4+a5"
+    },
+    {
+     "w": "I",
+     "start": 8.255,
+     "end": 8.335,
+     "score": 1.0,
+     "piece": "a4+a5"
+    },
+    {
+     "w": "say",
+     "start": 8.375,
+     "end": 8.495,
+     "score": 0.73,
+     "piece": "a4+a5"
+    },
+    {
+     "w": "something",
+     "start": 8.536,
+     "end": 8.797,
+     "score": 0.88,
+     "piece": "a4+a5"
+    },
+    {
+     "w": "to",
+     "start": 8.837,
+     "end": 8.917,
+     "score": 0.59,
+     "piece": "a4+a5"
+    },
+    {
+     "w": "you",
+     "start": 8.937,
+     "end": 9.218,
+     "score": 0.72,
+     "piece": "a4+a5"
+    },
+    {
+     "w": "then",
+     "start": 9.399,
+     "end": 9.56,
+     "score": 0.89,
+     "piece": "a4+a5"
+    },
+    {
+     "w": "the",
+     "start": 9.62,
+     "end": 9.7,
+     "score": 0.83,
+     "piece": "a4+a5"
+    },
+    {
+     "w": "next",
+     "start": 9.74,
+     "end": 9.901,
+     "score": 0.77,
+     "piece": "a4+a5"
+    },
+    {
+     "w": "interview",
+     "start": 9.961,
+     "end": 10.262,
+     "score": 1.0,
+     "piece": "a4+a5"
+    },
+    {
+     "w": "people",
+     "start": 10.282,
+     "end": 10.483,
+     "score": 0.9,
+     "piece": "a4+a5"
+    },
+    {
+     "w": "have",
+     "start": 10.523,
+     "end": 10.624,
+     "score": 1.0,
+     "piece": "a4+a5"
+    },
+    {
+     "w": "with",
+     "start": 10.664,
+     "end": 10.744,
+     "score": 1.0,
+     "piece": "a4+a5"
+    },
+    {
+     "w": "him",
+     "start": 10.764,
+     "end": 10.864,
+     "score": 0.63,
+     "piece": "a4+a5"
+    },
+    {
+     "w": "they'll",
+     "start": 10.884,
+     "end": 11.025,
+     "score": 0.43,
+     "piece": "a4+a5"
+    },
+    {
+     "w": "be",
+     "start": 11.045,
+     "end": 11.085,
+     "score": 0.0,
+     "piece": "a4+a5"
+    },
+    {
+     "w": "like",
+     "start": 11.105,
+     "end": 11.186,
+     "score": 0.0,
+     "piece": "a4+a5"
+    },
+    {
+     "w": "oh",
+     "start": 11.326,
+     "end": 11.366,
+     "score": 0.0,
+     "piece": "a4+a5"
+    },
+    {
+     "w": "and",
+     "start": 11.528,
+     "end": 11.608,
+     "score": 0.47,
+     "piece": "a6+a7+a8"
+    },
+    {
+     "w": "Dan",
+     "start": 11.628,
+     "end": 11.849,
+     "score": 0.81,
+     "piece": "a6+a7+a8"
+    },
+    {
+     "w": "said",
+     "start": 11.869,
+     "end": 12.009,
+     "score": 0.8,
+     "piece": "a6+a7+a8"
+    },
+    {
+     "w": "you",
+     "start": 12.029,
+     "end": 12.11,
+     "score": 1.0,
+     "piece": "a6+a7+a8"
+    },
+    {
+     "w": "should",
+     "start": 12.15,
+     "end": 12.29,
+     "score": 0.98,
+     "piece": "a6+a7+a8"
+    },
+    {
+     "w": "do",
+     "start": 12.33,
+     "end": 12.411,
+     "score": 0.55,
+     "piece": "a6+a7+a8"
+    },
+    {
+     "w": "this",
+     "start": 12.471,
+     "end": 12.631,
+     "score": 0.91,
+     "piece": "a6+a7+a8"
+    },
+    {
+     "w": "And",
+     "start": 12.692,
+     "end": 12.752,
+     "score": 0.19,
+     "piece": "a6+a7+a8"
+    },
+    {
+     "w": "I'm",
+     "start": 12.772,
+     "end": 12.832,
+     "score": 0.03,
+     "piece": "a6+a7+a8"
+    },
+    {
+     "w": "like",
+     "start": 12.852,
+     "end": 12.993,
+     "score": 0.23,
+     "piece": "a6+a7+a8"
+    },
+    {
+     "w": "I",
+     "start": 13.013,
+     "end": 13.053,
+     "score": 0.49,
+     "piece": "a6+a7+a8"
+    },
+    {
+     "w": "don't",
+     "start": 13.093,
+     "end": 13.254,
+     "score": 0.8,
+     "piece": "a6+a7+a8"
+    },
+    {
+     "w": "want",
+     "start": 13.274,
+     "end": 13.354,
+     "score": 0.01,
+     "piece": "a6+a7+a8"
+    },
+    {
+     "w": "to",
+     "start": 13.374,
+     "end": 13.414,
+     "score": 0.0,
+     "piece": "a6+a7+a8"
+    },
+    {
+     "w": "haunt",
+     "start": 13.434,
+     "end": 13.715,
+     "score": 0.84,
+     "piece": "a6+a7+a8"
+    },
+    {
+     "w": "this",
+     "start": 13.776,
+     "end": 13.916,
+     "score": 0.77,
+     "piece": "a6+a7+a8"
+    },
+    {
+     "w": "poor",
+     "start": 14.217,
+     "end": 14.538,
+     "score": 0.91,
+     "piece": "a6+a7+a8"
+    },
+    {
+     "w": "child",
+     "start": 14.679,
+     "end": 15.1,
+     "score": 0.76,
+     "piece": "a6+a7+a8"
+    },
+    {
+     "w": "from",
+     "start": 15.241,
+     "end": 15.461,
+     "score": 0.82,
+     "piece": "a6+a7+a8"
+    },
+    {
+     "w": "interviews",
+     "start": 15.642,
+     "end": 16.003,
+     "score": 0.92,
+     "piece": "a6+a7+a8"
+    },
+    {
+     "w": "But",
+     "start": 16.163,
+     "end": 16.324,
+     "score": 0.75,
+     "piece": "a9+a10"
+    },
+    {
+     "w": "he",
+     "start": 16.344,
+     "end": 16.445,
+     "score": 0.55,
+     "piece": "a9+a10"
+    },
+    {
+     "w": "just",
+     "start": 16.465,
+     "end": 16.585,
+     "score": 0.45,
+     "piece": "a9+a10"
+    },
+    {
+     "w": "sort",
+     "start": 16.605,
+     "end": 16.706,
+     "score": 0.23,
+     "piece": "a9+a10"
+    },
+    {
+     "w": "of",
+     "start": 16.726,
+     "end": 16.766,
+     "score": 0.0,
+     "piece": "a9+a10"
+    },
+    {
+     "w": "said",
+     "start": 16.786,
+     "end": 16.947,
+     "score": 0.44,
+     "piece": "a9+a10"
+    },
+    {
+     "w": "to",
+     "start": 16.967,
+     "end": 17.047,
+     "score": 0.72,
+     "piece": "a9+a10"
+    },
+    {
+     "w": "have",
+     "start": 17.088,
+     "end": 17.228,
+     "score": 0.74,
+     "piece": "a9+a10"
+    },
+    {
+     "w": "fun",
+     "start": 17.309,
+     "end": 17.55,
+     "score": 0.91,
+     "piece": "a9+a10"
+    },
+    {
+     "w": "and",
+     "start": 17.61,
+     "end": 17.73,
+     "score": 0.74,
+     "piece": "a9+a10"
+    },
+    {
+     "w": "enjoy",
+     "start": 17.972,
+     "end": 18.353,
+     "score": 0.91,
+     "piece": "a9+a10"
+    },
+    {
+     "w": "it",
+     "start": 18.434,
+     "end": 18.494,
+     "score": 0.76,
+     "piece": "a9+a10"
+    },
+    {
+     "w": "and",
+     "start": 18.554,
+     "end": 18.635,
+     "score": 0.49,
+     "piece": "a9+a10"
+    },
+    {
+     "w": "like",
+     "start": 18.655,
+     "end": 18.815,
+     "score": 0.98,
+     "piece": "a9+a10"
+    },
+    {
+     "w": "make",
+     "start": 19.057,
+     "end": 19.199,
+     "score": 0.8,
+     "piece": "a11"
+    },
+    {
+     "w": "friends",
+     "start": 19.259,
+     "end": 19.904,
+     "score": 0.7,
+     "piece": "a11"
+    },
+    {
+     "w": "and",
+     "start": 19.985,
+     "end": 20.167,
+     "score": 0.74,
+     "piece": "a11"
+    },
+    {
+     "w": "be",
+     "start": 20.51,
+     "end": 20.59,
+     "score": 0.84,
+     "piece": "a11"
+    },
+    {
+     "w": "nice",
+     "start": 20.61,
+     "end": 20.752,
+     "score": 0.97,
+     "piece": "a11"
+    },
+    {
+     "w": "to",
+     "start": 20.772,
+     "end": 20.812,
+     "score": 0.01,
+     "piece": "a11"
+    },
+    {
+     "w": "the",
+     "start": 20.832,
+     "end": 20.913,
+     "score": 0.97,
+     "piece": "a11"
+    },
+    {
+     "w": "crew",
+     "start": 20.973,
+     "end": 21.236,
+     "score": 0.61,
+     "piece": "a11"
+    },
+    {
+     "w": "because",
+     "start": 21.276,
+     "end": 21.498,
+     "score": 0.2,
+     "piece": "a11"
+    },
+    {
+     "w": "they're",
+     "start": 21.518,
+     "end": 21.679,
+     "score": 0.5,
+     "piece": "a11"
+    },
+    {
+     "w": "people",
+     "start": 21.84,
+     "end": 22.042,
+     "score": 0.65,
+     "piece": "a12"
+    },
+    {
+     "w": "that",
+     "start": 22.062,
+     "end": 22.163,
+     "score": 0.7,
+     "piece": "a12"
+    },
+    {
+     "w": "you'll",
+     "start": 22.183,
+     "end": 22.304,
+     "score": 0.28,
+     "piece": "a12"
+    },
+    {
+     "w": "spend",
+     "start": 22.324,
+     "end": 22.626,
+     "score": 0.9,
+     "piece": "a12"
+    },
+    {
+     "w": "so",
+     "start": 22.767,
+     "end": 22.888,
+     "score": 0.85,
+     "piece": "a12"
+    },
+    {
+     "w": "much",
+     "start": 22.908,
+     "end": 23.069,
+     "score": 0.85,
+     "piece": "a12"
+    },
+    {
+     "w": "of",
+     "start": 23.089,
+     "end": 23.13,
+     "score": 0.04,
+     "piece": "a12"
+    },
+    {
+     "w": "your",
+     "start": 23.15,
+     "end": 23.271,
+     "score": 0.57,
+     "piece": "a12"
+    },
+    {
+     "w": "life",
+     "start": 23.311,
+     "end": 23.472,
+     "score": 0.99,
+     "piece": "a12"
+    },
+    {
+     "w": "with",
+     "start": 23.492,
+     "end": 23.573,
+     "score": 0.07,
+     "piece": "a12"
+    }
+   ]
+  }
+ ]
+}

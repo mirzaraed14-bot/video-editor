@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "spacogyje2EiBp1ay2LK-UVKQF0",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "cds1Nm37ACUq885OkC4AI72F_gI",
+      "id": "UCNNdYhLEd4aAivW_V9GNOMQ",
+      "snippet": {
+        "title": "Dantic",
+        "description": "Trying to make good youtube videos :)\n\n",
+        "customUrl": "@danticyt",
+        "publishedAt": "2021-10-11T00:57:32.821345Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/7TdvyQjocZNF11vCmvMXPO-5jCx4ICU6bzLQM0o63uNVtpJ5qnqYF42Qb7uOB9cFdkS7AayWvg=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/7TdvyQjocZNF11vCmvMXPO-5jCx4ICU6bzLQM0o63uNVtpJ5qnqYF42Qb7uOB9cFdkS7AayWvg=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/7TdvyQjocZNF11vCmvMXPO-5jCx4ICU6bzLQM0o63uNVtpJ5qnqYF42Qb7uOB9cFdkS7AayWvg=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Dantic",
+          "description": "Trying to make good youtube videos :)\n\n"
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "591350988",
+        "subscriberCount": "3680000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "89"
+      }
+    }
+  ]
+}

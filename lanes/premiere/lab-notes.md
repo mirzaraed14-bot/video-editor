@@ -1592,3 +1592,25 @@ Always check the EDL bash can actually see before re-splicing.
 
 ## 8 Dec 2026 (Afterhours 51 gta6-online-40-leak, a fix round after the build was delivered)
 - **An idle gap is not consent once he is IN our sequence.** A fix placement (drive51 items) waited 20 min for idle. He had switched to our GTA 51 sequence and was cutting it (V1 254 -> 252 pieces, 11.1 s shorter), and the 25 s gap came while it was his active sequence. The script then overwrote V6 at PLAN times on his shifted timeline, covering four spots of his edit. Guard before EVERY write: if his active sequence is ours, refuse (he is reviewing; only his explicit go). Also check that our sequence's track counts and end still match the last readback; any difference means his hand is on it. Reading the active sequence only to restore it afterwards is not enough. A job-local HOLD file stops a job's writes without touching the shared PREMIERE-PAUSE flag. Repair from a full readback: rebuild his expected V6 from his V1 (pieces matched by source in-point), and the difference against the current V6 gives every overwritten span with its in-point (projects/gta6-online-40-leak/premiere/damage_r3.txt).
+
+## 10 Dec 2026 (AW hp-newharry-raw-build, 29.97 mezzanines into a 60 fps sequence; logged by the AW hub)
+- **Premiere floors a requested in-point TWICE: first to the SOURCE frame grid, then to the 60 fps sequence grid.** A request at the planned 60 fps tick landed C2 33 ms and C3 17 ms early on 29.97 mezzanines (measured 3/3, `projects/hp-radcliffe-told-new-harry/premiere/READBACK_v1_fail.md`).
+  - A 60 fps tick is reachable only if some source frame k has `floor(k * frame_dur * 60) == tick`. Some ticks are unreachable (7.3167 s on a 29.97 file): pick a neighbouring in-point in the same pause.
+  - **Fix:** request the source frame's own time, `k * frame_dur`, plus the jsx nudge that keeps it inside frame k. Code: `request_for()` in `projects/hp-radcliffe-told-new-harry/analysis/plan_cut.py`.
+  - Read every in-point back against the plan, at any source rate that isn't 60 (29.97, 23.976 or 25).
+- **A reboot leaves Premiere with no project, and a build never opens one.** The watcher in `run_window.log` polled the window title for the live project and placed once he opened ABW11 and had been idle 150 s. His playhead and active sequence read back identical.
+
+## 10 Dec 2026 (AW rdj-doom-raw-build, a word-for-word reel replica from a 1080p podcast re-upload; logged by the AW hub)
+- **Face-crop pick: by score, then size.** YuNet scored a large 0.7 "face" on a leaf print plus mic, bigger than the real 0.9 face. A largest-box pick (the Radcliffe planner's) crops half the face off.
+  - Small faces in a wide two-shot score 0.6-0.9, so a 0.7 threshold drops them.
+- **Forked kit guard mismatch:** `run_window.py` looked for `var PROJ = ` while `build_place.py` writes `var PROJ=`, which would have stopped the build. Fixed only in `projects/rdj-explains-doom-to-gwyneth/`: match both forms when forking the kit.
+- **Don't pipe a generator step through `head` inside an `&&` chain.** It hid the step's failure, and the next step built on stale marks. Check that the outputs agree before every Premiere window.
+- **On gated podcast audio (pauses around -82 dB),** the "edge within 3 dB of the nearest pause" rule adds about 2 s against a reference reel's pace. Measure the edge against the reel's own rhythm when the brief is a replica.
+- **Reel replicas:** correlate the reference reel's own audio at each join. ET fades its joins, which shows where its edit really sits (`analysis/p12_et.py`). Word-level correlation mapped all 19 ET pieces onto the full episode (ASR 129/129 words).
+- **A ~2 Mbit/s 1080p re-upload is soft on wide shots once cropped to 9:16** (~1.78x). Close shots are clean. Crop only close shots; give wide shots the letterbox at 1:1.
+
+## 2026-12-11 · mj-daughter-refused-moonwalk (ABW12, a new empty project of his)
+- **A raw cut in a project with no "Sequence 02" template:** make the sequence from your own exact 1080x1920 60.000 fps, 48 kHz helper clip with `createNewSequenceFromClips`, empty it, then place. Worked first time: non-drop 60, 48 kHz, V3/A3, his "Sequence 01" and playhead restored identical. Scripts: `projects/mj-daughter-refused-moonwalk/premiere/create_from_clip.jsx` + `run_window.py --run-new`.
+- **A `--download-sections` pull can have its picture ~2 frames ahead of its sound** (Josh Peck `UFk3e5_hI2o_moon.mkv`). Measure lip sync on every sectioned pull before building the mezzanine; fixed there by delaying the picture 2 frames (`seq_src/mjd_jp_v2.mov`). Not yet confirmed by his eye.
+- **Research word times can be off by up to 0.3 s:** 6 of the approved in/out points would have clipped or added a word. Re-measure every edge on the mezzanine, never place the research numbers as they are.
+- **ffmpeg `filter_complex` with `atrim` dropped the audio on one mezzanine:** check that every mezzanine has an audio stream with the expected length before placing.

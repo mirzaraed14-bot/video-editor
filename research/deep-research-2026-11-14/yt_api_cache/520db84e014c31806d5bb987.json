@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "vmisU-vAK-8jaY2wiqRVY_nbTck",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "IBO0ngnLu6MyLPhleYQ4pMKq1Sc",
+      "id": "UCyoW_EfdNy0Z3FudNgeEqdA",
+      "snippet": {
+        "title": "RoyalPear",
+        "description": "use code pear in the fortnite item shop\n\nbusiness inquiries ► RoyalPear@clickmedia.group\n#epicpartner  \n",
+        "customUrl": "@royalpear",
+        "publishedAt": "2021-12-09T03:27:51.928755Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/_ECqGx_vocdx9t0N9t2nd99ruqSRpt1v7IjWNwZL6jTMmxO6GPG2joljnjiMxvOmyXxitiV9=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/_ECqGx_vocdx9t0N9t2nd99ruqSRpt1v7IjWNwZL6jTMmxO6GPG2joljnjiMxvOmyXxitiV9=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/_ECqGx_vocdx9t0N9t2nd99ruqSRpt1v7IjWNwZL6jTMmxO6GPG2joljnjiMxvOmyXxitiV9=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "RoyalPear",
+          "description": "use code pear in the fortnite item shop\n\nbusiness inquiries ► RoyalPear@clickmedia.group\n#epicpartner  \n"
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "3990087075",
+        "subscriberCount": "6800000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "801"
+      }
+    }
+  ]
+}

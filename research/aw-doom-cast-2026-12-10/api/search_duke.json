@@ -1,0 +1,100 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "9yElOkcJPyGDlLs_WVrX8vqtmNU",
+  "regionCode": "PK",
+  "pageInfo": {
+    "totalResults": 2,
+    "resultsPerPage": 2
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "zqL83obV2Xijwm0ZHgBfJCAkhok",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "kdCJxuulTAc"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-08T12:00:10Z",
+        "channelId": "UCVzonzRJXKA-Pk_vfEBIFTg",
+        "title": "Learned Green Magic &amp; Forgot His Own Brother 🤦\u200d♂️🟢 | Avengers: Doomsday Meme",
+        "description": "\"Hara Jadoo sikh ke bhai ko vul geya\" Learned Green Magic & Forgot His Own Brother \u200d♂️   | Avengers: Doomsday Meme A ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/kdCJxuulTAc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/kdCJxuulTAc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/kdCJxuulTAc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/kdCJxuulTAc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/kdCJxuulTAc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "MARVEL MEMEVERSE",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-08T12:00:10Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "-UGLWrG0nbpJ2QQuBCAd-_5Sm5o",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "z6I6EzdQAl8"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-09T19:52:31Z",
+        "channelId": "UCactG4N8DudonodMujJODJA",
+        "title": "Doctor Doom Should Win Avengers: Doomsday (Here&#39;s Why He Won&#39;t)",
+        "description": "On paper, Doctor Doom should demolish every team in Avengers: Doomsday. The only thing saving the heroes is plot armor.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/z6I6EzdQAl8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/z6I6EzdQAl8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/z6I6EzdQAl8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/z6I6EzdQAl8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/z6I6EzdQAl8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "FetchTheSource",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-09T19:52:31Z"
+      }
+    }
+  ]
+}
+

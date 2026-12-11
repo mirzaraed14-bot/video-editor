@@ -1,0 +1,48 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "wHqs1vtUxAFC5CuD3GdOdp9lvfw",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "jPYteDeWdLGBUuQWpxgqlgILpC4",
+      "id": "UCDiS_5SMI3KcpBgOHEOP_Gg",
+      "snippet": {
+        "title": "Radstads",
+        "description": "Professional Shortform content Strategist for ludwig, the yard, offbrand, and more!\n\n7 billion+ views lifetime\n\nEmail or DM me on twitter/insta for any and all business and consulting inquiries\n",
+        "customUrl": "@radstad",
+        "publishedAt": "2010-03-06T22:38:40Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/QT4L66nlCLMs4HOnv4ce8eSxYZQp5mGkt_XdQ2u1SejyXh99c7BrfLHxziTySMgghTWGvdTx=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/QT4L66nlCLMs4HOnv4ce8eSxYZQp5mGkt_XdQ2u1SejyXh99c7BrfLHxziTySMgghTWGvdTx=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/QT4L66nlCLMs4HOnv4ce8eSxYZQp5mGkt_XdQ2u1SejyXh99c7BrfLHxziTySMgghTWGvdTx=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Radstads",
+          "description": "Professional Shortform content Strategist for ludwig, the yard, offbrand, and more!\n\n7 billion+ views lifetime\n\nEmail or DM me on twitter/insta for any and all business and consulting inquiries\n"
+        }
+      },
+      "statistics": {
+        "viewCount": "594576",
+        "subscriberCount": "3100",
+        "hiddenSubscriberCount": false,
+        "videoCount": "71"
+      }
+    }
+  ]
+}

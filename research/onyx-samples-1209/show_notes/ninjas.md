@@ -30,9 +30,10 @@
 
 **Speakers:** they come from their Short's picture: the camo-cap host is on camera for the story lines, and the woman for "oh my gosh".
 - Pitch can't split the two men (both 105-135 Hz).
-- The last line (180 Hz) is probably the woman.
-- "open AI had no idea" (155 Hz) is probably the camo-cap host.
-- Picture sections queued (`pics.tsv`, ep 41:10-42:15, 42:45-43:05, 44:00-44:20).
+- **Picture check done 12-10** (episode sections 41:10-42:15, 42:45-43:05, 44:00-44:20):
+  - The camo-cap host is on camera and talking for the hook, "open AI had no idea" and "they cheat the system". Their Short covers "had no idea" with stock AI visuals, so the episode picture is the evidence (155 Hz is high for him, so that line is "on camera", not lip-proved).
+  - The woman is on camera at the start and end of the B ending line (180 Hz).
+  - Four people are on camera in this episode: the camo-cap host, the man in tinted glasses, the long-haired man in black, and the woman.
 
 **Names:** the NOTES table lists Josh Hooper and Andy DeNoon, but which name is which face is unverified. So no name labels, only NINJAS ARE BUTTERFLIES, EP. 220.
 
@@ -55,8 +56,10 @@
   - Cut his "I don't know," (it sounded unsure of the facts) and "you know,".
   - Her "we're irrelevant, you're just in the way" read as a tangent in an unintroduced voice, and could read as doom-mongering, so it moves to B.
 
+**Cold read 12-10 (Sonnet, the final text): A 5.5/10.** Applied: 'oh my gosh' cut (an unintroduced voice), and the 'need help' card comes up before the first-person line. Re-read: A 6/10, beat 3 flagged again, so 'But it was like an impossible task' is cut and its fact moves to the button card ('a thousand different bots ... But they all had a central library' now contrasts). Not applied: moving the 'cheat' button before 'had no idea' (their condition is 'make us look smart', and the cheat insight is the smart part).
+
 **Stranger read 2: A 6/10, B 5/10.** A's ending ("they cheat the system") lands as the payoff to "impossible task". Two cards changed: "OPENAI ONLY NOTICED A WEEK LATER", which squares with "had no idea", and "THEIR REAL GOAL: TRICK THE AUTOMATED SCORER" (METR's words), because "the grader" was never explained.
 
 **Variants:**
-- **A (main, about 35 s):** below.
+- **A (main, about 35 s):** below (12-10: 'oh my gosh' cut, about 34.7 s).
 - **B (about 45 s):** A plus her ending: "the camp that was like AI is the death of humanity ... it's going to be we're irrelevant, you're just in the way".

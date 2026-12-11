@@ -40,7 +40,7 @@
 - [Every video better than the last](feedback-every-video-better-than-last.md) — BRIEF says what is better; floor 5 % + the FX catalog first
 - [No C-drive exports](feedback-no-c-drive-exports.md) — never put videos on C; export copies go to X:\Claude Projects\Exports\ (VE_EXPORT_DIR)
 - [Shutdown after an overnight job](feedback-shutdown-after-overnight-job.md) — finish, save, quit Premiere, then shutdown /s /t 300
-- [Sequencing before the edit](feedback-sequencing-before-edit.md) — research incl. Instagram → sequence text → his OK → build
+- [Sequence text FIRST in every pitch](feedback-sequencing-before-edit.md) — every pitch opens with the word-for-word cut list, then the rest; his OK → build (10 Dec, set in stone)
 - [Google Drive = G:](reference-google-drive.md) — Drive for desktop mounts as G:\My Drive; upload = copy there; nearly full
 - [Viral pick bar](feedback-viral-pick-bar.md) — a moment ends in a usable lesson or reversed belief (VIRAL-BAR.md)
 - [Model roles: Fable advises, Opus judges, Sonnet executes](feedback-use-fable-allowance.md) — NO Fable agents; research = Opus + Fable advisor; edits = a NEW Sonnet session on his edit prompt (11-30); a Fable SESSION only when he names it (12-05); check `advisorModel`
@@ -130,7 +130,7 @@
 - [Winner = 500K+](feedback-winner-500k.md) — a Short under 500K is not a winner; pattern reads learn only from 500K+
 - [Replicate winners](feedback-replicate-winners.md) — tear a 500K+ winner down, then same arc / same topic new bits / new two-person arc
 - [Clean the hiss in samples](feedback-clean-hiss-in-samples.md) — denoise the voice (fixed-profile, zero lag), measure the final gap floor; never afftdn
-- [Onyx S7: review video only](feedback-onyx-s7-review-first.md) — first email = review link only; sample with music goes later if they ask (11-28)
+- [Onyx S7: review video only](feedback-onyx-s7-review-first.md) — first email = review link only; after their yes, send the Short with music unasked, casual "my bad, I forgot" (12-11)
 - [Paris face footage OK](feedback-paris-face-footage-ok.md) — Affan wants Paris at 14 SEEN saying her lines; audio-only is the fallback; never end a line before its last word (29 Nov)
 - [Numbers from files only](feedback-numbers-from-files-only.md) — every figure in a brief/chip/report is copied from a named file; Scott "50K average" was invented (11-30)
 - [Criteria aren't bulletproof](feedback-criteria-not-bulletproof.md) — never kill an idea only for failing our gates; rank by outside viral proof, gates = notes (11-30)
@@ -145,4 +145,5 @@
 - [AW Shorts SOP](feedback-aw-shorts-sop.md) — 9 Dec: 7 mandatory rules (SOP.md): 2+ voices, no source 80 %+, HD on camera, unique description, 5/2 niche, spoken open/end, pitch format
 - [Gmail connector wraps links](reference-gmail-connector-wraps-links.md) — links typed into connector drafts save as unsigned google.com/url "Redirect Notice"; retype in Gmail web, check FULL_CONTENT (12-08)
 - [Broken premise = a stop](feedback-premise-conflict-is-a-stop.md) — GTA 51: his main claim vs its own source → his call BEFORE delivery, never a delivery-note item (12-09)
-- [Afterhours faceless Shorts](project-afterhours-faceless-shorts.md) — 9 Dec: AW-system faceless GTA 6 Shorts on Afterhours; own logs in presets/youtube-shorts/afterhours-faceless/
+- [Afterhours faceless Shorts](project-afterhours-faceless-shorts.md) — 9 Dec: AW-system faceless GTA 6 Shorts on Afterhours; own logs in presets/youtube-shorts/afterhours-faceless/; style approved 10 Dec, keep it going
+- [Rules only from viral Shorts](feedback-rules-only-from-viral-shorts.md) — never turn his pitch notes into a rule; rules need 500K+ evidence, and he decides (12-11)

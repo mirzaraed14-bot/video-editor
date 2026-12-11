@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "--jqYziWROlszVfN4A_JIgKxHVo",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "FnUbye8Vo8SEQyu9soQwRMhXuxw",
+      "id": "UCLr9nHPNpj7U3096nEo8Qfg",
+      "snippet": {
+        "title": "Max Maher",
+        "description": "\n",
+        "customUrl": "@maxmaher",
+        "publishedAt": "2019-01-27T16:38:53Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/BQQHtq8pBnMYg2C8XfjdhVRmXLngGuNIhE5KHiNJqNjN_Cp4GwO3WbRBHvtmJB0hOhCYXGq4cWg=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/BQQHtq8pBnMYg2C8XfjdhVRmXLngGuNIhE5KHiNJqNjN_Cp4GwO3WbRBHvtmJB0hOhCYXGq4cWg=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/BQQHtq8pBnMYg2C8XfjdhVRmXLngGuNIhE5KHiNJqNjN_Cp4GwO3WbRBHvtmJB0hOhCYXGq4cWg=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Max Maher",
+          "description": "\n"
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "77476857",
+        "subscriberCount": "979000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "1157"
+      }
+    }
+  ]
+}

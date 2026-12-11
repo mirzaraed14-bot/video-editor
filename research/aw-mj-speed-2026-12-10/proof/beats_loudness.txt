@@ -1,0 +1,21 @@
+# Per-beat EBU R128 (measured 21:12, 10 Dec). Labels are the v0.2 beat names. Map to VERDICT v0.4 beats:
+#   JP1 = beat 1 (measured over the uncut 5.34 s, incl. the 0.75 s pause now cut), JP3 = beat 2, JP4 = beat 3,
+#   CHD5 = beat 4 (3791.40, 6.25 s), CHD6 = beat 5 (the whole 3770.76-3785.80 span incl. the cut parts), CHDcooper = Cooper's question (not in the Short).
+== JP1 ss 34.14 t 5.34
+    I:         -17.8 LUFS
+    Peak:       -6.7 dBFS
+== JP3 ss 89.66 t 3.04
+    I:         -17.1 LUFS
+    Peak:       -8.6 dBFS
+== JP4 ss 99.10 t 3.92
+    I:         -17.7 LUFS
+    Peak:       -7.7 dBFS
+== CHDcooper ss 3687.64 t 6.85
+    I:         -15.9 LUFS
+    Peak:       -3.0 dBFS
+== CHD6 ss 3770.76 t 15.04
+    I:         -16.2 LUFS
+    Peak:       -2.5 dBFS
+== CHD5 ss 3791.40 t 6.25
+    I:         -15.5 LUFS
+    Peak:       -3.5 dBFS

@@ -1,0 +1,50 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "ZC79hPOW5MGx50F4sCmbGwMibGw",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "2AHwtoOI_hT0uMWtRnbG0Wt_vug",
+      "id": "UCGbQJy-531_5vfphay-rChQ",
+      "snippet": {
+        "title": "People",
+        "description": "PEOPLE remains the trusted authority at the center of pop culture. PEOPLE features a unique mix of breaking entertainment news, exclusive photos, video, unparalleled access to the red carpet, celebrities, and in-depth reporting on the most compelling celebrities of our time.\n",
+        "customUrl": "@people",
+        "publishedAt": "2005-11-08T22:35:12Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/bMHXmGrmT__If7T5MtiYTFMeYmhzKY-EbZnuLDHXtk3TbgjhtyvUN4ZUYtyC6VQSrapTQT7YE4c=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/bMHXmGrmT__If7T5MtiYTFMeYmhzKY-EbZnuLDHXtk3TbgjhtyvUN4ZUYtyC6VQSrapTQT7YE4c=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/bMHXmGrmT__If7T5MtiYTFMeYmhzKY-EbZnuLDHXtk3TbgjhtyvUN4ZUYtyC6VQSrapTQT7YE4c=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "People",
+          "description": "PEOPLE remains the trusted authority at the center of pop culture. PEOPLE features a unique mix of breaking entertainment news, exclusive photos, video, unparalleled access to the red carpet, celebrities, and in-depth reporting on the most compelling celebrities of our time.\n"
+        },
+        "country": "US"
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUGbQJy-531_5vfphay-rChQ"
+        }
+      }
+    }
+  ]
+}
+

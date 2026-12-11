@@ -1,6 +1,6 @@
 # Onyx samples 2026-12-09: the text sequences for Affan's OK (7 yeses)
 
-▶ STATUS: 2026-12-09 15:51 UTC. BATCH 1 (#1-#4: 100q, Trailblazers, WEAPONIZED, Hyperfixated) is ready for your OK. The words are checked, and two stranger reads plus the advisor have both run. The picture checks for the new beats are still pulling. BATCH 2: #5 Ninjas (Ep 220 section pulling), #6 Sartain (first candidate transcribed, now being searched), #7 Lexis (Isabella Torres episode pulling). Nothing gets built before your OK. Natasha Graziano is out (dormant).
+▶ STATUS: 2026-12-10 16:00 UTC. Batch 1 (#1-#4) is built. BATCH 2: #5 Ninjas A and #7 Lexis A are final (picture check, cold read + re-read applied 12-10) and went to Affan for his OK. Sartain (#6) is his call (source unknown). BATCH 3 (new 12-10): Luis / I'm An Artist (Juelz Santana, Dipset) and Seth Meyers: sources pulling (sources7.tsv). Nothing gets built before his OK.
 
 **How to read this file**
 - Times are in the SOURCE EPISODE (mm:ss.ss). In/out points are WhisperX large-v3 word timings from `research/onyx-samples-1209/<show>/<id>/transcript/words.json`.

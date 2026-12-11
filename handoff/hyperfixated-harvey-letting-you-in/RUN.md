@@ -1,6 +1,7 @@
 # hyperfixated-harvey-letting-you-in: RUN (build log)
 
 ## ▶ STATUS: resume here
+- **2026-12-11: Affan's song (goldenhour) is on.** Exports `hyperfixated-harvey-letting-you-in.*.music.mp4` (samples) + `hyperfixated-harvey-letting-you-in.review-ba.music.mp4`; stems + table in `work/music/`; S7 review email drafted, not sent. Re-run: `kit/song_bed.py projects/_onyx-songs-2026-12-11/plan.json hyperfixated-harvey-letting-you-in/<look> --apply`, then `bash projects/_onyx-songs-2026-12-11/reviews.sh hyperfixated-harvey-letting-you-in <look>`.
 - 2026-12-09 night, Sonnet 5.5 build session. Both looks + the BEFORE/AFTER review are BUILT; Opus cold read and one fix round: see the last section. NOT SENT, no commits.
 - Finals (outputs/): `hyperfixated-harvey-letting-you-in.sample-ig.final.mp4` (Instagram look), `...sample-yt.final.mp4` (YouTube look); review: `review-ba/hyperfixated-harvey-letting-you-in.review-ba.mp4`. Copies (md5 equal): `X:\Claude Projects\Exports\hyperfixated-harvey-letting-you-in.{ig.final,yt.final,review-ba}.mp4` = c6d3b8e2a5e55725f3f2d9eabe7d7087 / 0609ec5321783395c4b5231cc86c4542 / 9e6be8a734d0893e0faa292f023462f9.
 - Rebuild from source (main checkout root, plain `uv run`):

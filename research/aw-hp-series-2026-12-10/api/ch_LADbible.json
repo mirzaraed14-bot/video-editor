@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "OZzKxNJEUvRWxRxYcA-7XSFUC_g",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "c53FS1W3kDiSc1VcAHJNQna3m8o",
+      "id": "UCZpyU2YZa3i2bnrSFrvJ5OA",
+      "snippet": {
+        "title": "LADbible Originals",
+        "description": "The home of LADbible Originals - unfiltered, entertaining short-form content featuring the world’s biggest celebrities. Expect unexpected questions, hilarious challenges, candid moments and exclusive stories you won’t see anywhere else.",
+        "customUrl": "@ladbible",
+        "publishedAt": "2026-08-20T08:51:59.911485Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/FQJZ31YY8pn4GknRwCL5XEy0EJ0cQNaJd_Oy8B7cQ97V_ilcuyQxSLMOXZOpNqzageyLDHmvgQ=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/FQJZ31YY8pn4GknRwCL5XEy0EJ0cQNaJd_Oy8B7cQ97V_ilcuyQxSLMOXZOpNqzageyLDHmvgQ=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/FQJZ31YY8pn4GknRwCL5XEy0EJ0cQNaJd_Oy8B7cQ97V_ilcuyQxSLMOXZOpNqzageyLDHmvgQ=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "LADbible Originals",
+          "description": "The home of LADbible Originals - unfiltered, entertaining short-form content featuring the world’s biggest celebrities. Expect unexpected questions, hilarious challenges, candid moments and exclusive stories you won’t see anywhere else."
+        }
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUZpyU2YZa3i2bnrSFrvJ5OA"
+        }
+      }
+    }
+  ]
+}
+

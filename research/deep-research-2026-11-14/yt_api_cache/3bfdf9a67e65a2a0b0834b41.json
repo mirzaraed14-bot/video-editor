@@ -1,0 +1,48 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "wbL_U8vuA4KRg8z3gBBNUAtFDU8",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "Pe_b1JJZnehS-D-F7T1AOBahax4",
+      "id": "UCVAFKDy2mtPK1BO8SefEMBw",
+      "snippet": {
+        "title": "Sun Tzu",
+        "description": "www.suntzu.com",
+        "customUrl": "@theartofwar",
+        "publishedAt": "2016-05-30T01:56:57Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_kWVgS0Bd7RqOuNDIWDAKTKMPKkye0yA4pAlXr0Vd8_Jw=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_kWVgS0Bd7RqOuNDIWDAKTKMPKkye0yA4pAlXr0Vd8_Jw=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_kWVgS0Bd7RqOuNDIWDAKTKMPKkye0yA4pAlXr0Vd8_Jw=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Sun Tzu",
+          "description": "www.suntzu.com"
+        }
+      },
+      "statistics": {
+        "viewCount": "0",
+        "subscriberCount": "16",
+        "hiddenSubscriberCount": false,
+        "videoCount": "0"
+      }
+    }
+  ]
+}

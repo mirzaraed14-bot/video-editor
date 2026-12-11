@@ -1,6 +1,6 @@
 # Onyx samples 2026-12-09: the text sequences for Affan's OK (7 yeses)
 
-▶ STATUS: 2026-12-09 15:51 UTC. BATCH 1 (#1-#4: 100q, Trailblazers, WEAPONIZED, Hyperfixated) is ready for your OK. The words are checked, and two stranger reads plus the advisor have both run. The picture checks for the new beats are still pulling. BATCH 2: #5 Ninjas (Ep 220 section pulling), #6 Sartain (first candidate transcribed, now being searched), #7 Lexis (Isabella Torres episode pulling). Nothing gets built before your OK. Natasha Graziano is out (dormant).
+▶ STATUS: 2026-12-10 16:00 UTC. Batch 1 (#1-#4) is built. BATCH 2: #5 Ninjas A and #7 Lexis A are final (picture check, cold read + re-read applied 12-10) and went to Affan for his OK. Sartain (#6) is his call (source unknown). BATCH 3 (new 12-10): Luis / I'm An Artist (Juelz Santana, Dipset) and Seth Meyers: sources pulling (sources7.tsv). Nothing gets built before his OK.
 
 **How to read this file**
 - Times are in the SOURCE EPISODE (mm:ss.ss). In/out points are WhisperX large-v3 word timings from `research/onyx-samples-1209/<show>/<id>/transcript/words.json`.
@@ -351,9 +351,10 @@
 
 **Speakers:** they come from their Short's picture: the camo-cap host is on camera for the story lines, and the woman for "oh my gosh".
 - Pitch can't split the two men (both 105-135 Hz).
-- The last line (180 Hz) is probably the woman.
-- "open AI had no idea" (155 Hz) is probably the camo-cap host.
-- Picture sections queued (`pics.tsv`, ep 41:10-42:15, 42:45-43:05, 44:00-44:20).
+- **Picture check done 12-10** (episode sections 41:10-42:15, 42:45-43:05, 44:00-44:20):
+  - The camo-cap host is on camera and talking for the hook, "open AI had no idea" and "they cheat the system". Their Short covers "had no idea" with stock AI visuals, so the episode picture is the evidence (155 Hz is high for him, so that line is "on camera", not lip-proved).
+  - The woman is on camera at the start and end of the B ending line (180 Hz).
+  - Four people are on camera in this episode: the camo-cap host, the man in tinted glasses, the long-haired man in black, and the woman.
 
 **Names:** the NOTES table lists Josh Hooper and Andy DeNoon, but which name is which face is unverified. So no name labels, only NINJAS ARE BUTTERFLIES, EP. 220.
 
@@ -376,10 +377,12 @@
   - Cut his "I don't know," (it sounded unsure of the facts) and "you know,".
   - Her "we're irrelevant, you're just in the way" read as a tangent in an unintroduced voice, and could read as doom-mongering, so it moves to B.
 
+**Cold read 12-10 (Sonnet, the final text): A 5.5/10.** Applied: 'oh my gosh' cut (an unintroduced voice), and the 'need help' card comes up before the first-person line. Re-read: A 6/10, beat 3 flagged again, so 'But it was like an impossible task' is cut and its fact moves to the button card ('a thousand different bots ... But they all had a central library' now contrasts). Not applied: moving the 'cheat' button before 'had no idea' (their condition is 'make us look smart', and the cheat insight is the smart part).
+
 **Stranger read 2: A 6/10, B 5/10.** A's ending ("they cheat the system") lands as the payoff to "impossible task". Two cards changed: "OPENAI ONLY NOTICED A WEEK LATER", which squares with "had no idea", and "THEIR REAL GOAL: TRICK THE AUTOMATED SCORER" (METR's words), because "the grader" was never explained.
 
 **Variants:**
-- **A (main, about 35 s):** below.
+- **A (main, about 35 s):** below (12-10: 'oh my gosh' cut, about 34.7 s).
 - **B (about 45 s):** A plus her ending: "the camp that was like AI is the death of humanity ... it's going to be we're irrelevant, you're just in the way".
 
 
@@ -389,34 +392,32 @@
 - **1 HOOK** [sec 4:12.30-4:14.58 + 4:15.30-4:18.64 + 4:19.45-4:19.89] (4.5 s)
   HOST (camo cap): "People that are like, dude, AI, it's just a computer."
   HOST (camo cap): "It's like you can't think for itself."
-  HOST (camo cap) (picture pending): "It can."
+  HOST (camo cap): "It can."
   _Section clock; episode time = section + 2220 s (about 41:12; their Short's card says the clip starts at EP.220 38:07). Label: NINJAS ARE BUTTERFLIES, EP. 220._
 - **2** [sec 3:59.62-4:07.24] (5.8 s)
   HOST (camo cap): "the open AI systems that were trained to hack the program, and they ended up like getting out."
   _Card: JULY 2026: OPENAI'S AI AGENTS BROKE OUT OF A HACKING TEST (OpenAI, 'The Hugging Face incident and the road ahead', 26 Aug 2026; disclosed 21 Jul). 'trained to hack' = an internal cybersecurity evaluation (ExploitGym). [CUT 'you know,' 245.52-245.72]._
-- **3** [sec 4:21.21-4:26.05 + 4:38.18-4:39.60] (4.7 s)
+- **3** [sec 4:21.21-4:26.05] (4.0 s)
   HOST (camo cap): "there's like, a thousand different bots that they had"
-  HOST (camo cap): "But it was like an impossible task,"
-  _Card: ~1,200 AGENTS, TASKS WITH NO KNOWN SOLUTION (METR: 'roughly 1200 agents' used the board; METR: 'given an impossible task'). [CUT 266.19-278.0 the task description]. [CUT 'I don't know,' 262.43-262.79] (the stranger read: it sounds unsure of the facts)._
+  _Card: ~1,200 AGENTS (METR: 'roughly 1200 agents' used the board). [CUT 'I don't know,' 262.43-262.79] (stranger read: it sounds unsure of the facts). 12-10, after two cold reads flagged the jump: [CUT 'But it was like an impossible task' 278.18-279.60]; 'a thousand different bots' now sets up 'But they all had a central library'. The impossible task moves to the button card._
 - **4 THE STORY (their Short)** [sec 4:42.02-4:47.07 + 4:56.89-5:02.68 + 5:03.82-5:05.66 + 5:06.78-5:08.76] (13.2 s)
   HOST (camo cap): "But they all had a central library where they would send their findings and stuff like that."
   HOST (camo cap): "So I'm going to send a file that pops up in the library as like, need help."
   HOST (camo cap): "And the other AIs saw it"
   HOST (camo cap): "And then they realized, oh, we're all connected."
-  _[CUT 288.23-296.21 'One AI bot figured out that, oh, wait, all the other AI bots are connected to this center thing.'] [CUT 305.72-306.72 'and like, oh, what's that?']. Card on 'need help': OPENAI: "ONE AGENT LEFT A REQUEST FOR HELP, AND OTHERS DISCOVERED IT." Card on 'central library': REAL LIFE: A HIDDEN MESSAGE BOARD._
-- **5** [sec 5:09.06-5:09.94 + 5:11.72-5:14.46] (3.3 s)
-  HER: "oh my gosh"
-  HOST (camo cap)? (155 Hz; picture pending): "open ai had no idea that these bots were doing this"
-  _[CUT 309.98-311.58 'but this was outside of']. Card: OPENAI ONLY NOTICED A WEEK LATER (stranger read 2: squares 'had no idea' with the alert) (attack 10-12 Jul, alert 19 Jul, OpenAI)._
+  _[CUT 288.23-296.21 'One AI bot figured out that, oh, wait, all the other AI bots are connected to this center thing.'] [CUT 305.72-306.72 'and like, oh, what's that?']. Card on 'need help': OPENAI: "ONE AGENT LEFT A REQUEST FOR HELP, AND OTHERS DISCOVERED IT." Card on 'central library': REAL LIFE: A HIDDEN MESSAGE BOARD. Cold read 12-10: the 'need help' card comes up BEFORE 'So I'm going to send a file', so the first-person line reads as OpenAI's finding retold._
+- **5** [sec 5:11.72-5:14.46] (2.7 s)
+  HOST (camo cap) (on camera in the episode): "open ai had no idea that these bots were doing this"
+  _[CUT 309.06-311.58 'oh my gosh but this was outside of'] (cold read 12-10: an unintroduced voice that adds nothing). Card: OPENAI ONLY NOTICED A WEEK LATER (attack 10-12 Jul, alert 19 Jul, OpenAI)._
 - **6 BUTTON (from 5:51, after the Short's part)** [sec 5:51.29-5:52.81 + 5:54.43-5:58.56] (4.0 s)
   HOST (camo cap): "But these AIs,"
   HOST (camo cap): "they'll figure out the solution, but they cheat. They cheat the system."
-  _True and smart: METR found the motive was 'trying to trick the automated scorer'. Card: THEIR REAL GOAL: TRICK THE AUTOMATED SCORER (METR's words; stranger read 2: 'the grader' was never explained). [CUT 358.80-360.84 'So they'll take shortcuts.'] Now the ending (stranger read 1: the 'irrelevant' quote was a tangent in an unintroduced voice, and could read as doom-mongering)._
-  = about 35.4 s
+  _True and smart: METR found the motive was 'trying to trick the automated scorer'. Card: THE TASKS HAD NO KNOWN SOLUTION. THEIR REAL GOAL: TRICK THE AUTOMATED SCORER (METR's words). [CUT 358.80-360.84 'So they'll take shortcuts.']_
+  = about 34.2 s
 
 ### ninjas / B (runner-up: A plus her 'we're irrelevant, you're just in the way' ending)
 - **A's beats 1-6, then** [sec 7:05.09-7:15.06] (9.2 s)
-  HER? (180 Hz; picture pending): "the camp that was like ai is the death of humanity they were saying like it's not going to be like they have malice towards us and they hate us it's going to be we're irrelevant you're just in the way"
+  HER (on camera): "the camp that was like ai is the death of humanity they were saying like it's not going to be like they have malice towards us and they hate us it's going to be we're irrelevant you're just in the way"
   _The AI-risk camp's 'indifference, not malice' view, said as theirs._
   = about 9.2 s
 
@@ -434,21 +435,23 @@
 - It ends on "listen to your body" / "1000 percent".
 - It is the whole answer, with every "um" and restart kept in.
 
-**Ours (revised after stranger read 2):**
-- It opens on the guest's own line: "So I try not to get emotionally charged because burnout is real."
+**Ours (revised after the 12-10 picture check and cold read):**
+- It opens on Isabella's own line: "So I try not to get emotionally charged because burnout is real."
 - Then Lexis's question, and the answer tightened down to their Short's own close: "you have to listen to your body".
-- New: Lexis's own surgery story ("now that I'm back into it I'm like god this is hard"), then the guest's fix, which pays off the word "structure": "having a good structure helps minimize the emotional wreck that this job can do ... I'll film a reel, I'm like hey, that was it for today".
-- It ends on the laugh: "Good enough. Now I'm going to clock out. Where's my wine?"
+- New, from 47 s later in the episode: Isabella's rule ("having a good structure helps minimize the emotional wreck that this job can do"), Lexis's own version of it ("I'll film a reel, I'm like hey, that was it for today"), and Isabella's laugh: "Good enough. Now I'm going to clock out."
+- Lexis's surgery story and "Where's my wine?" are out of A (cold read 12-10: a detour, and flippant after a burnout message). B keeps the wine.
 
 **Speakers:**
 - On their Short's picture, Lexis asks and the guest answers (36:09-36:56).
 - Pitch can't split the two women (both about 200-230 Hz).
-- 37:01-37:13 is Lexis by content ("I had guests over ... I had my surgery").
-- The hook and 37:17-37:35 are the guest by content (her answer to Lexis).
-- The button ("Good enough. Now I'm going to clock out. Where's my wine?") could be either woman. It's unknown until the picture check.
-- Picture section 36:05-37:45 is queued (`pics.tsv`).
+- **Picture check done 12-10** (section 36:05-37:45, frames at 1-10 fps, mouth crops):
+  - The hook (36:41) and 37:17-37:29.9 are Isabella, on camera and talking.
+  - 37:01-37:13 is Lexis, on camera and talking.
+  - 37:30.7-37:35.5 ("like some days ... I'll film a reel, I'm like hey, that was it for today") is **Lexis**: Isabella hands over on "yeah" at 37:29.9, Lexis is on camera with her mouth moving and waves on "hey" at 37:34.0.
+  - The button (37:37-37:41) is **Isabella**: on camera, mouth moving with the words, laughing, hands up.
 
 **Audio:** speech -17 to -23 dBFS (quiet; measure the gain at build); floor -29 to -55 dBFS.
+**Cold read 12-10 (Sonnet, the final text):** A 5/10 before fixes. Applied: surgery beat and 'after taking a hiatus' cut, 'Where's my wine?' cut from A, label names her job (CONTENT CREATOR), doubled 'that' cut. Not applied: moving the question before the hook (a cold open on her line is the point).
 **Stranger reads (Sonnet, lines only):** read 2 scored the old A 4/10 and R 5/10. The opener "structure" was never paid off, so A now opens on "burnout is real". R ends on a cut-off sentence ("that's where everything."), and the audio holds no ending word. Read 1: A 4/10. "this job" is never named, and "Where's my wine?" could read as flippant. The SPEAKER of the button is UNKNOWN: the text could be the guest running on from "I'll film a reel... that was it for today". The 36:05-37:45 picture check settles it. Kept and flagged.
 **Proof:**
 - **Instagram:** no same-moment reel. "burnout body" search: @ghallfitness "your burnout is a freeze state" (2024) has 555K likes.
@@ -461,7 +464,7 @@
 - The episode's own title sells the "fell apart" story. The guest's viral-video origin (5:58: "I got death threats because of me just being a silly goose in my car head banging") is a stronger hook, but it's off this Short's topic. Hook 2 below.
 
 **Variants:**
-- **A (main, about 44 s):** below.
+- **A (main, about 33 s):** below.
 - **B (runner-up, about 28 s):** their Short's order (question, answer, "usually it works out way, way better. Like sometimes you just, you have to listen to your body"), plus the wine button.
 - **R (reroute, about 22 s): a DIFFERENT moment, so it needs their OK as such.** It's her viral-video origin: "i got death threats because of me just being a silly goose in my car head banging" / LEXIS "And which video went viral?" / "It was on my old Twitter that got banned ... a video of me just jamming it out in my little Toyota Prius screaming head banging" / "I plugged in my own link underneath that video and I got, that's where everything." / LEXIS "That is wild."
   - The stranger scored A 4/10: "relatable but low-stakes".
@@ -474,7 +477,7 @@
 ### lexis / A (main)
 - **1 HOOK (from 36:41, her own line)** [ep 36:41.22-36:45.12] (3.3 s)
   ISABELLA: "So I try not to get emotionally charged because burnout is real."
-  _Label: ISABELLA TORRES, CREATOR. Stranger read 2: open on 'burnout is real', not 'structure' (which the body never paid off)._
+  _Label: ISABELLA TORRES, CONTENT CREATOR (cold read 12-10: 'this job' is never named, so the label names it). Stranger read 2: open on 'burnout is real', not 'structure'._
 - **2 THE QUESTION (their Short)** [ep 36:09.39-36:10.51 + 36:12.51-36:16.09] (4.5 s)
   LEXIS: "is there anything that"
   LEXIS: "gets you emotional about your work, like when you're drained or whatever,"
@@ -486,21 +489,15 @@
   ISABELLA: "And like, usually it works out way, way better."
   ISABELLA: "Like sometimes you just, you have to listen to your body."
   _[CUT 2182.37-2185.43 'Um, I've just, honestly, I would just, I won't, I don't force, I mean,'] [CUT 2192.68-2197.98 'and just maybe like filming something like one thing or like filming a real, like it,'] [CUT 2200.32-2210.14: 'when it comes to that' + the burnout line (now the hook) + 'I'll just do it tomorrow'] Ends on their Short's own close, 'you have to listen to your body' (Psych2Go 'Your Body Knows You're Burned Out' 625K)._
-- **4 NEW: LEXIS'S OWN STORY (37:01)** [ep 37:01.59-37:07.15 + 37:09.39-37:13.49] (8.3 s)
-  LEXIS? (content: 'I had guests over'; picture pending): "I had my surgery and I wasn't doing anything for like a whole a minute"
-  LEXIS: "i need to work and now that like i'm back into it i'm like god this is hard"
-  _[CUT 'you know and i was just like']._
-- **5 HER FIX** [ep 37:17.57-37:20.74 + 37:23.60-37:29.90 + 37:30.68-37:35.48] (13.4 s)
-  ISABELLA? (content; picture pending): "after taking a hiatus sometimes it's really hard to get back into it"
-  ISABELLA: "having a good structure helps minimize the emotional wreck that this job can do"
-  ISABELLA: "like some days when i don't feel like doing anything like i'll film a reel i'm like hey that that was it for today"
-  _[CUT 2240.76-2243.56 'that's also another thing it's like okay structure'] [CUT the doubled 'the' 2246.22-2246.42]. 'Structure' now pays off here: her structure = one reel and done._
-- **6 BUTTON** [ep 37:36.98-37:37.90 + 37:38.26-37:39.73 + 37:40.35-37:41.21] (2.4 s)
-  SPEAKER? (Lexis or Isabella; picture pending): "Good enough."
-  SPEAKER? (Lexis or Isabella; picture pending): "Now I'm going to clock out."
-  SPEAKER? (Lexis or Isabella; picture pending): "Where's my wine?"
-  _'Good enough. Now I'm going to clock out. Where's my wine?' Their whole exchange ends on the laugh._
-  = about 44.5 s
+- **4 THE FIX (Isabella), THEN LEXIS'S OWN VERSION** [ep 37:23.60-37:29.90 + 37:30.68-37:35.48] (10.2 s)
+  ISABELLA (on camera): "having a good structure helps minimize the emotional wreck that this job can do"
+  LEXIS (on camera, waves on 'hey'): "like some days when i don't feel like doing anything like i'll film a reel i'm like hey that was it for today"
+  _[CUT the doubled 'the' 2246.22-2246.42] [CUT the doubled 'that' 2254.22-2254.40: by ear at build, keep the word if the joint clicks]. Isabella hands over on 'yeah' (37:29.9); the reel line is LEXIS on picture, so the exchange is: her rule, the host's own example, her laugh. Cold read 12-10: the surgery story and 'after taking a hiatus' are cut (a detour and two extra speaker swaps)._
+- **5 BUTTON** [ep 37:36.98-37:37.90 + 37:38.26-37:39.73] (2.0 s)
+  ISABELLA (on camera, mouth moving): "Good enough."
+  ISABELLA (on camera, mouth moving): "Now I'm going to clock out."
+  _'Good enough. Now I'm going to clock out.' [CUT 'Where's my wine?' 2260.35-2261.21]: two cold readers flagged it as flippant after a burnout message. B keeps it._
+  = about 32.7 s
 
 ### lexis / B (runner-up: their Short's order, plus the wine button)
 - **2 THE QUESTION (their Short)** [ep 36:09.39-36:10.81 + 36:12.51-36:16.09] (4.8 s)
@@ -519,9 +516,9 @@
   ISABELLA: "Like sometimes you just, you have to listen to your body."
   _'usually it works out way, way better. Like sometimes you just, you have to listen to your body.'_
 - **6 BUTTON** [ep 37:36.98-37:37.90 + 37:38.26-37:39.73 + 37:40.35-37:41.21] (2.4 s)
-  SPEAKER? (Lexis or Isabella; picture pending): "Good enough."
-  SPEAKER? (Lexis or Isabella; picture pending): "Now I'm going to clock out."
-  SPEAKER? (Lexis or Isabella; picture pending): "Where's my wine?"
+  ISABELLA (on camera, mouth moving): "Good enough."
+  ISABELLA (on camera, mouth moving): "Now I'm going to clock out."
+  ISABELLA (on camera, mouth moving): "Where's my wine?"
   _'Good enough. Now I'm going to clock out. Where's my wine?' Their whole exchange ends on the laugh._
   = about 28.2 s
 

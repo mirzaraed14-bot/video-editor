@@ -1,0 +1,48 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "IOsRlkssk-__SVG2tpcFmGn5pxU",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "qf6lYWCcrGs-rvuyviTDQwMbqyY",
+      "id": "UC0fTbhgouDMneMzSluKaXAA",
+      "snippet": {
+        "title": "Deadline Hollywood",
+        "description": "Deadline is the premier publication for Hollywood business, breaking the latest news from the frontlines of the entertainment industry.\n\nHave a tip? Send it to editors@deadline.com",
+        "customUrl": "@deadline",
+        "publishedAt": "2013-03-29T21:21:37Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_laqsiwRXHbbKQRHVAcQLEdD8arop-kNtfxpBe4JoY6eSpF=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_laqsiwRXHbbKQRHVAcQLEdD8arop-kNtfxpBe4JoY6eSpF=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_laqsiwRXHbbKQRHVAcQLEdD8arop-kNtfxpBe4JoY6eSpF=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Deadline Hollywood",
+          "description": "Deadline is the premier publication for Hollywood business, breaking the latest news from the frontlines of the entertainment industry.\n\nHave a tip? Send it to editors@deadline.com"
+        }
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UU0fTbhgouDMneMzSluKaXAA"
+        }
+      }
+    }
+  ]
+}

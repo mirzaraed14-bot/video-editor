@@ -2,7 +2,7 @@
 
 **NOT max effort yet. Items left:**
 1. **Source C is not heard.** C is Radcliffe's crew line in ScreenRant `Zm-uhRPFYF0`, the upgrade ending. The verdict stands without it.
-2. **API checks.** Fabian's uploads since 15:59 on 9 Dec, and view counts for our join's freshness. The API opens at 13:00 PKT on 10 Dec.
+2. ~~API checks~~ **DONE 10 Dec 14:51-15:00 PKT** (label `aw-hp-newcast`, 5 of 20 searches, files in `api/`): no collision. See G4 and Risks.
 3. **The 2 s finish-recipe anchor test** (PITCH-CHECKLIST § 2). Not run: research only, no build tools.
 
 **What was done:**
@@ -163,12 +163,12 @@ One topic: Radcliffe's words reaching the new Harry.
 | G1 Quotable image | ✅ | "I don't want to haunt this poor child through interviews" (AP 15.74-19.10); "be nice to the crew because they're people that you'll spend so much of your life with" (ET 17.74-21.09) |
 | G2 What's on screen | ⚠️ | Both speakers are on camera for their words, except ET's 1.67 s reaction cutaways of the co-stars listening (AP carpet 1080p; ET set 1080x1920, window y0-1000). It is talk, not an event. The new trio on set is the picture people want this week (official trailer 36m Instagram views in about a day, `ig/LOADS.log`) |
 | G3 Tone | ✅ | Radcliffe is dry and joking; Dominic is shy and sincere. That fits a warm passing-on story. No bright chat-show laugh (`proof/sheet_jo9_1fps.jpg`, `proof/sheet_F10_dominic_9-21.jpg`) |
-| G4 Freshness | ⚠️ | Our join is not in any title found: 4 WebSearch phrasings (`web/C1-SOURCES.md` § Freshness) plus a YouTube search this week (`yt/LOADS.log` 22:49). ET's Short (585K at 20 h) carries A alone. Yahoo's `uPG3VFH0JD0` carries B alone. Fabian's same pair, "Daniel Radcliffe Had One Wish For The New Harry" 720,778 (19 Nov, `web/FABIAN-14D.md`), is a different beat. View counts and Fabian since 15:59 are OPEN until the API (10 Dec 13:00 PKT) |
+| G4 Freshness | ⚠️ | **The join is fresh; each half is not.** No upload joins Radcliffe's refusal with Dominic's answer: 4 WebSearch phrasings (`web/C1-SOURCES.md` § Freshness), a YouTube search (`yt/LOADS.log` 22:49), and 5 API searches on 10 Dec (`api/join_freshness.txt`, `api/join_freshness2.txt`). Each half is widely seen on its own: Yahoo's re-cut of B `uPG3VFH0JD0` 1,671,969 and ET's A `F10Zl6Gp3gc` 965,109 (API, 10 Dec ~15:00 PKT). Fabian's same pair, "Daniel Radcliffe Had One Wish For The New Harry" 720,778 (19 Nov), is a different beat. Fabian since 15:59 on 9 Dec: clean (Risks 1) |
 | G5 Facts | ✅ | Primary uploads: AP (confirmed by its bug and watermark) and ET. Dates: letter by Nov 2025 (GMA, `web/C1-SOURCES.md`) → AP "no advice" Nov 2026 (PinkNews 10 Nov) → ET 8 Dec 2026. The crew advice itself is UNDATED (letter or later back and forth), and the cut claims no date: Choice 1 above. "He told him", not "his letter said". Words are ASR-aligned, not played aloud |
 | Judgment | ⚠️ | The viewer's reaction is in real comments: ET reel's top comment, "I love how Daniel gave the best advice about being nice to the crew", 3,051 likes (`ig/LOADS.log`). It is warmth, not a belief reversed. This is not the birthday shape |
 | Shape | ⚠️ | None of F1-F7 (`research/instagram-beat-mining/FRAMEWORKS.md`). It is a fear that comes true, with a warm ending. One topic, one arc (above). Unproven as a shape on AW; nearest AW lane: original actor → new actor (Draco 8 Dec, 25,958 at 1 day, CALIBRATION.md) |
 | Source quality | ⚠️ ruling | B: AP 1920x1080, 29.97 fps, 2.0 Mb/s; quiet but clean; its bug and lower third crop out. A: ET 1080x1920, 29.97 fps, 2.57 Mb/s, clean audio; its burn-ins are Choice 2. A 9:16 crop of 1080p is a 1.78x upscale; the anchor test was not run |
-| Proof | ✅ (A) / open (B) | ET Instagram reel `Dgs-TFyJbVR` 4.4m views, 190k likes, 15.3k shares, 2,430 reposts at 18 h. ET YouTube Short 501K at 18 h and 585K at 20 h (`yt/LOADS.log`). B's own spread is unmeasured (API, 10 Dec) |
+| Proof | ✅ (A and B) | A: ET Instagram reel `Dgs-TFyJbVR` 4.4m views, 190k likes, 15.3k shares, 2,430 reposts at 18 h; ET YouTube Short 501K at 18 h, 585K at 20 h (`yt/LOADS.log`), 965,109 on 10 Dec (`api/join_freshness.txt`). B: Yahoo's 20 s re-cut 1,671,969; GREEN SCREEN ANIMATION `OKJTQsuBxCU` 96,975; AP Entertainment `xBFRESK4BGg` 52,137; AP's own `jo9Pcia-YuQ` 45,253 (same file) |
 | His rules | ✅ | Minors: the new cast's official press footage, warm use (his 9 Dec go), ages stated once. No censor words. No music bed. Rule 1: two sources, AP 46 % / ET 54 %. Rule 5: see the list below. Title: 5 words, 29 characters |
 | **Why it's interesting enough** | ✅ | Radcliffe said he had no advice for the kid, because "the next interview" would just be "Dan said you should do this". A month later the kid was in an interview saying "Daniel Radcliffe ... said to...", and what he passed on was "be nice to the crew" |
 
@@ -191,11 +191,17 @@ That is 6 of 7 in the pillars: pass.
 ## Risks and notes (never in p; the nearest collision first, per the hub's ruling)
 1. **Fabian, same pair:** "Daniel Radcliffe Had One Wish For The New Harry", 720,778 (19 Nov, `web/FABIAN-14D.md`).
    - It is outside the 14 days, but it is the nearest collision: Radcliffe → the new Harry on a rival channel.
-   - His uploads since 15:59 on 9 Dec are unchecked until the API (13:00 PKT 10 Dec).
+   - **Since 15:59 on 9 Dec (API, 10 Dec; `api/fabian_since_7dec.txt`): 7 uploads, none on the new Harry, the letter, the advice or the crew.**
+     - But he is posting Radcliffe almost daily: "Daniel Radcliffe Calls His Parents Old On Broadway" 31,375 (7 Dec); "Daniel Radcliffe Got Turned Down By His Son" 36,820 (9 Dec); "Daniel Radcliffe Picked a Critic as His Love Interest" 28,255 (10 Dec).
+     - "Tom Felton Reached Out To The New Draco" is at 110,633 (8 Dec). A Radcliffe → Dominic follow-up from him is plausible any day: post soon.
 2. **ET holds the boy's half:**
-   - its YouTube Short, 501K at 18 h and 585K at 20 h (`yt/LOADS.log`);
+   - its YouTube Short, 501K at 18 h, 585K at 20 h (`yt/LOADS.log`) and 965,109 on 10 Dec (`api/join_freshness.txt`);
    - its Instagram reel, 4.4m views (`ig/LOADS.log`).
-3. **Yahoo's re-cut of B, `uPG3VFH0JD0`,** and other "won't give advice" Shorts already carry Radcliffe's half (views not read).
+3. **Radcliffe's half is the MOST seen half: Yahoo's 20 s re-cut of B, `uPG3VFH0JD0`, has 1,671,969 views** (API, 10 Dec). Others:
+   - GREEN SCREEN ANIMATION `OKJTQsuBxCU` 96,975;
+   - AP Entertainment `xBFRESK4BGg` 52,137;
+   - AP's own `jo9Pcia-YuQ` 45,253.
+   - Our first 2.75 s is the line Yahoo's Short opens on, so the seen-it risk starts at the hook, not only at 0:12 (see the note under Biggest failure).
 4. **AW on a same-story real-footage race gets a fraction:** Draco, AW 25,958 vs dns 1,390,761 (CALIBRATION.md).
 5. **For (notes only):**
    - the official trailer did 36m Instagram views in about a day (`ig/LOADS.log`);
@@ -210,6 +216,7 @@ That is 6 of 7 in the pillars: pass.
   - Outside: Fabian's same pair 720,778; ET's own clip 585K at 20 h.
 - **Biggest failure: seen-it in the second half.** The boy's answer is ET's clip, already seen 585K times on YouTube and 4.4m on Instagram. A viewer who recognises him at 0:12 swipes before the payoff.
   - Defence: the first 11.8 s are Radcliffe, which ET's clip does not have.
+  - **Note, 10 Dec API (after the lock; p not changed):** this defence is weaker than written. Radcliffe's half is itself Yahoo's 1,671,969-view Short, so both halves are seen; only the join is new. The hook's first second must sell the join, which is the editor's call in the raw cut.
   - His "Dan said you should do this" turns the boy's answer into the thing he feared, not a re-run.
 - **Pre-mortem at 5K:**
   - In November the feed filled with "Radcliffe won't give advice" Shorts (`uPG3VFH0JD0`, `OKJTQsuBxCU`, `8Am1UtUZis4`, all located). Viewers swiped at 1 s on a carpet clip they had seen.

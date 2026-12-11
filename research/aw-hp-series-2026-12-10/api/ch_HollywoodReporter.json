@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "8fEcwR6kECC63KmIVik6tCNx8Jc",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "EqNrshk1E4Bo9lKhivDOzno9y6A",
+      "id": "UCZ8Sxmkweh65HetaZfR8YuA",
+      "snippet": {
+        "title": "The Hollywood Reporter",
+        "description": "The premier destination and most-widely trusted resource for entertainment news, reviews, videos and analysis.",
+        "customUrl": "@hollywoodreporter",
+        "publishedAt": "2008-01-23T06:43:15Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/m0t8WJ8m1xbASmYx50KkRPaNoAQcpC9HzLTbJLhfwpaKzCwa7WsaVPODLY1VpCHOELchSisJwg=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/m0t8WJ8m1xbASmYx50KkRPaNoAQcpC9HzLTbJLhfwpaKzCwa7WsaVPODLY1VpCHOELchSisJwg=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/m0t8WJ8m1xbASmYx50KkRPaNoAQcpC9HzLTbJLhfwpaKzCwa7WsaVPODLY1VpCHOELchSisJwg=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "The Hollywood Reporter",
+          "description": "The premier destination and most-widely trusted resource for entertainment news, reviews, videos and analysis."
+        }
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUZ8Sxmkweh65HetaZfR8YuA"
+        }
+      }
+    }
+  ]
+}
+

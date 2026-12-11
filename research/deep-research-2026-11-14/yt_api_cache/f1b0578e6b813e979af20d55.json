@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "Xm2agnOPEQxiHQPAtYQqU8sKsZk",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "Ms1RhuJ3pp8pKWYkj5T1olTSPBw",
+      "id": "UChFsYLqPUyLiZnfRog6wiZA",
+      "snippet": {
+        "title": "This Morning",
+        "description": "Welcome to the official This Morning YouTube channel! Join us every weekday from 10am on ITV1, ITVX and STV as we discuss the latest news stories, meet the people behind the stories that matter, chat to the biggest names in Hollywood, get the latest fashion & beauty trends, and cook up a storm in our kitchen with your favourite chefs! \n\n\n",
+        "customUrl": "@thismorning",
+        "publishedAt": "2007-01-03T10:41:06Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/hmcnNFRQit-KyN9A5G7ryMwuMcLtxsjQCzLzyJLz4XLdvxinKp9ph-ikmiaw0-UCPvJc5A6C2g=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/hmcnNFRQit-KyN9A5G7ryMwuMcLtxsjQCzLzyJLz4XLdvxinKp9ph-ikmiaw0-UCPvJc5A6C2g=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/hmcnNFRQit-KyN9A5G7ryMwuMcLtxsjQCzLzyJLz4XLdvxinKp9ph-ikmiaw0-UCPvJc5A6C2g=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "This Morning",
+          "description": "Welcome to the official This Morning YouTube channel! Join us every weekday from 10am on ITV1, ITVX and STV as we discuss the latest news stories, meet the people behind the stories that matter, chat to the biggest names in Hollywood, get the latest fashion & beauty trends, and cook up a storm in our kitchen with your favourite chefs! \n\n\n"
+        },
+        "country": "GB"
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUhFsYLqPUyLiZnfRog6wiZA"
+        }
+      }
+    }
+  ]
+}

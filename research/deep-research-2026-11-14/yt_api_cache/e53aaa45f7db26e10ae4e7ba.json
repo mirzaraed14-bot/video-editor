@@ -1,0 +1,27 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "Tkih9kX3abzlcAN-FXwsEKZFmWs",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "gacvXfe12BqHvaJIDAO62RDCtTQ",
+      "id": "UCa6vGFO9ty8v5KZJXQxdhaw",
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUa6vGFO9ty8v5KZJXQxdhaw"
+        }
+      },
+      "statistics": {
+        "viewCount": "16116076617",
+        "subscriberCount": "22300000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "8239"
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "XSBevsKw--OxUowDZdQd7V79j1M",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "6qaB-BUFh_gutNF2h3H6Nk6Skew",
+      "id": "UCOq9ZVVbQ1WgeMUriq8A7yw",
+      "snippet": {
+        "title": "ARTofWARfilms",
+        "description": "Art of War films is a newly created production company that works in many different genres. We are a group of independent film-makers working on many different projects. We are always looking for dedicated and talented individuals to join us in makeing great films. YouTube is a newly created medium that will aide us in our film-making passion. We will post trailers and tests here as well as many other things to help promote and get feedback on our films and various projects.",
+        "customUrl": "@artofwarfilms",
+        "publishedAt": "2007-05-07T07:00:52Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_n9Y3NjbnietmXHM72EP3TY78AoV10ZS9BH9CGiwUw0LQ=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_n9Y3NjbnietmXHM72EP3TY78AoV10ZS9BH9CGiwUw0LQ=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_n9Y3NjbnietmXHM72EP3TY78AoV10ZS9BH9CGiwUw0LQ=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "ARTofWARfilms",
+          "description": "Art of War films is a newly created production company that works in many different genres. We are a group of independent film-makers working on many different projects. We are always looking for dedicated and talented individuals to join us in makeing great films. YouTube is a newly created medium that will aide us in our film-making passion. We will post trailers and tests here as well as many other things to help promote and get feedback on our films and various projects."
+        }
+      },
+      "statistics": {
+        "viewCount": "838",
+        "subscriberCount": "3",
+        "hiddenSubscriberCount": false,
+        "videoCount": "5"
+      }
+    }
+  ]
+}

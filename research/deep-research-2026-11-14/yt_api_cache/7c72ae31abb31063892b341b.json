@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "2AVtw6vT45Si7EZp_Fb__PhXIjc",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "rTlqAXAOQGyI7i6SxDwGwgkWYyQ",
+      "id": "UCdEB8vXX323MybIoS7hU7Rg",
+      "snippet": {
+        "title": "Deven Seenath",
+        "description": "contact@devenseenath.com\n",
+        "customUrl": "@devenseenath",
+        "publishedAt": "2023-07-19T07:31:26.206658Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/YKtA0vrQqUImbZHiF1YXxmQ-F5ngdq6Ge-XEir74l9nDpiNyOu78lTHNU1Fv6o0S42N1kxczmA=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/YKtA0vrQqUImbZHiF1YXxmQ-F5ngdq6Ge-XEir74l9nDpiNyOu78lTHNU1Fv6o0S42N1kxczmA=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/YKtA0vrQqUImbZHiF1YXxmQ-F5ngdq6Ge-XEir74l9nDpiNyOu78lTHNU1Fv6o0S42N1kxczmA=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Deven Seenath",
+          "description": "contact@devenseenath.com\n"
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "6486943",
+        "subscriberCount": "54200",
+        "hiddenSubscriberCount": false,
+        "videoCount": "743"
+      }
+    }
+  ]
+}

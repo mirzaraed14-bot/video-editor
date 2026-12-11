@@ -1,0 +1,15 @@
+20:38:28 headroom 1603 MB: waiting
+20:48:57 headroom 6294 MB: waiting
+20:59:55 headroom 8755 MB: waiting
+21:10:19 headroom 9627 MB: waiting
+21:20:43 headroom 5032 MB: waiting
+21:29:03 headroom 14812 MB: running ASR
+commit headroom 18587 MB
+[end of libtorchcodec loading traceback].
+It can be re-enabled by calling
+   >>> import torch
+   >>> torch.backends.cuda.matmul.allow_tf32 = True
+   >>> torch.backends.cudnn.allow_tf32 = True
+
+done X:/Claude Projects/video-editor-client/video-editor/research/aw-doom-rdj-2026-12-10/src/L-0a4YY2LH4_full.wav 66
+done X:/Claude Projects/video-editor-client/video-editor/research/aw-doom-rdj-2026-12-10/src/m_1c_zuu2W0_full.wav 54

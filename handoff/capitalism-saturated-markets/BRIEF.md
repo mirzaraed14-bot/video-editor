@@ -1,6 +1,7 @@
 # BRIEF: capitalism-saturated-markets (Onyx sample, a YES)
 
 ## ▶ STATUS: resume here (2026-12-09, build session: DONE, waiting on Affan's review)
+- **2026-12-11: Affan's song (lemonde) is on.** Exports `capitalism-saturated-markets.*.music.mp4` (samples) + `capitalism-saturated-markets.review-ba.music.mp4`; stems + table in `work/music/`; review already sent to the host 12-09 (no music); the music sample goes after their yes. Re-run: `kit/song_bed.py projects/_onyx-songs-2026-12-11/plan.json capitalism-saturated-markets/<look> --apply`, then `bash projects/_onyx-songs-2026-12-11/reviews.sh capitalism-saturated-markets <look>`.
 - **DELIVERED (both md5-checked against `outputs/`):**
   - `X:\Claude Projects\Exports\capitalism-saturated-markets.yt.final.mp4` = `outputs/capitalism-saturated-markets.sample-yt.final.mp4`
     (= sample-yt.v2.mp4: 45.17 s, 1355 frames at 30 fps, -12.2 LUFS / -1.7 dBTP, AAC 314k, no music, no Topaz, no CTA).

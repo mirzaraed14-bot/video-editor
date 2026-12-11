@@ -714,7 +714,7 @@
       [
        259.45,
        259.89,
-       "HOST (camo cap) (picture pending)"
+       "HOST (camo cap)"
       ]
      ],
      "tighten": 1.6,
@@ -747,15 +747,10 @@
        261.21,
        266.05,
        "HOST (camo cap)"
-      ],
-      [
-       278.18,
-       279.6,
-       "HOST (camo cap)"
       ]
      ],
-     "tighten": 1.2,
-     "note": "Card: ~1,200 AGENTS, TASKS WITH NO KNOWN SOLUTION (METR: 'roughly 1200 agents' used the board; METR: 'given an impossible task'). [CUT 266.19-278.0 the task description]. [CUT 'I don't know,' 262.43-262.79] (the stranger read: it sounds unsure of the facts).",
+     "tighten": 0.4,
+     "note": "Card: ~1,200 AGENTS (METR: 'roughly 1200 agents' used the board). [CUT 'I don't know,' 262.43-262.79] (stranger read: it sounds unsure of the facts). 12-10, after two cold reads flagged the jump: [CUT 'But it was like an impossible task' 278.18-279.60]; 'a thousand different bots' now sets up 'But they all had a central library'. The impossible task moves to the button card.",
      "cuts": [
       [
        262.4,
@@ -789,25 +784,20 @@
       ]
      ],
      "tighten": 1.5,
-     "note": "[CUT 288.23-296.21 'One AI bot figured out that, oh, wait, all the other AI bots are connected to this center thing.'] [CUT 305.72-306.72 'and like, oh, what's that?']. Card on 'need help': OPENAI: \"ONE AGENT LEFT A REQUEST FOR HELP, AND OTHERS DISCOVERED IT.\" Card on 'central library': REAL LIFE: A HIDDEN MESSAGE BOARD."
+     "note": "[CUT 288.23-296.21 'One AI bot figured out that, oh, wait, all the other AI bots are connected to this center thing.'] [CUT 305.72-306.72 'and like, oh, what's that?']. Card on 'need help': OPENAI: \"ONE AGENT LEFT A REQUEST FOR HELP, AND OTHERS DISCOVERED IT.\" Card on 'central library': REAL LIFE: A HIDDEN MESSAGE BOARD. Cold read 12-10: the 'need help' card comes up BEFORE 'So I'm going to send a file', so the first-person line reads as OpenAI's finding retold."
     },
     {
      "beat": "5",
      "src": "sec",
      "spans": [
       [
-       309.06,
-       309.94,
-       "HER"
-      ],
-      [
        311.72,
        314.46,
-       "HOST (camo cap)? (155 Hz; picture pending)"
+       "HOST (camo cap) (on camera in the episode)"
       ]
      ],
-     "tighten": 0.3,
-     "note": "[CUT 309.98-311.58 'but this was outside of']. Card: OPENAI ONLY NOTICED A WEEK LATER (stranger read 2: squares 'had no idea' with the alert) (attack 10-12 Jul, alert 19 Jul, OpenAI)."
+     "tighten": 0.0,
+     "note": "[CUT 309.06-311.58 'oh my gosh but this was outside of'] (cold read 12-10: an unintroduced voice that adds nothing). Card: OPENAI ONLY NOTICED A WEEK LATER (attack 10-12 Jul, alert 19 Jul, OpenAI)."
     },
     {
      "beat": "6 BUTTON (from 5:51, after the Short's part)",
@@ -825,7 +815,7 @@
       ]
      ],
      "tighten": 1.6,
-     "note": "True and smart: METR found the motive was 'trying to trick the automated scorer'. Card: THEIR REAL GOAL: TRICK THE AUTOMATED SCORER (METR's words; stranger read 2: 'the grader' was never explained). [CUT 358.80-360.84 'So they'll take shortcuts.'] Now the ending (stranger read 1: the 'irrelevant' quote was a tangent in an unintroduced voice, and could read as doom-mongering)."
+     "note": "True and smart: METR found the motive was 'trying to trick the automated scorer'. Card: THE TASKS HAD NO KNOWN SOLUTION. THEIR REAL GOAL: TRICK THE AUTOMATED SCORER (METR's words). [CUT 358.80-360.84 'So they'll take shortcuts.']"
     }
    ],
    "B (runner-up: A plus her 'we're irrelevant, you're just in the way' ending)": [
@@ -836,7 +826,7 @@
       [
        425.09,
        435.06,
-       "HER? (180 Hz; picture pending)"
+       "HER (on camera)"
       ]
      ],
      "tighten": 0.8,
@@ -862,7 +852,7 @@
       ]
      ],
      "tighten": 0.6,
-     "note": "Label: ISABELLA TORRES, CREATOR. Stranger read 2: open on 'burnout is real', not 'structure' (which the body never paid off)."
+     "note": "Label: ISABELLA TORRES, CONTENT CREATOR (cold read 12-10: 'this job' is never named, so the label names it). Stranger read 2: open on 'burnout is real', not 'structure'."
     },
     {
      "beat": "2 THE QUESTION (their Short)",
@@ -916,74 +906,50 @@
      "note": "[CUT 2182.37-2185.43 'Um, I've just, honestly, I would just, I won't, I don't force, I mean,'] [CUT 2192.68-2197.98 'and just maybe like filming something like one thing or like filming a real, like it,'] [CUT 2200.32-2210.14: 'when it comes to that' + the burnout line (now the hook) + 'I'll just do it tomorrow'] Ends on their Short's own close, 'you have to listen to your body' (Psych2Go 'Your Body Knows You're Burned Out' 625K)."
     },
     {
-     "beat": "4 NEW: LEXIS'S OWN STORY (37:01)",
+     "beat": "4 THE FIX (Isabella), THEN LEXIS'S OWN VERSION",
      "src": "ep",
      "spans": [
-      [
-       2221.59,
-       2227.15,
-       "LEXIS? (content: 'I had guests over'; picture pending)"
-      ],
-      [
-       2229.39,
-       2233.49,
-       "LEXIS"
-      ]
-     ],
-     "tighten": 1.4,
-     "note": "[CUT 'you know and i was just like']."
-    },
-    {
-     "beat": "5 HER FIX",
-     "src": "ep",
-     "spans": [
-      [
-       2237.57,
-       2240.74,
-       "ISABELLA? (content; picture pending)"
-      ],
       [
        2243.6,
        2249.9,
-       "ISABELLA"
+       "ISABELLA (on camera)"
       ],
       [
        2250.68,
        2255.48,
-       "ISABELLA"
+       "LEXIS (on camera, waves on 'hey')"
       ]
      ],
-     "tighten": 0.6,
-     "note": "[CUT 2240.76-2243.56 'that's also another thing it's like okay structure'] [CUT the doubled 'the' 2246.22-2246.42]. 'Structure' now pays off here: her structure = one reel and done.",
+     "tighten": 0.4,
+     "note": "[CUT the doubled 'the' 2246.22-2246.42] [CUT the doubled 'that' 2254.22-2254.40: by ear at build, keep the word if the joint clicks]. Isabella hands over on 'yeah' (37:29.9); the reel line is LEXIS on picture, so the exchange is: her rule, the host's own example, her laugh. Cold read 12-10: the surgery story and 'after taking a hiatus' are cut (a detour and two extra speaker swaps).",
      "cuts": [
       [
        2246.2,
        2246.44
+      ],
+      [
+       2254.2,
+       2254.42
       ]
      ]
     },
     {
-     "beat": "6 BUTTON",
+     "beat": "5 BUTTON",
      "src": "ep",
      "spans": [
       [
        2256.98,
        2257.9,
-       "SPEAKER? (Lexis or Isabella; picture pending)"
+       "ISABELLA (on camera, mouth moving)"
       ],
       [
        2258.26,
        2259.73,
-       "SPEAKER? (Lexis or Isabella; picture pending)"
-      ],
-      [
-       2260.35,
-       2261.21,
-       "SPEAKER? (Lexis or Isabella; picture pending)"
+       "ISABELLA (on camera, mouth moving)"
       ]
      ],
-     "tighten": 0.9,
-     "note": "'Good enough. Now I'm going to clock out. Where's my wine?' Their whole exchange ends on the laugh."
+     "tighten": 0.36,
+     "note": "'Good enough. Now I'm going to clock out.' [CUT 'Where's my wine?' 2260.35-2261.21]: two cold readers flagged it as flippant after a burnout message. B keeps it."
     }
    ],
    "B (runner-up: their Short's order, plus the wine button)": [
@@ -1063,17 +1029,17 @@
       [
        2256.98,
        2257.9,
-       "SPEAKER? (Lexis or Isabella; picture pending)"
+       "ISABELLA (on camera, mouth moving)"
       ],
       [
        2258.26,
        2259.73,
-       "SPEAKER? (Lexis or Isabella; picture pending)"
+       "ISABELLA (on camera, mouth moving)"
       ],
       [
        2260.35,
        2261.21,
-       "SPEAKER? (Lexis or Isabella; picture pending)"
+       "ISABELLA (on camera, mouth moving)"
       ]
      ],
      "tighten": 0.9,
@@ -1147,6 +1113,346 @@
      ],
      "tighten": 0.6,
      "note": "'my own link' = her page; the clip never says which platform."
+    }
+   ]
+  }
+ },
+ "luis": {
+  "src": {
+   "ep": "luis/MR8qbLlP6mE/transcript/words.json"
+  },
+  "versions": {
+   "A (main)": [
+    {
+     "beat": "1 HOOK (the story their Short buries at 1:05)",
+     "src": "ep",
+     "spans": [
+      [
+       2004.07,
+       2006.1,
+       "JUELZ"
+      ]
+     ],
+     "note": "Card: JAY-Z. Label: JUELZ SANTANA. The line opens the question 'what did Jay say?', answered in beat 5."
+    },
+    {
+     "beat": "2 THE SETUP (their Short's first line)",
+     "src": "ep",
+     "spans": [
+      [
+       1821.13,
+       1821.9,
+       "LUIS"
+      ],
+      [
+       1822.27,
+       1823.55,
+       "LUIS"
+      ]
+     ],
+     "fix": {
+      "YAH": "Y'all"
+     },
+     "tighten": 0.0,
+     "note": "Label: LUIS GUZMAN, HOST. Card: DIPSET, 2003. ASR wrote 'YAH'; their Short's own transcript reads 'Y'all'."
+    },
+    {
+     "beat": "3 THE SOUND (their Short)",
+     "src": "ep",
+     "spans": [
+      [
+       1982.23,
+       1985.59,
+       "JUELZ"
+      ],
+      [
+       1985.97,
+       1987.26,
+       "JUELZ"
+      ],
+      [
+       1987.26,
+       1989.92,
+       "JUELZ"
+      ]
+     ],
+     "tighten": 0.5,
+     "note": "Card: THE HEATMAKERZ (producers of 'I'm Ready', Diplomatic Immunity, released 25 March 2003)."
+    },
+    {
+     "beat": "4 THE MOVE (their Short)",
+     "src": "ep",
+     "spans": [
+      [
+       1990.62,
+       1993.22,
+       "JUELZ"
+      ],
+      [
+       1993.89,
+       1997.09,
+       "JUELZ"
+      ],
+      [
+       2000.19,
+       2003.57,
+       "JUELZ"
+      ]
+     ],
+     "tighten": 0.6,
+     "note": "[CUT 'in that' 1993.38-1993.60] [CUT 'Then I would stop. You know what I'm saying? That was my thing.'] Graphic: his voice as a line that stops while the beat keeps pulsing, then his voice comes back. No song is used (copyright)."
+    },
+    {
+     "beat": "5 PAYOFF: WHAT JAY SAID (their Short cuts this off)",
+     "src": "ep",
+     "spans": [
+      [
+       2006.1,
+       2007.33,
+       "JUELZ"
+      ],
+      [
+       2007.33,
+       2009.99,
+       "JUELZ"
+      ],
+      [
+       2010.4,
+       2011.25,
+       "JUELZ"
+      ],
+      [
+       2012.01,
+       2013.7,
+       "JUELZ"
+      ]
+     ],
+     "tighten": 0.8,
+     "note": "Quote card, JAY-Z TO JUELZ. The swears are beeped and the captions read SH*T. Their Short loses this line: it ends on 'that's your ... you gotta keep doing that you gotta know me i was good about'."
+    }
+   ],
+   "B (runner-up: their Short's order, no teaser)": [
+    {
+     "beat": "1 HOOK (their Short's first line)",
+     "src": "ep",
+     "spans": [
+      [
+       1821.13,
+       1821.9,
+       "LUIS"
+      ],
+      [
+       1822.27,
+       1823.55,
+       "LUIS"
+      ]
+     ],
+     "fix": {
+      "YAH": "Y'all"
+     },
+     "tighten": 0.0,
+     "note": "Label: LUIS GUZMAN, HOST. Card: DIPSET, 2003. ASR wrote 'YAH'; their Short's own transcript reads 'Y'all'."
+    },
+    {
+     "beat": "2",
+     "src": "ep",
+     "spans": [
+      [
+       1982.23,
+       1985.59,
+       "JUELZ"
+      ],
+      [
+       1985.97,
+       1987.26,
+       "JUELZ"
+      ],
+      [
+       1987.26,
+       1989.92,
+       "JUELZ"
+      ]
+     ],
+     "tighten": 0.5,
+     "note": "Card: THE HEATMAKERZ (producers of 'I'm Ready', Diplomatic Immunity, released 25 March 2003)."
+    },
+    {
+     "beat": "3",
+     "src": "ep",
+     "spans": [
+      [
+       1990.62,
+       1993.22,
+       "JUELZ"
+      ],
+      [
+       1993.89,
+       1997.09,
+       "JUELZ"
+      ],
+      [
+       2000.19,
+       2003.57,
+       "JUELZ"
+      ]
+     ],
+     "tighten": 0.6,
+     "note": "[CUT 'in that' 1993.38-1993.60] [CUT 'Then I would stop. You know what I'm saying? That was my thing.'] Graphic: his voice as a line that stops while the beat keeps pulsing, then his voice comes back. No song is used (copyright)."
+    },
+    {
+     "beat": "4",
+     "src": "ep",
+     "spans": [
+      [
+       2004.07,
+       2006.1,
+       "JUELZ"
+      ]
+     ],
+     "note": ""
+    },
+    {
+     "beat": "5 PAYOFF",
+     "src": "ep",
+     "spans": [
+      [
+       2006.1,
+       2007.33,
+       "JUELZ"
+      ],
+      [
+       2007.33,
+       2009.99,
+       "JUELZ"
+      ],
+      [
+       2010.4,
+       2011.25,
+       "JUELZ"
+      ],
+      [
+       2012.01,
+       2013.7,
+       "JUELZ"
+      ]
+     ],
+     "tighten": 0.8,
+     "note": "Quote card, JAY-Z TO JUELZ. The swears are beeped and the captions read SH*T. Their Short loses this line: it ends on 'that's your ... you gotta keep doing that you gotta know me i was good about'."
+    }
+   ]
+  }
+ },
+ "seth": {
+  "src": {
+   "sh": "seth/vzI89vnqdD4/transcript/words.json"
+  },
+  "versions": {
+   "A (main)": [
+    {
+     "beat": "1 HOOK (frame 1 is Seth, no title card)",
+     "src": "sh",
+     "spans": [
+      [
+       3.94,
+       4.6,
+       "SETH"
+      ],
+      [
+       6.12,
+       8.78,
+       "SETH"
+      ]
+     ],
+     "tighten": 0.0,
+     "note": "[CUT 0-3.94: their title card] [CUT 'There's no corrections this week.' 4.86-6.02]. Label: LATE NIGHT WITH SETH MEYERS."
+    },
+    {
+     "beat": "2 DEADPAN",
+     "src": "sh",
+     "spans": [
+      [
+       9.0,
+       10.03,
+       "SETH"
+      ],
+      [
+       10.03,
+       10.98,
+       "SETH"
+      ],
+      [
+       11.06,
+       11.78,
+       "SETH"
+      ]
+     ],
+     "note": "Graphic: a turkey shadow or feather crosses the frame edge before he reacts."
+    },
+    {
+     "beat": "3 THE ATTACK",
+     "src": "sh",
+     "spans": [
+      [
+       11.96,
+       15.81,
+       "SETH"
+      ],
+      [
+       16.0,
+       17.65,
+       "SETH"
+      ],
+      [
+       17.65,
+       19.83,
+       "SETH"
+      ]
+     ],
+     "tighten": 0.3,
+     "note": "The turkeys come over the desk. Captions shake with the hits."
+    },
+    {
+     "beat": "4 BUTTON",
+     "src": "sh",
+     "spans": [
+      [
+       20.07,
+       22.09,
+       "SETH"
+      ]
+     ],
+     "note": "Hard cut to the test card, which loops back to 'I'm so sorry.' [CUT their 13 s end card]."
+    }
+   ],
+   "B (runner-up: with the 'no corrections this week' line)": [
+    {
+     "beat": "1",
+     "src": "sh",
+     "spans": [
+      [
+       3.94,
+       6.04,
+       "SETH"
+      ],
+      [
+       6.12,
+       8.78,
+       "SETH"
+      ]
+     ],
+     "note": ""
+    },
+    {
+     "beat": "A's beats 2-4, then end",
+     "src": "sh",
+     "spans": [
+      [
+       9.0,
+       22.09,
+       "SETH"
+      ]
+     ],
+     "note": ""
     }
    ]
   }

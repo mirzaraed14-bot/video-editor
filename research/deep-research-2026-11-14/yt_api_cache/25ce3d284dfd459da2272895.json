@@ -1,0 +1,48 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "68yA0sM05wXDYDtfc6wmV-xOlBI",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "UoK64u3-f1Qvx51p2DIBJBJPP9E",
+      "id": "UCjSoBpFbijvYCKeCpiLpr2w",
+      "snippet": {
+        "title": "ZekFilms",
+        "description": "Seja bem-vindo. Aqui postarei vídeos, tutoriais e etc, espero que gostem.",
+        "customUrl": "@zekfilms",
+        "publishedAt": "2011-06-28T18:00:28Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_le4N_WywlejIawzz9Hv01M-K0mtb3aXwBCsgDfcZ4=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_le4N_WywlejIawzz9Hv01M-K0mtb3aXwBCsgDfcZ4=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_le4N_WywlejIawzz9Hv01M-K0mtb3aXwBCsgDfcZ4=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "ZekFilms",
+          "description": "Seja bem-vindo. Aqui postarei vídeos, tutoriais e etc, espero que gostem."
+        }
+      },
+      "statistics": {
+        "viewCount": "227",
+        "subscriberCount": "1",
+        "hiddenSubscriberCount": false,
+        "videoCount": "5"
+      }
+    }
+  ]
+}

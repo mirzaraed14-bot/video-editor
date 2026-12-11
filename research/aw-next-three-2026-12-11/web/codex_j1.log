@@ -1,0 +1,104 @@
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.174.0
+--------
+workdir: X:\Claude Projects\video-editor-client\video-editor\research\aw-next-three-2026-12-11
+model: gpt-6-luna
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a2654c-28a5-7531-893a-6e95271d1d45
+--------
+user
+Search the live web and put a source URL next to every claim. I need VIDEO of Janet Jackson, not articles. Only give YouTube (or official site) video URLs you actually saw in results, with channel name, upload date, length and view count where shown. Say plainly what you could not find. Do not invent URLs or timestamps.
+
+A. The 2022 Lifetime/A&E documentary "Janet Jackson." (episodes aired 28-29 Jan 2022). In it she says there were times when Mike (Michael Jackson) used to tease her and call her names: "pig, horse, slaughter hog, cow", he would laugh and she would laugh too, but inside it hurt. Find any video that contains this moment: an official Lifetime or A&E clip or trailer, a news segment (Entertainment Tonight, E! News, Access, Extra, Today, GMA, CNN, The Talk, The View), or a YouTube Short. For each: URL, channel, length, and whether the source says she is seen on camera or only heard in voice-over over old footage.
+
+B. The last time Janet saw Michael: 14 May 2009, a family gathering two days before her birthday. She has said they had so much fun that day and that he would laugh so hard he would start crying. Find video of her saying this on camera: ABC News interview with Robin Roberts (Nov 2009), The Oprah Winfrey Show 2010 (with Tyler Perry), Larry King, Ellen, Harper's Bazaar, the 2011 Today/Dateline interview, Piers Morgan. URL, channel, length, and the transcript wording if a transcript is online.
+
+C. Clean, sharp (720p or better) footage of Michael and Janet Jackson together as adults: the 1993 Grammys, where she presented the Legend Award; behind the scenes of "Scream" (1995); other public appearances. Official uploads first (Recording Academy / GRAMMYs, VEVO, Getty, AP Archive). URL, channel, length, upload date.
+
+Answer in three short tables, then one line per item you could not find.
+
+codex
+I’ll check live video results and only include URLs that appear directly in those results. I’ll separate matches from items I couldn’t verify, and attach a source URL to every claim.
+web search: 
+web search: site:youtube.com Janet Jackson pig horse slaughter hog cow Mike documentary clip ...
+web search: 
+web search: site:youtube.com/watch "Janet Jackson" "Michael used to tease me" documentary 2022 ...
+web search: 
+web search: site:youtube.com/watch Janet Jackson Robin Roberts ABC interview 2009 Michael Jackson last time ...
+web search: 
+web search: Janet Jackson last time saw Michael laugh crying May 14 2009 video interview ...
+web search: 
+web search: site:youtube.com/watch "Janet Jackson and Tyler Perry Remember Michael" Oprah ...
+web search: 
+web search: site:youtube.com/watch Janet Jackson "slaughter hog" "ET" ...
+web search: 
+web search: site:youtube.com/watch "last time I saw him" "Janet Jackson" ABC Robin Roberts ...
+web search: 
+web search: site:youtube.com/watch "Janet Jackson Says Brother Michael Used To Call Her" ...
+web search: 
+web search: site:youtube.com/@aetv Janet Jackson weight Mike tease clip January 2022 ...
+web search: 
+web search: site:youtube.com/watch Michael Jackson Janet Jackson Scream official music video MichaelJacksonVEVO ...
+web search: 
+web search: Janet Jackson documentary trailer official A&E "pig" "YouTube" ...
+codex
+### A. “Pig, horse, slaughter hog, cow”
+
+| Video URL | Channel / date / length / views | On-camera or voice-over? |
+|---|---|---|
+| [A&E — *JANET JACKSON. \| Extended Trailer*](https://www.youtube.com/watch?v=t6TxikfRf2M) | A&E; 3 Jan 2022; length not shown in result; 77,139 views shown. | The result identifies it as the documentary trailer but doesn’t confirm that it contains this passage or say how Janet appears. **Not a verified match.** |
+
+### B. Last time Janet saw Michael
+
+| Video URL | Channel / date / length | Transcript wording found online |
+|---|---|---|
+| [Janet Jackson and Tyler Perry Remember Michael](https://www.oprah.com/oprahshow/janet-jackson-and-tyler-perry-remember-michael) | *The Oprah Winfrey Show* official site; date and length not shown in result. | “The last time I saw him, which was two days before my birthday at my parents’ surprise party, I was being silly like I always did when we were kids, and he kept looking at me and just cracking up.” |
+
+### C. Footage of Janet and Michael together as adults
+
+| Video URL | Channel / date / length / views | Footage |
+|---|---|---|
+| [Michael Jackson presented with GRAMMY Legend Award by Janet Jackson](https://www.grammy.com/video/michael-jackson-presented-grammy-legend-award-janet-jackson/) | Recording Academy / GRAMMYs official site; date, length, and views not shown in result. | Official 1993 award presentation. The result doesn’t state resolution. |
+| [“Scream” — Official Video](https://www.youtube.com/watch?v=0P4A1K4lXDo) | Michael Jackson official channel; 2 Oct 2009; length not shown in result; 202,368,415 views shown. | Official music video featuring both siblings; the result doesn’t state resolution. |
+| [“Scream” Behind the Scenes — 1995](https://www.youtube.com/watch?v=hJ_FtXsgqr4) | The Music Life Of Michael Jackson; 8 Aug 2020; length and views not shown in result. | A behind-the-scenes upload surfaced, but the result doesn’t verify its resolution or that it is an official upload. |
+
+**Could not find:** a verified clip of the “pig, horse, slaughter hog, cow” moment in an eligible video result.
+
+**Could not find:** a video result confirming Janet says the last-seeing anecdote on camera in the ABC News/Robin Roberts interview, Larry King, Ellen, Harper’s Bazaar, 2011 Today/Dateline, or Piers Morgan interviews.
+
+**Could not find:** a verified 720p-or-better behind-the-scenes “Scream” upload in the results.
+tokens used
+97,543
+### A. “Pig, horse, slaughter hog, cow”
+
+| Video URL | Channel / date / length / views | On-camera or voice-over? |
+|---|---|---|
+| [A&E — *JANET JACKSON. \| Extended Trailer*](https://www.youtube.com/watch?v=t6TxikfRf2M) | A&E; 3 Jan 2022; length not shown in result; 77,139 views shown. | The result identifies it as the documentary trailer but doesn’t confirm that it contains this passage or say how Janet appears. **Not a verified match.** |
+
+### B. Last time Janet saw Michael
+
+| Video URL | Channel / date / length | Transcript wording found online |
+|---|---|---|
+| [Janet Jackson and Tyler Perry Remember Michael](https://www.oprah.com/oprahshow/janet-jackson-and-tyler-perry-remember-michael) | *The Oprah Winfrey Show* official site; date and length not shown in result. | “The last time I saw him, which was two days before my birthday at my parents’ surprise party, I was being silly like I always did when we were kids, and he kept looking at me and just cracking up.” |
+
+### C. Footage of Janet and Michael together as adults
+
+| Video URL | Channel / date / length / views | Footage |
+|---|---|---|
+| [Michael Jackson presented with GRAMMY Legend Award by Janet Jackson](https://www.grammy.com/video/michael-jackson-presented-grammy-legend-award-janet-jackson/) | Recording Academy / GRAMMYs official site; date, length, and views not shown in result. | Official 1993 award presentation. The result doesn’t state resolution. |
+| [“Scream” — Official Video](https://www.youtube.com/watch?v=0P4A1K4lXDo) | Michael Jackson official channel; 2 Oct 2009; length not shown in result; 202,368,415 views shown. | Official music video featuring both siblings; the result doesn’t state resolution. |
+| [“Scream” Behind the Scenes — 1995](https://www.youtube.com/watch?v=hJ_FtXsgqr4) | The Music Life Of Michael Jackson; 8 Aug 2020; length and views not shown in result. | A behind-the-scenes upload surfaced, but the result doesn’t verify its resolution or that it is an official upload. |
+
+**Could not find:** a verified clip of the “pig, horse, slaughter hog, cow” moment in an eligible video result.
+
+**Could not find:** a video result confirming Janet says the last-seeing anecdote on camera in the ABC News/Robin Roberts interview, Larry King, Ellen, Harper’s Bazaar, 2011 Today/Dateline, or Piers Morgan interviews.
+
+**Could not find:** a verified 720p-or-better behind-the-scenes “Scream” upload in the results.
+exit 0

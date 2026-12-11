@@ -2,6 +2,30 @@
 
 Format: lesson → change made → file. A lesson that repeats becomes a PLAYBOOK rule. AW lessons stay in AW's LESSONS.md.
 
+## 2026-12-10: Short A build (job `projects/ahf-gta6-crime-calls/`)
+- **A source upload can stop inside its last word** (WCNC ends mid-"s" of "suspicious"). → Check the tail of every clip that ends a
+  Short before sequencing; here the hiss was extended 0.115 s from its own spectrum (`build/audio.py` `extend_hiss`), disclosed.
+- **A short quote is only usable if the words around it were measured.** Kennedy's "This is anecdotal evidence" has no pause
+  after it (and words before "This"), so the sequence's own rule dropped the beat: A shipped with 3 voices. → sequence from
+  large-v3 word times, never a panel time.
+- **A "+50%" payoff straight after a "-50%" chart reads as "it went up"** (cold read of the build). → at sequence time, cold-read
+  the payoff card in order after the card before it, not on its own. **His call 10 Dec: "Keep as is"**: he read the risk and
+  kept "+50%" over "A 50% SWING". Flag the cold-read risk; the wording is his.
+- **Cutting a beat shortens the card that sat over it.** Without Kennedy the 6 → 3 chart had under 2 s. → re-time cards from
+  words, and check the key number's hold after any beat change.
+- **A derived number says so on screen** ("numbers read off the police chart's bars"); a before/after legend says the window
+  ("week before / week after").
+- **Trailer footage carries its own news banners and handles.** → crop the gameplay panel above them (here: nothing below source
+  y765) and look at one frame per shot.
+- **large-v3 word times can collapse inside a hook** (several words stacked after "down"). → cross-check with wav2vec2 forced
+  alignment and the waveform before cutting or captioning.
+- **A source's sound can start after its picture** (Fox clip +19 ms). → read ffprobe `start_time` per stream and offset the picture.
+- **A 16:9 chart in a 9:16 split leaves an empty half for the whole beat.** → give every beat a lower-panel element at sequence time
+  (here: the poster's name, then the chart's own figure as each thing is named).
+- **"Drop in calls" and "dropping calls" sound the same before a "k".** A quote that reads oddly in a sequence is checked with
+  large-v3 on two or three windows before it is captioned or sent for approval.
+- **Rounding a caption time up leaked a one-frame caption past a cut.** → keep caption times at 6 decimals and check every cut pair.
+
 ## 2026-12-09 — pilot research
 - **A viral "police data" story can be a handful of phone calls.** The Greensboro "GTA 6 cut crime 50 %" chart was calls for service,
   ~6 → ~3 robbery calls; the same department's NIBRS report for the week ending 29 Nov logged stolen cars 24 → 36. → Before any
@@ -32,3 +56,4 @@ Format: lesson → change made → file. A lesson that repeats becomes a PLAYBOO
 - **A half-scale browser look is not a frame check; the pulled file is.** B's ImDontai beat was sequenced as "his Game of the Year
   ballot at 0:08" from Chrome; the pulled 1080p frame shows the MOST ANTICIPATED page with 0/30 votes cast. Any claim about what is on
   screen waits for the pulled file at full size (or is marked unchecked), before the sequence goes to Affan. → SEQUENCES rev 3.2.
+- **A YouTube /shorts/ URL autoplays on load** (10 Dec streamer sweep: one Short played ~1 s before the mute ran). → in every research brief: read Shorts by API (`videos`) or the watch-page form `/watch?v=<id>`, never open `/shorts/` in Chrome.

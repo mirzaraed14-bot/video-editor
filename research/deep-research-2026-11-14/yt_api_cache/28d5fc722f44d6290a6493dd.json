@@ -1,0 +1,48 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "XXCub300_fX65LX-H1gV9-TMMHk",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "AY89z23NRNKJNY7IWcZIrsva4s4",
+      "id": "UCtzZG_9uX9qHclcs9vRREFA",
+      "snippet": {
+        "title": "cleangirl",
+        "description": "",
+        "customUrl": "@cleangirl",
+        "publishedAt": "2023-01-29T14:25:43.013566Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/2Fm9zLQyPsfJb49SUlfCi7NLmOAi0W-kS7CGwG0FV6yV-MgcvqU0M4u84T28VIEI7PbjWlnDew=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/2Fm9zLQyPsfJb49SUlfCi7NLmOAi0W-kS7CGwG0FV6yV-MgcvqU0M4u84T28VIEI7PbjWlnDew=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/2Fm9zLQyPsfJb49SUlfCi7NLmOAi0W-kS7CGwG0FV6yV-MgcvqU0M4u84T28VIEI7PbjWlnDew=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "cleangirl",
+          "description": ""
+        }
+      },
+      "statistics": {
+        "viewCount": "1819",
+        "subscriberCount": "81",
+        "hiddenSubscriberCount": false,
+        "videoCount": "1"
+      }
+    }
+  ]
+}

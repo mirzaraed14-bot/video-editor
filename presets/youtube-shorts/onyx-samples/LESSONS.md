@@ -1220,3 +1220,20 @@ Affan, verbatim: *"sfx are still cheap sounding despite having epidemic sound br
 - **A "face alone" stat is attackable.** Real footage that is not a graphic (a wide two-shot) is not "face alone". -> the review's third AFTER line says what was measured: BARE FOOTAGE: 2.1 S MAX (no designed graphic over it). -> `review-ba/ba.json`.
 - **A full-bleed ink or fill bleed must be squeezed inside the 60 px margin too** (the YT ruin blot reached the left frame edge at full spread; found only by viewing the full-spread frame, not the early or late ones). -> `art.py ruin` squeezes the blot horizontally for W >= 1000. View each animated element at its PEAK frame, not just at its start and end.
 - **The YT ovl stage depends on the whip output: always delete ALL `ovl_parts/*.ok` after any pic or whip change** (a chunk marked .ok is skipped, so a stale overlay would be joined onto the new picture).
+- **`ig_build.py` regenerates the caption chunks itself (when `build_spec` left them empty), so a chunk fix applied after the job's own `ig_captions` call is thrown away.** The IG v10 render still showed the next sentence's first word. -> hook the fix on ig_build's `ig_capy` call (`ig/run_ig.py` wraps `ig_build.sh`), and check the RENDERED frames, never the spec.
+- **After any card timing change, re-measure every number the review video states.** Ending one card at its cut turned "face alone 4.9 s max" into a false line (6.0 s). -> measure on the rendered overlay (`<job>/qc/face_gap.py`), then update `ba.json`.
+- **Never write "every line in order" on a review when the sample's ending comes from earlier in the episode.** Say where it comes from ("the ending is from earlier in the episode"); the host's condition is "nothing out of context" and they know their episode.
+- **Restate-clean card copy must keep the claim's scope.** "a unit ... of just six people" became "just 6 hostage negotiators" (reads as: only six exist). -> "a team of 6 negotiators". Re-read every reworded card as a stranger.
+- **A card's t1 sits BEFORE the cut, not on the exit tail:** `t1 = cut + 0.1` left two frames of the truncheon card on the next speaker. -> t1 <= cut - 0.04.
+
+## 2026-12-10 trailblazers-arielle-zuckerberg-name, Opus cold read
+- **The ASR spells a guest's name its own way ("Ariel" for Arielle) and it reaches captions AND cards.** -> before the first build, grep the canonical transcript for the guest's and host's names and put the fix in `corrections.local.json`.
+- **A card that turns a speaker's hypothetical into two plain facts misstates them.** -> label it as one ("Say, a stranger" / "Say, it's her").
+- **A MG panel that opens empty counts as face-only time.** -> the first element of a panel enters within ~0.25 s of the panel.
+
+## 2026-12-11 songs on six samples (kit/song_bed.py)
+- **One tool for a song bed on any shipped sample.** The 12-08 recipe lived as a copy in each job. -> `kit/song_bed.py <plan.json> [job/look] --apply` (stem proof, 13 LU under / 12 floor, SFX lift, one master, video copied, checks). -> `kit/song_bed.py`.
+- **A bed that tracks the voice rises under a laugh or a loud line** (100q: up 10 LU). -> the bed never goes more than 2 LU over its own median. -> `song_bed.py`.
+- **A re-master must trim its gain until the limited file reads the target**, or it lands up to 1 LU off the shipped mix (residual -31 vs -51 dBFS). -> `song_bed.py`.
+- **Full-file ASR drops a quiet line at random; crop it before blaming the music.** 100q YT lost 10 words with the bed at 13 AND at 15.5 LU; a tight crop of exactly those lines read the same with and without music. A crop that does not contain the lost line proves nothing. -> crop the lost line itself, and check voice vs bed per word (`projects/_onyx-songs-2026-12-11/shortgap.py`): the 3 s floor cannot see a quiet second speaker.
+- **Check the thread before drafting a review email.** Affan had already sent Capitalism's (and four more) from Gmail on 12-09; the log did not show it. -> `get_thread` on every host, then draft.

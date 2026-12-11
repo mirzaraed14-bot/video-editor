@@ -91,7 +91,7 @@ news or source quality had been checked. Each one then failed a line here.
 - [ ] Quotes read from the source transcript, then **heard by ear** before building. Press-reported wording is not enough.
 
 ## 2. Source quality: the downloaded file, not the listing
-- [ ] **Downloaded** (through `lock.sh youtube`, on his "download them yourself") and probed: real resolution, fps, bitrate.
+- [ ] **Downloaded** (through `pace.sh youtube`, on his "download them yourself") and probed: real resolution, fps, bitrate.
       "4K" on old TV is usually an upscale. Judge by eye, not the label.
 - [ ] **Frames looked at** at every beat window (a contact sheet): sharp enough, nothing burned in that shouldn't be.
       Watch for: competitor logos, other channels' captions or narrators, lower thirds, crude signs, a still over audio.
@@ -157,3 +157,5 @@ news or source quality had been checked. Each one then failed a line here.
 - [ ] Locked prediction with a named biggest failure, plus the 5K and 5M pre-mortems.
 - [ ] Cost to build, and what's already on disk.
 - [ ] One recommendation, with the evidence for each section above in one line each.
+
+- **Logos and marks (hub, 11 Dec):** the standard face-centred 9:16 reframe may drop a corner logo, title box or burned captions. Never an off-centre crop, patch or blur aimed at a mark; a mark over the subject means another source or leave it in. Name the source in the label when its logo is dropped.

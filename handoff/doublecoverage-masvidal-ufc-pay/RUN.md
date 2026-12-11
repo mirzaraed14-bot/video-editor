@@ -3,6 +3,8 @@
 Job folder for the sample. Research files: `projects/_onyx-doublecoverage-2026-11/research/` (API data, transcripts, searches,
 CANDIDATES.md). Sequence: `SEQUENCE.md` here. Brief + teardown: `BRIEF.md` here.
 
+## ▶ STATUS 2026-12-11: MUSIC VERSION DONE (his song: Echo Sax End (Looped), from 1.64 s), NOT SENT. `outputs/doublecoverage-masvidal-ufc-pay.sample-yt.music.mp4`, bed 13.79 / 12.09 LU under the voice (median / tightest), picture untouched, copy in Exports (`doublecoverage-masvidal-ufc-pay.yt.music.mp4`, md5 23fc4cc5) and in the private Drive folder "Onyx Review Batch 11 Dec". The host approved the review; the U2 email is drafted.
+
 ## ▶ STATUS 2026-11-26 ~13:10 PKT: DONE, v8 = FINAL (YouTube look, H1 + O1), main QC + Opus cold read done (0 blockers). NOT SENT (the email session sends).
 - **Final:** `outputs/doublecoverage-masvidal-ufc-pay.sample-yt.final.mp4` (= v8), 39.44 s, 1182 f, 29.97 fps, -12.1 LUFS / -1.7 dBTP. Copy (byte-identical,
   checked): `X:\Claude Projects\Exports\doublecoverage-masvidal-ufc-pay.yt.final.mp4`. Proof sheet beside the final. Fallback: `...v6.keep.mp4`.

@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "fFkTUqkzOyz2PUuxyIN_PxcXqiY",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "IyswTR41aJ-nMX_Z6g3JuLNZjh0",
+      "id": "UC6xukNiILsejJpNKxNb6HsA",
+      "snippet": {
+        "title": "Dylan Ayres",
+        "description": "\nI make videos about interesting things!\n\nBusiness inquiries: teamdylan@undercurrent.net\n",
+        "customUrl": "@dylanayres",
+        "publishedAt": "2017-04-17T17:09:06Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ti65OMA3OCDVN_c6g8_3XksggjxScJy8vXf6yGSAUIMzhzOp0C4O3Dc5rbH1d4oMiUOJlvc-3t4=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ti65OMA3OCDVN_c6g8_3XksggjxScJy8vXf6yGSAUIMzhzOp0C4O3Dc5rbH1d4oMiUOJlvc-3t4=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ti65OMA3OCDVN_c6g8_3XksggjxScJy8vXf6yGSAUIMzhzOp0C4O3Dc5rbH1d4oMiUOJlvc-3t4=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Dylan Ayres",
+          "description": "\nI make videos about interesting things!\n\nBusiness inquiries: teamdylan@undercurrent.net\n"
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "3492248290",
+        "subscriberCount": "3230000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "821"
+      }
+    }
+  ]
+}

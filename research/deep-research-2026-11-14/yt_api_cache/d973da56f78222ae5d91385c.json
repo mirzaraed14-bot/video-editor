@@ -1,0 +1,48 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "xzIWYPo0-vmBroSTFT3lJG_gk3s",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "I8_YmhkKhB66W8O_Iz_HL8_QCzk",
+      "id": "UCspLuqVtRnqQUe9ae_kdB-A",
+      "snippet": {
+        "title": "Marcus rides",
+        "description": "",
+        "customUrl": "@marcusrides",
+        "publishedAt": "2022-07-21T10:27:35.704584Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/1cUkbODQGeMTs6v68uDIH802pNkKP40n_7ASKR7Hlbl2vilGBcIFv3eUDSKWI0pNLc9rFaZpIp8=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/1cUkbODQGeMTs6v68uDIH802pNkKP40n_7ASKR7Hlbl2vilGBcIFv3eUDSKWI0pNLc9rFaZpIp8=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/1cUkbODQGeMTs6v68uDIH802pNkKP40n_7ASKR7Hlbl2vilGBcIFv3eUDSKWI0pNLc9rFaZpIp8=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Marcus rides",
+          "description": ""
+        }
+      },
+      "statistics": {
+        "viewCount": "13210",
+        "subscriberCount": "25",
+        "hiddenSubscriberCount": false,
+        "videoCount": "28"
+      }
+    }
+  ]
+}

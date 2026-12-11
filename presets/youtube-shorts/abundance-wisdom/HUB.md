@@ -443,6 +443,263 @@ timed cut-by-cut). Wired into PITCH-CHECKLIST (first section + § 6), SESSION-ST
   - `yt_api.py`: label aw-rdj-doomsday, 20 searches, from the 13:00 PKT reset.
   - Milestones: a SHORTLIST within hours, then the VERDICT; nothing is built before Affan's OK. This is an off-pillar test cell (untested).
 - **~01:55 PKT the HP raw cut is built and proven offline** but not placed: the machine rebooted at 01:36, and Premiere came back with no project open. A watcher places it once Affan opens ABW11. The Paris build will need the same.
+- **~02:20 PKT 10 Dec:** Affan "Opened it" (ABW11, at its usual auto-save path).
+  - **The HP raw cut is IN ABW11:** "What Radcliffe Told New Harry - raw cut", 25.63 s, read-back PASS, nothing saved or exported, his playhead unchanged (`projects/hp-radcliffe-told-new-harry/DELIVERY-NOTE.md`).
+  - **Ear checks:** the stray "from" at 10.65, the "back and forth" wording, the AP→ET joint.
+  - **Eye checks:** a bystander at the right edge 1.5-1.9 (age unknown), the head swing at 7.9.
+  - **Optional label** "His letter: by Nov 2025".
+  - **Lab-notes written:** the source-frame-then-60fps in-point floor. Paris was warned before placing.
+  - **The Paris raw cut is IN ABW11:** "The Night Michael Jackson Swore - raw cut", 30.650 s (the brief's 30.31; +0.34 s of pre-rolls and tails), read-back PASS, ZL 80.9 % / CHD 19.1 %, unsaved, his Seq 39 and playhead restored (`projects/mj-paris-night-he-swore/RUN.md`).
+  - **Ear checks:**
+    - the CHD join at 4.98 (~21 dB room step);
+    - the beat 4 "lantern" out at 15.0;
+    - the unidentified sound at 27.7-28.7: the two readings place "shit" 1.7 s apart, so this may BE the swear;
+    - the beat 6 out at 30.2 (+15 dB, "up" still decaying, 10 ms fade).
+  - **Build tool notes, not in lab-notes:**
+    - large-v3 float16 would not load at 5 GB commit headroom; int8_float16 did;
+    - a gapped vs an assembled reading can place a swear 1.7 s apart.
+- **~03:10 PKT 10 Dec, RDJ SHORTLIST** (`research/aw-rdj-doomsday-2026-12-10/SHORTLIST.md`): NO PICK at 500K.
+  - **AW already ran a release-timed Marvel test:** 7 Shorts on Spider-Man: Brand New Day's opening (29 Jul-18 Aug 2026), **0/7**; best Stan Lee 380,963, median 63,096 (`web/AW-MARVEL-CELL.md`).
+  - **MJ hit at about the same rate before the biopic (3/6) and after it (20/42 = 48 %):** the release added volume, not rate.
+  - **Affan in the lane (~02:37):** "find latest interviews of downey rather than using something from yeas ago".
+  - **HUB RULING:** p = 5 % (the test cell; not 1.8 %, because 6 of 7 misses fell in Aug, AW's worst month at 2/17).
+    - Lead A (RDJ CCXP 3 Dec tribute + Evans in Seoul): go, hear it in full.
+    - Lead B (goop/Paltrow, 1M in 7 h): parked, IG is read-only. One API check after 13:00 for a YouTube HD upload.
+    - Lead C: only on RDJ's own Dec words.
+    - Rule 5: the 2nd test slot, checked at post time.
+- **~14:30 PKT 10 Dec, RDJ VERDICT** (`research/aw-rdj-doomsday-2026-12-10/VERDICT.md`): D31 "Why Downey Listens To Susan", 43.41 s (or 49.61).
+  - **Sources:** Pubity's 9 Dec London carpet (RDJ + Susan) 32.5 %, plus the goop/Paltrow episode 38:34-39:51 67.5 % (third-party re-upload `rTeQVm19__4`).
+  - **Lock:** NO PICK at 500K; p 5 %, centre 30K, 6K-300K.
+  - **Corrections:** lead A was already told (452K + 293K). D30 Hemsworth reporter (5.46M) and D28 Pascal (6.6M, wordless) carry more outside proof.
+  - **HUB RULINGS:**
+    - the re-upload is OK (pull 38:30-40:00 now as a takedown hedge; switch if goop posts HD);
+    - "sobriety" stays uncensored;
+    - the Pubity per-cut windows are approved with frame proof.
+  - **Defaults if Affan doesn't pick:** O1, that title, built to 49.61 with a marker at 43.41. Sent to Affan.
+- **~14:45 PKT 10 Dec, the HP C1 API checks** (aw-hp-newcast, 5 of 20 searches): no collision. Fabian has 7 uploads since 15:59 on 9 Dec, none on the new Harry, though he posts Radcliffe almost daily. No upload joins the refusal with Dominic's answer.
+  - **New risk:** the halves are already seen. Yahoo's Radcliffe re-cut `uPG3VFH0JD0` has 1,671,969 views; ET's Dominic half has 965,109. The hook must sell the join in the first second (a full-edit note).
+- **~15:06 PKT 10 Dec, AFFAN in the RDJ lane** (verified by the hub in `564f3039…jsonl` at 10:06:22 UTC): "Right so that idea is horrible I'm giving you a Instagram link we are going to be literally replicating this word for word I want you to build this out in the raw sequence inside of premiere … super enhanced abundance wisdom enhanced style with motion graphics version of this exact video … it's a 5050 … build this out word for word and then I'm going to give you the creative direction video" + reel `DgvlhknxxBW` (ET, 9 Dec: Paltrow quizzes RDJ on Doom, ends on the Howard joke).
+  - D31 is superseded.
+  - **The lane mapped ET's cut onto goop `rTeQVm19__4` 21:25-26:27:** 19 pieces, ASR 129/129 words identical.
+  - **The build is STARTED by the lane:** rdj-doom-raw-build `local_9e4468fb-bb8b-4326-a1a6-b3d1ff3ac994`, job `projects/rdj-explains-doom-to-gwyneth/`. It waits for his creative-direction video after the raw cut.
+  - **Rule 1:** one source (100 %), his choice.
+  - **Risk:** the Howard joke is already out (`xbrGlAZBfYA` 1M in ~7 h).
+  - **Hub:** ruling 1 extends to 21:00-27:00 (goop's own `pUZK5tn7Z2s` wins if it covers the segment in HD). The build was told not to touch the Paris/HP raw cuts.
+  - **The RDJ raw cut is IN ABW11:** "RDJ Explains Doom To Gwyneth - raw cut", 19 pieces, 47.35 s (ET 46.95), read-back PASS, unsaved, his view restored, the other two raw cuts untouched (`projects/rdj-explains-doom-to-gwyneth/REPORT.md`).
+  - **Ear checks:** line 9 "can"/"can't"; line 8 "So" (at the camera change); the syllable after "straight".
+  - **Picture:** the re-upload is ~2 Mbit/s. Close shots are clean; the wide two-shot cropped on Paltrow is soft (27.75-30.37, 45.08-46.18).
+  - **Hub ruling:** passes for the raw cut; at the full edit, the wide shots get the letterbox at 1:1, no blow-up and no AI upscale. Affan judges it on the timeline.
+  - Lab-notes written (7 tool notes). The build waits for his creative-direction video.
+- **~18:20 PKT 10 Dec, the RDJ full edit is STARTED** (AFFAN in `c77a2a83…jsonl`, 13:05:10 UTC, verified by the hub): his Tella `affans-video-69yb3elx` (creative direction) + "start the builld". He re-cut the raw cut to 35.85 s and added his own music: both stay as his decisions. Built in code, Premiere read-only.
+  - **Hub ruling, Iris on the faces (the build asked: its RUN.md said "never AI-upscale a face", while the gate needs Topaz):** Iris x2 on the goop CLOSE shots only (native 1080p at 1.78x = the Buffett case, the Dad FINAL precedent). The gate: first a 2 s full-size A/B on one RDJ and one Paltrow close shot (the ~2 Mbit/s blocks are the risk). A failed shot gets no Iris (Lanczos only). Clean runs are upscaled separately, with a watermark check per segment. Never on the wide two-shots (1:1 letterbox), small faces or soft film copies. The fps handling stays as the house kit ships. The 14 Nov no-upscale rule stays for SOFT sources only. The build was told to correct its RUN.md line.
+  - **Downloads:** the build said `lock.sh youtube`. The hub told it `pace.sh youtube` (180 s FIFO; lock.sh's 20 s cool-down predates 14 Nov). Film shots only, as he named them.
+- **~18:37 PKT 10 Dec, AFFAN (this hub, typed):** "Three shorts are currently being made as we speak I want all of these three made when I get back from the gym ... you guys have all the permission in the world". All three builds have his direction: Paris (his Tella `affans-video-9hvg7yqf`, 12:50 UTC, in `686e253b…jsonl`), HP (his Tella + re-cut), RDJ (his Tella + re-cut).
+  - **The hub's order to all three:** deliver a final by about 20:30 PKT and don't ask; every choice goes on the house default and into the delivery note. His "permission" covers choices inside the brief, not the standing locks (no Premiere writes, pace.sh only, silence, no C:). Iris only on native-HD faces after a full-size A/B; none on the Oprah 1993 upscale or on small faces. One GPU job at a time under gpu.lock. Each build reports path, sha, LUFS and its choices list, and the hub gates it on arrival.
+- **~19:40 PKT 10 Dec, HP "What Radcliffe Told New Harry" FULL EDIT: HUB GATE = PASS.** `X:\Claude Projects\Exports\What Radcliffe Told New Harry.mov` (+ voice-only / effects-only stems), sha256 `e2fe66ba…19e3dcab`, identical to `outputs/hp-radcliffe-told-new-harry.mov`. h264 1080x1920, 60/1, 1862 frames, 31.033 s; PCM 24-bit 48k. ebur128: I -14.1 LUFS, TP -1.6, LRA 20.8 (the ending is effects only until his piano track).
+  - **1 Style:** glow bars, AW letterbox + blurred twin, CapCut captions with coloured key words, head lock (BRIEF), the house grade, face enhancement on the talking shots only, labels low (~y1310), the subscribe pill with its tap. The hub read the 2 fps sheets of the whole Short.
+  - **2 Sync:** captions within 0.085 s by wav2vec2 (they show about 3 frames after each word). The hub re-measured the 3 flagged rows on the voice stem; each energy "rise" was the previous word's tail (the "-er" of "letter", the "ay" of "say", the h-breath of "have"), so all are within 0.1 s of the audible word. Per-clip sync is the build's qa.py (0 samples), not re-run by the hub.
+  - **3 His direction rows:** all 5 are seen on the final (Dom zoom, Dom as Harry full screen, young Dan letterbox with the memory look, the new trio letterbox, the 7-shot pull-out ending).
+  - **4 Tech:** sha at both paths; YAVG scan: no single-frame outlier, no frame under 10. No previous full edit, so no PSNR or audio md5 to compare.
+  - **6 SOP:** 2 speakers on camera in HD (ET Dom, AP Radcliffe), no source at 80 %; the first frame is inside the hook; no face-cam outro; `TITLE-AND-TAGS.md` has `## Description`. Title: 5 words, 29 chars.
+  - **Flags for him:**
+    - ONE subscribe pill (13.2 s), not his two; a second would sit on the payoff or the silent ending of a 31 s Short.
+    - A person at Radcliffe's right edge, 5.0-6.6 and 7.8-9.4 s (looks adult at 8.9 s).
+    - Radcliffe's skin is smooth, but matches the AP source (`proof/qa/rad_skin.jpg`), not added wax.
+    - Not played with sound by anyone.
+- **~20:05 PKT 10 Dec, Paris v1 is in Exports as a fallback;** v2 (the face fix) is rendering, and the hub gates v2. RDJ is rendering (the Iris A/B passed on its close shots). Affan asked HP for a phone copy (15:01 UTC, his words, verified) and got one.
+- **~20:10 PKT 10 Dec, AFFAN (this hub, typed):** "I want you to start launch new sessions for today. 3 video ideas around Avengers Doomsday and one Harry Potter from the new movie, something related to that, and either Michael Jackson or I Show Speed."
+  - **5 research lanes STARTED** (Opus, Fable advisor, research only; no build without his OK on a text sequence):
+    - `aw-doom-chrises` `local_0580263e-ec07-41fb-adc2-7740e5d52b55`: Evans + Hemsworth (lead: the Seoul presser, MTV UK reel 3M likes).
+    - `aw-doom-rdj` `local_6870bd6e-1b88-40ef-b547-1b648d6c988d`: Downey, NOT goop, NOT D31.
+    - `aw-doom-cast` `local_1af23b01-a47b-4c3c-91e9-67bf7f229cf2`: the rest of the cast, the Russos, the 14 Dec premiere.
+    - `aw-hp-series` `local_5ae230f1-6559-4dec-a3ab-991b3cd0b18e`: the new HBO series; the Radcliffe-letter beat is taken.
+    - `aw-mj-speed` `local_9d33c873-997f-4f4e-ab84-a3051e326fd8`: whichever pillar is stronger; starts from the winner hunt's open leads.
+  - **Doomsday collision rule:** a beat belongs to the lane whose speaker has the payoff line. Each lane reads its siblings' README STATUS and sends the hub "CLAIM: <beat>" before committing; the hub settles clashes.
+  - **Briefed from today's lesson:** he rejected the RDJ lane's own pick and linked a fresh viral reel to replicate word for word, then enhance. So fresh (this tour) and proven (outside viral numbers) come first. A 1-source replica is flagged, his call. Marvel p = 5 %.
+  - **API (`yt_api.py`):** aw-doom-chrises 14, aw-doom-rdj 12, aw-doom-cast 14, aw-hp-series 12, aw-mj-speed 14 searches per Pacific day (Pacific 10 Dec had 13 of 90 used).
+- **~20:35 PKT 10 Dec, Paris "The Night Michael Jackson Swore" FULL EDIT v2: HUB GATE = PASS on the video; SOP rule 4 OPEN** (`TITLE-AND-TAGS.md` missing; sent back as text only, no re-render). `X:/Claude Projects/Exports/The Night Michael Jackson Swore v2.mov`, sha256 `01691257…f25efb1`, same at `outputs/`. 2858 frames, 60/1, 47.633 s; I -14.1 LUFS, LRA 4.1, TP -1.6. v1 is superseded (kept beside it).
+  - **1 Style:** the house engine (fork of gambon-felton-ferrari: head lock, AE grade, glow bars, CapCut captions, 2 pills at 16.1 and 35.4 s, labels low, zoom per shot change). His 10 walkthrough notes are checked row by row in `proof/NOTES_CHECK.md`, and the hub saw each one on the 2 fps sheets.
+  - **2 Sync:** w2v gaps all ≤ 0.087 s. The hub re-measured the 3 widest energy gaps on `renders/dialogue_beeped.wav`. "On the porch" and "middle of" are a stop closure before the word, so the words sit at ~13.30 and ~18.74; "through the" was noise before the onset at 26.79. All within 0.1 s; "on the porch" plays under the AI porch, with no mouth on screen.
+  - **4 Tech:** YAVG has no outlier and no frame under 10. v1 to v2: audio md5 identical (`77f2b866…`); picture PSNR avg 37.5, min 34.1, max inf (only her face trim changed).
+  - **6 SOP, his direction overrides, noted:**
+    - rule 1: one interview carries 100 % of the speech (his re-cut dropped CHD);
+    - rule 3: AI moving stills (porch, Michael at the door as a silhouette because Higgsfield refused his face, the road) and the broadcaster-blurred home movie, which he asked for in N3/N4/N6/N7 (`BRIEF.md`);
+    - 8 Higgsfield credits, under his "all the permission in the world";
+    - the hee-hee is audio only (TOFqICZpNFk);
+    - he must tick YouTube's "altered or synthetic content".
+  - **Censor:** beeps at 44.00-44.76 and 45.40-45.70 s; captions read SH*T / F*CKED. Grey 44.07-46.73 s.
+  - **~20:45 PKT: rule 4 CLOSED.** `TITLE-AND-TAGS.md` written (title "The Night Michael Jackson SWORE 😭", 5 words, 31 chars; `## Description` 2 sentences + 3 hashtags; 16 tags; no estate or court words; the synthetic-content line at the top). Hub read it. **Paris v2 = gate PASS, complete.**
+- **~20:50 PKT 10 Dec, aw-mj-speed SHORTLIST** (`research/aw-mj-speed-2026-12-10/SHORTLIST.md`): NO PICK at 70 %; the pillar is MJ (cell 50 % vs Speed 10 %).
+  - The leads:
+    - M1 Books V-B;
+    - M2 "Why Paris Won't Moonwalk" (new 30 Nov Josh Peck telling + CHD; the refusal clip 722,584);
+    - M3 Christmas (her 2012 clip is geo-blocked in PK);
+    - Speed: S1 Unc's cake / Rudi 3,310,050 in a day (needs a 2nd video), S2 Hangzhou wedding (one stream), S3 (no original).
+  - CLAIM: Josh Peck `UFk3e5_hI2o` 1:00:10-1:02:05 + 41:50-43:50.
+  - **Hub answer:** Books V-B DID reach Affan (hub text 9 Dec 16:14 UTC, the full sequence, labelled not max effort). He chose the Paris + HP raw cuts instead, so it isn't new. The lane finishes M2 to max effort and names Books as the shown alternative. It must say what the 30 Nov telling adds over the 17 Nov NO PICK (~115K) and whether a second Paris story this week is a risk.
+- **~20:55 PKT 10 Dec:**
+  - RDJ × Paltrow is late, ETA ~20:50. His open Premiere (15 GB) + Media Encoder (3 GB) left ~3-4 GB of commit headroom, so the build lowered its own floor to 3.5 GB.
+  - **aw-doom-rdj CLAIM (accepted):** RDJ's CCXP credit speech (Omelete stage, 3 Dec) as the payoff, with Evans's Seoul "they said Downey was gonna come back" as setup only.
+    - Chrises lane told: that Evans line can't carry both Shorts; ask the hub before making it its payoff.
+    - Handed to aw-doom-cast: the Dish podcast story (Letitia Wright, `XULbPyAxmDI` 1.60M).
+    - The Simu Liu walk-past stays with the RDJ lane (a tone question is coming).
+  - **Flag to all 3 lanes:** a Shanghai fan event TODAY ~16:00 PKT (RDJ + Evans + Hemsworth + Feige on stage). Clips are under 8K views; re-check tomorrow.
+- **~21:00 PKT 10 Dec, aw-hp-series SHORTLIST** (`research/aw-hp-series-2026-12-10/SHORTLIST.md`): NO PICK proven at 500K, p 15 %.
+  - **Lead A:** the new Hermione (ET 8 Dec, "Emma's been such an icon to me") + Emma Watson in tears at Columbus's Walk of Fame star (3 Dec; MTV UK IG 257K likes; YT 457K/217K/181K). The join is untold (2 uploads, under 140 views).
+  - Also: B Grint → Ron; C Peeves (already told, 770K 11 days ago); D Ron/Pattinson (IG only). The lane is now hearing Emma's full speech.
+  - **Hub note:** A has the same shape as today's Radcliffe → Dom Short (original star ↔ new child lead). The VERDICT must say what makes it not a repeat. Minors: the new Hermione's official ET press footage is OK (age stated once).
+- **~21:10 PKT 10 Dec, aw-doom-rdj SHORTLIST** (`research/aw-doom-rdj-2026-12-10/SHORTLIST.md`): NO PICK at 500K, not max effort, p 5 %. The leads:
+  - S1/S2: the same CCXP Omelete speech (3 Dec, "if Hemsworth and Evans hadn't kicked ass ... if Simu hadn't done Shang-Chi");
+  - S3: the London stage ("two roles in a lifetime", "WE LOVE YOU 3,000!");
+  - S4: why he plays the villain (GMA);
+  - hold: Shanghai and the premiere.
+- **Hub tone ruling:** S1 (his words beside the 7 Dec Simu Liu walk-past, 575K YT, Page Six IG 102K) is NOT approved with a "snub" frame. "Four Days Before The Snub" states an unshown claim about two real people (document, don't manufacture; never hedge, cut weak claims). S1 may appear only as a neutral-titled alternative for Affan, with the risk named. **S2 leads.**
+- **Blocker:** ASR memory, with his Premiere 15 GB + AME 3 GB open. The lane was told to use a small model on ≤ 2 min sections to locate the speech, then large-v3 on the span only; no parallel large-v3.
+- **~21:15 PKT 10 Dec, aw-doom-chrises CLAIMS (accepted, no clash):**
+  - (1) Evans, Seoul 7 Dec, "what made Steve Captain America wasn't a shield ... a regular guy trying as hard as he can to do the right thing" (PICKCON `YAaMZj5VeyY` 06:41), that half only. The "Downey was gonna come back" half stays with the RDJ lane's S2.
+  - (2) The Korea dancheong gift, Seoul 7 Dec (Mjolnir/Stormbreaker, Hemsworth's "But much prettier").
+  - SHORTLIST due ~21:45.
+- **~21:45 PKT 10 Dec, aw-doom-chrises SHORTLIST** (`research/aw-doom-chrises-2026-12-10/SHORTLIST.md`): NO PICK at 500K, not max effort, p 5 % (Marvel test slot). The leads:
+  - **S1 (AW-shape lead):** Evans, Seoul, "what made Steve Captain America wasn't a shield ... it was who he was". Untold; the theme has 1M+ proof (BoltMotivation 1.16M, "I Don't Like Bullies" 1.88M).
+  - **S2 (proof lead):** the Korea gift, 18.66M/13.4M, but physical comedy with little spoken.
+  - S3: Hemsworth on GMA, "Thor now is a father" (minor: India Rose, flagged).
+  - S4: the reporter beat, 14M+ (private-person flag).
+  - **Hub note:** S4 must not make a private person the butt of the Short.
+- **~21:30 PKT 10 Dec, RDJ "RDJ Explains Doom To Gwyneth" FULL EDIT v1: HUB GATE = 2 FIXES, v2 ordered.** v1 stays in Exports (playable).
+  - The file: `X:/Claude Projects/Exports/RDJ Explains Doom To Gwyneth v1.mov`, sha256 `3a35ea0e…bd2d05` (same at `outputs/`). 2151 frames, 60/1, 35.85 s; I -14.0 LUFS, LRA 3.3, TP -1.6.
+  - **Passed:** YAVG (no outlier, no frame under 10); title (28 chars) + `## Description`; no music (AW rule; his Modjo track stays on his A2); Iris on 18/18 shots, no watermark seen at full size; captions THIS TIME + EXPLAIN THIS. On EXPLAIN THIS, the −47 dB dip at 4.68-4.77 is the t-closure of "have to", so the 4.79 rise is "to".
+  - **Fix 1:** a hard-edged crushed-black patch in his hair at the left temple in the opening shot (0-2.85 s). It isn't in `stageT.mov` (post-Iris, pre-grade), so the grade's shadow crush and pre-sharpen make it. Per-shot override, like Mark III.
+  - **Fix 2:** I CAN NEITHER is 0.14 s late. Digital silence (−95 to −100 dB) to 14.80, then voiced "I" at 14.81; the caption is visible at 14.95, and "TONY STARK?" stays over his "I". It goes in at the V1 cut.
+  - The build's "measures differ" flag fires at 0.15 s; the gate limit is 0.1.
+- **~21:40 PKT 10 Dec, aw-doom-rdj S1 tone ruling UPDATED:** S1 can go to Affan as a co-lead beside S2, framed as the REVERSAL.
+  - The numbers: the snub Shorts are EqaHTAj2b6U 1,615,006, 6gHttbtGUdg 1,031,860 and cE-ZYIP_AjE 576,709. The reversal is already a winner: `3f5gvD2yNBY` "RDJ and Simu Liu Backstage After All That Internet Drama", 1,662,253. IG: Omelete's reel of his speech `Dgh3z7zhRxw` 449K views / 31K likes; Simu in tears `DggT8IyNmgL` 504K.
+  - **Conditions:** the backstage footage's original source and date are found, and the Short implies no order it doesn't have; dates on screen; "snub" never in our voice, only shown as the internet's dated reading; 2+ voices on camera; the cell (race-charged conflict, AW 0/13) and the one-source replica flag stated plainly. Both text sequences go to him; he picks.
+- **~21:50 PKT 10 Dec, aw-doom-cast SHORTLIST** (`research/aw-doom-cast-2026-12-10/SHORTLIST.md`): NO PICK at 500K, not max effort, p 5 %.
+  - **CLAIM accepted:** Patrick Stewart's last day on set + the Russos' dedication (the Russos, Kirby, Duke, Feige, Romijn).
+  - Proof: Pop Base IG 1.1M views / 138K likes; YT One Take 525K. AW's own Stewart Short on 31 Oct did 14,604.
+  - **Rulings:**
+    - Pop Base's phone capture of Marvel's tribute (Olympia 7 Dec) is a labelled cutaway only, never a carrier; no watermark stripping; swap to an official upload if one appears.
+    - Rule 3: S1 lives only if the Russos' and Kirby's lines exist in HD, else "no pick, hold for the 14 Dec LA premiere".
+    - Hemsworth-on-Stewart goes to the cast lane as support (Chrises lane told).
+    - The dedication's reason comes only from the Russos' own words.
+  - R5 (Letitia Wright's Dish story) is with the cast lane.
+- **~22:25 PKT 10 Dec, aw-mj-speed M2 VERDICT v0.4** (`research/aw-mj-speed-2026-12-10/VERDICT.md`): "Michael Jackson's Daughter REFUSED 🥹", V-A, 5 beats, 27.7 s, p 50 % (cell: MJ first telling + child on camera).
+  - Sources: Josh Peck `UFk3e5_hI2o` (30 Nov) 42 % + CHD `jR8-dzLECUE` 58 %.
+  - **Hub check:** every beat's words were re-extracted from `asr/jp_moon.wav.en.json` and the CHD `words.json`, and match the VERDICT word for word.
+  - **Honest label:** NOT max effort. Nobody can hear the lines; JP's sharpness test (SOP 3) is a build step; idea-run B/D were not met.
+  - **His call:** CHD is 58 %, and he cut CHD from both recent Paris Shorts. Without CHD, rule 1 fails and there's no pick. Also a second Paris story this week; post it 3+ days after Swore.
+  - Sent to Affan with the text sequence first. **No build until his own OK.**
+- **~22:35 PKT 10 Dec, aw-doom-rdj premise check: S1 BACK TO ALTERNATIVE.**
+  - The 1.66M "backstage" Short `3f5gvD2yNBY` (9 s, read at 4 fps): Downey and Simu are never in one frame and never interact. Downey's outfit matches none of his dated looks, and the original source isn't found.
+  - Conditions 1 and 3 fail. S2 leads. S1 returns only if `S5IbNDEoUqQ` or another source shows them together, with source and date.
+  - Simu IS on the Omelete stage (`-V3EPgWwhPg` ~2:03), usable as an S2 cutaway.
+  - Affan, told at ~21:40 that the reversal was an option, is corrected now.
+  - ~22:45: `S5IbNDEoUqQ` is the same handheld footage as 3f5g (never in one frame). S1 stays a named alternative, logged in the VERDICT. The lane is locating the CCXP speech in the Omelete feed from 4:00 on for S2.
+- **~23:00 PKT 10 Dec, RDJ "RDJ Explains Doom To Gwyneth" FULL EDIT v2: HUB GATE = PASS.** `X:/Claude Projects/Exports/RDJ Explains Doom To Gwyneth v2.mov`, sha256 `03fc9eb0…7ea656` (same at `outputs/`). v1 is kept beside it, superseded.
+  - Format: 2151 frames, 60/1, 35.85 s; I -14.0 LUFS, LRA 3.3, TP -1.6. Audio md5 v1 = v2 `96dc3ee4…`. YAVG: 0 outliers, 0 frames under 10.
+  - **Fix 1 done, wider than asked:** the crush was on 5 of his shots, so a 0.07 shadow lift went on all 9 of his shots (817 frames); pre-sharpen was not the cause. The hub saw the temple crop at 1.2 s (gradient back, no patch) and 4 more of his shots v1/v2 (15.8, 25.0, 26.6, 34.4 s: no wash-out, skin unchanged).
+  - **Fix 2 done:** I CAN NEITHER pops in on the V1 cut at 14.767, and the hub saw it frame by frame at 60 fps: TONY STARK? goes out on the B&W frame, no stray frame. NOTHING NEW THERE, RELATED TO and IS IT LIKE were moved too (≤ 0.053 now).
+  - **Over 0.1 on energy, accepted:** THIS TIME 0.17, EXPLAIN THIS 0.16, THAT HOWARD 0.137. EXPLAIN = the t-closure of "to"; THIS TIME and THAT HOWARD are connected speech (n into th) with w2v ≤ 0.056. On THAT HOWARD, the previous caption "DOES THAT MEAN" already shows the word.
+  - Re-encode: PSNR from v1 to v2 is 43.5 dB over the whole film (his shots 40.9). Outside his shots, the lowest frame is 43.4 and the mean luma shift 0.0006.
+- **~23:10 PKT 10 Dec, aw-hp-series on the shape risk:** lead A (Emma's Walk of Fame tears + the new Hermione's ET turn) differs from Radcliffe→Dominic in four ways: Emma's own story, nothing passing between them (Arabella's "hasn't reached out yet" cut), a child-star lesson as the payoff, and tears as the hook. B and D don't escape the shape, or they fail rule 3.
+  - **Hub:** A accepted; post 3+ days after Radcliffe is a recommendation, his call.
+  - No age on screen (only conflicting secondary sources); one line in the VERDICT, "about 12 (Wikipedia, not confirmed)".
+  - The VERDICT v4 is coming, p 15 %.
+- **~23:30 PKT 10 Dec, aw-hp-series VERDICT v6** (`research/aw-hp-series-2026-12-10/VERDICT.md`): "How Hermione Stayed A Kid 🥹", ~33 s (Emma 71 %, Arabella 29 %), p(500K+) 15 % (HP cell 1/3). The Gala proof was corrected: the speech's YT uploads are E! 181K, MaximoTV 171K and E! 113K; MTV UK IG reel 6.8M.
+  - **Hub check:** beats 1, 3, 4, 6 and 7 re-extracted from `asr/XJ_*` match word for word. Beat 5's raw words.json has "and so you know ... meet you", unresolved ("you"/"her", "So, you know"), so the build hears it and captions what it hears.
+  - **Hub ruling, call 3:** no patching or hiding of MaximoTV's see-through watermark. The build first finds Emma in the first-party livestream `gYdCXbCzXVo` or E!'s copy; MaximoTV only as a last resort, mark left as is.
+  - Calls 1 (open on her tears; drop beat 2) and 2 (Emma after Arabella vs the strict order) go to Affan.
+  - Sent to him, sequence first. **No build before his OK.**
+- **~23:35 PKT 10 Dec, aw-doom-chrises CLAIM update (accepted):** Marvel's official Thor & Steve promo material (`Grd_L0JjeOk` "Still worthy.", IG @marvel 34.4M; the spot line "This doesn't bother you, does it?" / "You know it does.", first-party upload being pulled) + the Seoul gift (18.66M YT / 13.4M IG). The new lead shape is "Thor won't share".
+  - **Correction:** Evans's "it wasn't a shield" is NOT untold (4 Korean outlets, 725-12.8K, flat). It's now the runner-up. Still p 5 %.
+  - **Hub rule:** the spot is a labelled, dated promo; nothing implies the movie line is about the gift.
+- **~23:50 PKT 10 Dec, aw-doom-rdj VERDICT** (`research/aw-doom-rdj-2026-12-10/VERDICT.md`): V1 "Downey GAVE The Credit Away", ~48-50 s, in date order.
+  - Content: the Omelete host + Downey's CCXP speech (3 Dec; Hemsworth/Evans, Simu, "my boy" Pascal), then Evans in Seoul (7 Dec) "they said Downey was gonna come back".
+  - Chance: no pick at 500K (best tellings 458,486 YT / 449K IG), p 5 %.
+  - **Hub check:** beats 1-5 re-extracted from `src/V3EP_s0400` + `s0600` (medium.en) match. Beat 3 drops his stutter "If... if", and "ass" is beeped. The Evans line matches the Chrises lane's heard text.
+  - **Honest label:** NOT max effort (TikTok not searched; large-v3 not run while his Premiere is open; the anchor test is build-side).
+  - **Risks for him:**
+    - The 34 s cut drops the host's Doom question (V1q keeps it, and draws "he didn't answer").
+    - Evans's next sentence credits the Russos too, so no label may make Downey THE reason.
+    - One re-cut telling (`Iz33jf6IiHM`, pauses cut and audio processed) drew 9/20 "drunk/relapsed" comments, other tellings 0. Build rule: keep his natural pauses whole, no tempo squeeze on his lines.
+  - Sent to Affan, sequence first.
+- **~00:00 PKT 11 Dec, HUB RULE, logos and marks (all lanes):** the standard face-centred 9:16 reframe is fine even when it drops a corner logo, a title box or burned captions. Never an off-centre crop, a patch or a blur aimed at a mark. Name the source in the label when the reframe drops its logo. This sharpens the earlier Pop Base and MaximoTV rulings; both lanes told.
+  - aw-doom-cast: Pugh (BBC first-party `MOOVyP9d5eY`) is OK under it. Joe Russo's last-day line is heard in HD (AP).
+  - The "dedicated to Patrick" line exists only in an upscaled fan capture, so it's dropped from the title and sequence unless an HD source appears. The VERDICT says the dedication is not shown.
+- **~00:10 PKT 11 Dec, aw-doom-chrises VERDICT** (`research/aw-doom-chrises-2026-12-10/VERDICT.md`): "Cap Gets Mjolnir Again 😭", ≈ 20.2 s.
+  - The cut: Marvel's "Thor & Steve" clip (`Grd_L0JjeOk`, IG @marvel 34.4M; Mjolnir flies to Steve), then iMBC Seoul (`Iwm4lOyukTc`): the slap at 14.0, Evans "It's the same weight as Mjolnir. It's real heavy.", Hemsworth "But much prettier."
+  - The spot line is dropped: no first-party copy was found in 5 uploads. p 5 %, centre 25K.
+  - **Hub check:** "Hey pal" (`asr/clip_voice`), and Evans's and Hemsworth's lines (`src/Iwm4lOyukTc_imbc-gift.wav.fw.txt` 99.18-103.82) are all there.
+  - **Honest label:** NOT max effort (no 3rd cold read; TikTok not searched; the join's "untold" search is thin with the API at its cap; source music under the Seoul voice not checked).
+  - **Rule 5:** one off-pillar test slot is left, and Heath × Caine also waits for it. The 3 Doomsday ideas compete for that one slot; Affan picks.
+  - Runner-up "Why Steve Is Still Worthy" shares Evans's Seoul answer with the RDJ lead: never both built.
+  - ~00:15: the lane confirmed: no Evans-on-Downey in its lead; labels "Avengers: Doomsday, official clip, Marvel, 7 Dec" / "Seoul press conference, 7 Dec"; Shanghai re-check on 11 Dec; no Stewart payoff. The runner-up may not share a window with the RDJ Short.
+- **~03:40 PKT 11 Dec, RESUMED after a PC shutdown** (Affan: "resume the work my pc shut down").
+  - Intact: the 3 finals in Exports match their gated hashes (RDJ v2 `03fc9eb0`, Paris v2 `01691257`, HP `e2fe66ba`); 37 notes files have no damage; no lock held, both queues empty, no BLOCKED flag.
+  - Lost: only aw-doom-cast's cold read agent. The lane was told to rerun it, apply the fixes, call the advisor, then send its VERDICT.
+  - **Open with Affan:** (1) the one Marvel slot: "Cap Gets Mjolnir Again", "Downey GAVE The Credit Away", or wait for Stewart; (2) Paris "Michael Jackson's Daughter REFUSED"; (3) HP "How Hermione Stayed A Kid", with the opening and the order. No build before his OK.
+- **15:36 PKT 11 Dec (clock read), ALL THREE SHORTS UPLOADED, per Affan** ("Yeah all of them are uploaded"): Paris "The Night Michael Jackson Swore", HP "What Radcliffe Told New Harry", "RDJ Explains DOOM To Gwyneth". Video ids, upload times and the final titles he used are NOT known yet; day-7 reads fall about 18 Dec.
+  - A second power cut stopped aw-doom-cast at ~04:00 mid-check of a Feige clip. Its VERDICT (03:59) says NO PICK, hold for the 14 Dec LA premiere; standing candidate "Patrick Stewart Made Them CRY" (37.5 s, p 5 %). Told at 15:36 to finish the Feige check, fill its two placeholders and send the final.
+  - He asked for every text sequence again; sent in chat from the VERDICT files. No build before his OK.
+- **11 Dec, HIS REVIEW of the five pitches:** Paris moonwalk = strongest (he did not say yes to the build or to the Call Her Daddy share; asked again). **DROPPED:** HP "How Hermione Stayed A Kid" (forced join), "Cap Gets Mjolnir Again" ("horrible"). **REWORK:** "Downey GAVE The Credit Away", ending only. **PARKED:** Patrick Stewart ("iffy").
+  - Sent back: aw-doom-rdj (3+ new endings, the speech itself stays) and aw-hp-series (a new HP idea with a direct link). aw-doom-cast closes its file and stops. aw-doom-chrises stands down.
+- **11 Dec, HIS CORRECTION: rules 1b and 1c are REMOVED** ("No don't make it into a rule"). New standing instruction: rules are set only from what viral Shorts show. Both working lanes were told.
+  - His numbers: Iron Man / Gwyneth 25,000 views; Michael Jackson Swore 9,000 in the first 6 hours.
+- **11 Dec ~15:50 PKT, live API read of the channel (playlistItems + videos, 2 units):** RDJ / Gwyneth `7lTSi0d2ZsY` 25,829 at 14.6 h; "Only Time Michael Jackson SWORE 🤣" `q-v2cPjYTvM` 6,068 at 6.8 h (his Studio said 9,000); **Neverland `K9mWBa6bxes` 65,036 on 9 Dec → 219,550 at 79 h, still climbing**; Draco 37,891 at 70 h; Oldman 1,601,013; Radcliffe HATED 159,996. **"What Radcliffe Told New Harry" is NOT in the public list** (scheduled or private?): asked Affan.
+  - Evidence given to him, from `research/aw-winner-hunt-2026-12-09/teardown/TEARDOWN.md`, as evidence and NOT as rules: first telling + MJ's child on camera 5/7 since Aug vs 3/25 for every other MJ Short; follow-ups 9/16 → 3/19; more source videos shows no lift (Mother Refused, one source, 2,020,800).
+- **11 Dec 17:37 PKT, AFFAN (verbatim):** "I need to get three made and then while the 3 are being made you need to start researching for 3 more shorts so like we're way behind schedule right now".
+  - **Sent to him as text, waiting on his OK (NOT a build OK yet):** (1) Paris moonwalk V-A `research/aw-mj-speed-2026-12-10/VERDICT.md`; (2) old Ron + new Ron, DRAFT, `research/aw-hp-series-2026-12-10/proof/SEQUENCE-EXTRACT-v7.txt` beats 1-6, 23.0 s, no verdict or cold read yet; (3) Books V-B `research/aw-winner-hunt-2026-12-09/mj-family/VERDICT-books.md`. Swap offered: Downey v2 with the GQ Evans ending (5 %).
+  - On his OK: one NEW Sonnet session each, raw cut first; Books and Paris have all footage on disk. Order: Books, Paris, Ron.
+  - **Next three started:** aw-next-three `local_2cdd7cc8-7375-4e39-b739-a19edd723227`, label `aw-next-three` 15 searches, cap ~2.5 %, folder `research/aw-next-three-2026-12-11/`. Slots: Michael roasting his brothers (FlairShow 21/29), a strange family rule, one real event told by a witness (Bolt).
+  - **Study downloads HELD** so production gets the queue: STOP files `winners/pulls/STOP` and `channels/work/STOP`. Hub removes them to resume (overnight). Winners lane DONE as written: `winners/WINNERS-WATCHED.md`, 74 watched, no single winning format.
+  - Usage 87 % at 17:39, extra usage off, reset Mon 14 Dec 07:00. Builds this week cost about $64-117 each at list prices (~3-5 %).
+  - Views 17:42: RDJ 27,498 · Swore 9,546 · Neverland 231,647.
+- **11 Dec, AFFAN's REVIEW of tonight's three (verbatim):** "Concept is strong but again the material is so like flat and plain there's no substance really to it the kid doesn't even with that of a like a lot of detail ... that's why I was like a bit skeptical on the Daniel Radcliffe and Dom Short but I still made it anyway and its not really performing that well ... the Michael Jackson book short is not even that good ... the Michael Jackson daughter refused one you can build that but the rest I don't really find that crazy We definitely have to make something related to Avengers Doomsday". His note on these pitches, NOT a rule.
+  - **PARIS MOONWALK V-A = BUILD OK (the hub's own chat, human message).** Build started: paris-refused-build `local_df1e8ebb-273a-4f46-b3cb-68add0c40750` (Sonnet), `projects/mj-daughter-refused-moonwalk/BUILD-BRIEF.md`, raw cut then stop. Call Her Daddy stays (he read it named as the source of lines 4-5).
+  - **DROPPED:** two Rons, Books. Downey credit (GQ ending): shown, not picked; lane told to stand down.
+  - **Doomsday story lane:** aw-doom-story `local_bba9b142-774b-456b-a8f3-49e0cb25ebd1`, label `aw-doom-story` 14 searches, cap ~2 %, folder `research/aw-doom-story-2026-12-11/`. Lead 1 = Evans handing Cap to Mackie (HeroSnips `fzROqxidpqc` 2,628,883); lead 2 = Hemsworth and the reporter (4 Dec).
+  - aw-next-three cut to two slots (brothers roast; strange family rule), cap ~1.5 %. aw-hp-series: props only if the answers have real detail.
+- **11 Dec evening, aw-next-three slot 1:** brothers roast = NO PICK (the 1970 roasts are a song over photos; the Randy ones are the Carol Burnett Show, no brother tells it today). Offered instead: **"Michael Jackson Called Janet DONKEY"** (`research/aw-next-three-2026-12-11/SEQ-1-janet-dunk.md`), draft, NOT shown to Affan as a sequence yet. Hub sent it back to add (a) her 2022 documentary telling that names Mike, if on camera, (b) the last family day, 14 May 2009, on camera, (c) a sharper opening. The ending "I love you too, Dunk" is proven and told (4,277,382 + an older 1.14M Short); our 29 Oct Janet Short left it out on purpose. Slot 2 on HOLD.
+  - **YouTube API: 403 quota exceeded ~18:21 PKT** with our counter at 62 of 90. No API calls until 13:00 PKT 12 Dec.
+  - **Usage 18:25: weekly 89 %,** resets Mon 14 Dec 07:00. Budget plan: Paris build 3-5 %, searches capped ~4 % in all.
+- **11 Dec evening, slot 2 from aw-next-three: "Michael Jackson TERRIFIED His Kids"** (`research/aw-next-three-2026-12-11/SEQ-2-thriller-prank.md`): Prince on Sunrise, Michael told them Thriller was real, full moon, "his stomach was hurting", they ran. Hub found a fuller telling in print: Prince on Fox Soul's The Mix, ~27 Oct 2021 (Neverland cinema; "you can't be around me when the full moon comes up because that's real"; HotNewHipHop). Lane told to find the video, join the two, run the gate. Goes BEFORE Janet. NOT shown to Affan as a sequence yet.
+- **11 Dec ~18:55, JANET FINAL, shown to Affan as a sequence (no answer yet):** "Michael Jackson Called Janet DONKEY", 45.0 s, 10-15 %, `research/aw-next-three-2026-12-11/SEQ-1-janet-dunk.md`. Hub checked lines 2-10 against the transcripts and looked at the Grammys + ABC frames. Open: no human ear (rows 1, 9, 10), row 1 is voice over picture (SOP rule 3, his call), Instagram not settled (search limited tonight; one post `DcMW0INul6f` 1,600 likes). Hub's read: second choice behind Thriller and the Captain America story.
+  - **Paris raw cut:** ready, 26.98 s, waiting for ABW12 to be idle 150 s. ABW12 was the hub's call (it's the project he has open).
+  - **aw-doom-story lead 1 is rich:** Mackie on Fandango 17 Jan 2025 (`3y2RCzrMm9w`): Evans's basement, last 10 pages, "why'd you give me the shield?" "cuz you're Captain America". Downloads queued, no sequence yet.
+  - **Lead noticed, not researched:** Apple TV's "Timberlake" series is out 11 Dec with a Janet interview on the 2004 Super Bowl (IG `DgzLvXcvA03`, 2,390 likes at 6 h, caption quote "He didn't deserve that. Neither did I."). Unheard.
+- **11 Dec ~18:55, aw-hp-series props DRAFT:** "Lucius Malfoy Got Caught Stealing", 45.5 s, 15 %, built on Jason Isaacs's full story (Rickman's gold coins, the Daily Prophet, caught at the gate) + Rupert's door number + Felton + the new Neville. New Draco gave no answer. Sent back once: Isaacs first, shorter ending, cold read + advisor, then show Affan. `research/aw-hp-series-2026-12-10/VERDICT.md`.
+- **11 Dec evening, aw-doom-story DRAFT 1:** Evans tells Mackie he's the new Captain America (Fandango 2025 + Fallon 2019 + IMDb 2019), 55-58 s, 5 % by our count, `research/aw-doom-story-2026-12-11/SEQUENCE-DRAFT.md`. Sent back: ~45 s, one ending, Doomsday link by picture or Kimmel. Not shown to Affan as a sequence.
+  - **Props:** 36.3 s cut is the base; one Radcliffe BBC line allowed (`LdTVxirst9k`), Isaacs-first order to be tested; Affan sees only the final.
+- **11 Dec ~19:15, PROPS FINAL 31.2 s, shown to Affan (no answer yet):** "Lucius Malfoy Got Caught Stealing", Isaacs → Felton's advice → the new Neville's "I haven't stolen anything yet.", 15 %, `research/aw-hp-series-2026-12-10/VERDICT.md`. Hub checked the Isaacs transcript + frames (BuzzFeed puppy interview, clean 1080p). Open: no human ear ("'Night, Jase" v "All right, Jase"), no Instagram search, this exact file not read back, Isaacs 86 % of the talking (3 sources). He needs a Lucius shot + name at the start. Radcliffe line cancelled.
+  - **Janet:** kept as backup by default, he hasn't answered.
+- **11 Dec 19:13, PARIS MOONWALK RAW CUT PLACED in ABW12** ("Michael Jackson's Daughter Refused - raw cut", 26.983 s, 10 clips, read-back pass, unsaved, not listened to). Waiting for his review. One speaker only: two source videos (57.8 / 42.2 %) meets his 9 Dec two-source ruling; the two-voice part is a note. `projects/mj-daughter-refused-moonwalk/RUN.md`.
+- **11 Dec ~19:30, AFFAN:** "The [Josh] Peck Paris Jackson interview is recent its 11 days old can you do a detailed run on that because there might be some more moments there we can extrapolate". A hub helper is reading the whole of `UFk3e5_hI2o` (9 Dec only listed the dad lines): `research/aw-paris-joshpeck-2026-12-11/` (MOMENTS.md when done). He has NOT answered yet on the Paris raw cut or the Lucius Short.
+- **11 Dec ~19:45, THRILLER FINAL 30.0 s, shown to Affan (no answer yet):** "Michael Jackson TERRIFIED His Kids", Prince in 3 interviews (Liam McEwan Short `hymsHNAuGPE` 47 %, Fox Soul `Se8kQzmUYvo` 31 %, Sunrise 13 %) + the film. 50 % by our count, lane's own 35 %. **The whole story already exists as McEwan's Short (712,320)**; never on AW. Open: no human ear, music under rows 5-8, ~15 s of cover, claims (McEwan + the film). `research/aw-next-three-2026-12-11/SEQ-2-thriller-prank.md`. Lane cost ~$60, stopped. Hub's pick for the next raw cut.
+- **11 Dec ~20:00, DOOMSDAY / CAPTAIN AMERICA FINAL 58 s, shown to Affan (no answer yet):** "Mackie Thought Marvel DROPPED Him", Evans (Fallon 2019) + Mackie (Fandango 2025, Norton 2025, IMDb 2019, Kimmel this week) + Marvel's handover clip. 5 % (Marvel/Test 1 of 21). The same pair already ran as HeroSnips `fzROqxidpqc` 2,632,252. Only the Kimmel line is from the Doomsday press run; "Monday night" dates it to 14 Dec. Not listened to. `research/aw-doom-story-2026-12-11/SEQUENCE.md`.
+- **11 Dec ~20:05, JOSH PECK RUN DONE (all 579 caption segments read):** mostly flat after the moonwalk (sobriety, medication, touring, ads). Best: (1) "same age when Michael died", the goddaughter Isabella studio story, 51 s, but 73 % Zane Lowe, two events joined, an 11-year-old named (no picture of her); (2) his songs as signs + the butterfly, ~34 s, Josh Peck 64 % / Zane Lowe 36 %, all on disk, a belief more than an event; (3) the friend's overdose, CHD + Josh Peck, three bleeps. Full list `research/aw-paris-joshpeck-2026-12-11/MOMENTS.md`. LEAD: Prince Jackson on Big Boy, "Responds to Critics After the Michael Biopic Broke Records", 8:16, 1 day old, 6.1K (sidebar only, video id unknown, not looked into).
+- **11 Dec 20:00, CAPTAIN AMERICA REPLACED by a 45.5 s, 8-row version (the 58 s one is dead):** Kimmel line and the film dialogue are out, so nothing in it goes stale; Doomsday is picture only (last shot, "The Return" 0:49.2-0:50.0). Title kept by the hub: "Mackie Thought Marvel DROPPED Him" (his own fear, Fandango only); alternative "Evans Told Mackie Too EARLY". Fallback ending = "everybody cried" (40.3 s). 5 %. Six cold reads, three advisor calls, no human ear. Shown to Affan, no answer yet.
+- **11 Dec evening, ALL RESEARCH LANES IDLE.** Waiting on Affan: the Paris raw cut review, and Thriller / Captain America / Lucius / Janet / Paris's studio story (yes or no each). Viral study stays paused until the Monday 07:00 reset (weekly at 90 %). LEAD from aw-doom-rdj, not a sequence: Chris Evans on why he came back for Doomsday, EW at Comic-Con July 2026 `lK7-zwOjb6Y` 14:44-15:40 (1080p, 2,006,392 views): offered more Steve Rogers after Endgame, at least a dozen pitches over eight years, then "there's a rumor Downey's talking to Marvel". Already cut by THE Cosmic `GQHkEYUG4cs` 895,421. The off-camera voice at 14:37 is unidentified, never label it Downey.
+- **11 Dec ~18:15 PKT, two Rons FINAL from the lane** (cold read + advisor done). New against it: can still feel like two bits joined (letter v email, clips ~a month apart, nobody says it's the same message); the reporter asks both questions off camera, so SOP rule 3 needs AFFAN's own ruling; post 3+ days after Radcliffe (`Kmtzh55IipA`, public 16:00 PKT 11 Dec, 4,293 at 2 h).
+  - **Hub now recommends:** build Paris + Books first; third slot = HP stolen props (old cast took them, new cast would) if the new Draco answers on camera. Lane told to finish it tonight, cap ~1 %.
+- **11 Dec, two Rons VERDICT v7 written** (`research/aw-hp-series-2026-12-10/VERDICT.md`, 23.0 s, 15 %). Beat 6 changed after the text went to Affan: new Ron "Yeah!", the other two kids "Absolutely." Beats 1-5 as sent. Lane title: "The Letter Ron Couldn't Remember 🥹".
+  - Pubity usable: crop the top 844x1500 and enlarge 1.28x, its captions start at y1570 (`proof/r3/layout.png`). No clean widescreen copy found. Loud event music and crowd under Grint: Affan's ear check before the full edit (`proof/r2/wav/pubity_dfn12.wav`).
+  - Main risk: beats 4 and 6 already sit together in ET's 1,182,309-view Short. Cold read + final advisor still running.
+- **11 Dec ~18:00 PKT, channels lane PAUSED on the hub's hold** (6 of 36 pulls used; hub removes `channels/work/STOP` to resume). Done: `channels/FLAIRSHOW.md`, `channels/BOLT-MJ-PAIR.md`, `channels/DRACO-PAIR.md`.
+  - FlairShow roasts 21/29, Randy 10/12; but five other channels passed 2M with it, Rap Vision's last two ~120K, AW dropped it 17 Nov as "seen it". Source show and song unconfirmed. Forwarded to aw-next-three: slot 1 only counts with something new in it.
+  - Bolt's MJ skin Short 3,433,215 v ours 127,780, same story, real footage: Bolt asks the question at 11 s and answers at 35-48 s; ours answered at 7 s. One pair, a lead.
+- **11 Dec ~17:00 PKT, STUDY LANE 1 OF 3 DONE: tutorials** (`research/aw-viral-study-2026-12-11/tutorials/TUTORIALS.md`, 14 talks read in full, 20 claims tested). Hub recomputed our month counts, the two-post-day counts and Bolt's Oct/Nov + 3-a-day counts. Evidence only.
+  - Main points: repeat the KIND with a new event; posting more helps only when the kind already hits; stay rate can't be separated from subject on our data; Bolt is the only checkable channel close to ours.
+  - Gaps: no late-2026 talk by a celebrity-clip channel; Sbiti, Seenath and Danilov unchecked; two talks unread.
+- **11 Dec, aw-doom-cast CLOSED, Stewart PARKED** (its report). Three versions on file in `research/aw-doom-cast-2026-12-10/`: `VERDICT.md` (latest: Pugh, Joe Russo, Ian McKellen, 31.3 s), `VERDICT-v2-feige.md` (40.0 s), `VERDICT-v1-hemsworth.md` (the one Affan saw).
+  - If the 14 Dec LA premiere reopens it, start from the McKellen version (ET's Instagram reel of his line: 65.2K likes, 2,913 shares, per the lane). Open on it: soft music under his voice, no human ear on any line, no final advisor call. p 5 %.
+  - Pugh's line has a "you know" that the version Affan saw left out; fixed in all three files.
+- **11 Dec ~16:20 PKT, VIRAL STUDY started on his words** ("definitely break it down see what we can replicate again and again ... same goes for all the winners ... look at other shorts channels ... Watch all the tutorial videos things like that everything"). EVIDENCE ONLY, no lane writes a rule; he decides after the hub puts the three reports together.
+  - Folder `research/aw-viral-study-2026-12-11/` (`BRIEF-COMMON.md`; 50-upload view snapshot of 15:50 PKT). Three fresh Opus lanes, API labels = names: `aw-study-winners` (our 2026 hits beside matched losers, masters on disk, Neverland first), `aw-study-channels` (other channels WATCHED, the hole in the Theory Book), `aw-study-tutorials` (first-hand tutorials).
+  - Cost cap ~2 % each (~6 %); the week was at 84 % at the start, reset Mon 14 Dec 07:00 PKT. Old study sessions not reused: their contexts sit at 240-315K.
+  - STARTED: aw-study-winners `local_d477f12e-0c5a-45af-a2ba-8fdc71546955`, aw-study-channels `local_7df14e92-7647-48cf-ac00-cbe82b777b75`, aw-study-tutorials `local_1ac7669b-1495-4c9e-b5d3-5a95beac9258`. Pull caps 16 / 36 / 6.
+  - **Paris moonwalk, corrected read of the Call Her Daddy worry:** Neverland (his own sequence, climbing) opens on Call Her Daddy, host included (`projects/neverland-wasnt-for-us/BRIEF.md`), so the show itself is not a problem for him. Asked once more with that fact.
+  - His goal in his words: 3 a day, 500K each, "$300 a day ... $10,000 a month". At our measured $0.19 per 1,000 (Theory Book, 12 Shorts) 1.5M views a day is about $285 a day, about $8,550 a month.
+  - Sent to Affan, sequence first.
 - **Next:** each report gets the hub gate (the SOP, max effort, verified words), then goes to Affan as "beat Gemini" or "failed to beat Gemini".
 
 

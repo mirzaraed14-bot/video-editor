@@ -1,0 +1,48 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "YSU5uoYXCDCE_hML_iCaZcjhG_Q",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "9Tj4Xkm68F2FRduxl4XN2ttBPJk",
+      "id": "UCasMz31k7h25k22JEIen1Fg",
+      "snippet": {
+        "title": "artofwar",
+        "description": "",
+        "customUrl": "@artofwar",
+        "publishedAt": "2006-01-19T01:51:08Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_lCoPbShrtLoGZ8JAidTaWmpQXrzfc0AaUXdkLTi-U=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_lCoPbShrtLoGZ8JAidTaWmpQXrzfc0AaUXdkLTi-U=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_lCoPbShrtLoGZ8JAidTaWmpQXrzfc0AaUXdkLTi-U=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "artofwar",
+          "description": ""
+        }
+      },
+      "statistics": {
+        "viewCount": "0",
+        "subscriberCount": "10",
+        "hiddenSubscriberCount": false,
+        "videoCount": "0"
+      }
+    }
+  ]
+}

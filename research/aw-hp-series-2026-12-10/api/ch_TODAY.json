@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "RCF4iuhKCkE-im-6upjaqfEZo48",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "ctC6lCOPVqCEjvhtf_RyhkmUcKk",
+      "id": "UChDKyKQ59fYz3JO2fl0Z6sg",
+      "snippet": {
+        "title": "TODAY",
+        "description": "TODAY is your destination for the latest news and entertainment, exclusive interviews, podcasts, original video series, and expert advice on wellness, parenting, food, and more. Your day starts here.",
+        "customUrl": "@today",
+        "publishedAt": "2013-08-21T18:36:02Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_lnggXxbPuQ-eqqJIyjT2pM0DBvtlHV0iBxtW0MWNzaqVnZ=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_lnggXxbPuQ-eqqJIyjT2pM0DBvtlHV0iBxtW0MWNzaqVnZ=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_lnggXxbPuQ-eqqJIyjT2pM0DBvtlHV0iBxtW0MWNzaqVnZ=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "TODAY",
+          "description": "TODAY is your destination for the latest news and entertainment, exclusive interviews, podcasts, original video series, and expert advice on wellness, parenting, food, and more. Your day starts here."
+        }
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUhDKyKQ59fYz3JO2fl0Z6sg"
+        }
+      }
+    }
+  ]
+}
+

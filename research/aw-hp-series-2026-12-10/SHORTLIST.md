@@ -1,0 +1,15 @@
+# SHORTLIST, round 2 (aw-hp-series, 11 Dec 2026): pairs who talk about each other
+
+Round 1 (Emma Watson + Arabella Stanton) was rejected by Affan on 11 Dec: "it just seem like two bits force together". Its list is
+in `proof/SHORTLIST-round1.md`. Round 2 looks for pairs who speak about each other, per his note on that idea (not a standing rule: he removed 1b and 1c on 11 Dec). Views are from the YouTube API on
+11 Dec (`api/v_grint.json`, `api/v_hook.json`, `api/v_lox.json`, `api/v_ioy.json`); Instagram likes are from the post pages (`ig/LOADS.log`).
+
+| # | Pair | The link, in one line | Type | Both on camera in HD? | Outside proof | State |
+|---|---|---|---|---|---|---|
+| **1** | **Rupert Grint + Alastair Stout (old Ron, new Ron)** | A reporter asks Grint what he wrote to the new Ron; he says "I can't remember exactly"; Alastair says what it said. | (a) about each other | Yes / yes | The question: The Hook `6272XJw0vAI` 655,648; IG ET `Dfj90GBnIhs` 60K likes. "Can't remember": Pubity `P_ScBaeAcWo` 41,112. Alastair's answer: inside ET `F10Zl6Gp3gc` 1,182,309 (also carries Dominic and Arabella) | **REJECTED by Affan 11 Dec: "flat and plain", the kid gives no detail** |
+| 2 | **The stolen props** (Jason Isaacs, Felton, the new Neville) | Isaacs was stopped at the gate over a Daily Prophet; Felton tells the new Draco to steal; the new Neville says "I haven't stolen anything yet." | one topic, gone viral many times | All yes, 1080p: BuzzFeed `DSPQWQ1tVn8`, HSC `zL7nU_8lI9c`, AP `j3VhApcnDVU`. The new Draco never answers himself | Avengers "What They Stole" 15,413,829 (`2k2QSTIYK8E`); Radcliffe 7,858,258; six more HP uploads over 500K; misses: Grint's own prop Short 50,967 (`eArKJvT2kDI`) | **PICK, final with the hub 11 Dec** (`VERDICT.md` v8, 31.2 s: Isaacs, Felton, the new Neville) |
+| 3 | Nick Frost + Robbie Coltrane (new Hagrid, old Hagrid) | Frost: Coltrane's family said "He would have loved it"; Coltrane: "I'll not be here, sadly, but Hagrid will." | half: Coltrane never speaks about Frost | Frost yes (Inside of You `aZT3jdYA5o0`, picture not checked) / Coltrane only as a 468p rip with score under the voice (`research/harry-potter-niche-2026-11.md` lines 215-242) | Coltrane's line: 1,254,691 (`DYrWTJMu-_E`) and 1,143,331 (`pudHrUqy2I0`) | bench: fails HD; the Thai Short `aiR51dAtxDI` (80,959, 8 Dec) already narrates this join |
+| 4 | Phelps twins + Harland twins (old and new Fred and George) | The Phelps twins say what they told the new twins. | one way only | Phelps yes (Extra `AaReKK2Yo28`, 3,847) / the Harlands on camera: not found | none near 500K | bench |
+| 5 | Chris Columbus + Nick Frost | Columbus on the new Hagrid's costume: "what's the point?" | one way only: Frost has no on-camera answer | not checked | press only | dropped: it is a dig, with no reply |
+| 6 | Jason Isaacs + Johnny Flynn (old and new Lucius) | Isaacs praised Flynn; Flynn told The Standard they hadn't spoken since he was cast. | one way only | Flynn's line is print | press only | dropped |
+| 7 | Emma Watson on the new Hermione | none: Arabella says on ET "Emma hasn't reached out yet". | no link | - | - | dropped |

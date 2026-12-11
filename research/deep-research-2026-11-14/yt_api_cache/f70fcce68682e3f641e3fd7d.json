@@ -1,0 +1,48 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "-iKffyoN90co596YUXfTmj6ge7M",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "BEG5Z5CZqNDxEU2_9DTbnmZrAD0",
+      "id": "UC8Y7ggBlJER9Su-PCOrpGAw",
+      "snippet": {
+        "title": "minikatana",
+        "description": "",
+        "customUrl": "@minikatana",
+        "publishedAt": "2007-01-13T14:28:09Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_kX74HwmTCYFHtCv8j91IzqWLz_aVvOtWpAfsVvg875Tw=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_kX74HwmTCYFHtCv8j91IzqWLz_aVvOtWpAfsVvg875Tw=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_kX74HwmTCYFHtCv8j91IzqWLz_aVvOtWpAfsVvg875Tw=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "minikatana",
+          "description": ""
+        }
+      },
+      "statistics": {
+        "viewCount": "3777",
+        "subscriberCount": "29",
+        "hiddenSubscriberCount": false,
+        "videoCount": "2"
+      }
+    }
+  ]
+}

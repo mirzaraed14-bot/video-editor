@@ -1,0 +1,50 @@
+[youtube] Extracting URL: https://www.youtube.com/watch?v=HqSn586tYg8
+[youtube] HqSn586tYg8: Downloading webpage
+[youtube] HqSn586tYg8: Downloading tv samsung player API JSON
+[youtube] HqSn586tYg8: Downloading visionos player API JSON
+[youtube] HqSn586tYg8: Downloading player 98ec7f09-main
+[youtube] [jsc:deno] Solving JS challenges using deno
+[youtube] HqSn586tYg8: Downloading m3u8 information
+[info] HqSn586tYg8: Downloading 1 format(s): 270+234
+[info] HqSn586tYg8: Downloading 1 time ranges: 0.0-16.0
+[download] Destination: HqSn586tYg8_spot-countdown.mkv
+[in#0 @ 000001eda84000c0] Opening 'https://rr6---sn-jtcxg-3ipy.googlevideo.com/videoplayback/id/1ea4a7e7cead620f/itag/270/source/youtube/expire/1796946864/ei/UOcaa4_HC6WEvdIP84Dn0AM/ip/103.244.175.64/requiressl/yes/ratebypass/yes/pfa/1/sgovp/clen%3D5666161%3Bdur%3D15.014%3Bgir%3Dyes%3Bitag%3D137%3Blmt%3D1796327937643230/rqh/1/hls_chunk_host/rr6---sn-jtcxg-3ipy.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/cps/259/met/1796925264,/mh/Vg/mm/31,29/mn/sn-jtcxg-3ipy,sn-npoldn7s/ms/au,rdu/mv/m/mvi/6/pcm2cms/yes/pl/24/rms/au,au/pcm2/no/initcwndbps/622125/bui/AZIlyChVThbzwXIJsbxm5vM9pgH46_YrqTULAAUnzxBE9DGoyi19ogcQBrIZkDnT5GBsEsfvRkqf53gw/spc/nfZ8ZtKYG9_LHiA5OnB8WTOYOsIvk2gr62fA8xT2x8cEOtkXy89km-2CIC8tduU/vprv/1/playlist_type/DVR/txp/443B534/epbp/1/mt/1796924399/fvip/2/keepalive/yes/fexp/51565116,52390982/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,sgovp,rqh,xpc,pcm2,bui,spc,vprv,playlist_type/sig/AE0s2JYwRgIhAOJI6SbN5-lGqN6RurhCC1t2AnhQ9Em9VYSEF-nfDLigAiEA0RwcQIUAQNR0LQy5BCRQA8QO4um_y4THeZNy6OUDIBs%3D/lsparams/hls_chunk_host,cps,met,mh,mm,mn,ms,mv,mvi,pcm2cms,pl,rms,initcwndbps/lsig/APaTxxMwQwIfRTnw__5PCwlQO5Qn_UoqYBUTGMYC7EpCa05DfpF1VwIgPaAv_7ENpYHem53SFFAoiqsQRiaSu07ev4dWStINo_M%3D/playlist/index.m3u8/govp/slices%3D0-1747471/gosq/0/file/seg.ts' for reading
+    Last message repeated 1 times
+Input #0, hls, from 'https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796946864/ei/UOcaa4_HC6WEvdIP84Dn0AM/ip/103.244.175.64/id/1ea4a7e7cead620f/itag/270/source/youtube/requiressl/yes/ratebypass/yes/pfa/1/sgovp/clen%3D5666161%3Bdur%3D15.014%3Bgir%3Dyes%3Bitag%3D137%3Blmt%3D1796327937643230/rqh/1/hls_chunk_host/rr6---sn-jtcxg-3ipy.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/cps/259/met/1796925264,/mh/Vg/mm/31,29/mn/sn-jtcxg-3ipy,sn-npoldn7s/ms/au,rdu/mv/m/mvi/6/pcm2cms/yes/pl/24/rms/au,au/pcm2/no/initcwndbps/622125/bui/AZIlyChVThbzwXIJsbxm5vM9pgH46_YrqTULAAUnzxBE9DGoyi19ogcQBrIZkDnT5GBsEsfvRkqf53gw/spc/nfZ8ZtKYG9_LHiA5OnB8WTOYOsIvk2gr62fA8xT2x8cEOtkXy89km-2CIC8tduU/vprv/1/playlist_type/DVR/dover/13/txp/443B534/epbp/1/mt/1796924399/fvip/2/short_key/1/keepalive/yes/fexp/51565116,52390982/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,sgovp,rqh,xpc,pcm2,bui,spc,vprv,playlist_type/sig/AE0s2JYwRgIhAOJI6SbN5-lGqN6RurhCC1t2AnhQ9Em9VYSEF-nfDLigAiEA0RwcQIUAQNR0LQy5BCRQA8QO4um_y4THeZNy6OUDIBs%3D/lsparams/hls_chunk_host,cps,met,mh,mm,mn,ms,mv,mvi,pcm2cms,pl,rms,initcwndbps/lsig/APaTxxMwQwIfRTnw__5PCwlQO5Qn_UoqYBUTGMYC7EpCa05DfpF1VwIgPaAv_7ENpYHem53SFFAoiqsQRiaSu07ev4dWStINo_M%3D/playlist/index.m3u8':
+  Duration: 00:00:15.01, start: 0.041700, bitrate: 2 kb/s
+  Program 0 
+    Metadata:
+      variant_bitrate : 0
+  Stream #0:0[0x0]: Video: h264 (High) ([27][0][0][0] / 0x001B), yuv420p(tv, bt709), 1080x1920 [SAR 1:1 DAR 9:16], 23.98 fps, 23.98 tbr, 90k tbn, start 0.041700
+    Metadata:
+      variant_bitrate : 0
+[in#1 @ 000001edaa4c7fc0] Opening 'https://rr6---sn-jtcxg-3ipy.googlevideo.com/videoplayback/id/1ea4a7e7cead620f/itag/234/source/youtube/expire/1796946864/ei/UOcaa4_HC6WEvdIP84Dn0AM/ip/103.244.175.64/requiressl/yes/ratebypass/yes/pfa/1/goi/133/sgoap/clen%3D244959%3Bdur%3D15.069%3Bgir%3Dyes%3Bitag%3D140%3Blmt%3D1796327730910064/rqh/1/hls_chunk_host/rr6---sn-jtcxg-3ipy.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/cps/259/met/1796925264,/mh/Vg/mm/31,29/mn/sn-jtcxg-3ipy,sn-npoldn7s/ms/au,rdu/mv/m/mvi/6/pcm2cms/yes/pl/24/rms/au,au/pcm2/no/initcwndbps/622125/bui/AZIlyChVThbzwXIJsbxm5vM9pgH46_YrqTULAAUnzxBE9DGoyi19ogcQBrIZkDnT5GBsEsfvRkqf53gw/spc/nfZ8ZtKYG9_LHiA5OnB8WTOYOsIvk2gr62fA8xT2x8cEOtkXy89km-2CIC8tduU/vprv/1/playlist_type/DVR/txp/443B534/epbp/1/mt/1796924399/fvip/2/keepalive/yes/fexp/51565116,52390982/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,goi,sgoap,rqh,xpc,pcm2,bui,spc,vprv,playlist_type/sig/AE0s2JYwRQIhAPbh7uOom52bZAI5j9j10z7VQNnCi3NgqA2Xp_eVM__BAiAOLTpNS8tN8OorcMQ-lYIiN47KmTfKxPY_n682tPsuDg%3D%3D/lsparams/hls_chunk_host,cps,met,mh,mm,mn,ms,mv,mvi,pcm2cms,pl,rms,initcwndbps/lsig/APaTxxMwRQIhAIMUExl6HUzy3rYWeY60a-WXEzSjzVk45QOFNfRAoB99AiBvzmXnw8N8q4Yiu4h1jpRFlOSLVIGHrN_JsogMrXyK7g%3D%3D/playlist/index.m3u8/begin/0/len/5923/goap/slices%3D0-162729/gosq/0/file/seg.ts' for reading
+    Last message repeated 1 times
+Input #1, hls, from 'https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1796946864/ei/UOcaa4_HC6WEvdIP84Dn0AM/ip/103.244.175.64/id/1ea4a7e7cead620f/itag/234/source/youtube/requiressl/yes/ratebypass/yes/pfa/1/goi/133/sgoap/clen%3D244959%3Bdur%3D15.069%3Bgir%3Dyes%3Bitag%3D140%3Blmt%3D1796327730910064/rqh/1/hls_chunk_host/rr6---sn-jtcxg-3ipy.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/cps/259/met/1796925264,/mh/Vg/mm/31,29/mn/sn-jtcxg-3ipy,sn-npoldn7s/ms/au,rdu/mv/m/mvi/6/pcm2cms/yes/pl/24/rms/au,au/pcm2/no/initcwndbps/622125/bui/AZIlyChVThbzwXIJsbxm5vM9pgH46_YrqTULAAUnzxBE9DGoyi19ogcQBrIZkDnT5GBsEsfvRkqf53gw/spc/nfZ8ZtKYG9_LHiA5OnB8WTOYOsIvk2gr62fA8xT2x8cEOtkXy89km-2CIC8tduU/vprv/1/playlist_type/DVR/dover/13/txp/443B534/epbp/1/mt/1796924399/fvip/2/short_key/1/keepalive/yes/fexp/51565116,52390982/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,goi,sgoap,rqh,xpc,pcm2,bui,spc,vprv,playlist_type/sig/AE0s2JYwRQIhAPbh7uOom52bZAI5j9j10z7VQNnCi3NgqA2Xp_eVM__BAiAOLTpNS8tN8OorcMQ-lYIiN47KmTfKxPY_n682tPsuDg%3D%3D/lsparams/hls_chunk_host,cps,met,mh,mm,mn,ms,mv,mvi,pcm2cms,pl,rms,initcwndbps/lsig/APaTxxMwRQIhAIMUExl6HUzy3rYWeY60a-WXEzSjzVk45QOFNfRAoB99AiBvzmXnw8N8q4Yiu4h1jpRFlOSLVIGHrN_JsogMrXyK7g%3D%3D/playlist/index.m3u8':
+  Duration: 00:00:15.01, start: 0.000000, bitrate: 2 kb/s
+  Program 0 
+    Metadata:
+      variant_bitrate : 0
+  Stream #1:0[0x0]: Audio: aac (LC), 44100 Hz, stereo, fltp, 132 kb/s
+    Metadata:
+      variant_bitrate : 0
+      id3v2_priv.com.apple.streaming.transportStreamTimestamp: \x00\x00\x00\x00\x00\x00\x00\x00
+Stream mapping:
+  Stream #0:0 -> #0:0 (copy)
+  Stream #1:0 -> #0:1 (copy)
+Output #0, mp4, to 'file:HqSn586tYg8_spot-countdown.mkv.part':
+  Metadata:
+    encoder         : Lavf63.1.101
+  Stream #0:0: Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709), 1080x1920 [SAR 1:1 DAR 9:16], q=2-31, 23.98 fps, 23.98 tbr, 90k tbn
+    Metadata:
+      variant_bitrate : 0
+  Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 132 kb/s
+    Metadata:
+      variant_bitrate : 0
+      id3v2_priv.com.apple.streaming.transportStreamTimestamp: \x00\x00\x00\x00\x00\x00\x00\x00
+Press [q] to stop, [?] for help
+[https @ 000001eda8420b00] Opening 'https://rr6---sn-jtcxg-3ipy.googlevideo.com/videoplayback/id/1ea4a7e7cead620f/itag/270/source/youtube/expire/1796946864/ei/UOcaa4_HC6WEvdIP84Dn0AM/ip/103.244.175.64/requiressl/yes/ratebypass/yes/pfa/1/sgovp/clen%3D5666161%3Bdur%3D15.014%3Bgir%3Dyes%3Bitag%3D137%3Blmt%3D1796327937643230/rqh/1/hls_chunk_host/rr6---sn-jtcxg-3ipy.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/cps/259/met/1796925264,/mh/Vg/mm/31,29/mn/sn-jtcxg-3ipy,sn-npoldn7s/ms/au,rdu/mv/m/mvi/6/pcm2cms/yes/pl/24/rms/au,au/pcm2/no/initcwndbps/622125/bui/AZIlyChVThbzwXIJsbxm5vM9pgH46_YrqTULAAUnzxBE9DGoyi19ogcQBrIZkDnT5GBsEsfvRkqf53gw/spc/nfZ8ZtKYG9_LHiA5OnB8WTOYOsIvk2gr62fA8xT2x8cEOtkXy89km-2CIC8tduU/vprv/1/playlist_type/DVR/txp/443B534/epbp/1/mt/1796924399/fvip/2/keepalive/yes/fexp/51565116,52390982/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,sgovp,rqh,xpc,pcm2,bui,spc,vprv,playlist_type/sig/AE0s2JYwRgIhAOJI6SbN5-lGqN6RurhCC1t2AnhQ9Em9VYSEF-nfDLigAiEA0RwcQIUAQNR0LQy5BCRQA8QO4um_y4THeZNy6OUDIBs%3D/lsparams/hls_chunk_host,cps,met,mh,mm,mn,ms,mv,mvi,pcm2cms,pl,rms,initcwndbps/lsig/APaTxxMwQwIfRTnw__5PCwlQO5Qn_UoqYBUTGMYC7EpCa05DfpF1VwIgPaAv_7ENpYHem53SFFAoiqsQRiaSu07ev4dWStINo_M%3D/playlist/index.m3u8/govp/slices%3D0-739,4324555-5666160/gosq/2/file/seg.ts' for reading
+[https @ 000001edaaf74fc0] Opening 'https://rr6---sn-jtcxg-3ipy.googlevideo.com/videoplayback/id/1ea4a7e7cead620f/itag/234/source/youtube/expire/1796946864/ei/UOcaa4_HC6WEvdIP84Dn0AM/ip/103.244.175.64/requiressl/yes/ratebypass/yes/pfa/1/goi/133/sgoap/clen%3D244959%3Bdur%3D15.069%3Bgir%3Dyes%3Bitag%3D140%3Blmt%3D1796327730910064/rqh/1/hls_chunk_host/rr6---sn-jtcxg-3ipy.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/cps/259/met/1796925264,/mh/Vg/mm/31,29/mn/sn-jtcxg-3ipy,sn-npoldn7s/ms/au,rdu/mv/m/mvi/6/pcm2cms/yes/pl/24/rms/au,au/pcm2/no/initcwndbps/622125/bui/AZIlyChVThbzwXIJsbxm5vM9pgH46_YrqTULAAUnzxBE9DGoyi19ogcQBrIZkDnT5GBsEsfvRkqf53gw/spc/nfZ8ZtKYG9_LHiA5OnB8WTOYOsIvk2gr62fA8xT2x8cEOtkXy89km-2CIC8tduU/vprv/1/playlist_type/DVR/txp/443B534/epbp/1/mt/1796924399/fvip/2/keepalive/yes/fexp/51565116,52390982/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,pfa,goi,sgoap,rqh,xpc,pcm2,bui,spc,vprv,playlist_type/sig/AE0s2JYwRQIhAPbh7uOom52bZAI5j9j10z7VQNnCi3NgqA2Xp_eVM__BAiAOLTpNS8tN8OorcMQ-lYIiN47KmTfKxPY_n682tPsuDg%3D%3D/lsparams/hls_chunk_host,cps,met,mh,mm,mn,ms,mv,mvi,pcm2cms,pl,rms,initcwndbps/lsig/APaTxxMwRQIhAIMUExl6HUzy3rYWeY60a-WXEzSjzVk45QOFNfRAoB99AiBvzmXnw8N8q4Yiu4h1jpRFlOSLVIGHrN_JsogMrXyK7g%3D%3D/playlist/index.m3u8/begin/10677/len/4338/goap/slices%3D0-722,162730-244958/gosq/2/file/seg.ts' for reading
+[out#0/mp4 @ 000001edab099d40] video:5530KiB audio:239KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.175847%
+frame=  360 fps=0.0 q=-1.0 Lsize=    5779KiB time=00:00:15.00 bitrate=3156.1kbits/s speed=30.4x elapsed=0:00:00.49    
+[download] 100% of    5.64MiB in 00:00:05 at 1.06MiB/s

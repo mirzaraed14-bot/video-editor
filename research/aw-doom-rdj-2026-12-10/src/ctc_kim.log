@@ -1,0 +1,22 @@
+headroom 14148 MB
+== 7.50 8.92
+greedy: YOU|KNOW|THIS|GREATAN|HIND|SER|
+[('Y', 7.58), ('O', 7.62), ('U', 7.64), ('|', 7.66), ('K', 7.7), ('N', 7.74), ('O', 7.76), ('W', 7.78), ('|', 7.82), ('T', 7.88), ('H', 7.9), ('I', 7.96), ('S', 8.02), ('|', 8.06), ('G', 8.12), ('R', 8.16), ('E', 8.18), ('A', 8.22), ('T', 8.26), ('A', 8.34), ('N', 8.36), ('|', 8.4), ('H', 8.46), ('I', 8.54), ('N', 8.6), ('D', 8.62), ('|', 8.68), ('S', 8.7), ('E', 8.8), ('R', 8.84), ('|', 8.88)]
+   34.40  YOU KNOW WHAT'S GREAT IN HINDSIGHT
+   28.00  YOU KNOW THAT'S GREAT IN HINDSIGHT
+   21.17  YOU KNOW THIS GREAT IN HINDSIGHT
+   36.43  YOU KNOW IT'S GREAT IN HINDSIGHT
+   37.75  YOU KNOW THIS IS GREAT IN HINDSIGHT
+   78.34  YOU KNOW IN HINDSIGHT
+== 7.50 10.20
+greedy: YOU|KNOW|THIS|GREAT|AN|HIND|SIGHT|I|GET|TO|TAKE|CREDIT|FOR|EVERYTHING|
+[('Y', 7.58), ('O', 7.62), ('U', 7.64), ('|', 7.68), ('K', 7.7), ('N', 7.72), ('O', 7.76), ('W', 7.78), ('|', 7.8), ('T', 7.88), ('H', 7.92), ('I', 7.96), ('S', 8.02), ('|', 8.06), ('G', 8.12), ('R', 8.16), ('E', 8.18), ('A', 8.22), ('T', 8.26), ('|', 8.3), ('A', 8.32), ('N', 8.34), ('|', 8.4), ('H', 8.46), ('I', 8.54), ('N', 8.6), ('D', 8.62), ('|', 8.68), ('S', 8.7), ('I', 8.76), ('G', 8.78), ('H', 8.82), ('T', 8.84), ('|', 8.86), ('I', 8.9), ('|', 8.96), ('G', 8.98), ('E', 9.02), ('T', 9.06), ('|', 9.1), ('T', 9.12), ('O', 9.16), ('|', 9.18), ('T', 9.22), ('A', 9.26), ('K', 9.3), ('E', 9.32), ('|', 9.34), ('C', 9.4), ('R', 9.42), ('E', 9.46), ('D', 9.52), ('I', 9.54), ('T', 9.58), ('|', 9.6), ('F', 9.64), ('O', 9.68), ('R', 9.7), ('|', 9.74), ('E', 9.8), ('V', 9.82), ('E', 9.86), ('R', 9.88), ('Y', 9.9), ('T', 9.96), ('H', 9.98), ('I', 10.02), ('N', 10.04), ('G', 10.06), ('|', 10.08)]
+   23.30  YOU KNOW WHAT'S GREAT IN HINDSIGHT I GET TO TAKE CREDIT FOR EVERYTHING
+   13.07  YOU KNOW THAT'S GREAT IN HINDSIGHT I GET TO TAKE CREDIT FOR EVERYTHING
+    9.70  YOU KNOW THIS GREAT IN HINDSIGHT I GET TO TAKE CREDIT FOR EVERYTHING
+   22.63  YOU KNOW IT'S GREAT IN HINDSIGHT I GET TO TAKE CREDIT FOR EVERYTHING
+   23.29  YOU KNOW THIS IS GREAT IN HINDSIGHT I GET TO TAKE CREDIT FOR EVERYTHING
+   81.90  YOU KNOW IN HINDSIGHT I GET TO TAKE CREDIT FOR EVERYTHING
+== 14.4-16.4
+greedy: AH|IT|AA|
+CTC-DONE

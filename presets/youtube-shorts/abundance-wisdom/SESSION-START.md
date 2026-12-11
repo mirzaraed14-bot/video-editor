@@ -28,7 +28,7 @@ Seven mandatory rules. For a build:
   `E:\Shorts\Abudance Wisdom Shorts Exports\Final Renders\ABW9.aep`.
 - Captions: max 3 words per layer, about 1 in 3 coloured (`<red>`, `<yellow>`, `<blue>`), no commas or full stops (? ! ok,
   inside the colour tag), interviewer lines italic (`i: `), stacked second line `+`, the f-word censored `F*CK`.
-- Creator's edits are decisions. YouTube blocks this PC on and off: never bypass it (no cookies, proxies, client switching). When Affan says "download them yourself", try plain yt-dlp through `lock.sh youtube`, >= 60 s apart, and stop on a bot check (2026-11-06).
+- Creator's edits are decisions. YouTube blocks this PC on and off: never bypass it (no cookies, proxies, client switching). When Affan says "download them yourself", try plain yt-dlp through `bash projects/_onyx-batch2-2026-10/pace.sh youtube yt-dlp ...` (180 s FIFO; not lock.sh, whose 20 s cool-down predates the 14 Nov rule), and stop on a bot check (2026-11-06; route fixed 10 Dec).
 
 ## How to run things
 - **AE script:** write the .jsx with Python `.replace()` from a template (never sed; in heredocs build backslashes with
@@ -63,3 +63,5 @@ early); check the words.json schema (`clips[].words[]` with `w`/`start`/`end`) b
 ## Open state
 Not kept here any more (the 2026-10-18 list was long done). The hub's map of every live AW Short, what each waits on and
 its session id is [HUB.md](HUB.md) § STATUS; one job's own state is its `projects/<job>/RUN.md`.
+
+- **No new rules from a rejected pitch (Affan, 11 Dec 2026):** "we can't make rules right now ... we need to understand what goes viral and then set those things as rules". A rule needs evidence from viral Shorts (500K+). His notes on one pitch are notes on that pitch.

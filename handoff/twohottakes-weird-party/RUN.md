@@ -1,5 +1,7 @@
 # RUN: twohottakes-weird-party (Onyx sample, Two Hot Takes / Morgan Absher)
 
+## ▶ STATUS 2026-12-11: MUSIC VERSION DONE (his song: Le Monde, from 10.2 s (the beat drops on "squeezed them")), NOT SENT. `outputs/twohottakes-weird-party.sample-yt.music.mp4`, bed 13.14 / 12.09 LU under the voice (median / tightest), picture untouched, copy in Exports (`twohottakes-weird-party.yt.music.mp4`, md5 79938f86) and in the private Drive folder "Onyx Review Batch 11 Dec". The host approved the review; the U2 email is drafted.
+
 ## ▶ STATUS 2026-11-27 ~05:40 PKT: TIGHTENED to v3 ("Pauses only", Affan's call), main QC done, READY for the email session. Nothing sent.
 - Final: `outputs/twohottakes-weird-party.sample-yt.final.mp4` = v3 = `X:\Claude Projects\Exports\twohottakes-weird-party.yt.final.mp4` (byte-identical). 65.90 s, 1080x1920, 1975 frames, 29.97 fps, -12.1 LUFS, TP -1.8 dBFS (re-measured by main). v2 (68.23 s, 2045 frames) kept as `outputs/...sample-yt.v2.mp4`.
 - How: pauses over 0.28 s cut to 0.20 s (0.10 s kept beside each word); the 0.30 s hold before "for about two months" and the 8-frame dip kept. Edge padding was already 0.02-0.06 s and the splits have no handover pauses, so nothing else could give. No beat dropped (the red ring on "squeezed" stays). Reaching ~63.5 s would have meant dropping "He grabbed her hips and squeezed them" (~63.7 s); Affan chose pauses only.

@@ -1,0 +1,49 @@
+## 1. Other tellings of the shield reveal
+
+The best additional on-camera telling I found is Mackie’s January 2025 Fandango interview. He recounts that Evans showed him the script at Evans’s house while they were watching football. [VIDEO — Fandango, 17 Jan 2025](https://www.youtube.com/watch?v=3y2RCzrMm9w). The clip’s description confirms the topic, but I couldn’t verify a full transcript of Mackie’s wording.
+
+- Evans’s version adds the awkward reveal: he said he praised the scene, realized Mackie didn’t know what he meant, then went upstairs for the script and watched Mackie read it. [PRINT — *Esquire*, 2025](https://www.esquire.com/entertainment/movies/a63544860/anthony-mackie-captain-america-brave-new-world-interview-2025/). Evans says, “I inadvertently was the one who got to tell him that he was going to be Captain America.” [PRINT — *Esquire*, 2025](https://www.esquire.com/entertainment/movies/a63544860/anthony-mackie-captain-america-brave-new-world-interview-2025/)
+- In his 2019 *Tonight Show* telling, Evans says Mackie was first to arrive at a gathering he hosted while they were filming in Atlanta. He describes having “a few people over to watch a football game or something,” and says he accidentally spoiled the shield handoff before rushing to get the script. [VIDEO — *The Tonight Show*, 5 Nov 2019](https://www.youtube.com/watch?v=wlcoYGlnTOA). Evans is vague about the game; Mackie’s version names the Patriots as the point of the gathering: “we all hate the Patriots and he loves the Patriots.” [PRINT — ComicBook.com, 18 Jun 2019](https://comicbook.com/marvel/news/avengers-endgame-anthony-mackie-taking-over-captain-america-chris-evans/)
+- Mackie’s 2019 IMDb telling has the clearest exchange: Evans asked, “You excited?” Mackie answered, “What are you talking about?” Evans asked, “You don’t know?” He ran out and came back with the script. Mackie says, “We cried. We drank. We laughed.” [VIDEO — IMDb, 3 May 2019](https://www.youtube.com/watch?v=pWvraMdyzo4)
+- A second 2019 Mackie account, reported from a Yahoo interview, says the script reveal happened “like a day or two before we shot it.” The account says Evans showed him the script while they watched football at Evans’s place. [PRINT — ComicBook.com](https://comicbook.com/marvel/news/anthony-mackie-reveals-reaction-learning-new-captain-america/). I didn’t find a link to that Yahoo footage.
+- Mackie also revisited the story in an interview with Cigar Aficionado: “Chris Evans is somebody who I hold near and dear. We’re at Chris’ house, and because he’s Captain America, he gets the [script] pages first.” [PRINT — *Cigar Aficionado*](https://www.cigaraficionado.com/index.php/article/the-marvelous-mr-mackie). I didn’t find video of this interview.
+
+I found no ACE Comic Con 2019 recording or other confirmed on-camera telling from the Russos or Sebastian Stan about Evans telling Mackie. A 2021 joint Mackie–Stan interview is available, but its posted description concerns the shield’s weight, not this house story. [VIDEO — BlackTree TV, 16 Mar 2021](https://www.youtube.com/watch?v=uvxuj9L2qDg)
+
+## 2. The 2026 line
+
+The event was **16 November 2026**, rather than 17–20 November: Reuters captions identify the Cambridge event as “NextGen: Health, The Health Reset,” co-hosted by A Starting Point and Reuters, on that date. [Reuters Connect](https://www.reutersconnect.com/item/nextgen-health-the-health-reset-co-hosted-by-a-starting-point-and-reuters-in-cambridge/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkJQT0E1SVNQRg)
+
+Evans’s line is audible in the short clip attributed to Boston-area creator Kahlil Greene: “I’m just Steve Rogers now. Anthony Mackie is Captain America. Let’s just be clear about that.” [VIDEO — Kahlil Greene’s Instagram post](https://www.instagram.com/p/DgBOe5XF9Ug/). CinemaBlend links to that clip and quotes the line. [CinemaBlend, 26 Nov 2026](https://www.cinemablend.com/movies/chris-evans-set-record-straight-on-mcu-fans-calling-him-cap-anthony-mackie-doomsday)
+
+I did **not** find a full official panel video from Harvard, Reuters, or A Starting Point, or a verified timestamp within one. The short clip’s original poster is identified as Kahlil Greene. [Wisevoter](https://wisevoter.com/world/us/2026/11/21/chris-evans-anthony-mackie-captain-america)
+
+## 3. Mackie and Evans on each other since the return news
+
+- In early 2025, Mackie said he didn’t know Evans was returning. “I talked to Chris a few weeks ago and it wasn’t on the table then,” he told *Esquire*. He said he had asked Evans whether he was coming back and got the answer, “Oh, you know, I’m happily retired.” [PRINT — *Esquire*, 2025](https://www.esquire.com/entertainment/movies/a63544860/anthony-mackie-captain-america-brave-new-world-interview-2025/). Evans separately told the magazine, “That’s not true, though,” and, “Yeah, no—happily retired!” [PRINT — *Esquire*, 2025](https://www.esquire.com/entertainment/movies/a63544860/anthony-mackie-captain-america-brave-new-world-interview-2025/)
+- In a later interview about *Doomsday*, Mackie said, “Chris and I talk all the time. We got on the phone, he gave me an idea of how he would be fitting into it, and what that would mean.” He added, “So he’s not taking the place of this, or going back on this.” [PRINT — *Empire* excerpts reported by ComicBookMovie, 16 Nov 2026](https://comicbookmovie.com/avengers/avengers-doomsday/update-avengers-doomsday-leaked-images-feature-black-widow-captain-america-a-teasing-glimpse-of-beast-a231033?from=hp-lead-d)
+- Evans’s *Empire* comment was: “Steve is just Steve. Steve is not Captain America in this movie. That’s [Anthony] Mackie.” [PRINT — *Empire* excerpt reported by ComingSoon, 17 Nov 2026](https://www.comingsoon.net/movies/news/2225627-chris-evans-clear-answer-playing-captain-america-avengers-doomsday). The Cambridge clip is his clearest on-camera statement that Mackie is Captain America. [VIDEO — Kahlil Greene’s Instagram post](https://www.instagram.com/p/DgBOe5XF9Ug/)
+
+I found no confirmed account from Mackie of exactly how he learned Evans was returning, or a specific description of his feelings when he learned. I also found no report that Evans asked Mackie’s permission to return or keep the shield. [*Esquire* interview](https://www.esquire.com/entertainment/movies/a63544860/anthony-mackie-captain-america-brave-new-world-interview-2025/), [*Empire* excerpt](https://comicbookmovie.com/avengers/avengers-doomsday/update-avengers-doomsday-leaked-images-feature-black-widow-captain-america-a-teasing-glimpse-of-beast-a231033?from=hp-lead-d)
+
+## 4. The Gold Coast incident
+
+The most detailed on-camera account I found is Bishop’s 10 News report. She said fans were hurt as the man climbed over them, and that her cameraman Eddie had bruises on his back. She called it “a very violent, shocking outburst,” then said, “everyone was very quick to make sure everyone was OK” and that Hemsworth “could not have been more lovely.” [VIDEO — 10 News Late News, 4 Dec 2026](https://www.youtube.com/watch?v=fvHFAbPS078). The same broadcast footage includes the original interview: Bishop thanks Hemsworth and says, “I’m a bit shaken.” [VIDEO — 10 News, 4 Dec 2026](https://www.youtube.com/watch?v=fvHFAbPS078)
+
+Other first-person tellings or footage:
+
+- Bishop’s later 10 News recap says she was “actually very, very shaken at that time.” The broadcaster’s follow-up links to her full chat, but the linked item is an audio interview. [VIDEO — 10 News, 5 Dec 2026](https://www.youtube.com/watch?v=ld_Iy8H5rTE); [AUDIO — ABC Melbourne Breakfast, 7 Dec 2026](https://www.abc.net.au/listen/programs/melbourne-breakfast/angela-bishop-on-chris-hemsworth-incident/107468982)
+- In the original exchange, Hemsworth asked, “Are you all right?” Bishop said, “Thank you for saving my life,” and he replied, “Oh, I don’t think I did much. I thought I was getting a cuddle, and then it was chaos.” [VIDEO — 10 News Late News, 4 Dec 2026](https://www.youtube.com/watch?v=fvHFAbPS078). Bishop later said she thought her own microphone hit her chin. [PRINT — BBC report](https://www.bbc.com/news/articles/ck9q8prpge2xo)
+- Bishop also retold the incident on Ricki-Lee & Tim’s show. She described hearing a loud noise, turning, and seeing the person lunging “from the ground and heading for Chris via my chin.” [AUDIO — Ricki-Lee & Tim, 6 Dec 2026](https://omny.fm/shows/rickilee-tim/angela-bishop-reflects-on-attempted-chris-hemsworth-attack). The show notes say she still had to finish her interview and get to air minutes later. [Show notes](https://omny.fm/shows/rickilee-tim/angela-bishop-reflects-on-attempted-chris-hemsworth-attack)
+- Hemsworth’s remarks in the original footage are the only direct on-camera comments from him I found about the incident: “I thought I was getting a cuddle, and then it was chaos,” followed by, “I think that was affection. I’m not sure. It was interesting. Sorry about that.” [VIDEO — 10 News Late News, 4 Dec 2026](https://www.youtube.com/watch?v=fvHFAbPS078)
+
+I found no separate on-camera retelling by Bishop for GMA, *The Project*, or *Studio 10*. The GMA item I found is a separate *Doomsday* cast interview, not a Bishop account. [GMA, 4 Dec 2026](https://abcnews.com/GMA/Culture/avengers-doomsday-cast-talks-highly-anticipated-marvel-film/story?id=138653756)
+
+## Could not confirm
+
+- Every possible telling by Evans or Mackie from 2019–2026; I found no searchable complete archive of their appearances.
+- A full official recording or timestamp for the Cambridge panel; only the short clip attributed to Kahlil Greene.
+- Video for the 2019 Yahoo interview and the later Cigar Aficionado account.
+- An account from Mackie explaining how he first learned of Evans’s return, or a specific emotional reaction to that news.
+- An Evans request for Mackie’s permission to return or retain the shield.
+- Further on-camera Bishop interviews for GMA, *The Project*, or *Studio 10*.

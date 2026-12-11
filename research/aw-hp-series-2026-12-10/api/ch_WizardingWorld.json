@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "d_CD76r3QuJvKw1DYmlL6V_x3mU",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "CdtF8KsdkepPi8WU2Exqp98pzGQ",
+      "id": "UCn4M2FRFieSxnG8GDenWGvA",
+      "snippet": {
+        "title": "WizardingWorld",
+        "description": "",
+        "customUrl": "@wizardingworld",
+        "publishedAt": "2005-10-13T10:47:51Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/WpTy59wWRH3R0ec13ZxUyKp7oRQTXqPt1J7hQMm3KH4Q0a-cLsLz1ohSKboi7S0medMc06aI=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/WpTy59wWRH3R0ec13ZxUyKp7oRQTXqPt1J7hQMm3KH4Q0a-cLsLz1ohSKboi7S0medMc06aI=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/WpTy59wWRH3R0ec13ZxUyKp7oRQTXqPt1J7hQMm3KH4Q0a-cLsLz1ohSKboi7S0medMc06aI=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "WizardingWorld",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUn4M2FRFieSxnG8GDenWGvA"
+        }
+      }
+    }
+  ]
+}
+

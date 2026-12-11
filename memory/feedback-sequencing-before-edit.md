@@ -1,12 +1,21 @@
 ---
 name: feedback-sequencing-before-edit
-description: "Affan 2026-10-14 (Onyx) + 2026-11-13 (AW): send the SEQUENCE as plain text after ALL research (Instagram included) and get his OK before any editing or raw build starts"
+description: "EVERY pitch OPENS with the word-for-word text sequence, before anything else (Affan 10 Dec, angry, repeated 3x); then his OK, then any build. Since 10-14 Onyx, 11-13 AW"
 metadata:
   node_type: memory
   type: feedback
   originSessionId: 4f6ff510-e01c-4ae4-a5c4-8388b194173e
-  modified: 2026-12-05T12:54:29.368Z
+  modified: 2026-12-10T15:00:00.000Z
 ---
+
+**THE RULE, SET IN STONE (Affan, 10 Dec 2026, angry, typed three times):** "you never ever give me the text based sequence and you
+just continue to yap like ingrained this in your memory ... you have to give me the text sequence before you pitch me anything".
+Every message that pitches or reports a Short/video to him (a verdict, a pick, a pitch, a hub relay, an "is it ready?" answer) puts the
+TEXT SEQUENCE FIRST, right after "Affan,": the numbered cuts, each with the speaker and every kept word verbatim from words.json, in play
+order. Only AFTER the sequence come the title, the length, the chance, rulings, choices and risks, kept short. Never lead with
+rulings, numbers or choices, and never describe the cut in prose instead of giving it. Briefs to the hub and to build sessions
+carry the same block, so they can paste it to him. The miss (RDJ "Why Downey Listens To Susan", 10 Dec): the closing message gave
+three quotes and paragraphs of rulings; the sequence lived only in VERDICT.md.
 
 Affan, 2026-10-14 (batch 3, six new YESes): "give me the sequencing via text for each video before you start editing."
 

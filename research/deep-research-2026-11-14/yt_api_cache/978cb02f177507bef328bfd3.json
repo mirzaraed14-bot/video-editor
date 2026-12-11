@@ -1,0 +1,48 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "cqSt0_rwtnB4eRq4fiLGfNbhvFo",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "7uvy83_Q69GuXU9OPYShoFCVliw",
+      "id": "UCed2iUdfVm3fVIH2aWjU8pQ",
+      "snippet": {
+        "title": "Ludwigshorts",
+        "description": "",
+        "customUrl": "@ludwigshorts",
+        "publishedAt": "2026-07-31T14:30:39.163735Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/JqGHtdwDAe3FF2Xk1mFN5SKV522rr-YOMomPRMTPvTDHd8xfqZlM8payjOUh6o8yJpM-zcZiJA4=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/JqGHtdwDAe3FF2Xk1mFN5SKV522rr-YOMomPRMTPvTDHd8xfqZlM8payjOUh6o8yJpM-zcZiJA4=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/JqGHtdwDAe3FF2Xk1mFN5SKV522rr-YOMomPRMTPvTDHd8xfqZlM8payjOUh6o8yJpM-zcZiJA4=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Ludwigshorts",
+          "description": ""
+        }
+      },
+      "statistics": {
+        "viewCount": "10238",
+        "subscriberCount": "27",
+        "hiddenSubscriberCount": false,
+        "videoCount": "53"
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "wOa5PU1QL1ehIxu5sHzYlOPb_vI",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 40
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "8dRet3ISkmlIl7nJeuGo74uIICA",
+      "id": "UgxWaTjWX_ZEkQ5ptah4AaABAg",
+      "snippet": {
+        "channelId": "UCH1oRy1dINbMVp3UFWrKP0w",
+        "videoId": "uwU5MWFb_Sg",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "gBN08p9fHaJlgKBqGKRIdwhCUgI",
+          "id": "UgxWaTjWX_ZEkQ5ptah4AaABAg",
+          "snippet": {
+            "channelId": "UCH1oRy1dINbMVp3UFWrKP0w",
+            "videoId": "uwU5MWFb_Sg",
+            "textDisplay": "i love these interviews of the cast hanging out together, we need more of this",
+            "textOriginal": "i love these interviews of the cast hanging out together, we need more of this",
+            "authorDisplayName": "@zhentrex15",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/cIvGZ-Xk4KmQCVhfTeJQgoxSLZVXH2QsHTCvVdDy6fR3OVfk1tFcC2eXjKiqiXaP9xQ8dUJFHg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@zhentrex15",
+            "authorChannelId": {
+              "value": "UCj-88WyOwWB59FqkcyUCflQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 105,
+            "publishedAt": "2026-12-08T16:15:31Z",
+            "updatedAt": "2026-12-08T16:15:31Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 4,
+        "isPublic": true
+      }
+    }
+  ]
+}
+

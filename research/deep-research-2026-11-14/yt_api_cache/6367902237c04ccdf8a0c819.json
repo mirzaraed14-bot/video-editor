@@ -1,0 +1,48 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "93xl38N2bSmfYtHEwBxW-flHVCs",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "4oqmBcnQPOR9Gfi4nPIvrMMWeq4",
+      "id": "UCVr-TwiGNnveWyOouIyz2fQ",
+      "snippet": {
+        "title": "extratv",
+        "description": "Bringing you the latest entertainment news and A-list celeb interviews! Check your local listings to tune in!",
+        "customUrl": "@extratv",
+        "publishedAt": "2006-05-30T13:07:18Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/wCUguE2gzRwFcQSESNeQBKe7D3W95A34RlUN90agXfajnl8o1aTHDO5BwWICbwT7DxxrgbwL9bk=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/wCUguE2gzRwFcQSESNeQBKe7D3W95A34RlUN90agXfajnl8o1aTHDO5BwWICbwT7DxxrgbwL9bk=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/wCUguE2gzRwFcQSESNeQBKe7D3W95A34RlUN90agXfajnl8o1aTHDO5BwWICbwT7DxxrgbwL9bk=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "extratv",
+          "description": "Bringing you the latest entertainment news and A-list celeb interviews! Check your local listings to tune in!"
+        }
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUVr-TwiGNnveWyOouIyz2fQ"
+        }
+      }
+    }
+  ]
+}

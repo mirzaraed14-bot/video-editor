@@ -1,0 +1,55 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "CVw60ovylqWicylU9MMR0ihMQYw",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "w6vqcoUyZwN-8pR6b1CTC6VZWXs",
+      "id": "UCJGH2BG-iQhRNOJAdkfcMFQ",
+      "snippet": {
+        "title": "bigboy",
+        "description": "",
+        "customUrl": "@bigboy",
+        "publishedAt": "2005-10-01T19:37:44Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_mqJnbcOs9U-XCvvlXejJEwOY-AcJDBsaV3O2eqzLU=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_mqJnbcOs9U-XCvvlXejJEwOY-AcJDBsaV3O2eqzLU=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_mqJnbcOs9U-XCvvlXejJEwOY-AcJDBsaV3O2eqzLU=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "bigboy",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUJGH2BG-iQhRNOJAdkfcMFQ"
+        }
+      },
+      "statistics": {
+        "viewCount": "804",
+        "subscriberCount": "42",
+        "hiddenSubscriberCount": false,
+        "videoCount": "1"
+      }
+    }
+  ]
+}
+

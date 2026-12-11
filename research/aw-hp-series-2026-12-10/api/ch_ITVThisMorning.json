@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "UkSkSUUZbKDklAKWKHW-29sac50",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "qXOIOuAu4tMYhVpEuArjYxRyD4g",
+      "id": "UCAHVihlYBGT4SlynzsfWeLA",
+      "snippet": {
+        "title": "itvthismorning",
+        "description": "",
+        "customUrl": "@itvthismorning",
+        "publishedAt": "2008-01-10T16:15:34Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_maKAj0UmonN6cxxcOY72BbIL5lwhEjGLroXSJhNtv8aw=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_maKAj0UmonN6cxxcOY72BbIL5lwhEjGLroXSJhNtv8aw=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_maKAj0UmonN6cxxcOY72BbIL5lwhEjGLroXSJhNtv8aw=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "itvthismorning",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUAHVihlYBGT4SlynzsfWeLA"
+        }
+      }
+    }
+  ]
+}
+

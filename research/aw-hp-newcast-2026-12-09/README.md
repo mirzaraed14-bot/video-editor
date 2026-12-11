@@ -42,7 +42,13 @@
   - The 2:00-4:00 pull is still queued (a pace.sh is never killed). It will not be transcribed.
 - **Hub ruling at about 23:12: hub hunts are stopped. C1 is with Affan.**
 
-## ▶ NEXT (the only open item): the API checks at 13:00 PKT on 10 Dec
+## ✅ 10 Dec 14:51-15:00 PKT: API checks DONE (5 of 20 searches, `api/`). No collision.
+- **Fabian since 15:59 on 9 Dec:** clean (7 uploads, none on the new Harry), but he posts Radcliffe almost daily.
+- **No join of the two halves found.** Yahoo's B re-cut is at 1,671,969 and ET's A at 965,109: the opening is the most seen half.
+- VERDICT G4, Proof, Risks and a note under Biggest failure are updated. The hub has been sent one line.
+- **Nothing else open for research.** C1's raw cut is in ABW11 (hub), waiting for Affan.
+
+## (done) the API checks at 13:00 PKT on 10 Dec
 - **Who triggers it:** this session cannot wake itself, so the hub or Affan sends a message after 13:00.
 - **The checks** (label `aw-hp-newcast`, ≤ 20 searches; never print the key):
   1. Fabian's uploads since 15:59 on 9 Dec: any Radcliffe → new Harry, or crew line?

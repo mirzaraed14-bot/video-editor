@@ -1,0 +1,48 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "lO0C1dJmSyqOfQ_W_19O60zqAIQ",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "o9dRZ5C_IbC5i5yzX6isD8_rMxw",
+      "id": "UCPIR8Lf6E2sTfVxTu0zclOQ",
+      "snippet": {
+        "title": " jordan_the_stallion8",
+        "description": "",
+        "customUrl": "@jordanthestallion8",
+        "publishedAt": "2025-08-18T05:53:49.454532Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/JcdndVWET_YnqKgeZsHrHsca34wX44CBwoJkSYuAnkaS4w121WRCLu2_O9qj6RyvANFfGL4FRg=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/JcdndVWET_YnqKgeZsHrHsca34wX44CBwoJkSYuAnkaS4w121WRCLu2_O9qj6RyvANFfGL4FRg=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/JcdndVWET_YnqKgeZsHrHsca34wX44CBwoJkSYuAnkaS4w121WRCLu2_O9qj6RyvANFfGL4FRg=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": " jordan_the_stallion8",
+          "description": ""
+        }
+      },
+      "statistics": {
+        "viewCount": "2712",
+        "subscriberCount": "48",
+        "hiddenSubscriberCount": false,
+        "videoCount": "5"
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "y2V8IINuaNSQyeCDX-C6qOUYqG4",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "Ler9uPq9zcfFXa6qtg9DLVlRm0I",
+      "id": "UCD5N7HQmjDCuN-Qyyfvzh2w",
+      "snippet": {
+        "title": "Joe Sbiti",
+        "description": "Sharing tips on how you can grow your social media, start/ grow a business and become the best version of yourself.",
+        "customUrl": "@joesbiti",
+        "publishedAt": "2023-06-20T13:48:48.010027Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/WXO0gDuasEwrfaujohONCpHS5xe1Rok37md327wiBglOaBM17spZxpiNkcUz8E0pRGZNAdK-CQ=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/WXO0gDuasEwrfaujohONCpHS5xe1Rok37md327wiBglOaBM17spZxpiNkcUz8E0pRGZNAdK-CQ=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/WXO0gDuasEwrfaujohONCpHS5xe1Rok37md327wiBglOaBM17spZxpiNkcUz8E0pRGZNAdK-CQ=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Joe Sbiti",
+          "description": "Sharing tips on how you can grow your social media, start/ grow a business and become the best version of yourself."
+        }
+      },
+      "statistics": {
+        "viewCount": "11042682",
+        "subscriberCount": "91200",
+        "hiddenSubscriberCount": false,
+        "videoCount": "128"
+      }
+    }
+  ]
+}

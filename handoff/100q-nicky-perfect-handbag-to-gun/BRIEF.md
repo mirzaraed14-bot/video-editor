@@ -1,6 +1,18 @@
 # 100q-nicky-perfect-handbag-to-gun: BRIEF
 
 ## ▶ STATUS: resume here
+- **2026-12-11: Affan's song (familyaffair) is on.** Exports `100q-nicky-perfect-handbag-to-gun.*.music.mp4` (samples) + `100q-nicky-perfect-handbag-to-gun.review-ba.music.mp4`; stems + table in `work/music/`; S7 review email drafted, not sent. Re-run: `kit/song_bed.py projects/_onyx-songs-2026-12-11/plan.json 100q-nicky-perfect-handbag-to-gun/<look> --apply`, then `bash projects/_onyx-songs-2026-12-11/reviews.sh 100q-nicky-perfect-handbag-to-gun <look>`.
+- **2026-12-10: BUILT AND DELIVERED TO EXPORTS, NOT SENT** (the email session sends, on Affan's "send"). Instagram first. In `X:\Claude Projects\Exports\`, md5 equal to the job copies, full decode clean:
+  - `100q-nicky-perfect-handbag-to-gun.sample-ig.final.mp4` (IG v12, md5 d4140a25d91ca7337874a0f153fe2354, 52.84 s, 25 fps, -12.1 LUFS, TP -1.7)
+  - `100q-nicky-perfect-handbag-to-gun.sample-yt.final.mp4` (YT v7, md5 072ce9d5424ed902076006c47cf530e0, same specs)
+  - `100q-nicky-perfect-handbag-to-gun.review-ba.mp4` (md5 aa087d65259f45cae1999fada97adc8b, 83.36 s, qc_ba ALL PASS)
+- **AFFAN'S CALL BEFORE ANYTHING IS SENT (shipped as approved):**
+  - The 0-3 s hook card (NICKY PERFECT / FORMER POLICE / HOSTAGE NEGOTIATOR) is on screen while only Tom is visible; the cold read flags a name and credential line over the wrong face (and the hook rule is "claim only").
+  - "YEARS LATER" (cover + card) is an inference: nothing in the episode dates the firearms unit (she joined 1988; at 5:06-5:30 she only says she was on the unit when her mentor suggested negotiating).
+- **Gates missed (measured):** hiss floor -51.2 (YT) / -53.2 (IG) dBFS vs -60 (speech tails and room; stronger denoise does not move it); IG `ig_qa` sfx FAIL (15 cues for 25 events: one cue per entrance by design); YT longest stretch with no graphic 6.0 s (26.64-32.68) then 5.0 s (14.92-19.92) vs the ~4 s rule. Option if Affan wants it: her name tag again at ~30.45 s on YT (IG already has it) takes that stretch to 3.8 s, leaving 5.0 s as the longest.
+- **Cold read (Opus, 9 defects) + one fix round:** fixed = IG cards off the neon sign, TRUNCHEON POCKET and Tom's tag end before their cuts (both looks), THEN card timed to the word, IG captions no longer show the next sentence's word early and start on frame 1, review callouts shortened; found after the fix round and fixed = review end card said "Every line in order" (false: the ending is from earlier in the episode), the stale "4.9 s" claim (line removed), IG "just 6 hostage negotiators" -> "a team of 6 negotiators".
+- **Epidemic:** a fresh SFX pull for this job was made on the strength of the task line "one refined, crisp Epidemic SFX per entrance" (BUILD-COMMON wants Affan's own yes). Flagged.
+- **To reopen:** `yt/build_spec.py` + `yt/gfx.py` -> `yt_build.py <job> vN --skip picture`; `IG_COPY=gate python ig/run_ig.py vN --skip picture` (never without IG_COPY=gate); `review-ba/ba.json` -> `build_ba.py ... --no-copy`; `yt/qc_final.py`, `qc/face_gap.py`.
 - **2026-12-09: SEQUENCE APPROVED by Affan, BUILD STARTED.** His words: "end hyperfixated at how you react no need to go extra the rest look good start the build". A fresh build session picks this up cold from this file.
 - **BUILD LOG (Sonnet build session, 2026-12-09 21:00 on; newest last):**
   - HQ video pulled (one pace.sh stream, one yt-dlp call, four sections; see the Downloads log): 4K AV1 25 fps + the episode's own opus audio. No block, no cookies.
@@ -194,11 +206,11 @@ Plus both looks' own furniture (IG: top bar hook + bottom credit bar; YT: waterm
 ## Teardown: their Short vs ours (their column measured at pull; YT column measured on `outputs/<job>.sample-yt.final.mp4`; IG column filled from the IG build report)
 | | their Short (V5SqZOziegc) | ours IG | ours YT |
 |---|---|---|---|
-| Length | 41.09 s (ends "...that was about it.") | (IG build) | 52.84 s, 1321 frames @25 fps (their own frame rate, no Topaz) |
-| Shots / cuts | 9 cuts, avg 4.11 s | (IG build) | 14 camera runs, cuts where the camera changes + 7 same-camera joints with the head locked |
-| Designed graphics | 0 | (IG build) | 15 cues (hook, 2 name tags, 5 chips/lists/bars, cover, number x2, handbag-to-gun card, THEN card) + watermark; 2.8 per 10 s; longest stretch with no graphic 4.9 s (14.98-19.88, a camera cut inside) |
-| Captions | word-by-word, yellow = Tom / white = Nicky, one word at a time | whole line, dim-to-lit | Anton chunks of <= 19 chars, colour = voice, base y1042 just under the lips |
-| Hook / name card | none (opens "So you joined the police in 1988...") | NICKY PERFECT card | hook card NICKY PERFECT / FORMER POLICE / HOSTAGE NEGOTIATOR (0.46-3.2 s) + Nicky tag 3.75-6.30 + Tom tag 13.48-14.98 |
-| Loudness | -15.5 LUFS / TP -1.6 (analysis-facts.json, whole Short) | -12 LUFS | -12.3 LUFS, TP -1.8 dBFS, AAC 266 kbps |
-| Ending | "...but that was about it." (the firearms-unit gun story and the negotiator unit are not in their Short) | gun + negotiator unit | 7 of 650, "from the handbag to a gun", THEN: HOSTAGE NEGOTIATOR, 6 in the unit |
-| SFX | none | 13-15 crisp swishes | 15 crisp Epidemic swishes, 8 source takes, <= 3 uses each |
+| Length | 41.09 s (ends "...that was about it.") | 52.84 s, 1321 frames @25 fps | 52.84 s, 1321 frames @25 fps (their own frame rate, no Topaz) |
+| Shots / cuts | 9 cuts, avg 4.11 s | same cut in the neon window, hard cuts | 14 camera runs, cuts where the camera changes + 7 same-camera joints with the head locked |
+| Designed graphics | 0 | hook + 14 cards | 15 (hook, 2 name tags, chips/lists/bars, cover, numbers, handbag-to-gun card, THEN card) + watermark; longest stretch with none 6.0 s (26.64-32.68, measured by `qc/face_gap.py`) |
+| Captions | word-by-word, yellow = Tom / white = Nicky | whole line just under the lips, from frame 1 | Anton chunks of <= 19 chars, colour = voice, base y1042 just under the lips |
+| Hook / name card | none (opens "So you joined the police in 1988...") | NICKY PERFECT / FORMER POLICE / HOSTAGE NEGOTIATOR in the top bar | the same hook card (0.46-3.2 s) + Nicky tag 3.75-6.30 + Tom tag 13.48-14.98 |
+| Loudness | -15.5 LUFS / TP -1.6 (analysis-facts.json, whole Short) | -12.1 LUFS, TP -1.7, AAC 266 kbps | -12.1 LUFS, TP -1.7, AAC 266 kbps |
+| Ending | "...but that was about it." (the gun story and the negotiator unit are not in their Short) | 7 of 650, handbag to a gun, THEN: HOSTAGE NEGOTIATOR, a team of 6 | 7 of 650, "from the handbag to a gun", THEN: HOSTAGE NEGOTIATOR, 6 in the unit |
+| SFX | none | 15 crisp Epidemic swishes, 8 source takes | 15 crisp Epidemic swishes, 8 source takes, <= 3 uses each |

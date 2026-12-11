@@ -1,0 +1,50 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "6Rn6qVGvPM2GWb9IRPY77U8rArU",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "WY8lRmQNpVpp-7-lSsixpzusfC8",
+      "id": "UCH1oRy1dINbMVp3UFWrKP0w",
+      "snippet": {
+        "title": "Good Morning America",
+        "description": "Good Morning America brings you the latest breaking news, expert analysis, helpful advice for everyday living, recipes from the best chefs in the country and live performances from the best musicians on television. Emmy® Award-winning “Good Morning America,” featuring the anchor team of Robin Roberts, George Stephanopoulos, Michael Strahan and chief meteorologist Ginger Zee, airs live 7:00-9:00 a.m. EDT on ABC. \n",
+        "customUrl": "@gma",
+        "publishedAt": "2015-08-26T18:32:10Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/A0D7nAq2dL91O3ry2nfcEI7m2bw8eJH4MxQ8A7C6RHcGzClI9JnXkkHHJJdfP48b4zsX0xCF22E=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/A0D7nAq2dL91O3ry2nfcEI7m2bw8eJH4MxQ8A7C6RHcGzClI9JnXkkHHJJdfP48b4zsX0xCF22E=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/A0D7nAq2dL91O3ry2nfcEI7m2bw8eJH4MxQ8A7C6RHcGzClI9JnXkkHHJJdfP48b4zsX0xCF22E=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Good Morning America",
+          "description": "Good Morning America brings you the latest breaking news, expert analysis, helpful advice for everyday living, recipes from the best chefs in the country and live performances from the best musicians on television. Emmy® Award-winning “Good Morning America,” featuring the anchor team of Robin Roberts, George Stephanopoulos, Michael Strahan and chief meteorologist Ginger Zee, airs live 7:00-9:00 a.m. EDT on ABC. \n"
+        },
+        "country": "US"
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUH1oRy1dINbMVp3UFWrKP0w"
+        }
+      }
+    }
+  ]
+}
+

@@ -1,0 +1,61 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "eBlTAgQp-9DUKe5-R5RV8QvzMwA",
+  "regionCode": "PK",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 1
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "m_5guFzju1bM3IbdRftfSRfr8Jo",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "5c27DuS64kE"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-10T05:02:14Z",
+        "channelId": "UCP8nhNWKOT7wKpUkrhJxnCg",
+        "title": "&quot;한국은 좋겠다. 일본도 16일에 개봉해 주면 안 될까?&quot; 어벤져스 둠스데이 토르·캡틴 아메리카가 도쿄를 건너뛰고 서울로 직행하자 일본 팬이 남긴 글",
+        "description": "《어벤져스: 둠스데이》의 크리스 헴스워스(토르)·크리스 에반스(캡틴 아메리카)·케빈 파이기 마블 스튜디오 사장이 12월 7~8일 일본 ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/5c27DuS64kE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/5c27DuS64kE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/5c27DuS64kE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/5c27DuS64kE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/5c27DuS64kE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "qhd": {
+            "url": "https://i.ytimg.com/vi/5c27DuS64kE/qhddefault.jpg",
+            "width": 2560,
+            "height": 1440
+          }
+        },
+        "channelTitle": "왓더",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-10T05:02:14Z"
+      }
+    }
+  ]
+}
+

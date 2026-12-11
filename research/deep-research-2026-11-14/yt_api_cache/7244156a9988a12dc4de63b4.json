@@ -1,0 +1,48 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "GyK9qKBL44yuRC-QtrBUR2_J5ks",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "A1yQnXs9thW1lTrPNdsdVRo8VsA",
+      "id": "UCWiXzvPDb5YqG7W0mr2TmlA",
+      "snippet": {
+        "title": "Dylan Lemay",
+        "description": "Email: info@dylanlemay.com",
+        "customUrl": "@dylanlemay",
+        "publishedAt": "2013-01-05T19:41:45Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/BlucwRQwNhI0Beetb_w6houOoj-RSdhpJoQs7XJCINl-OMY_CyQvF76GNZ2Ekm72H7XfYl2x5Q=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/BlucwRQwNhI0Beetb_w6houOoj-RSdhpJoQs7XJCINl-OMY_CyQvF76GNZ2Ekm72H7XfYl2x5Q=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/BlucwRQwNhI0Beetb_w6houOoj-RSdhpJoQs7XJCINl-OMY_CyQvF76GNZ2Ekm72H7XfYl2x5Q=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Dylan Lemay",
+          "description": "Email: info@dylanlemay.com"
+        }
+      },
+      "statistics": {
+        "viewCount": "5647742464",
+        "subscriberCount": "5820000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "1591"
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "vVBqDeEqhHe5rkH4MzfQEsraS-s",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "VeeoWSCUTrI1_qdDLcfw5QKFuWg",
+      "id": "UC2T0fOd-WwS4ZGT1yFnVZ9w",
+      "snippet": {
+        "title": "War Films",
+        "description": "",
+        "customUrl": "@warfilms",
+        "publishedAt": "2025-03-05T16:30:11.278736Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/T9zX9FVcxNpcNmxKdXdyWDiwNt_by0T4eBS25l3iF-oKH6KLoH9ENbWp1oIxJaFdBfI4j7QoSQ=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/T9zX9FVcxNpcNmxKdXdyWDiwNt_by0T4eBS25l3iF-oKH6KLoH9ENbWp1oIxJaFdBfI4j7QoSQ=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/T9zX9FVcxNpcNmxKdXdyWDiwNt_by0T4eBS25l3iF-oKH6KLoH9ENbWp1oIxJaFdBfI4j7QoSQ=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "War Films",
+          "description": ""
+        }
+      },
+      "statistics": {
+        "viewCount": "4",
+        "subscriberCount": "0",
+        "hiddenSubscriberCount": false,
+        "videoCount": "1"
+      }
+    }
+  ]
+}

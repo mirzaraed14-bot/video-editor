@@ -146,3 +146,6 @@ research/afterhours-channel-audit/longform/**/*.jpg
 research/afterhours-channel-audit/longform/**/*.png
 research/afterhours-channel-audit/shorts/**/*.jpg
 research/afterhours-channel-audit/shorts/**/*.png
+
+# Python pickle caches from research scans (tscan.pkl was 150 MB; GitHub refuses files over 100 MB)
+research/**/*.pkl

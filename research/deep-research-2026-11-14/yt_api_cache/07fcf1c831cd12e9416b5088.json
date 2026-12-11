@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "W86yOERCgb4ixdEXpnfDkggvYmA",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "V0Lz_kusO6xv-j5Yy6cxwmlbo5c",
+      "id": "UCz3lajQ7tm7cVdmucetU1hQ",
+      "snippet": {
+        "title": "Gabriel TV",
+        "description": "To create art is to be free",
+        "customUrl": "@bigboytv",
+        "publishedAt": "2014-07-03T20:23:50Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_kD2olcmhlhRWv89wt9wloKHXYmMrt2yhT4bpqSx5AePHQ=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_kD2olcmhlhRWv89wt9wloKHXYmMrt2yhT4bpqSx5AePHQ=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_kD2olcmhlhRWv89wt9wloKHXYmMrt2yhT4bpqSx5AePHQ=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Gabriel TV",
+          "description": "To create art is to be free"
+        },
+        "country": "US"
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUz3lajQ7tm7cVdmucetU1hQ"
+        }
+      }
+    }
+  ]
+}
