@@ -130,7 +130,7 @@
 - [Winner = 500K+](feedback-winner-500k.md) — a Short under 500K is not a winner; pattern reads learn only from 500K+
 - [Replicate winners](feedback-replicate-winners.md) — tear a 500K+ winner down, then same arc / same topic new bits / new two-person arc
 - [Clean the hiss in samples](feedback-clean-hiss-in-samples.md) — denoise the voice (fixed-profile, zero lag), measure the final gap floor; never afftdn
-- [Onyx S7: review video only](feedback-onyx-s7-review-first.md) — first email = review link only; after their yes, send the Short with music unasked, casual "my bad, I forgot" (12-11)
+- [Onyx S7: review video only](feedback-onyx-s7-review-first.md) — first email = review link only; after their yes, send the Short with music unasked, casual "my bad, I forgot" (12-11); no thank-yous, a yes gets the video directly (12-12)
 - [Paris face footage OK](feedback-paris-face-footage-ok.md) — Affan wants Paris at 14 SEEN saying her lines; audio-only is the fallback; never end a line before its last word (29 Nov)
 - [Numbers from files only](feedback-numbers-from-files-only.md) — every figure in a brief/chip/report is copied from a named file; Scott "50K average" was invented (11-30)
 - [Criteria aren't bulletproof](feedback-criteria-not-bulletproof.md) — never kill an idea only for failing our gates; rank by outside viral proof, gates = notes (11-30)

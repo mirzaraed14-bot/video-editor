@@ -1614,3 +1614,9 @@ Always check the EDL bash can actually see before re-splicing.
 - **A `--download-sections` pull can have its picture ~2 frames ahead of its sound** (Josh Peck `UFk3e5_hI2o_moon.mkv`). Measure lip sync on every sectioned pull before building the mezzanine; fixed there by delaying the picture 2 frames (`seq_src/mjd_jp_v2.mov`). Not yet confirmed by his eye.
 - **Research word times can be off by up to 0.3 s:** 6 of the approved in/out points would have clipped or added a word. Re-measure every edge on the mezzanine, never place the research numbers as they are.
 - **ffmpeg `filter_complex` with `atrim` dropped the audio on one mezzanine:** check that every mezzanine has an audio stream with the expected length before placing.
+
+## 2026-12-12 · mj-terrified-his-kids (ABW12, raw cut placed while he was idle, read-back PASS)
+- **Proof frames: ffmpeg input `-ss` returns the first frame AT OR AFTER the time,** so an extractor that adds the clip's source in-point reads one frame late. Seek with a small negative offset (about half a frame) when proving a placed frame.
+- **Git Bash: `$(cat args.txt)` splits paths with spaces ("Claude Projects").** Read argument lists with `mapfile -t ARGS < args.txt` and pass `"${ARGS[@]}"`.
+- **Replacing a clip that has a neighbour on the same track: set the new clip's in/out to the EXACT slot length.** The usual +0.25 s tail made the overwrite eat 0.25 s of the next V2 cover (the moon swap); the read-back verifier caught it.
+- **ABW12.prproj lives several "Adobe Premiere Pro Auto-Save" folders deep on E:** (his own choice, untouched). Read the live path from `state.js`, never guess it.
