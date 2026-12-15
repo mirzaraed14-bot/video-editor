@@ -23,6 +23,7 @@
 - [AW long-form documentary rules](feedback-aw-longform-documentary-rules.md) — bespoke visual per line, FX catalog + MG, name every speaker
 - [Premium doc channels](reference-premium-doc-channels.md) — coded into FX-01..80 in research/effects-catalog/CATALOG.md
 - [Onyx sample Shorts](project-onyx-sample-shorts.md) — prospect samples + his reactions; ▶ STATUS onyx-samples/JOBS.md, rules in LESSONS.md
+- [Onyx runs on the MacBook](project-onyx-on-macbook.md) — from 2026-12-14 all Onyx (emails + samples) is Mac-only; the PC DESKTOP-HAO8CS1 never touches it
 - [Topaz Video AI](reference-topaz-video-ai.md) — scriptable (workflows/topaz-iris.py); lapsed token = silent watermark
 - [Captions just below the lips](feedback-captions-just-below-lips.md) — one caption base per video, just under the lips (y940-1130)
 - [Caption punctuation](feedback-caption-punctuation.md) — only ! ? and quotes; @affanwizu: no ? until answered

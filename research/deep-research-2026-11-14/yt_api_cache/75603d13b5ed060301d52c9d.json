@@ -1,0 +1,3411 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "veRuPkY1S6CkyeeCF9w66wcqKJo",
+  "nextPageToken": "Z2V0X3JhbmtlZF9zdHJlYW1zLS1Db2NFQ0lBRUZSZTMwVGdhX0FNSzl3TUkyRjhRZ0FRWUJ5THNBNHR4cVU2YUJUTFFhR1FrZGExeWc2NnFqSmlWeWc2NHNob05BdHZwSXVwaTQ1RVZCS25jT0NldXpBWkNZZ3p2YkV2YkJadk9LaW1Vd0NUSlVtWE5JNVRJb3k5ODFEbW8zQmxpYUNOd0Foc3o2OE5FQkg4cEdqeHBSSUVJUkc2aS1rQ0ZUbUN6a2FVcElKSEd3UUozcmRJcTZTYU5Fak5vckxyeXZERDZobEJDRTltRnFCUGlVQ1prMW90M0JrbEZPcWFsY1lmNGloU2tUaXI4bnFPaWxoWFBmQnVSWjdaNVdPbE13dE91c25ZOHlVMldxT1NBR0lhU1laNVpDSldOaHVZbXNBN3F2VzdLYnZZMG9PcjZndGNvTXlaM25URlVkVWJtWjRLVkt0SzBTZmJNTG1zLS04U295ZzFGN1FSVmhvbEZzNEJFaWhlekJDazZVRTIxUDZndEhkUVNtZGFWeEhBaFRLNE1ZMVh5V1dCc1JZZ2tDQm5aU2NQWWIxVjRub2NCejMwZlZjU0s4WXNqSFEzblhBY0xwQ0pta3JiSHhLdmdHV1hKRlN4eFU4eEwwYUVycmtxbm5ISkhBeGFRSEwwcEhXbTRzUTB5RU4xTUNsSC1uV0NkSmtxcUhpdk5rcklaOFdWVFFxVG9PRWJLdVNZdlpBQ3hWU0thLUVkWkF3bWpLOEdrTXU5emhaNG80MkowOHRjN0tNVmRZUzRVUVlKeTh5bU1YMjRJTzRSaWNpS0tIa2VqZ0xmUWx6NHlMQWtxSEVITUpYSE1lQ1QwQk5KQzFtU3N6QWxTU0xsRnJGa0RVektoenBqVTJVazVxSlBNY0ZsRTAwSWtrY1c5ME1yTGdnVHZnZ2ZNTmR4c09CQmtFZ2NJaENBUU9oZ0FFZ1VJaVNBWUFCSUZDSVlnR0FBU0J3aUhJQkFCR0FBU0JRakFJQmdBRWdVSWlDQVlBQklGQ0tnZ0dBQVNCd2lGSUJCa0dBRVNCUWk3SUJnQVVBQllBUQ==",
+  "pageInfo": {
+    "totalResults": 100,
+    "resultsPerPage": 100
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "6dc3SZOyGiTlRZR-AH3XuyeKyNE",
+      "id": "Ugw2-al9ght6qkofEJ14AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "gnhRHy2mYLMnT45AwxID3FcUJXY",
+          "id": "Ugw2-al9ght6qkofEJ14AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Hello Guys, Thanks for the marvelous response to this Video.\n\nQuick update on the next file. I said it'd be Dave Norton, but I'm still checking a few facts on him and I don't want to put out something half right. So the next one is going to be Jason's dark past instead. There's a lot more to his story than people think.\n\nThank you guys, love you all",
+            "textOriginal": "Hello Guys, Thanks for the marvelous response to this Video.\n\nQuick update on the next file. I said it'd be Dave Norton, but I'm still checking a few facts on him and I don't want to put out something half right. So the next one is going to be Jason's dark past instead. There's a lot more to his story than people think.\n\nThank you guys, love you all",
+            "authorDisplayName": "@VIUncoveredYT",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/UvzOJ5sChHpx41iT5LkT-gmlgy-glYrXPhIcRs5pzg_stKv_rjhdTMkQJnQsBpK5OtvdJEqq=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@VIUncoveredYT",
+            "authorChannelId": {
+              "value": "UCYJIl7N78YqX6HLqLzLuP4A"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 93,
+            "publishedAt": "2026-12-03T04:45:51Z",
+            "updatedAt": "2026-12-03T04:45:51Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "d3Hc_qotTkKuADpww0SRBccgLNc",
+      "id": "UgybnoS8Jx1Vs79DDIB4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Gc_ft1RA4ZmyQF6IKRBNYeYVpIs",
+          "id": "UgybnoS8Jx1Vs79DDIB4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Yeah they need to release a dlc for us to see what Cal saw on the hard drive",
+            "textOriginal": "Yeah they need to release a dlc for us to see what Cal saw on the hard drive",
+            "authorDisplayName": "@BrittenyXWilson",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nW2DPPgF5ChLjU7I8bIlQteLfDs7BVHO0O4BWXqtar_yQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@BrittenyXWilson",
+            "authorChannelId": {
+              "value": "UCl9axGBxCyisgxRlqxZmiiQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1980,
+            "publishedAt": "2026-11-30T04:46:41Z",
+            "updatedAt": "2026-11-30T04:47:00Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 79,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "7ggQ1k4y9ylP6jUYZe0dO0jeSxs",
+      "id": "UgzRPCdf-ZRDC8DQ7q94AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "3pqNCnlRZ3Ii4RqgxdOK9sw6-vw",
+          "id": "UgzRPCdf-ZRDC8DQ7q94AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Remember another thing, Giorgio told Jason and Lucia to stay away from his room, because there is \"information capable of starting third world war\". Maybe Cal has literally a ton of delicate information.",
+            "textOriginal": "Remember another thing, Giorgio told Jason and Lucia to stay away from his room, because there is \"information capable of starting third world war\". Maybe Cal has literally a ton of delicate information.",
+            "authorDisplayName": "@WeAreSEVA-ESP",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/0Jme8PHVcZpAnUhuMm1VRtuXoFUpZv_CZVbCCVwDjutZIj8eaVGejrUoFfLlX-Cm6ZthJPkN=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@WeAreSEVA-ESP",
+            "authorChannelId": {
+              "value": "UCivaZYVU5v7lc0J-WsKsV8A"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 754,
+            "publishedAt": "2026-12-01T07:09:42Z",
+            "updatedAt": "2026-12-01T07:09:42Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 12,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "ql-VI9NQhL8eOLUibGmycdpceKM",
+      "id": "UgzlM2EdQQwFhjaxqhV4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "EubVKjWf0mXxHOE3CFJqqe4sfcM",
+          "id": "UgzlM2EdQQwFhjaxqhV4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Legend has it the drive reveals the exact location of Gavin",
+            "textOriginal": "Legend has it the drive reveals the exact location of Gavin",
+            "authorDisplayName": "@willisshoots",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/qr52XlUZ7uWsXuEXLqUIpwBud0RBcdF5GdB9pR6-JKlIq5qjiANg9KS15FRmwgTNMjGZ3VYinQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@willisshoots",
+            "authorChannelId": {
+              "value": "UCH49s-lQ7vcKWVgYdc4xb4Q"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 653,
+            "publishedAt": "2026-11-30T11:39:42Z",
+            "updatedAt": "2026-11-30T11:39:42Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 12,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "13I_tZr8y0fhCnpw92TM28XKnIw",
+      "id": "UgxORrJSkhrvUuq1G2x4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "zh3xQBKoeF3YKH8dEYwOLCLdfy0",
+          "id": "UgxORrJSkhrvUuq1G2x4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "The drive has dutchs one last plan on his way to harvest mangoes in tahiti",
+            "textOriginal": "The drive has dutchs one last plan on his way to harvest mangoes in tahiti",
+            "authorDisplayName": "@Indraa4594",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l3vzlfGh_cUsmWmfgCYfl0CgR7wJ1YTo-K1BXFd5l8VL26rm1vYx6UYO5ILEs2NcGMpw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Indraa4594",
+            "authorChannelId": {
+              "value": "UCwPK-qgnd55cyyKB2dFpLAw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 151,
+            "publishedAt": "2026-12-06T16:05:01Z",
+            "updatedAt": "2026-12-06T16:05:01Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "hFuRiZeWzHzPMXHUfakb1nuQbo4",
+      "id": "UgyHeVpfgZ5aRrEF0rN4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "wXAZ9fJgBBFgrHqPkqXN8nFhoh4",
+          "id": "UgyHeVpfgZ5aRrEF0rN4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "so glad i can watch these types of videos now after finishing the story 115hrs later",
+            "textOriginal": "so glad i can watch these types of videos now after finishing the story 115hrs later",
+            "authorDisplayName": "@ak69981",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/t2FWSEYRFNqTExpaHCq3I-mpr1rlD7fOnPSKSDGy81Q8CLuNDaAibsO_3v_tOze4mCK5-o6laMw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@ak69981",
+            "authorChannelId": {
+              "value": "UCYRrKbJBCE5bOJXlUD6sHug"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1151,
+            "publishedAt": "2026-11-30T05:42:03Z",
+            "updatedAt": "2026-11-30T05:42:03Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 37,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "WnmKVZcNq145w1JTZQPnPGsoLZE",
+      "id": "Ugx5qxQ2tfEqhNdg_5R4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "l6GiokgE1ysgH1VvvZNMrGZzbPI",
+          "id": "Ugx5qxQ2tfEqhNdg_5R4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "It leads to gta 6 online and Cal takes on the role of Lester",
+            "textOriginal": "It leads to gta 6 online and Cal takes on the role of Lester",
+            "authorDisplayName": "@fleecajob",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/8vMuqY9T1lNpFiJAMh5N9Hq8q05IZ_81l3rjVr1GZZg72JWdgvGunWqy5PUkjCHjHNIuuQ1D=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@fleecajob",
+            "authorChannelId": {
+              "value": "UCIKRLA-ScxqzFi_142xCvtQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 340,
+            "publishedAt": "2026-12-02T18:33:21Z",
+            "updatedAt": "2026-12-02T18:33:21Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 9,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "gawbGy49gWtnlfgTpmwLZaEshCI",
+      "id": "Ugy08vn3F0-_dGkNHIB4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "WLCNtfkDgzvP8hvzxxSmUtAOjD0",
+          "id": "Ugy08vn3F0-_dGkNHIB4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "I think Cal is smart enough to not sell the data and will probably release it on the dark web",
+            "textOriginal": "I think Cal is smart enough to not sell the data and will probably release it on the dark web",
+            "authorDisplayName": "@cartho1103",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/G3EkLoHLqz6lLmDsWeNCXuP-Yeq0sDWpE5aV1SjrNBerhEAzYMGYe4lOnfeqSCUYj-2P6Abz=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@cartho1103",
+            "authorChannelId": {
+              "value": "UCkmodjacb917tjmCU3w-MNA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 165,
+            "publishedAt": "2026-12-03T15:14:48Z",
+            "updatedAt": "2026-12-03T15:14:48Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "2IJdoR5QS-W04qNS-f_3AHRKK7w",
+      "id": "Ugw_Usze_HM5RaAyQFl4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "I48UED5av8XMJC7YlZc8XOnEAzs",
+          "id": "Ugw_Usze_HM5RaAyQFl4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "It's the PC version.",
+            "textOriginal": "It's the PC version.",
+            "authorDisplayName": "@JEDEDIAHP",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l2AtWzZFlVo58dHssjYjnB5DMSPXduHf5IWG3BUKtYAIY=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@JEDEDIAHP",
+            "authorChannelId": {
+              "value": "UCz8DoAQYQx2tEA5WFv6VjTQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 856,
+            "publishedAt": "2026-11-30T02:25:32Z",
+            "updatedAt": "2026-11-30T02:25:32Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 12,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "q-3BTdRFkJRjDyn5XEMi2xSn0PI",
+      "id": "UgxukX5snsvFilu8TlZ4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "nq3Lq6Fo4qu-1S2MEW9N_9dmZu4",
+          "id": "UgxukX5snsvFilu8TlZ4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Am I the only one confused about Valentina? She snitched on Raul and vanished after Chapter 4, and we never even got a mission to go after her. What happened to her?",
+            "textOriginal": "Am I the only one confused about Valentina? She snitched on Raul and vanished after Chapter 4, and we never even got a mission to go after her. What happened to her?",
+            "authorDisplayName": "@amitnaik056",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/0rvxBEue66SR3E8lxmyBf0z391LGOJ4hbR3i6ra3j__g_2mXgKS5UNWITfmThE5sthY_unJFhw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@amitnaik056",
+            "authorChannelId": {
+              "value": "UCa-kKclCAKIdgGVh0O75Zvg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 232,
+            "publishedAt": "2026-12-03T02:47:16Z",
+            "updatedAt": "2026-12-03T02:47:16Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 16,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "irv0Md-u24SmdisnGcTTD31ZrXI",
+      "id": "UgyEDzIMHZ4EGFEDa6h4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "i_xpm6LCCvpyQ_Xey8CyHYYILnw",
+          "id": "UgyEDzIMHZ4EGFEDa6h4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "I think it Valentina that holds the power on this hard drive \r\nWho moves you to a 5 star hotel - Valentina\r\nWho cleans your money -  Valentina \r\nWho freezee your bank accounts - Valentina \r\nWho throws you under the bus - Valentina \r\nWho leaves you a note that leads to raul ( That trying to help you ) - Valentina \r\nWho goes missing in chapter 5 - Valentina \r\ni think cal ending scence sets up for gta online where Valentina works for mr faber ( Who in that suit behind that you cant see him )",
+            "textOriginal": "I think it Valentina that holds the power on this hard drive \r\nWho moves you to a 5 star hotel - Valentina\r\nWho cleans your money -  Valentina \r\nWho freezee your bank accounts - Valentina \r\nWho throws you under the bus - Valentina \r\nWho leaves you a note that leads to raul ( That trying to help you ) - Valentina \r\nWho goes missing in chapter 5 - Valentina \r\ni think cal ending scence sets up for gta online where Valentina works for mr faber ( Who in that suit behind that you cant see him )",
+            "authorDisplayName": "@idstank5079",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/78-LEa3x7xaEs1rqEVy0O6yl6cSYmx2r03MlgkMV1P9p_emqCTfGUp7lBqhitSMYy2x4ZsmqXQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@idstank5079",
+            "authorChannelId": {
+              "value": "UCPAGjsWbK7r8tC7TPHoOkkA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 249,
+            "publishedAt": "2026-11-29T18:14:21Z",
+            "updatedAt": "2026-11-29T18:14:21Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 5,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "kXttBR_BYqLk-91EwpbKhM8o8I0",
+      "id": "UgztNoIRvMu4yED6Dth4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "WRV1xOgVqY0u0Yr9uRvaSrQIhEg",
+          "id": "UgztNoIRvMu4yED6Dth4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Cal found out the government is rockstar\n\nthe \"government\" and secret agencies (like the FIB and IAA) are written as parodies of real-world institutions, while the meta Easter eggs—like the Belville garage resident realizing external \"gods\" control Jason and Lucia—play with the idea of the game developers and players being the true unseen puppet masters.",
+            "textOriginal": "Cal found out the government is rockstar\n\nthe \"government\" and secret agencies (like the FIB and IAA) are written as parodies of real-world institutions, while the meta Easter eggs—like the Belville garage resident realizing external \"gods\" control Jason and Lucia—play with the idea of the game developers and players being the true unseen puppet masters.",
+            "authorDisplayName": "@elvis0075",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mshApdJEgjlDcFGwH_egROB4oEXl6kHOr0mBxJpEQdfvw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@elvis0075",
+            "authorChannelId": {
+              "value": "UCKd5z3G3nNmFIcMgyhPe9RQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 162,
+            "publishedAt": "2026-11-30T05:03:51Z",
+            "updatedAt": "2026-11-30T05:08:35Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 3,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "jwEAzQncnGw_fvty5tKM5l7tynQ",
+      "id": "UgzYq9VyQDDOIxl5lDR4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "lOGGUPsKSgeb5kWjNtmhmuw7f-Y",
+          "id": "UgzYq9VyQDDOIxl5lDR4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Kareem wasn’t trying to sell it. He died in the airport heist, not anything about the harddrive",
+            "textOriginal": "Kareem wasn’t trying to sell it. He died in the airport heist, not anything about the harddrive",
+            "authorDisplayName": "@GTAVIWorld-d8o",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/AA6EGhA5rqs-KjgBN3v6XN4AUS1kWbkXunhFCtMyTdrKMg4pL2lkeADWyUebHrzgPuD-O1ZGNw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@GTAVIWorld-d8o",
+            "authorChannelId": {
+              "value": "UCxgbuzYr-rOIf4ofy2md7kQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 60,
+            "publishedAt": "2026-12-04T02:59:26Z",
+            "updatedAt": "2026-12-04T02:59:26Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "BGOnSw-wbzsBa8IH9p3t91cXOCk",
+      "id": "UgxEW5l2aFYLMRGuHAZ4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "6hOk5whOi968MbBWI0au5Dv9NiE",
+          "id": "UgxEW5l2aFYLMRGuHAZ4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "It’s literally the same thing as Pulp Fiction. It’s up to the player to decide what’s on the drive",
+            "textOriginal": "It’s literally the same thing as Pulp Fiction. It’s up to the player to decide what’s on the drive",
+            "authorDisplayName": "@TheManiacc45",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l-4bsb3g6FCWtugNiIlAcdT7aSkQMpygZ7rlunTFAO-GLtvDFLSaQGq4RYBW2RfrH8tg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@TheManiacc45",
+            "authorChannelId": {
+              "value": "UCvL2oahIII4Q5wfu2_An_5A"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 156,
+            "publishedAt": "2026-12-01T02:20:20Z",
+            "updatedAt": "2026-12-01T02:20:20Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "OBQ-b7OzF6E913gq23nEHEelVXY",
+      "id": "UgwcJ4XovexvA9c608J4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "cyr5xELnvDn_fUvplFTa0yOHq3c",
+          "id": "UgwcJ4XovexvA9c608J4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Ep files fr",
+            "textOriginal": "Ep files fr",
+            "authorDisplayName": "@jordandogan8181",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nnAi_oSHKjJEKwqVDxQHOO3zkIv5IltpbQYyG7hKf2HkaNfV_LPb9_CrTBmyqxIEhu9A=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@jordandogan8181",
+            "authorChannelId": {
+              "value": "UCDwe3SVqblb2eMQ9ru1n4IQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 212,
+            "publishedAt": "2026-12-01T01:16:41Z",
+            "updatedAt": "2026-12-01T01:16:41Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 7,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "6twqbNHGsul1h7SmLX8sY6CnT-k",
+      "id": "UgyWqHsEjX7hPRSTl_Z4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "q-p_1OU0WMhoQI0v9CnNdtU3Hyw",
+          "id": "UgyWqHsEjX7hPRSTl_Z4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "On the hard drive. Cal saw that they were in a video game and someone like us is controlling him jason and lucia and everyone else just like a online session",
+            "textOriginal": "On the hard drive. Cal saw that they were in a video game and someone like us is controlling him jason and lucia and everyone else just like a online session",
+            "authorDisplayName": "@JackObi-e8n",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/XO6VzAt19kQWiJ9tVDyb6uKfuNMZ02hfDvO46B5qRCkxgnqZAx3HlL4w6V69SeSwqtC5RSZBZA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@JackObi-e8n",
+            "authorChannelId": {
+              "value": "UCeqnprNgjqE16xBmh01nl6A"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 168,
+            "publishedAt": "2026-11-30T04:32:57Z",
+            "updatedAt": "2026-11-30T04:32:57Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "AKS4WrEObWnHTL6dWxQdE_YBZ2g",
+      "id": "UgycBJYBsWsrmHKi3FZ4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "6039P4XizlgC1ko7O_qP2twlbNE",
+          "id": "UgycBJYBsWsrmHKi3FZ4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "A good first dlc for the story would be all about hard drive and it begins after jason gets out of prison.",
+            "textOriginal": "A good first dlc for the story would be all about hard drive and it begins after jason gets out of prison.",
+            "authorDisplayName": "@azndreamers209",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kdxFpxlQJA43sqTOH4D-4Kduzc_77LI7uQDqE4zJ4=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@azndreamers209",
+            "authorChannelId": {
+              "value": "UC4NaT6RepY5ECkcl6cInIdA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 139,
+            "publishedAt": "2026-12-01T05:01:38Z",
+            "updatedAt": "2026-12-01T05:01:38Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 6,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "H3SJaJyLP6p3vQgazfs8rAOXvCQ",
+      "id": "Ugx1nxEWdMlZdSM3QX94AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "D_CDOPwFCqEoJKGHVzQCy6wR3ho",
+          "id": "Ugx1nxEWdMlZdSM3QX94AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "the worst part is i dont think they make a story dlc, once gta6 online is out they will focus on that, just like gta v",
+            "textOriginal": "the worst part is i dont think they make a story dlc, once gta6 online is out they will focus on that, just like gta v",
+            "authorDisplayName": "@nichtvorhanden2795",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_ltTr0j2uwxOIBy5E8i85AsWwW-QixYdVlbK8wWCfpyRg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@nichtvorhanden2795",
+            "authorChannelId": {
+              "value": "UCJg27CIMh7ZjPw10RnEmWUg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 334,
+            "publishedAt": "2026-11-30T06:51:53Z",
+            "updatedAt": "2026-11-30T06:51:53Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 16,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "e1Ra4SUtKqxDkc7er4ZakzpoIgs",
+      "id": "UgwFxU05w343eAdtL_V4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "EisX4i4r4ta0Juv_0QbHq8-Ss5Q",
+          "id": "UgwFxU05w343eAdtL_V4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Remember that Giorgio said that he have stuff on his computer that can start WW3 that its what CAL probably saw",
+            "textOriginal": "Remember that Giorgio said that he have stuff on his computer that can start WW3 that its what CAL probably saw",
+            "authorDisplayName": "@LUISBracho-i6o",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nbpIyw9RERWWeYVcxAB1eIBIpGS09nJ0NDBVgNNe0nbEppDM0SbBGcKOhumeWeRWLvPA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@LUISBracho-i6o",
+            "authorChannelId": {
+              "value": "UCAvb1UYPzE4i5sJROrCNHuQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 23,
+            "publishedAt": "2026-12-02T03:15:19Z",
+            "updatedAt": "2026-12-02T03:15:19Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "j4PtaOVY6JvCMXTygWwOwh4pMdw",
+      "id": "UgyjrS_8pabXGOzQgm94AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "_DvXTYL4UmgpSDWFXSGSs1EnFF4",
+          "id": "UgyjrS_8pabXGOzQgm94AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "the 'other guys' could be our gta 6 online characters. who knows we might get a badass intro to gta 6online, because Rockstar is gonna want this game to stay around for a long time.",
+            "textOriginal": "the 'other guys' could be our gta 6 online characters. who knows we might get a badass intro to gta 6online, because Rockstar is gonna want this game to stay around for a long time.",
+            "authorDisplayName": "@JDuval2026",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/vyLQfs9bWNPunU5BhpHaUOHMca43OLSXaUZy9VcElLTZevtdSyhvZ3WSPta77zD0iOBtWvBD-w=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@JDuval2026",
+            "authorChannelId": {
+              "value": "UCq5osfjgECDtnrbLhA6wrrg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 68,
+            "publishedAt": "2026-11-30T17:05:34Z",
+            "updatedAt": "2026-11-30T17:05:34Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 3,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "m8vfQnIgkOe9J-5jgMkO1iWI6aw",
+      "id": "Ugx0EwywaxlsiqMipoV4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "_UvcHM33ajhwAtwjrAgoe0HWP4k",
+          "id": "Ugx0EwywaxlsiqMipoV4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "What if that 3rd person has been Nico all along because he knew blackmail will control everything",
+            "textOriginal": "What if that 3rd person has been Nico all along because he knew blackmail will control everything",
+            "authorDisplayName": "@andresbedolla798",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/7UKEUQerLMaYAoOde7vnZJMz2KHnWQtCvymjOTbqMLwkHcTHW0N3dKTFwdUzoB7T7rb2VTE7zg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@andresbedolla798",
+            "authorChannelId": {
+              "value": "UC10RkcsKq77RlfEURMzoFMA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 21,
+            "publishedAt": "2026-12-01T00:06:19Z",
+            "updatedAt": "2026-12-01T00:06:19Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "yHLTbmPRyYlnwKuArKui_gLCgOI",
+      "id": "Ugwd-Cm4QLInhjGOqTZ4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "oh3yZ1lUM_y4OPnQwLZXTnnOaM8",
+          "id": "Ugwd-Cm4QLInhjGOqTZ4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "I hope they make a DLC but the fact there are multiple endings make me feel like there isn't going to be. It'll just be some backstory for online",
+            "textOriginal": "I hope they make a DLC but the fact there are multiple endings make me feel like there isn't going to be. It'll just be some backstory for online",
+            "authorDisplayName": "@chriscarnes7815",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_ndl_Akghq9i8WVv90N_NH30URO-cPqp7MJ9ed2I-o=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@chriscarnes7815",
+            "authorChannelId": {
+              "value": "UCyZWwPrxpOljz2YoZGkHqMg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 13,
+            "publishedAt": "2026-12-02T08:26:12Z",
+            "updatedAt": "2026-12-02T08:26:12Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Y93JtK6w_bdyCslOtxdr0n-jOQE",
+      "id": "Ugx1vHqDefyqEsv73kF4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "e35iyc2tfuFjQRrXBAA5xp1JFy4",
+          "id": "Ugx1vHqDefyqEsv73kF4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "If you waited a long time before doing the final mission, Andrea will call in an unknown number to Jason and send a picture of Camila and another girl, that might be somth worth bringing up",
+            "textOriginal": "If you waited a long time before doing the final mission, Andrea will call in an unknown number to Jason and send a picture of Camila and another girl, that might be somth worth bringing up",
+            "authorDisplayName": "@Sonics_Gaming_Hub",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/10DyCepqodTXFkzK6O0-EbkHOMA20SjMgBVXvbCl5v56_vyYaw8i6h2nTe1z581eR-TL7eRymg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Sonics_Gaming_Hub",
+            "authorChannelId": {
+              "value": "UCKPpWDcfnCYzsNz7LHjFQ4w"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 39,
+            "publishedAt": "2026-12-02T18:29:02Z",
+            "updatedAt": "2026-12-02T18:31:08Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "oJrOE3GQ4eoQ0mQS-qKGtsbcGJE",
+      "id": "Ugwd1TEtfrXb3GuZ3QR4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "aVhUCBLp1xcYIWOXMiZjKZG48Cc",
+          "id": "Ugwd1TEtfrXb3GuZ3QR4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "5:09 : I believe the previous “same deal as before” was referring to the Tourist Trap deal that sparked everything. I think the drive was dropped off by georgio for the Senator’s people to exchange for money but some legitimate detectives caught wind, so it was called off and the Senator’s people bugged out from the deal. Georgio sent Mattia and Kat to retrieve it, who would send Jason and Lucia instead, knowing it was risky to try to retrieve. Senator Camila sends Captain Mendez to retrieve the drive in the confusion and clean up the mess, leading to the confrontation we see in game. Either that, or Camila’s whole plan was to send Mendez to take back the drive and avoid paying off Georgio by taking advantage of a legitimate sting operation, with no intentions of paying. Not 100% on who the recipient of it was but I think this is what went down",
+            "textOriginal": "5:09 : I believe the previous “same deal as before” was referring to the Tourist Trap deal that sparked everything. I think the drive was dropped off by georgio for the Senator’s people to exchange for money but some legitimate detectives caught wind, so it was called off and the Senator’s people bugged out from the deal. Georgio sent Mattia and Kat to retrieve it, who would send Jason and Lucia instead, knowing it was risky to try to retrieve. Senator Camila sends Captain Mendez to retrieve the drive in the confusion and clean up the mess, leading to the confrontation we see in game. Either that, or Camila’s whole plan was to send Mendez to take back the drive and avoid paying off Georgio by taking advantage of a legitimate sting operation, with no intentions of paying. Not 100% on who the recipient of it was but I think this is what went down",
+            "authorDisplayName": "@sammo2351",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/v-Kmk6FQVomumIbr0YX-eFhmS0ZvZ1b3VxVl7kPQi1zPYCAq3su8X6rhSEnJum8sFxBdnpdn=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@sammo2351",
+            "authorChannelId": {
+              "value": "UCwibt7JqR3cqp4lFMsJcniA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 6,
+            "publishedAt": "2026-12-09T20:26:48Z",
+            "updatedAt": "2026-12-09T20:26:48Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Alc3MylbcjLb2DX2uYQkWNm31x4",
+      "id": "UgyFZVkiBnZMbVsULkZ4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "UO7KbvHa6m5YLwa9fme230NHC3c",
+          "id": "UgyFZVkiBnZMbVsULkZ4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "I was hoping Nico would have let us run things on this end. Thought that could be the happiest ending possible.",
+            "textOriginal": "I was hoping Nico would have let us run things on this end. Thought that could be the happiest ending possible.",
+            "authorDisplayName": "@stalwartzero7001",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/T2fWOR519cM-TF4AJC9_Fl5lQx1VlLEvqophK_FNj61SM-RPlqc5UvrxHS56rEbTOz-futkVGw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@stalwartzero7001",
+            "authorChannelId": {
+              "value": "UCeQxIu0Tr3VS7GDvhczvORA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 15,
+            "publishedAt": "2026-12-03T20:20:25Z",
+            "updatedAt": "2026-12-03T20:20:25Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "hGb1Aoy-c1VU9i6PAb6Aq18aRG8",
+      "id": "Ugw4hrK5Yx_o0xSdptZ4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "sDjL3Gd687jNCtCDzPmSc7RKJcE",
+          "id": "Ugw4hrK5Yx_o0xSdptZ4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "I don’t think we are meant to ever know what’s on that hard drive. What we cook up in our head is always more powerful than what it actually ends up being, so they’ll use the mystery to keep the theories strong.",
+            "textOriginal": "I don’t think we are meant to ever know what’s on that hard drive. What we cook up in our head is always more powerful than what it actually ends up being, so they’ll use the mystery to keep the theories strong.",
+            "authorDisplayName": "@J-jizzy_",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kjUVrqCB6UWF75gLzU932nE3hFxWgq9DnF2J5ZgTdjAIb7ONkpz4bBRKOhrX02vgoUJA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@J-jizzy_",
+            "authorChannelId": {
+              "value": "UCzYn_RmoR8UYKDq-7fJ2AZw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 3,
+            "publishedAt": "2026-12-13T19:25:05Z",
+            "updatedAt": "2026-12-13T19:25:05Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "vcZg2rdZZ3c2NyZ-lT3ZaEE9MCY",
+      "id": "Ugwgr9EPkMY8Mf88T8F4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "oDx2HCJZNV1CprCTYnRuCwQYDyA",
+          "id": "Ugwgr9EPkMY8Mf88T8F4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Giorgio said that he had enough dirt to start world war 3 so I do want how that will effect the future dlc and online.",
+            "textOriginal": "Giorgio said that he had enough dirt to start world war 3 so I do want how that will effect the future dlc and online.",
+            "authorDisplayName": "@theMonsterOtter",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/9B1cbbZh742UkmfUgy14imgpk5jfHz2yyLfxNXxGg1B6pl7PFcXBZpcUPSpeDfLT4x7j9OSlSis=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@theMonsterOtter",
+            "authorChannelId": {
+              "value": "UCUNNGG00GVwq2y693m7cGWw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 9,
+            "publishedAt": "2026-12-01T05:14:00Z",
+            "updatedAt": "2026-12-01T05:14:00Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "TpsCn1Khpn20ilr2entYcivF9cU",
+      "id": "UgwF9hxtlFqq-H94LZh4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "V5exQIWLuve584azW_VK7w3BYlY",
+          "id": "UgwF9hxtlFqq-H94LZh4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "With that ending apparently the game doesn't end there maybe its just the start.",
+            "textOriginal": "With that ending apparently the game doesn't end there maybe its just the start.",
+            "authorDisplayName": "@Mohamedamine-n1b",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kIB5IA6ctvzva_sdiR-wLzAe7GYZepYXonq7FFVmg1fN0SLFqcdgNA01BzkaRlSJ-oHg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Mohamedamine-n1b",
+            "authorChannelId": {
+              "value": "UCH6k-2onR7LHzUj3cmObsNw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 12,
+            "publishedAt": "2026-11-30T18:42:03Z",
+            "updatedAt": "2026-11-30T18:42:03Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "frbLqiYwXmZ3iax9_ab5O6OJ1Hg",
+      "id": "UgzUdw_Wv1uYtFekdIB4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "-h-f8zzVEcNQG4EAdmJ1gXy5wE0",
+          "id": "UgzUdw_Wv1uYtFekdIB4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "I'm guessing Cal will be the new Lester.",
+            "textOriginal": "I'm guessing Cal will be the new Lester.",
+            "authorDisplayName": "@cargobob7817",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mObvl1yajbDmegXvLHOUO3lYM099xkYLwMg_VYRRKAWw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@cargobob7817",
+            "authorChannelId": {
+              "value": "UCrE_aUI_2c2PGv1goH3TNeQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 7,
+            "publishedAt": "2026-12-07T11:38:11Z",
+            "updatedAt": "2026-12-07T11:38:11Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "_Gnr6aSoyjVC70BqyY6CmJLTWHo",
+      "id": "UgzvRqNUi7HuWbNc9np4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "kS3IEPEiH42aAm7fkrE3NchGT-c",
+          "id": "UgzvRqNUi7HuWbNc9np4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Man i'm still in Chapter 2. Barely Jason has got out of bed after giving the painkillers.",
+            "textOriginal": "Man i'm still in Chapter 2. Barely Jason has got out of bed after giving the painkillers.",
+            "authorDisplayName": "@Alphawave07",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lIzjL-l7U-D-tayxNbxhRET-lCdhjSjAW-Btl6c4c=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Alphawave07",
+            "authorChannelId": {
+              "value": "UC4Q14RwcGrMLVJRz0AvxAmg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 10,
+            "publishedAt": "2026-11-30T07:41:58Z",
+            "updatedAt": "2026-11-30T07:41:58Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 3,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "t0J_U0H1FlMQftk978OhBESujNU",
+      "id": "Ugwk7IFc47DuUZj89RB4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "py48vWBHwnPIRG50MKt0ODhSeR8",
+          "id": "Ugwk7IFc47DuUZj89RB4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Anyway, we didn't get enough fun time with Cal and Brian.",
+            "textOriginal": "Anyway, we didn't get enough fun time with Cal and Brian.",
+            "authorDisplayName": "@skyler5043",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/LI34zU4D7rXvmMPVznEk2apa-WeFj3mKxVNkjWBDJWix0Zk0770Vi2EpCJAvbm1WHrH1wOhgLA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@skyler5043",
+            "authorChannelId": {
+              "value": "UCgHXmXP4DzMSlyWTId_z7dg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 8,
+            "publishedAt": "2026-12-04T22:51:42Z",
+            "updatedAt": "2026-12-05T06:30:14Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "f9blxY5sVmhGmAwrCe72CCJk3yQ",
+      "id": "UgwtudayklZmbWGDQD54AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "qrlxbLTeXLa4oTUDIPyRSqJT5oM",
+          "id": "UgwtudayklZmbWGDQD54AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "I think it’s pretty obvious that it’s the president beside Camila and the rest of the files probably expose him. It even looks like the Oval Office in the videos. Also if you go to a cabin up north you can find a projector with more photos of Camila",
+            "textOriginal": "I think it’s pretty obvious that it’s the president beside Camila and the rest of the files probably expose him. It even looks like the Oval Office in the videos. Also if you go to a cabin up north you can find a projector with more photos of Camila",
+            "authorDisplayName": "@smoothOP55",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ES8wGbXFCf31ACkk5sMJ5y2guUPi1b76K9yf5hA7ampsyRJGRNP76fX8RudtdMUiN6ZJJ5K06g=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@smoothOP55",
+            "authorChannelId": {
+              "value": "UCEIqtEDYqd_Ej6b8opPKt4g"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 7,
+            "publishedAt": "2026-12-04T15:49:27Z",
+            "updatedAt": "2026-12-04T15:49:27Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "LralGZHL8pcaX5oVrtAYDApUWyY",
+      "id": "UgzQ8EgskGCT8awVYrh4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "2-orwHmIt8gqkC-Etoe_HFRXZaU",
+          "id": "UgzQ8EgskGCT8awVYrh4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "\"Who tries to cash in the drive dies.\"\nThat ends up tragically true for Jason and Lucia if they decide to spare Mendez and accept his offer to take the drive's content for themselves.",
+            "textOriginal": "\"Who tries to cash in the drive dies.\"\nThat ends up tragically true for Jason and Lucia if they decide to spare Mendez and accept his offer to take the drive's content for themselves.",
+            "authorDisplayName": "@daniel_chapa",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_knCAXlxJ_sVZoHNFZOm530h2GqS7hnQSDSmPYHs846ua0=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@daniel_chapa",
+            "authorChannelId": {
+              "value": "UC7eiMi81Ewf-Q-05UlAFm1w"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 20,
+            "publishedAt": "2026-12-03T14:31:41Z",
+            "updatedAt": "2026-12-03T14:32:06Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "MkgpFan5IgDmocNBKW4h3IlBft4",
+      "id": "UgxkTCuotNiGlP5lgOd4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "zexWnk3jExkncYLUANcYngpJ3KU",
+          "id": "UgxkTCuotNiGlP5lgOd4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "0:12 he’s seen it more than once… not everyone dies… but anyways it’s Jason. It’s YOU!",
+            "textOriginal": "0:12 he’s seen it more than once… not everyone dies… but anyways it’s Jason. It’s YOU!",
+            "authorDisplayName": "@SmudgyContent",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/D8Qg3HrOga_zRxYMKbZA3LG6tEBjvN5939S_Zc17sKB-WHevarBqt-ljkqz6bnCxXjFhQGkwrg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@SmudgyContent",
+            "authorChannelId": {
+              "value": "UCNx2zpozYUcq_4_CN3kUitg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 36,
+            "publishedAt": "2026-12-02T03:44:13Z",
+            "updatedAt": "2026-12-02T03:44:13Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "UWHKsPYCM9E1LYjrGi_vYQyiofE",
+      "id": "UgyV_knB3l3w73byDlZ4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "FmJVk3zA65ZlNWNOfzUMiBogJNU",
+          "id": "UgyV_knB3l3w73byDlZ4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "It's 100% GTA's take on Epstein files\n\nCal at start talks about politicians, actors and billionaires congregating in Yacht parties talking about freak clubs along with DNA cloning (This is literally what was found in Epstein files as he was a massive eugencist) \n\nJason and Lucia end up on a Yacht party of elites and wealthy influencers as a result of Mattia's invitation and there's an optional moment where you can send a picture of the guest list to Cal.\n\nNPC's from time to time will remark how they won't be sex trafficked upon stealing their vehicle\n\nThe hard drive came along with a naked statue in particular that has a doodle of a young woman's body with the message: 'From my collection, she reminded me of someone' (This is the first explicit clue as the style is same to Trump's IRL signature) \n\nUpon travelling to get the statue back from Benedict Halifax Lucia asks Jason specifically: 'what's up with rich people and sex trafficking?' to which he replies: 'Cal's got some theories'\n\nFrom the 20 seconds of 0.1% of the hard drive's that Karim manages to decrypt we see a video of Camilla Fuentes with a man in black suit and red tie likely to be the President of United States (In addition to the Trump like doodle under the statue replicating Trump's signature nearly 1 to 1, R* already had a long history of parodying Donald Trump with the character Donald Love who is featured in both GTA III making his debut and appearing also in Vice City as well as Stories) Rockstar intentionally chooses to never show the face of the president in GTA VI\n\nThere's later on a particularly sus line said by Abraham Gonzales where he casually mentions how Camilla Fuentes can get Jason and Lucia: 'any child they could want' (Suggesting that Camilla Fuentes traffics children from poor regions of the world)\n\nGame specifically concludes with Cal seemingly being validated in his beliefs with the hard drive fully decrypted\n\nAnd with all this in mind GTA VI is the first game of the series to feature kids prominently throughout its story and ads",
+            "textOriginal": "It's 100% GTA's take on Epstein files\n\nCal at start talks about politicians, actors and billionaires congregating in Yacht parties talking about freak clubs along with DNA cloning (This is literally what was found in Epstein files as he was a massive eugencist) \n\nJason and Lucia end up on a Yacht party of elites and wealthy influencers as a result of Mattia's invitation and there's an optional moment where you can send a picture of the guest list to Cal.\n\nNPC's from time to time will remark how they won't be sex trafficked upon stealing their vehicle\n\nThe hard drive came along with a naked statue in particular that has a doodle of a young woman's body with the message: 'From my collection, she reminded me of someone' (This is the first explicit clue as the style is same to Trump's IRL signature) \n\nUpon travelling to get the statue back from Benedict Halifax Lucia asks Jason specifically: 'what's up with rich people and sex trafficking?' to which he replies: 'Cal's got some theories'\n\nFrom the 20 seconds of 0.1% of the hard drive's that Karim manages to decrypt we see a video of Camilla Fuentes with a man in black suit and red tie likely to be the President of United States (In addition to the Trump like doodle under the statue replicating Trump's signature nearly 1 to 1, R* already had a long history of parodying Donald Trump with the character Donald Love who is featured in both GTA III making his debut and appearing also in Vice City as well as Stories) Rockstar intentionally chooses to never show the face of the president in GTA VI\n\nThere's later on a particularly sus line said by Abraham Gonzales where he casually mentions how Camilla Fuentes can get Jason and Lucia: 'any child they could want' (Suggesting that Camilla Fuentes traffics children from poor regions of the world)\n\nGame specifically concludes with Cal seemingly being validated in his beliefs with the hard drive fully decrypted\n\nAnd with all this in mind GTA VI is the first game of the series to feature kids prominently throughout its story and ads",
+            "authorDisplayName": "@MrShawno1231",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/i_M4SwYqKIGyURWwy6vd4aAuFkewFygLmWjT5o-i157G8M4dDcKvR2Mk-5aG6L_kiSqOfJxcqQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@MrShawno1231",
+            "authorChannelId": {
+              "value": "UCHeA7B4vD3qq3wJblyhnFmQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 5,
+            "publishedAt": "2026-12-06T05:38:04Z",
+            "updatedAt": "2026-12-06T14:41:33Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "_AJNNTpjHm5Bk1TT7qMUZCI_ef0",
+      "id": "Ugxu_Jieq00zX7TGOf54AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "MYyCGwF0SpQjSlvlg6Hir7_RHak",
+          "id": "Ugxu_Jieq00zX7TGOf54AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Cal is not the first person to plug it in. and the computer used was Vicki's",
+            "textOriginal": "Cal is not the first person to plug it in. and the computer used was Vicki's",
+            "authorDisplayName": "@luxspew",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kNxlLKYeiAj74_kwR4NRlRL9qJK1Xv4_Ud2f9HkBsTF-w=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@luxspew",
+            "authorChannelId": {
+              "value": "UCSrCsdKNuVF460XngnR0UlQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 4,
+            "publishedAt": "2026-12-07T14:41:15Z",
+            "updatedAt": "2026-12-07T14:41:15Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "ZMs-lb738zcKVsB-V31gn1d-4Rs",
+      "id": "Ugz_dGpeoHjgFh03F1N4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "oL-1yZXG_lSgEvXMby5FkMisEaQ",
+          "id": "Ugz_dGpeoHjgFh03F1N4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "They also said they were downloading whatever was on the computer as well not just the drive itself and cal said”really there’s more?!”",
+            "textOriginal": "They also said they were downloading whatever was on the computer as well not just the drive itself and cal said”really there’s more?!”",
+            "authorDisplayName": "@alexanderolavarria7880",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lcdx280GdjAHZ1TFByRpqt6UShSUxdnW13Gq2nOfo=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@alexanderolavarria7880",
+            "authorChannelId": {
+              "value": "UCycqyqI33D9hQbSj6Q9o1Pw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-12-05T10:13:28Z",
+            "updatedAt": "2026-12-05T10:14:52Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "umyqdSMzkJShEL_RRCYiH2N2t1g",
+      "id": "UgzRFgY6PGDmsWqb-sp4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "570agMj_UWDojRLbEcUfSRBS1qo",
+          "id": "UgzRFgY6PGDmsWqb-sp4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "I think Cal saw the UPCOMING Games of Rockstar😅",
+            "textOriginal": "I think Cal saw the UPCOMING Games of Rockstar😅",
+            "authorDisplayName": "@krunal_Gta",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/xymyHhlnob2ifH5Pm3JdLNB-K893_u1sqmllgfhWLaPjAkcGikm8WMmQJIWrRyCokIQIBlQa1w=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@krunal_Gta",
+            "authorChannelId": {
+              "value": "UCn5Lgx4XMuZbBLQFjQKz5Qw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 6,
+            "publishedAt": "2026-12-02T10:44:55Z",
+            "updatedAt": "2026-12-02T10:44:55Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "LN6J2cMrSEaHCNKTBgf8TMb9uu8",
+      "id": "UgyNOt71lMgY0LLUJ8p4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "_X69VurIzPJ40nj6U5F_iq5yCwc",
+          "id": "UgyNOt71lMgY0LLUJ8p4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Best DLC would be Jason an Lu working for Niko. One can wish",
+            "textOriginal": "Best DLC would be Jason an Lu working for Niko. One can wish",
+            "authorDisplayName": "@tyguy434",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/kIHfa9ArRPQHfXJD6ffQi--FJY0XsCsWtB0cVJ-w_v-IXi18tmEvgk-BlsVZI6h-sE9PROrY=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@tyguy434",
+            "authorChannelId": {
+              "value": "UCHcAgmC2f-hkyq9SMTBPRMQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-12-09T03:10:34Z",
+            "updatedAt": "2026-12-09T03:10:34Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Uli1Ai2OlPN3i8Xfxi-tjSHX44A",
+      "id": "Ugz9lxCQyP1ie1mXzbx4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "BK3mSWAG83lg_841ijJMz-OZDmc",
+          "id": "Ugz9lxCQyP1ie1mXzbx4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "I think the other guys are connected to Jason he mentioned going to los santos when everything was over possibly the other guys are Lester and his crew but it somewhat doesn’t make sense cause we had three different options of who we would kill on gta5",
+            "textOriginal": "I think the other guys are connected to Jason he mentioned going to los santos when everything was over possibly the other guys are Lester and his crew but it somewhat doesn’t make sense cause we had three different options of who we would kill on gta5",
+            "authorDisplayName": "@KodakMontfort",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lRt6WW5Mx5FaSdPV8ixuBiNJFziWhpT_Q-GYTOIS-GLMjrDl8d6eWdF16o0T_syLL2Vw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@KodakMontfort",
+            "authorChannelId": {
+              "value": "UC_VD329xtMknds4SyIESQYg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 6,
+            "publishedAt": "2026-12-02T20:04:59Z",
+            "updatedAt": "2026-12-02T20:04:59Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 3,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "jOrlyhiwpFtLiLYIscVvZUcVDhY",
+      "id": "UgyH9jHgmYNZV3xWFNN4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "HgnmYMFSSPi2a-0iqLhjcFEszJA",
+          "id": "UgyH9jHgmYNZV3xWFNN4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "This would be a perfect way to bring in Mike Toreno, imo. He gets the drive back and then has whomever work off fixing everything as compensation. Ik its different universe (3D vs HD universe and all that) but still, damn. It would be pretty cool if Rockstar did it.",
+            "textOriginal": "This would be a perfect way to bring in Mike Toreno, imo. He gets the drive back and then has whomever work off fixing everything as compensation. Ik its different universe (3D vs HD universe and all that) but still, damn. It would be pretty cool if Rockstar did it.",
+            "authorDisplayName": "@HerrMikusch",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/fkimJ0Hh1yec91WbAaAA868fEEdyZu8PZ5k7HxWsQtf7aFkYmpcTLUAHIJddd9GdgBz9UwayTNs=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@HerrMikusch",
+            "authorChannelId": {
+              "value": "UCzsSyUy0QtE30WoP9MqaXNg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-12-10T07:19:41Z",
+            "updatedAt": "2026-12-10T07:19:41Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "x7JqQOEHhChnwPcmxn4v2_4Sq44",
+      "id": "UgwPL1RDj-gELT-E4kV4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "_9jQGo6SCRTl1zZK1S2MWshYHMQ",
+          "id": "UgwPL1RDj-gELT-E4kV4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Jesus Christ, the game already explains what's on the hard drive. All of the Internet conspiracy theories Cal believes turned out to be true.  It's literally the first thing Cal talks about in the game.",
+            "textOriginal": "Jesus Christ, the game already explains what's on the hard drive. All of the Internet conspiracy theories Cal believes turned out to be true.  It's literally the first thing Cal talks about in the game.",
+            "authorDisplayName": "@The_Turd_Burglar",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/8ML0JTpxaBpMoH2fvXi1WtDr28Qh13iFqwCVenaoYwY8FXN2pqvot5fO2UkJPr57dkZKhFSv=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@The_Turd_Burglar",
+            "authorChannelId": {
+              "value": "UCRwaYp35jqPg1ba5HbyJyiA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 5,
+            "publishedAt": "2026-12-09T09:54:35Z",
+            "updatedAt": "2026-12-09T09:54:35Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "gYEhPbmRfjWug6RSpEjAmd6gl9c",
+      "id": "Ugy4jbxwQlOxLF978pJ4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "ZqHinPa5zMCcSjlYEmhE8gCjFw0",
+          "id": "Ugy4jbxwQlOxLF978pJ4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Lester would of had it cracked, sold off and $10m in your account by the end of the day",
+            "textOriginal": "Lester would of had it cracked, sold off and $10m in your account by the end of the day",
+            "authorDisplayName": "@TheBestMOC",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/4M_x6JqssCJVGUtKgdaDHHHUf2pmNGW1JaFqYJDp_6c4NlEoxCWxlpL6j_6XYkGoJJovaJBszhs=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@TheBestMOC",
+            "authorChannelId": {
+              "value": "UCDgIOQXz7acCyULvL0vqwtw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-12-12T03:19:04Z",
+            "updatedAt": "2026-12-12T03:19:04Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "iuhP-Wt6yh595zKJb2cCvwDXuVE",
+      "id": "UgwOcry47VyUOUOuLV14AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "e1ol2l_WWWAssOccHDchCTbSxyE",
+          "id": "UgwOcry47VyUOUOuLV14AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Something you missed, while walking around the tower, Giorgio finds his office room unlocked ask asks who kept it open, someone says matia left it unlocked, he gets pissed and goes to close the door, then says that computer has enough stuff to start a world war 3.",
+            "textOriginal": "Something you missed, while walking around the tower, Giorgio finds his office room unlocked ask asks who kept it open, someone says matia left it unlocked, he gets pissed and goes to close the door, then says that computer has enough stuff to start a world war 3.",
+            "authorDisplayName": "@sizio_sz",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/QPayyr108KzBhBWHltLCm42yEkDfk1hjNrhAYopc5uwIuTOHLoqYJdlFX4_XwxqA9WjL1kOBGA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@sizio_sz",
+            "authorChannelId": {
+              "value": "UCuOoh5kXqAIKslB3423fjbw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 20,
+            "publishedAt": "2026-12-01T17:17:43Z",
+            "updatedAt": "2026-12-01T17:17:43Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "yqaYgeuHlFYF0jsc1i8O2AS4xlI",
+      "id": "UgzL2bXoaj0mGZRdWL54AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "j3tCi1MkBQt307lNBMBA2i4DvRs",
+          "id": "UgzL2bXoaj0mGZRdWL54AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Do yall remember what Cal said to Jason on the boat at the beginning of the game when we rescued Donnie? He found what Cal was saying in the hardware",
+            "textOriginal": "Do yall remember what Cal said to Jason on the boat at the beginning of the game when we rescued Donnie? He found what Cal was saying in the hardware",
+            "authorDisplayName": "@Arionvi1",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/-nqK2sPrVojio7ZiRUW-z-DJS6kRctsPQ5_dGnMg5IwgOcYAryn9d8h9KTzFDmM6zTaljDcoPQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Arionvi1",
+            "authorChannelId": {
+              "value": "UC9B8zzHgk9CWbRFg_wcQGeQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-12T18:25:23Z",
+            "updatedAt": "2026-12-12T18:25:39Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "suugKrgFvj0VUf8NIedugT0-sEA",
+      "id": "UgwUM1bA5bQ1wcc9Cx54AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "rCFCC7sSE2tjgyrsM0yIBR9Vj1E",
+          "id": "UgwUM1bA5bQ1wcc9Cx54AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "The guy that picks up the drive from Jason is at the end credits with lucia",
+            "textOriginal": "The guy that picks up the drive from Jason is at the end credits with lucia",
+            "authorDisplayName": "@72v-BLITZ",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/r2OmDEFeQZaq_9eErIcvx9xWiIPQf4xq7ahbto1CzVjqkg2nG-DqSZ6zY8INkTl2x4poRT2x6V4=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@72v-BLITZ",
+            "authorChannelId": {
+              "value": "UCXvupWDUuB04_-iKH5LFZvw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 5,
+            "publishedAt": "2026-11-30T22:05:09Z",
+            "updatedAt": "2026-11-30T22:05:09Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 3,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "99y6p6s6G2H5FjRmeotqe24Jwb4",
+      "id": "UgxC9rs7zK309LOp3KJ4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "H9e_4zA2TJXLUlQ27HtGqaOUOyw",
+          "id": "UgxC9rs7zK309LOp3KJ4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "The \"Other Guys\" is Mendez and his men. Thats how he showed up at just the right time (When Jay and Lu get busted). He is also the only other person to benefit from it. \n\nCamila told Mendez she doesn't need him anymore and Mendez tells her he knows about the drive. So, Camila sent in the normal cops to make sure Mendez doesn't intercept the drive. Mendez being a Cop knew the normal cops where in his way and couldn't retrieve it himself. So Mendez contacts Giorgio and makes a deal for the drive. Giorgio probably negotiates for the price he needs to pay the Albanians and or to solve his issues with the seized shipment.",
+            "textOriginal": "The \"Other Guys\" is Mendez and his men. Thats how he showed up at just the right time (When Jay and Lu get busted). He is also the only other person to benefit from it. \n\nCamila told Mendez she doesn't need him anymore and Mendez tells her he knows about the drive. So, Camila sent in the normal cops to make sure Mendez doesn't intercept the drive. Mendez being a Cop knew the normal cops where in his way and couldn't retrieve it himself. So Mendez contacts Giorgio and makes a deal for the drive. Giorgio probably negotiates for the price he needs to pay the Albanians and or to solve his issues with the seized shipment.",
+            "authorDisplayName": "@tyguy434",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/kIHfa9ArRPQHfXJD6ffQi--FJY0XsCsWtB0cVJ-w_v-IXi18tmEvgk-BlsVZI6h-sE9PROrY=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@tyguy434",
+            "authorChannelId": {
+              "value": "UCHcAgmC2f-hkyq9SMTBPRMQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-09T04:12:44Z",
+            "updatedAt": "2026-12-09T04:12:44Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "vbhM0--Ozm2_VgNW2ztQ78APMUw",
+      "id": "UgykBibfsEWxEtIGETB4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Rm73L6pQ6XAPn94MtwEeF3VLNFA",
+          "id": "UgykBibfsEWxEtIGETB4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Imagine if they add Liberty city as a season 2 or as true final chapter. Unless its online.",
+            "textOriginal": "Imagine if they add Liberty city as a season 2 or as true final chapter. Unless its online.",
+            "authorDisplayName": "@SwannsProposal",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/vwibYpQn-w3R6eUtunJIRSTWiyHfbTVUUL8ZRCPA6YQhHwDKjm7CwN1VsNRLBJ7zPW7jXfeiyQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@SwannsProposal",
+            "authorChannelId": {
+              "value": "UC0CkAuvGVoWztMnK_AkHrxQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 27,
+            "publishedAt": "2026-11-30T22:42:42Z",
+            "updatedAt": "2026-11-30T22:42:42Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "8-YJmYQwIFd9nT7zqPN059kXGh8",
+      "id": "UgydBsB9jTOCkYS6bhp4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "d_dI42ITy0OJzK4B5mzAj--3VXY",
+          "id": "UgydBsB9jTOCkYS6bhp4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "8:01 \n\nquick addition - while it’s implied that the organization is run by albanians you can hear one of the two, (my guess it’s alexi) talk serbian in the fire house mission.\n\nDuring most of the encounters with this mob you can hear albanian, serbian, greek and even turkish.\n\nconnect this with the return of Niko Bellić (serbian), him working with Dardan (albanian) and we might have more of a balkan type crime network",
+            "textOriginal": "8:01 \n\nquick addition - while it’s implied that the organization is run by albanians you can hear one of the two, (my guess it’s alexi) talk serbian in the fire house mission.\n\nDuring most of the encounters with this mob you can hear albanian, serbian, greek and even turkish.\n\nconnect this with the return of Niko Bellić (serbian), him working with Dardan (albanian) and we might have more of a balkan type crime network",
+            "authorDisplayName": "@DELIJESEVER-de6yc",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lzgEZb4T0Qmz2xq3LEP9_9HD6RCJMaXI7nx7FSJkg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@DELIJESEVER-de6yc",
+            "authorChannelId": {
+              "value": "UCVqK7ZTjjuaegTKLgypBifw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-07T08:32:49Z",
+            "updatedAt": "2026-12-07T08:32:49Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "9I5HRCkGxvn280Jd1pZpKdX_Xp0",
+      "id": "UgxbMaUhilNltuKckV14AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "38yZ_Vh0dPgCOymCl7RtCt1ACz8",
+          "id": "UgxbMaUhilNltuKckV14AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "I hope coming dlc out for continued story",
+            "textOriginal": "I hope coming dlc out for continued story",
+            "authorDisplayName": "@nico21r",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/_YRKT7CKNddwspgyg1zc4OSw5C23xEDcAWObXC8D0p2fYtwiQZ1Sz-_jKA41zl4HR9dDZk5SeQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@nico21r",
+            "authorChannelId": {
+              "value": "UChllN6RLo-aCkz7DdjR95LA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 6,
+            "publishedAt": "2026-12-01T21:06:20Z",
+            "updatedAt": "2026-12-01T21:06:20Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Khtf8EOSq1KyLRB-sJFapvszA00",
+      "id": "Ugw7qX4h7EAPd5x2sFp4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "4MYQnZop3-7lpQ1mAUUiGXvLCJM",
+          "id": "Ugw7qX4h7EAPd5x2sFp4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "The other guys could be a lie to make the job make some sense vs the truth that the locker is being watched by cops and buyer refused to pick up",
+            "textOriginal": "The other guys could be a lie to make the job make some sense vs the truth that the locker is being watched by cops and buyer refused to pick up",
+            "authorDisplayName": "@HighestMilegarage",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/p3_AIbDom1Pby15K_SoNvgksCWZt5ZJnIqkN2RKQOFtUFDE4U5ngGl57OKqqhDyil1SWD_iu=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@HighestMilegarage",
+            "authorChannelId": {
+              "value": "UCa8AkN77h_tFuHpJot2wufg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-12-01T04:05:58Z",
+            "updatedAt": "2026-12-01T04:05:58Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "B0R3msoZKYPRUlULi4IxC-mNz4g",
+      "id": "UgyfKrPuYKW2O98DqQ54AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Shm7iQRN12Q0q2lnrfzzMEECOZc",
+          "id": "UgyfKrPuYKW2O98DqQ54AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "If you're greedy of cause you're going to sell, so tbh death is possible. The best thing to do is literally make everything in that drive public, don't sell it. Find a way to expose everything in that drive to the whole world",
+            "textOriginal": "If you're greedy of cause you're going to sell, so tbh death is possible. The best thing to do is literally make everything in that drive public, don't sell it. Find a way to expose everything in that drive to the whole world",
+            "authorDisplayName": "@tru3nz",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/nKEYMnSwXh_lqBRya4xdRLOV1pJieIz3beFbib1aV0kDxsKF-Vr7XZw3Kzm1q1IWtGJfMdSl=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@tru3nz",
+            "authorChannelId": {
+              "value": "UCrgrW6ycnx_LhE0WdrShZ8Q"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 4,
+            "publishedAt": "2026-12-02T13:40:52Z",
+            "updatedAt": "2026-12-02T13:40:52Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "UEcBUWbB8KMBBRd3XBAatIbyLrA",
+      "id": "UgzrFWqtDBUlTHj7ZR94AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "lVQvQUZfLBWUGApo1F-njUfAVJE",
+          "id": "UgzrFWqtDBUlTHj7ZR94AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Completed the game at 133 hours, currently 30/55 till platinum and the game literally tells you everything, about the people who burned down the house, what georgio said about the drive etc, can’t wait for a dlc or the online to launch 🔥",
+            "textOriginal": "Completed the game at 133 hours, currently 30/55 till platinum and the game literally tells you everything, about the people who burned down the house, what georgio said about the drive etc, can’t wait for a dlc or the online to launch 🔥",
+            "authorDisplayName": "@BlooPantherMR",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/gUGpmUqn9U1m6CRhrzsm0F_jFb3TEP62ShyM2-M75El3yvgVO-mm5hC5-DAFnlrg9NPOkppmDg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@BlooPantherMR",
+            "authorChannelId": {
+              "value": "UClOyIRBWnGKGd4QmOzaJnAA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-12-03T07:35:31Z",
+            "updatedAt": "2026-12-03T07:35:31Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "m5XWJeTev2U1xhwdrLbm3eLn9CY",
+      "id": "UgyQnfL9s7wnAotJSJl4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "3S-HlBLpEcinP0kp1XvMmbP7OBE",
+          "id": "UgyQnfL9s7wnAotJSJl4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "He saw the Scary Maze Game and then punched his computer.",
+            "textOriginal": "He saw the Scary Maze Game and then punched his computer.",
+            "authorDisplayName": "@FastCarsNoRules220",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/Y7AWt19k2k7vGZnukEP_yMaVOT201J16BbEljxdEg_RdVrXVteYYXIsKc_ck1Z2-QDXk1kPFxg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@FastCarsNoRules220",
+            "authorChannelId": {
+              "value": "UCHxG5Fyl7rnvj04Yl54AsLw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 3,
+            "publishedAt": "2026-12-01T21:28:37Z",
+            "updatedAt": "2026-12-01T21:28:37Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "iY-lfEzLWQ3iducqHznKPbaqBwQ",
+      "id": "Ugy_g6PbH6cK1SkoI4Z4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "TW-exWbl84jvV9wX7-AyIo3SHNU",
+          "id": "Ugy_g6PbH6cK1SkoI4Z4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "It’s GTA VII",
+            "textOriginal": "It’s GTA VII",
+            "authorDisplayName": "@Hansmoe",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/7PlbgICxc3JrStfJDWJgkscN4am2c1_ED4WL1QCft8zvKD3EbCHI05wCAFCEYTLGgqoRfMCZEfA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Hansmoe",
+            "authorChannelId": {
+              "value": "UCq1cZPUqZyeUsrXF0usMvoQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 12,
+            "publishedAt": "2026-11-30T19:31:09Z",
+            "updatedAt": "2026-11-30T19:31:09Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "GPJWAuDhJKsmEx0ND9zhD5LRIs4",
+      "id": "UgzU8HHHItkQGPVIaRR4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "3vH6GiFdISN1IMhVB4w1vxuyMOc",
+          "id": "UgzU8HHHItkQGPVIaRR4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "I just realized GTA6 is teaching you not to be greedy. If you save a bunch of money in chapter 1 you will lose it all except 5k in chapter 2. If you don’t save money in your buck me you get a bad ending. If you rob the bank hastily you get 6 million dollars less. The hard drive is the macguffin and anyone who tries to profit from it ends up dead",
+            "textOriginal": "I just realized GTA6 is teaching you not to be greedy. If you save a bunch of money in chapter 1 you will lose it all except 5k in chapter 2. If you don’t save money in your buck me you get a bad ending. If you rob the bank hastily you get 6 million dollars less. The hard drive is the macguffin and anyone who tries to profit from it ends up dead",
+            "authorDisplayName": "@davidwhatsthatabout7404",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nwXnqKR5aNntp2CU4Ve7QoxXG2f-TCEyZQq9l8SmY=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@davidwhatsthatabout7404",
+            "authorChannelId": {
+              "value": "UCwsoEzcG82vUJBSymozCP-Q"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-12-07T05:52:05Z",
+            "updatedAt": "2026-12-07T05:52:05Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "-KsAL9HqfcO0V2W8gkFq9YcV-z4",
+      "id": "UgzLG6HNxsnH6Aw1K4p4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "cTT8IaXmcphQVCR3WDcrSldhvwU",
+          "id": "UgzLG6HNxsnH6Aw1K4p4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "0:45 thats not a balcony its an elevator",
+            "textOriginal": "0:45 thats not a balcony its an elevator",
+            "authorDisplayName": "@brandxnVI",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/VIRLpDeS2D-RPIz9EikUsJtFyiSBwK9ThWocdM-HOBKvfkaivCeUpeTjISku-nDsGS8mfN4I=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@brandxnVI",
+            "authorChannelId": {
+              "value": "UCOFcISroIXOpbdoe4aVi2eA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 23,
+            "publishedAt": "2026-12-01T08:48:05Z",
+            "updatedAt": "2026-12-01T08:48:05Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 3,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "yu19E112CGE9mzT1vIq-ffyrMQw",
+      "id": "UgzbZbMbdAuwvADbCmt4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "oyRd3KJ9Sgk0O2CUKcBZ4eTQEZQ",
+          "id": "UgzbZbMbdAuwvADbCmt4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "The other guys = Trevor Phillips Industries",
+            "textOriginal": "The other guys = Trevor Phillips Industries",
+            "authorDisplayName": "@Gio10104",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/QCldkRhzYnxrobi3IW26wg5LNUKgz4v5emjrjY1tQzItdq5tt9bfIVPr2IIuaMlFNg-n5_bC6Js=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Gio10104",
+            "authorChannelId": {
+              "value": "UC7CA7s-tRCaYjuwiT_4A88Q"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-12-08T02:01:15Z",
+            "updatedAt": "2026-12-08T02:01:15Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "SBJ9tUv6uGqOltGTwgzVzlg8nrU",
+      "id": "UgyrpPQ3tv18k5ZaaMB4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "l4cYWXTDYuvhvhv6R4ZUR8xdQXQ",
+          "id": "UgyrpPQ3tv18k5ZaaMB4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "“Military grade” so…….. the cheapest, most cost efficient option they can get that can perform within an acceptable success rate…. Disregarding quality and longevity",
+            "textOriginal": "“Military grade” so…….. the cheapest, most cost efficient option they can get that can perform within an acceptable success rate…. Disregarding quality and longevity",
+            "authorDisplayName": "@MrIAmGandhi",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/RC3n_F0WH9me8uDqrYLESE5QDMcrvY09OTCuWckK9NDzpjjmrM5SVwwJv1ekjGKtugpN4zK7_3Y=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@MrIAmGandhi",
+            "authorChannelId": {
+              "value": "UCuF5iTm8Po3EQ5amxHzmpAw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 3,
+            "publishedAt": "2026-12-08T14:24:29Z",
+            "updatedAt": "2026-12-08T14:24:29Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "vAme9dgLrdzPESlT86a54VI81hw",
+      "id": "UgwIQq-EV4N_i5SihSh4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "ZDA57R9nM_WJGDCR4wO2c6NgADc",
+          "id": "UgwIQq-EV4N_i5SihSh4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Cal saw a new launch date for GTA 7 and will come out within 4 yrs after GTA 6. Not like everyone says 20 yrs later. Thats why he was surprised Rockstar chose a path to cut the date line shorts for the next GTA",
+            "textOriginal": "Cal saw a new launch date for GTA 7 and will come out within 4 yrs after GTA 6. Not like everyone says 20 yrs later. Thats why he was surprised Rockstar chose a path to cut the date line shorts for the next GTA",
+            "authorDisplayName": "@sinbadd7540",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_ktMBd3wQKJdwDq5QGOnsv0-QuvKOItM1sdE9Kl7UjiqXc=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@sinbadd7540",
+            "authorChannelId": {
+              "value": "UCp_1ULdtJ16WI3h5pxf3MQw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-03T04:36:32Z",
+            "updatedAt": "2026-12-03T04:36:32Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "oqDo0hhE7h8EP9MDFfeLhYsiOTU",
+      "id": "Ugx9O1Oz0qOreKw3W8Z4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "0nZ1xpYqbXlBHvHX-O1StiDjzwk",
+          "id": "Ugx9O1Oz0qOreKw3W8Z4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Most of what you said is valid but 2 things. If you played the game fully it makes it very unlikely that Cal will do anything about the info. Its just his curiosity. He wanted out of the dangerous jobs and said it multiple times to Jason. He isn't cut for it.  He may be call Jason to tell him what he saw. we still wanna know what he saw. \n\n2nd saying everyone that touches the drive or attempt to sell it dies is straight cap. Karim died on a mission unrelated to the drive. Lucia and Jason tried to sell it too and bargained with it, they didn't die, at least in my professional + rich ending.  But yeah i figured Gorgio was the one who changed his mind and that the 1st buyer was the senator.",
+            "textOriginal": "Most of what you said is valid but 2 things. If you played the game fully it makes it very unlikely that Cal will do anything about the info. Its just his curiosity. He wanted out of the dangerous jobs and said it multiple times to Jason. He isn't cut for it.  He may be call Jason to tell him what he saw. we still wanna know what he saw. \n\n2nd saying everyone that touches the drive or attempt to sell it dies is straight cap. Karim died on a mission unrelated to the drive. Lucia and Jason tried to sell it too and bargained with it, they didn't die, at least in my professional + rich ending.  But yeah i figured Gorgio was the one who changed his mind and that the 1st buyer was the senator.",
+            "authorDisplayName": "@Mindcrit",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/dE4El6NZmH3f2Z7U82FUWBLwOOJL6-mLYMO7JpqjidU-LfXtv-ZatpiAbMbocwA7FQXzmanq=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Mindcrit",
+            "authorChannelId": {
+              "value": "UCRcY6fxw_B9_Oc3vKTiOBKw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 3,
+            "publishedAt": "2026-11-30T16:10:32Z",
+            "updatedAt": "2026-11-30T16:10:32Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 6,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "WhDMn14eN285ecJ5ulsGlZg84ik",
+      "id": "UgzijCPOk9W5cLqQNu94AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "ef2aDv3YpoODGlps_vPOrdtpkT8",
+          "id": "UgzijCPOk9W5cLqQNu94AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "The \"that same deal as before\" line is what sold me. There's no earlier deal in the story we play, so it had to happen before the game started. Giorgio trading the senator her own secret for his seized ships makes the locker 17 scene make way more sense.",
+            "textOriginal": "The \"that same deal as before\" line is what sold me. There's no earlier deal in the story we play, so it had to happen before the game started. Giorgio trading the senator her own secret for his seized ships makes the locker 17 scene make way more sense.",
+            "authorDisplayName": "@ViceCityExplainedTV",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/N0bRjnr6iMKIVHyuz5lDFVacXIpTJszR3ydUvOORYbOIk90HIF4aqBxA4ArMIl9IF3unrcDBWg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@ViceCityExplainedTV",
+            "authorChannelId": {
+              "value": "UCMK8fzFVfOMTkSAhtdWjh6Q"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 0,
+            "publishedAt": "2026-12-05T13:29:07Z",
+            "updatedAt": "2026-12-05T13:29:07Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "kpzXKHF1JlMn_7jGPsua4wRmrgI",
+      "id": "UgzZUxmRHMh1BCUShBF4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "YQ6zh8NqrDDphRU5u4lbn4ho9ek",
+          "id": "UgzZUxmRHMh1BCUShBF4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "It was papa audacity fr 😂",
+            "textOriginal": "It was papa audacity fr 😂",
+            "authorDisplayName": "@corsaelien6941",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mkkZbKeUWwz3OHPnR0a_o0bL6WlW61IRqfShXKt4iTZdE=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@corsaelien6941",
+            "authorChannelId": {
+              "value": "UCuvwEfy9D1ckD9k6J4TCTlA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 4,
+            "publishedAt": "2026-12-04T23:43:17Z",
+            "updatedAt": "2026-12-04T23:43:17Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "b0csOHU8FkqMbc-EsXrCS2Tezqk",
+      "id": "UgzxDB718-3XDVXq6kB4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "hcIQ9q7JyCqAGBXoFgj01-6yaio",
+          "id": "UgzxDB718-3XDVXq6kB4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Ngl, I thought it was going to be something like that famous files that we never get to know because apparently now there are aliens instead of the names. It might very well be multiple things, not only 1 thing in the drive. Like the sex tape, bribe lists, the names of those who are in the file..",
+            "textOriginal": "Ngl, I thought it was going to be something like that famous files that we never get to know because apparently now there are aliens instead of the names. It might very well be multiple things, not only 1 thing in the drive. Like the sex tape, bribe lists, the names of those who are in the file..",
+            "authorDisplayName": "@supremepopsicle",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/TdBqrIN9Km3hdPFmSQ2IzyeiDu2VVugSX-8FKPiLDByn2ZuDAMk6je_GOG-s-oIcc5-0KOeRUg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@supremepopsicle",
+            "authorChannelId": {
+              "value": "UCJtHxRXB97HN_YBH9VXsnbw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-04T02:22:58Z",
+            "updatedAt": "2026-12-04T02:22:58Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "IYXFdahPw3JyMtPM8EjwzVFseG4",
+      "id": "UgxmC4XC5YskOddqyPl4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Jp6s9MveK1AUrvnHbP4ihWc80Jw",
+          "id": "UgxmC4XC5YskOddqyPl4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "actually lucia and jason tried it first on vicki laptop in that old hotel",
+            "textOriginal": "actually lucia and jason tried it first on vicki laptop in that old hotel",
+            "authorDisplayName": "@RobinsonRayquan",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/lLb-ekKH-MW3vNLE2JHpPrJWYexk0mwdNIM9GGhTJyAhsG1qGwxDIURlpQVGKD7jTQpYRIF0=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@RobinsonRayquan",
+            "authorChannelId": {
+              "value": "UCP_UhOHG2yvZY8oGNFHaxvA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 9,
+            "publishedAt": "2026-12-03T13:20:56Z",
+            "updatedAt": "2026-12-03T13:20:56Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "iXZx3MYTkWPiilaSFDsiqKjlBFM",
+      "id": "UgxyCdWLkj75xlXfiMx4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "FRNGCe6nzjLKo_zmN_FAOCe2ApA",
+          "id": "UgxyCdWLkj75xlXfiMx4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Cal saw the solution on how to stop the GTA V train",
+            "textOriginal": "Cal saw the solution on how to stop the GTA V train",
+            "authorDisplayName": "@M7xRS",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/9yquSQwynU-ymhXTNmO2LyhNyq5I1noUVJy5arm4qlGNkSsmQ1cmJITj1c1jBoTzHOfNh37vM8A=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@M7xRS",
+            "authorChannelId": {
+              "value": "UC5mXVHkefSYxrc_sl5jiHfQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-12-07T00:35:03Z",
+            "updatedAt": "2026-12-07T00:35:03Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "nF-EFjmJbkNEiDK178gTIPvPIm0",
+      "id": "UgwCQfj4aDz2VB-VfYt4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "sxAIX1G2L_ahGG6sfTHOuzOAAaw",
+          "id": "UgwCQfj4aDz2VB-VfYt4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "This story has to continue in the online mode",
+            "textOriginal": "This story has to continue in the online mode",
+            "authorDisplayName": "@Ant_370",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lxSr09V-REk-ciedaSjxPFmsghDFC7alEK66IVyTyp9yQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Ant_370",
+            "authorChannelId": {
+              "value": "UCkMNFpNvlA1AXZq-j3GGslw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-11T23:05:20Z",
+            "updatedAt": "2026-12-11T23:05:20Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "QTJiPs1hDwXyyOFDVbWotgwk38A",
+      "id": "UgzMcMqmDgAOSL7PehR4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "5LnWfx4_GK0_7RUwxW5bbnfCI2w",
+          "id": "UgzMcMqmDgAOSL7PehR4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "So I think Giorgio was considering giving it to the 'Other buyer'as a pay off for the 20 mil he owed the Albanians. Then we came in and solved that problem for him so he could go back to the original plan of getting his ships back in the water.",
+            "textOriginal": "So I think Giorgio was considering giving it to the 'Other buyer'as a pay off for the 20 mil he owed the Albanians. Then we came in and solved that problem for him so he could go back to the original plan of getting his ships back in the water.",
+            "authorDisplayName": "@brookesy348",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nSY3SKVIB-lh59yGyZKnSBMStdyKAx-ey6Y__AoaVIck-hLXmMGqnd_XiRQfZveTs5Jg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@brookesy348",
+            "authorChannelId": {
+              "value": "UCFSUFMlpPp3KDkjA1f-4-hQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 13,
+            "publishedAt": "2026-11-30T16:10:06Z",
+            "updatedAt": "2026-11-30T16:10:06Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "jdKpS98WYA4ir2cN6LJCEWEI1rg",
+      "id": "Ugy1LMFxhPeVG4l5e8l4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "o-vAuVgPwaXgJ0vF1uj1odb2OL4",
+          "id": "Ugy1LMFxhPeVG4l5e8l4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "I'd recommend looking into the Tallaloko Mystery the community is solving right now. I've been helping out in trying to solve the cipher for it and it provides a much darker alternative for what really is on that file and how many powerful people it could be dangerous for. A lot of the Easter Eggs can tell a pretty crazy about what Giorgio Gallo's computer can have on it but we'll have to see if they are related and, if they are, if we have to wait for a DLC drop to solve this tangled web the community has been attempting to unweave.",
+            "textOriginal": "I'd recommend looking into the Tallaloko Mystery the community is solving right now. I've been helping out in trying to solve the cipher for it and it provides a much darker alternative for what really is on that file and how many powerful people it could be dangerous for. A lot of the Easter Eggs can tell a pretty crazy about what Giorgio Gallo's computer can have on it but we'll have to see if they are related and, if they are, if we have to wait for a DLC drop to solve this tangled web the community has been attempting to unweave.",
+            "authorDisplayName": "@JPW0521",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_khSbcYOk-ZJpJdnM0KT63okOiFU3WwtWMvAi-S5gxJah9fOAID9GlTIjWJnSHyDKWk4A=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@JPW0521",
+            "authorChannelId": {
+              "value": "UCzU1A5ZULQfOmq3DXyVf7QQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 0,
+            "publishedAt": "2026-12-07T10:53:52Z",
+            "updatedAt": "2026-12-07T10:53:52Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 3,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "No6DX5Pf1KhREku86nbX32orCC8",
+      "id": "UgxFo00sVaoir_tCOmp4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "3AZ2ay-PaHDSyR7uo27EtsFvtbE",
+          "id": "UgxFo00sVaoir_tCOmp4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "12:34 lmao even if cal would decide to sell it they cant do sht to him, he uses VPN xD",
+            "textOriginal": "12:34 lmao even if cal would decide to sell it they cant do sht to him, he uses VPN xD",
+            "authorDisplayName": "@Zamoxino",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nhmELktB9yuCTAu9Mld70a2uqmIQqb_72CGcqgz3pqeA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Zamoxino",
+            "authorChannelId": {
+              "value": "UCjv-EKQHBUObCO_gdDYZx5Q"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 15,
+            "publishedAt": "2026-12-04T15:13:55Z",
+            "updatedAt": "2026-12-04T15:13:55Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "PPgMM7W4COa6uMg5JU8xQCOlUOY",
+      "id": "Ugy4CFl6XTfaN47KErd4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "uWVM82-HHlXC9iOvXyFMFheifIQ",
+          "id": "Ugy4CFl6XTfaN47KErd4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Great great vid! Thanks\nI don't think there is other guys. As raul pointed out, the buyer (Fuentes) knew the bag was being monitored by the police so back off of retiring it directly. but she coudn't risk anyone else getting it, so Fuentes and Gallo arranged that someone retired it, get caught, and Mendez inmediatly came and stole it. Mattia doesn't know that and says to Jason that there is other guys (only time they are mentioned) probably because Gallo told him that to not say that it was a setup (maybe he did told him the true and that's why Mattia didn't do it himself)",
+            "textOriginal": "Great great vid! Thanks\nI don't think there is other guys. As raul pointed out, the buyer (Fuentes) knew the bag was being monitored by the police so back off of retiring it directly. but she coudn't risk anyone else getting it, so Fuentes and Gallo arranged that someone retired it, get caught, and Mendez inmediatly came and stole it. Mattia doesn't know that and says to Jason that there is other guys (only time they are mentioned) probably because Gallo told him that to not say that it was a setup (maybe he did told him the true and that's why Mattia didn't do it himself)",
+            "authorDisplayName": "@LuisAlbertoRamon-ts1wj",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/sfI5y1IYs3fIWVMubGMBhWSPmYjEkj9nGH3BVOzQDyWuakPi9a_M_YuXfVIGh1Jk3Wt1SRSe=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@LuisAlbertoRamon-ts1wj",
+            "authorChannelId": {
+              "value": "UCCS8jfdhnsvCSURvLn9OVKg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 0,
+            "publishedAt": "2026-12-09T05:07:01Z",
+            "updatedAt": "2026-12-09T05:07:01Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "IlJx2Cb20DvtN8mQbBw-GFUin0s",
+      "id": "Ugz7nVqx6b4-6RVyALZ4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "86A3NunbB90Jnt_KRvaZJP-R4Q4",
+          "id": "Ugz7nVqx6b4-6RVyALZ4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "i shot mendez the split second the r2 appers",
+            "textOriginal": "i shot mendez the split second the r2 appers",
+            "authorDisplayName": "@Reliy-robison",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_myKGEA4P1vtp5Gm0cu8HBzUbMeP02SMQ8DV-Qrg8xjtLc=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Reliy-robison",
+            "authorChannelId": {
+              "value": "UCFN0Runc4nmx13fx4HhHr_g"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 13,
+            "publishedAt": "2026-12-02T19:22:26Z",
+            "updatedAt": "2026-12-02T19:22:26Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "9gXOm2hzMHUTe9b6xNWATg_zZ7s",
+      "id": "UgywG6Henal9_8UZApd4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "f8Jy1BLQEwWdQcXsgatDJYD1MvM",
+          "id": "UgywG6Henal9_8UZApd4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "It just says everybody in the GTA 6 world is in a video game except Jason and Lucia",
+            "textOriginal": "It just says everybody in the GTA 6 world is in a video game except Jason and Lucia",
+            "authorDisplayName": "@Nadiboy870",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/jjHbkKodzWUHFmJ6UJiDsJBhw3DrF6WM8MoAYwdrSO4h_umlh0ldSfsc4EN6P1VmjODg1taj=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Nadiboy870",
+            "authorChannelId": {
+              "value": "UChHcbkwdJPP0whiKy0N8H2g"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-07T21:03:13Z",
+            "updatedAt": "2026-12-07T21:03:13Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "_doXXhq-GecPrGc84u3V1mkSDiU",
+      "id": "Ugxo-HPl0V7_W2JmnAR4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "_dtn_iYuErsmd4iclCYUcd555NU",
+          "id": "Ugxo-HPl0V7_W2JmnAR4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "I shouldn't have watched this after a few vodkas...  I'm totally confused!",
+            "textOriginal": "I shouldn't have watched this after a few vodkas...  I'm totally confused!",
+            "authorDisplayName": "@grep67",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kQwO0mVeD4D2sWLmp5HGSRsILodDSGoUQJVjCwKZk0rw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@grep67",
+            "authorChannelId": {
+              "value": "UCxKWFtB0K9J0FBApq8R5zow"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 10,
+            "publishedAt": "2026-11-30T20:08:23Z",
+            "updatedAt": "2026-11-30T20:08:23Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "xS9JtwGYjJ0c50CGtsklFeGUSc8",
+      "id": "UgylBw8fhp17VcQH4UJ4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "EF-iQrgnah4g3joypfmEiDVkgeA",
+          "id": "UgylBw8fhp17VcQH4UJ4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Nice work bro",
+            "textOriginal": "Nice work bro",
+            "authorDisplayName": "@Medusaphotoshoot",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/c2IL7G5YlxpUQLo1ctxhLCi1VSVwS-cb1EP8cI-j_f2nCD3NrBIi_qGNXfJiLxim9cnjAUrF_Q=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Medusaphotoshoot",
+            "authorChannelId": {
+              "value": "UCfiphJdJgAvbAAcGoTiY2MQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 0,
+            "publishedAt": "2026-12-09T19:59:41Z",
+            "updatedAt": "2026-12-09T19:59:41Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "EAUFcvgCVc6Ze71C9K37hdpywFY",
+      "id": "UgxPDRh4ow87y7fUnIx4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "z0QkpP8lEXeCCrfF_hV7jEbud-M",
+          "id": "UgxPDRh4ow87y7fUnIx4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "I hope they start giving this game DLCs and not an online just to milk it for years\nThis game can have so many DLCs, if you think abt it for 60 seconds, you'd think of at least 3 things that's worth a good DLC",
+            "textOriginal": "I hope they start giving this game DLCs and not an online just to milk it for years\nThis game can have so many DLCs, if you think abt it for 60 seconds, you'd think of at least 3 things that's worth a good DLC",
+            "authorDisplayName": "@ALiReZa_1478",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_ng3vdmQ70ckkEDn8ODXy01T1k4iclHBSOBC5Qal-YxKcB6AAI=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@ALiReZa_1478",
+            "authorChannelId": {
+              "value": "UC0wg7eIldNo1zNFUGlbsl_g"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 9,
+            "publishedAt": "2026-11-30T17:38:59Z",
+            "updatedAt": "2026-11-30T17:38:59Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "hgWOFPGNxm3d1dUKUk2gUGi5Js8",
+      "id": "UgxTuL9Npe6_DcTxoL14AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "lXj75-XsSLrB7LUEYHgX0SppNMU",
+          "id": "UgxTuL9Npe6_DcTxoL14AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "The Other Guys in my opinion is Niko and it was collateral for the coke/shipment Seize of Gallos Ships. Niko may have threatened him due to lack of Product coming in and for Gallo to save his ass he offered the drive to Niko hence why he changed his mind in selling it to Fuentes. Essentially Fuentes would have unseized the ships but Niko would have killed him anyways so he cut Niko into the deal to have leverage on both ends and essentially Niko would have contacted Fuentes to unseize the ships and to pay him for the drive and Gallo lives.",
+            "textOriginal": "The Other Guys in my opinion is Niko and it was collateral for the coke/shipment Seize of Gallos Ships. Niko may have threatened him due to lack of Product coming in and for Gallo to save his ass he offered the drive to Niko hence why he changed his mind in selling it to Fuentes. Essentially Fuentes would have unseized the ships but Niko would have killed him anyways so he cut Niko into the deal to have leverage on both ends and essentially Niko would have contacted Fuentes to unseize the ships and to pay him for the drive and Gallo lives.",
+            "authorDisplayName": "@sushimon-yt",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/TVQPFKM8waFKpf7Jn-3d5GkssvDz9TPUUe7Xo1FgieVDdpxYEwLCZTJeKtkFQdVpC-o1cevJvg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@sushimon-yt",
+            "authorChannelId": {
+              "value": "UC5RrumI-qk6fmCnq2_-PH_g"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-09T19:18:15Z",
+            "updatedAt": "2026-12-09T19:18:15Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "CD4Qa3ezylUodqezyWMZwj4Jsmo",
+      "id": "UgwrkFJLBnP650lQwF94AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "GEk37JU_YOPQexq9AUNpsOcEkLQ",
+          "id": "UgwrkFJLBnP650lQwF94AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "The thing that's so frustrating is that it's so obvious that it's gta6 version of the Epstein files. It's just a bunch of dirt on high ranking politicians. Idk why rockstar is treating it like a secret. It's so obvious, that when it is revealed, it'll be meaningless",
+            "textOriginal": "The thing that's so frustrating is that it's so obvious that it's gta6 version of the Epstein files. It's just a bunch of dirt on high ranking politicians. Idk why rockstar is treating it like a secret. It's so obvious, that when it is revealed, it'll be meaningless",
+            "authorDisplayName": "@joshmoreau6023",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nNnLg1SCsVwiHGuzDEytV0z6KJFpBqCZxycdTmTQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@joshmoreau6023",
+            "authorChannelId": {
+              "value": "UCoVfqASyqecnPfk3URT2r2Q"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 5,
+            "publishedAt": "2026-12-01T15:55:30Z",
+            "updatedAt": "2026-12-01T15:55:30Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "135V2Lkv3qA0oziAz3MXk_bF99k",
+      "id": "Ugy7gq5z7DZaVGtr3J94AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "-WHa9Vm2SL0XkMmRXCNGhJyIb1Y",
+          "id": "Ugy7gq5z7DZaVGtr3J94AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Long hour games are so good",
+            "textOriginal": "Long hour games are so good",
+            "authorDisplayName": "@drachdelcr4702",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/nC69UiL5YWauDDaylSV9naDPFF4Codv521DNNqkQgP7QhcNGsZomoJWGowBenDxg7Hber-hPAw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@drachdelcr4702",
+            "authorChannelId": {
+              "value": "UCJzWtvoTKRmC6-lXWTX1GEA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-12T15:09:19Z",
+            "updatedAt": "2026-12-12T15:09:19Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "1Iz11B1RVRdRA0ArM9gFrOzc658",
+      "id": "Ugx4b1JdKKmBpeYP_RB4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "O1GayJPpX2DEAg2siCmQFljKNzE",
+          "id": "Ugx4b1JdKKmBpeYP_RB4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "At 9:22 I drove him to the hospital",
+            "textOriginal": "At 9:22 I drove him to the hospital",
+            "authorDisplayName": "@brandonburgess3040",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nP25Mperpw6yPzy2s6utzM0Z9ck4TH6Lk9tRe9eqisZo8=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@brandonburgess3040",
+            "authorChannelId": {
+              "value": "UC3PUmpuJmexXMShouU9CBpg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 9,
+            "publishedAt": "2026-12-05T14:26:15Z",
+            "updatedAt": "2026-12-05T14:26:15Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 6,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "8wJL0rOpo6b_ZmDBO5vUK6M0fXg",
+      "id": "Ugyg_p1Rip3V192AVh54AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "RJkxlwR69SUzOGUcq6SwBH6wjE4",
+          "id": "Ugyg_p1Rip3V192AVh54AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "I went back to chapter 1 after completing the story first thing i noticed was the news talking about the seizure of Giorgio's ships. So that happens right at the start as Lucia is getting out.",
+            "textOriginal": "I went back to chapter 1 after completing the story first thing i noticed was the news talking about the seizure of Giorgio's ships. So that happens right at the start as Lucia is getting out.",
+            "authorDisplayName": "@ImElliot97",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mtWU6IooBbxWrYxd14z0NeT5jj9EsKyYvJZv7rz_7NaQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@ImElliot97",
+            "authorChannelId": {
+              "value": "UCTphozW0nsy5Qf-EkbHXQLA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 0,
+            "publishedAt": "2026-12-14T21:27:16Z",
+            "updatedAt": "2026-12-14T21:27:16Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "myH8n-31KMX04e1kBIwXxs79Mxk",
+      "id": "UgyRZxGh7b02MzFvRON4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "CHN5Erzkp6AWDV8ulVzkVrvQPec",
+          "id": "UgyRZxGh7b02MzFvRON4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "The secret room with the sacrificial circle and the projector with images in Tallaloko Resort has lot's of photos of a man being sacrificed with the knife you find there by Camila Fuentes, along with other photos of them dancing around a fire, doing some sort of an orgy as well. There is a larger mystery that involves all of these conspiracies that point to Dalton Island as well, the drive certainly has some of the footage from there.",
+            "textOriginal": "The secret room with the sacrificial circle and the projector with images in Tallaloko Resort has lot's of photos of a man being sacrificed with the knife you find there by Camila Fuentes, along with other photos of them dancing around a fire, doing some sort of an orgy as well. There is a larger mystery that involves all of these conspiracies that point to Dalton Island as well, the drive certainly has some of the footage from there.",
+            "authorDisplayName": "@Mrn0sferatu",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mEKAdOyq5zJVM0axJIXd373ZfoXDNPkKGH0PICATY=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Mrn0sferatu",
+            "authorChannelId": {
+              "value": "UCYLee0qBp0ZxZK_eWPwjF8A"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 0,
+            "publishedAt": "2026-12-08T22:25:55Z",
+            "updatedAt": "2026-12-08T22:25:55Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "HotSmr62BrQLYxXc_t5_VHIW0ro",
+      "id": "UgwBVZy66Q9ZBYTc66F4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "d8ZcVVnViX9mBbpi3YxQJx-Ywo8",
+          "id": "UgwBVZy66Q9ZBYTc66F4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "1:18 that’s Mico, rubbing her shoulders. Again at the bitter end, that’s Jason, aka ( Y O U)",
+            "textOriginal": "1:18 that’s Mico, rubbing her shoulders. Again at the bitter end, that’s Jason, aka ( Y O U)",
+            "authorDisplayName": "@SmudgyContent",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/D8Qg3HrOga_zRxYMKbZA3LG6tEBjvN5939S_Zc17sKB-WHevarBqt-ljkqz6bnCxXjFhQGkwrg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@SmudgyContent",
+            "authorChannelId": {
+              "value": "UCNx2zpozYUcq_4_CN3kUitg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-12-02T03:46:43Z",
+            "updatedAt": "2026-12-02T03:46:43Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "F7NuLKFbSrhSt9ni02oDf1lOyY0",
+      "id": "UgzfHW2m1jt309JM6FF4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "0UuYpYpNOkznRswz2lwQ2VKepzQ",
+          "id": "UgzfHW2m1jt309JM6FF4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Wow!! I'm tuned in! Subscribed! LOL",
+            "textOriginal": "Wow!! I'm tuned in! Subscribed! LOL",
+            "authorDisplayName": "@dominickN11",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/raWBcip_DgaH7KsyhkE7dS4GoBQl4Y439IqsrqL5ZdP8p83l3SGBoiXWdeDQi5QJmBgi4dcW=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@dominickN11",
+            "authorChannelId": {
+              "value": "UCOkE71LqbgaEPIak69YT0og"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 0,
+            "publishedAt": "2026-12-13T04:07:19Z",
+            "updatedAt": "2026-12-13T04:07:19Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "U06FfF-UAo7913pLGFOsYI525nc",
+      "id": "Ugwa_Du4NKB3JZEEXrp4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "qZNjgnr8ROGXDwpCeIVBCwRV4fI",
+          "id": "Ugwa_Du4NKB3JZEEXrp4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "It's the files! I tell you it's the files! Rockstar has them. Epst...",
+            "textOriginal": "It's the files! I tell you it's the files! Rockstar has them. Epst...",
+            "authorDisplayName": "@axalore12",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/i_kvz3AgTsBa7Bevic4tD67EkG58LmRIrXLMX5gqOxpfmBrOhgl-izJ7M-1YkpCTeCzNrWF7=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@axalore12",
+            "authorChannelId": {
+              "value": "UCN0TveijdpjUZhqgO0c1axg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-12-07T15:56:18Z",
+            "updatedAt": "2026-12-07T15:56:18Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "y3EGK4Qx4lJYqZNC1GRYRU6gjYg",
+      "id": "UgydgYckzZaXtis1m254AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Hc0E1pa7B6x_v5cBG921c7VqjLQ",
+          "id": "UgydgYckzZaXtis1m254AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Cal has the Drive plus a little extra",
+            "textOriginal": "Cal has the Drive plus a little extra",
+            "authorDisplayName": "@Bossvideosify2",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ijTWbXrF5E2AKoNNqpAPXp-MJ-l0b8B17QWit7SYGD887R5vNW2ln-Xg7a8cg5N4OgGsO6IPxA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Bossvideosify2",
+            "authorChannelId": {
+              "value": "UCPRKwZ97vLHT62qX7Lhxs2Q"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-12T12:41:39Z",
+            "updatedAt": "2026-12-12T12:41:39Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "9bnaYHJdVBGutuYOo16aEw-9Swk",
+      "id": "Ugzg194ONdcLoEScPxB4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "O1NUK8lMq3PeCwT67RLeNKqokrA",
+          "id": "Ugzg194ONdcLoEScPxB4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "You're right ... Mendez is the cleanup.. hence they kill the couple in the end . No loose ends",
+            "textOriginal": "You're right ... Mendez is the cleanup.. hence they kill the couple in the end . No loose ends",
+            "authorDisplayName": "@mcshane.q.mathurin",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_n_Y8S5zBkOKkVGgH_3c67Rt4fX2S7_u04Uit9fvIPQGJ2L=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@mcshane.q.mathurin",
+            "authorChannelId": {
+              "value": "UC1Y-04t83WyQJSH-RH4vMwA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-02T13:51:56Z",
+            "updatedAt": "2026-12-02T13:51:56Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "ToilPscSbtlbUO29B_Gw6SrUv_Q",
+      "id": "UgyAjtxGuU7kq-1m37p4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "-VAvDBRbFFCtr3nmqjAWJO3BYSU",
+          "id": "UgyAjtxGuU7kq-1m37p4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "1:54 showing a truck with beer call piss water is just hilarious.",
+            "textOriginal": "1:54 showing a truck with beer call piss water is just hilarious.",
+            "authorDisplayName": "@DanielStefanReichenbach",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/j126H-j-SYNlUSgRUdKYoGx10h6HTNXW_EcAWNKEK8FlSM1Fzb8o28GmXW1lyZnWXZyC6m8ZJQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@DanielStefanReichenbach",
+            "authorChannelId": {
+              "value": "UCuAEbWjD_6E_7-W41IfKBTg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-08T13:10:46Z",
+            "updatedAt": "2026-12-08T13:10:46Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "_ly12YFlMGJn7ahWY3SMJMMu0JU",
+      "id": "UgySlHxgZ1psC83L9nV4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "9CZNi_-_fzjvdQ1TIJJ4zlP9wmI",
+          "id": "UgySlHxgZ1psC83L9nV4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Well Kareem died not because of the drive, but he got his spine broke in half by Cisco during the airport heist, the heist and the bodybuilder gang isn't involved in this drive",
+            "textOriginal": "Well Kareem died not because of the drive, but he got his spine broke in half by Cisco during the airport heist, the heist and the bodybuilder gang isn't involved in this drive",
+            "authorDisplayName": "@yousefseed1874",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lbxoFVPL1ABFSl9Fb7PkYSxYvyRRTd6dFhyPFd1pmcANlj=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@yousefseed1874",
+            "authorChannelId": {
+              "value": "UCXrYsmBi0dD8IKltXd572Pw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-09T08:46:22Z",
+            "updatedAt": "2026-12-09T08:46:22Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "2XMaRVo9IHkEkDxBbri8orDmQ40",
+      "id": "Ugz5cIK0cbCSKvTPyIV4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "HpeZ6bWs0Isi_AVYbf_0hepklDY",
+          "id": "Ugz5cIK0cbCSKvTPyIV4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "I watched the game, beginning to end, best true ending \n\nThey broke my heart with Raul, if I lose Cal, I'm going to depression",
+            "textOriginal": "I watched the game, beginning to end, best true ending \n\nThey broke my heart with Raul, if I lose Cal, I'm going to depression",
+            "authorDisplayName": "@RareșionutBuha-x2c",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/CRGNsfYxNkoZaOjPNU4kUqZhn3Kern9VxlD9GrMYP8KQ_tH2Xboa3qy8M4sPUgvyh9LRKt-mQn0=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Rare%C8%99ionutBuha-x2c",
+            "authorChannelId": {
+              "value": "UCspkpF3k1FdjLrpTWQc0ARA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-12-02T21:51:44Z",
+            "updatedAt": "2026-12-02T21:51:44Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "6QHt93MIZI-EaKWosCAkZVGrABY",
+      "id": "UgwYIIR1PpHpvaBdhQZ4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "RQxwGC2dSg734wWHtBNN8a0F-Xo",
+          "id": "UgwYIIR1PpHpvaBdhQZ4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "So just a guess: the drive came with a Roman statue and a note referring to the statues back curves… “from MY collection”. In this game there is only one guy with a collection of Roman statues. Giorgio always has been Mattia’s boss and sender. What stays unclear is who “the other guys” are and who should have received the package…",
+            "textOriginal": "So just a guess: the drive came with a Roman statue and a note referring to the statues back curves… “from MY collection”. In this game there is only one guy with a collection of Roman statues. Giorgio always has been Mattia’s boss and sender. What stays unclear is who “the other guys” are and who should have received the package…",
+            "authorDisplayName": "@Jeornvd",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/7o0V5JWeFD46hNV2YNlhJVC3y57U4_KLDmRJMMrFxxJQXJxIRrayfi-RudLSDympNmk4CDt1hQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Jeornvd",
+            "authorChannelId": {
+              "value": "UCNq444B7_B44Opgzh-ZbYjw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 0,
+            "publishedAt": "2026-12-09T10:12:18Z",
+            "updatedAt": "2026-12-09T10:12:18Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "ykOHEsHNHw5uB_4Sr4v8fvzu6dA",
+      "id": "UgzLnIThu_gT-e3OvBp4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Sq9yX9713cL6rr-8mVS3xi3dUPs",
+          "id": "UgzLnIThu_gT-e3OvBp4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "It’s the president, if you listen to vice city true stories on your podcast on radio it makes references to how Camilla has “close relationship with the president”. And another quote “ it’s about who stands BEHIND you when you go down” a direct reference to the clip of the president standing behind her in the video",
+            "textOriginal": "It’s the president, if you listen to vice city true stories on your podcast on radio it makes references to how Camilla has “close relationship with the president”. And another quote “ it’s about who stands BEHIND you when you go down” a direct reference to the clip of the president standing behind her in the video",
+            "authorDisplayName": "@andrewwu5241",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/pyxeOE-SUKMhtME1w7tEFbIIw7S8uJQ74PV-Qnzm94ymi9hOio1i49BjEMuwCWSGgJYiLToZFA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@andrewwu5241",
+            "authorChannelId": {
+              "value": "UC633UQOH0mRHNXq56XT5kbw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 0,
+            "publishedAt": "2026-12-10T09:04:20Z",
+            "updatedAt": "2026-12-10T09:04:58Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "czPHz8eotgqvL3CSnUsyxxuj6gI",
+      "id": "UgyODVRw0UYKO4VRSNN4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "u6cT68LKYU4DIXvwbmAy69TVBKk",
+          "id": "UgyODVRw0UYKO4VRSNN4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "We’ll find out on online. There’s no way they are keeping that a secret",
+            "textOriginal": "We’ll find out on online. There’s no way they are keeping that a secret",
+            "authorDisplayName": "@keshundrajanae7011",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kss9VyKBpQPXKeKc40yersiheeUTgHsyaE4ATbm1o-YKk=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@keshundrajanae7011",
+            "authorChannelId": {
+              "value": "UCHHK2leh3e2XOEAuYnvaGFA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-10T19:58:16Z",
+            "updatedAt": "2026-12-10T19:58:16Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "S0s0e7Ul_P4ZETNpCGvXKCDgdu8",
+      "id": "Ugzz3ziJ1TIAF06ZPRZ4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "1S7GKMgVCZLH24CYkKav3gs8s-E",
+          "id": "Ugzz3ziJ1TIAF06ZPRZ4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "We Are From Carcer City, and Cal saw our past!!!\n\nJust had an idea. I think Cal saw the online protagonist's origins. I think and believe our character is from Carcer City. Think about it, 1. Silence is survival. In Manhunt, James Earl Cash is \"freed\" from execution and directed by a voice in his ear, and he almost never speaks for himself. A character shaped by that world learns that talking gets you killed or controlled.\n2. The Online protagonist is a blank in the same way. They take orders from Lamar, Lester, Madrazo and others, and respond with nothing but blood-covered action. That is the Cash dynamic: a silent operator guided by voices.\n3. The skills fit. Silent takedowns, stealth, brutality and comfort with violence all match what Manhunt trains.\nThe protagonist could be a former participant, a witness, or someone Starkweather-style handlers \"recruited,\" which explains why no one asks about their past.",
+            "textOriginal": "We Are From Carcer City, and Cal saw our past!!!\n\nJust had an idea. I think Cal saw the online protagonist's origins. I think and believe our character is from Carcer City. Think about it, 1. Silence is survival. In Manhunt, James Earl Cash is \"freed\" from execution and directed by a voice in his ear, and he almost never speaks for himself. A character shaped by that world learns that talking gets you killed or controlled.\n2. The Online protagonist is a blank in the same way. They take orders from Lamar, Lester, Madrazo and others, and respond with nothing but blood-covered action. That is the Cash dynamic: a silent operator guided by voices.\n3. The skills fit. Silent takedowns, stealth, brutality and comfort with violence all match what Manhunt trains.\nThe protagonist could be a former participant, a witness, or someone Starkweather-style handlers \"recruited,\" which explains why no one asks about their past.",
+            "authorDisplayName": "@ollie9042",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lNu32HhQbaB991pLahO9TKGnqcFZ6Hh8_oGFl1jos-7J0=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@ollie9042",
+            "authorChannelId": {
+              "value": "UCXqYJ5fHC-l2gzqkwGlBNJQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-02T21:22:42Z",
+            "updatedAt": "2026-12-02T21:23:09Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "9DUNHoxE0BdD7n5kB_Eyqyc-ZDc",
+      "id": "UgylsKFz8YE1fEtBs3J4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "UUs_7QFaZF77maLgHvzwA90z-Gc",
+          "id": "UgylsKFz8YE1fEtBs3J4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "All I’ll say about that drive, is that I think it was the same drive Michael stole in GTA 5. A drive was a huge part of gta 5 and apparently Micheal and other important people were on it too.\n\nThe thing about gta 5 is that we don’t know where that drive ended up.",
+            "textOriginal": "All I’ll say about that drive, is that I think it was the same drive Michael stole in GTA 5. A drive was a huge part of gta 5 and apparently Micheal and other important people were on it too.\n\nThe thing about gta 5 is that we don’t know where that drive ended up.",
+            "authorDisplayName": "@jaredbruther8337",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/H9Ev_ljEXaj1F1LMSsN-cKC57jskUN0p5lPYAXTMJFCwQK0PwPyS6nR4S6maX8sAKBSqW0CK=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@jaredbruther8337",
+            "authorChannelId": {
+              "value": "UCAEllxtFVrVlmL2qXr5XYeA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-04T09:09:54Z",
+            "updatedAt": "2026-12-04T09:09:54Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "34QTA5WDNQ1bHzsoNTQ3Kgq3oAw",
+      "id": "UgzxZUyNdm5Oyzy20Od4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "R_q97Q-aKzVeZzam_67TYWR_x3Y",
+          "id": "UgzxZUyNdm5Oyzy20Od4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "I really hope we get a dlc about it. The game ended on the biggest cliffhanger with Cal",
+            "textOriginal": "I really hope we get a dlc about it. The game ended on the biggest cliffhanger with Cal",
+            "authorDisplayName": "@Squrrillyadams",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/DP4MZQyTp-Vb3lLNoXYlF4bli7taJHcYZ7NWAxPTjOuwCN9PXM9GjmJUypyUNqx28d205IGFRA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Squrrillyadams",
+            "authorChannelId": {
+              "value": "UCq8WwR8ycVwcosQWHBJ7_Hw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 0,
+            "publishedAt": "2026-12-07T03:48:17Z",
+            "updatedAt": "2026-12-07T03:48:17Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "R-u2cM2ukzh2h9upsowC-rYVA4A",
+      "id": "UgxhaRb_FT_Ak0JlWw14AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "8dDjx-yrasPSNbQesvrzuIlCQv8",
+          "id": "UgxhaRb_FT_Ak0JlWw14AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "i don't think they will pursue it further, that was meant to be just a teaser or something, the main thing of the harddrive was the senator stuff",
+            "textOriginal": "i don't think they will pursue it further, that was meant to be just a teaser or something, the main thing of the harddrive was the senator stuff",
+            "authorDisplayName": "@JustCauseFan",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lPfdE9196Q9xaQlWQ7byiDMMig4cGRwh2vasHUOKZfrg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@JustCauseFan",
+            "authorChannelId": {
+              "value": "UCzfQFjjuwZZSzFm1Mcl3I8A"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 0,
+            "publishedAt": "2026-12-02T16:48:03Z",
+            "updatedAt": "2026-12-02T16:48:03Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "U-0Mgi-KW9ZARDrW5Xx7320oNN8",
+      "id": "UgwSNG7xQRwR1rgIw7l4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "70TdkUj6zi9Pox9s4KgV6jGn85c",
+          "id": "UgwSNG7xQRwR1rgIw7l4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Interesting how many different story variations there are. Mattia never broke his leg in my playthrough.",
+            "textOriginal": "Interesting how many different story variations there are. Mattia never broke his leg in my playthrough.",
+            "authorDisplayName": "@RichardHarknett",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/eiJsqJ0SjJBVBvsilKYsQ3biLcVsTbzyV_71qbxVP3qd2rVqW6m7YPGkkbR_H26I9hPjnaAI=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@RichardHarknett",
+            "authorChannelId": {
+              "value": "UC5aVX9QyG70aIbg90fgG5gw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 0,
+            "publishedAt": "2026-12-07T18:56:30Z",
+            "updatedAt": "2026-12-07T18:56:30Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "R4ObCls4Y1yJPrP5rpQA7x5uBus",
+      "id": "UgzO5NEjGre9Z7tYTZd4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "D-Y1uHX4WJIbuaTUM2TwKpZLgfc",
+          "id": "UgzO5NEjGre9Z7tYTZd4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "One thing you failed to talk about. The last scene with Cal. You can hear what sounds like a drone... flying at him. Is it possible that could be a drone bomb getting ready to kill him? Is it spying on him? We don't know. But that sound right before the scene ends is definitely a drone.",
+            "textOriginal": "One thing you failed to talk about. The last scene with Cal. You can hear what sounds like a drone... flying at him. Is it possible that could be a drone bomb getting ready to kill him? Is it spying on him? We don't know. But that sound right before the scene ends is definitely a drone.",
+            "authorDisplayName": "@Kwipper",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/cAp6gH5R357VcNpe7Zo3644amJa9_9nUYM9cyC-Bpb7qgO0iNa7wwdC444uqgnDmlQSkDCNb=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Kwipper",
+            "authorChannelId": {
+              "value": "UCU38cWS7SCHhpBUjyqkOOtQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 0,
+            "publishedAt": "2026-12-11T16:46:12Z",
+            "updatedAt": "2026-12-11T16:46:12Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "_EGQr-0s0c41GsadSaTG9mVHnQM",
+      "id": "UgwHcbchv5Z7isa8EUJ4AaABAg",
+      "snippet": {
+        "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+        "videoId": "8SD1BrHIFoE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "6wrXivpQOds6Eyl7rlht4J51JV4",
+          "id": "UgwHcbchv5Z7isa8EUJ4AaABAg",
+          "snippet": {
+            "channelId": "UCYJIl7N78YqX6HLqLzLuP4A",
+            "videoId": "8SD1BrHIFoE",
+            "textDisplay": "Hey Guys, did a little research of my own and I came across something a little interesting. If you look at the name on the hard drive , Bastion. It’s not just the name of the hard drive, it’s the name of a person. Richard Bastion. The radio host. In one of the online news articles you can read, he’s wearing a blue suit with a red tie and there’s an American flag in the background. Maybe I’m not sure but maybe the guy in the video with Camilla is Richard Bastion.",
+            "textOriginal": "Hey Guys, did a little research of my own and I came across something a little interesting. If you look at the name on the hard drive , Bastion. It’s not just the name of the hard drive, it’s the name of a person. Richard Bastion. The radio host. In one of the online news articles you can read, he’s wearing a blue suit with a red tie and there’s an American flag in the background. Maybe I’m not sure but maybe the guy in the video with Camilla is Richard Bastion.",
+            "authorDisplayName": "@RedSoloTV",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/Z6SWnzyfgxADrXQ8857pXPe2m-hhkhHojnRBFFB18cr5jbd_w20jaectQwZSl6LmNxsEovVmfw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@RedSoloTV",
+            "authorChannelId": {
+              "value": "UCKjxp0NEJg-oN1NoaA0xvhw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-02T09:34:30Z",
+            "updatedAt": "2026-12-02T09:34:30Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    }
+  ]
+}

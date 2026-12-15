@@ -1,0 +1,862 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "0xJ2XmP9AIK-Y5xhRJTqHW2FHVM",
+  "nextPageToken": "Z2V0X3JhbmtlZF9zdHJlYW1zLS1Dc1FCQ0lBRUZSZTMwVGdhdVFFS3RBRUkyRjhRZ0FRWUJ5S3BBZnNtcU1uNmFxcWl5aGkyUFlCcVc5TVNvb05qUmx5MDBFQUFHcUNvRFJxU05nS1diRG5WaEpnNlMtZEFJa1ZoV0VmVUxNdk9JbGt3N19DY1haZU5WYXQxT1NRZmphd3FlVXRqNkxHTmptQ0VCeTBQWW9HbEtnd3h3UlVuUjVUUExyVko3M0F5UXhCQUY1QklRLVRMYmwtX1VzcUpJSEFDSVk0NXBoQXU2U29jRG94cGNJQVlUZFZKNm51UldJWTc1eDZEV2hra0djUXk3QlIzcVcyWEZ3YUpXSzJaSm93TTFRWVFHUklGQ0lnZ0dBQVNCd2lGSUJBWkdBRVNCUWk3SUJnQUVnVUloaUFZQUJJRkNJY2dHQUFTQlFpSklCZ0FFZ1VJcUNBWUFCSUZDTUFnR0FCUUFGZ0I=",
+  "pageInfo": {
+    "totalResults": 25,
+    "resultsPerPage": 25
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "xBQHzmkSGrqwQGona5PyiXcgfkA",
+      "id": "Ugx1xuZtVb_etXS3YxJ4AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "OAluwXNc0NzpQmJVfYrX2BaOnvw",
+          "id": "Ugx1xuZtVb_etXS3YxJ4AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "Michael was a prankster 😂",
+            "textOriginal": "Michael was a prankster 😂",
+            "authorDisplayName": "@mommy_icypar946",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_m1RUb6Z4rih833Pa62t-FlxnFBlMUmI2Pw3-OCuAibAQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@mommy_icypar946",
+            "authorChannelId": {
+              "value": "UC9yOIvr2oAfxnzTxi4eL2gw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 5340,
+            "publishedAt": "2025-03-30T20:17:55Z",
+            "updatedAt": "2025-03-30T20:17:55Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 111,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "_zS_MLq7sfgJM_45w12Oq5uSwl4",
+      "id": "Ugyu217TfYBEghO2jIt4AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "jfkrcTXCxoFCQyHhYOdi16l-vv8",
+          "id": "Ugyu217TfYBEghO2jIt4AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "It’s so good the kids still had some good times with their dad.",
+            "textOriginal": "It’s so good the kids still had some good times with their dad.",
+            "authorDisplayName": "@Joannhastings-e7n",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_ltG5Vixvi3d0Yh00mrIlUB2on93_zWY8hkMojmBpX9mvBiNJjt4vNgL5Rn8XCPf9bnFg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Joannhastings-e7n",
+            "authorChannelId": {
+              "value": "UCnPkoxquU_TBY3aT72eV1gA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 4390,
+            "publishedAt": "2025-01-25T08:09:36Z",
+            "updatedAt": "2025-01-25T08:09:36Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 22,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "2DuU63F2nYP5yNbusCGpVTwIvrg",
+      "id": "UgxCLmRjqw_7XlYWkCR4AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Q-_tyIwmWz65n5telCsfVgf-6WA",
+          "id": "UgxCLmRjqw_7XlYWkCR4AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "I can literally see Michael doing that lol! 😂 He was a prankster at heart that's for sure.",
+            "textOriginal": "I can literally see Michael doing that lol! 😂 He was a prankster at heart that's for sure.",
+            "authorDisplayName": "@Babyroses25",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/psZkAnxJCQCGWmvyCLQDOg8H7yj63w3FEH6nuCe3t2BQPR_y6hjngsUdJkNvOH-6IjAiNdE8UXk=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Babyroses25",
+            "authorChannelId": {
+              "value": "UCtzjuvnIul9QbWrHKn9ApDA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1980,
+            "publishedAt": "2025-04-26T07:25:55Z",
+            "updatedAt": "2025-04-26T07:26:59Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 5,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "a1AClrLKJYNWhkpY2yjbvmp3z2M",
+      "id": "UgyAwtJx5g4nh5vWMAR4AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "IbxIRGU9M4vMEKxCpSwozkuGUOk",
+          "id": "UgyAwtJx5g4nh5vWMAR4AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "That’s a good dad right there. A dad who wants to have fun with his kids.",
+            "textOriginal": "That’s a good dad right there. A dad who wants to have fun with his kids.",
+            "authorDisplayName": "@johnpettismusic",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/2N86eZlUFNgmAuBe2On5fDccLyEE2z90t9Xa5s4yPWcvlzv6QhH7LqEUfRlApwu9a1AvdnGJ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@johnpettismusic",
+            "authorChannelId": {
+              "value": "UCLBdM7O3Q6aVhIfE6mOByog"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 633,
+            "publishedAt": "2026-03-23T12:17:00Z",
+            "updatedAt": "2026-03-23T12:17:00Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 10,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "CaNbjtRx4RwmuIWl0_fnMhMWHPw",
+      "id": "Ugzps8TpXAZQvlIaKPF4AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "NLt26ZETeuMMz4HtyDSk_G864v8",
+          "id": "Ugzps8TpXAZQvlIaKPF4AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "I bet he was great dad, they were really lucky to have him for the short time they did.",
+            "textOriginal": "I bet he was great dad, they were really lucky to have him for the short time they did.",
+            "authorDisplayName": "@Mulder-Scully",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/4yyMJlCGhxRBq9ADMvmppV5vM0Sm1Wqrc0m6Tb9sWHnJUO_JbZwl6GSqNMZozaFOiKVeyinQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Mulder-Scully",
+            "authorChannelId": {
+              "value": "UCPjUYZ0NlfsP_D3zM4zPsPQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1239,
+            "publishedAt": "2026-03-04T05:57:01Z",
+            "updatedAt": "2026-03-04T05:57:01Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "3lsvp0k3-Q-2xo83wtGIZXjakP8",
+      "id": "UgyBd1Sc7GRLljPuAC54AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "6aY3OETaicLeJm3YnnLl3pj9ZI4",
+          "id": "UgyBd1Sc7GRLljPuAC54AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "Out of all his kids - this one is by far the best vocal champion for his dad.",
+            "textOriginal": "Out of all his kids - this one is by far the best vocal champion for his dad.",
+            "authorDisplayName": "@GTTg-kr2xh",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/6muzgWOEEXKqPOAZqShzWwnWgxpBXHXduxth3nNSXMBhpG0yZTJeFLMBKaQXHkNASuFT--RxdQQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@GTTg-kr2xh",
+            "authorChannelId": {
+              "value": "UCRiu1i3dki3LNRhYwJ0ZofQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1677,
+            "publishedAt": "2026-03-22T03:39:38Z",
+            "updatedAt": "2026-03-22T03:39:38Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 15,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "hA-TD1oiYvfo6rXjxVE1Mj7BzvI",
+      "id": "Ugw2qosSlVTChpfZvgB4AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "ZNhDffzSobwNPEzxAtRZG7be-KI",
+          "id": "Ugw2qosSlVTChpfZvgB4AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "Michael doing that was such a dad move 😂 even putting it up on the big screen to scare his kids is so funny",
+            "textOriginal": "Michael doing that was such a dad move 😂 even putting it up on the big screen to scare his kids is so funny",
+            "authorDisplayName": "@thescribblesss",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/5o2NVAeuBS-EA9cd6i96xoH0anDbSOYR-V8tr5I-VWyLWsHyffqZ33tgK2Pg9J702zrFVdp7jg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@thescribblesss",
+            "authorChannelId": {
+              "value": "UCzkW02oedtZvmsrVMP7E6xw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 364,
+            "publishedAt": "2026-04-26T18:53:51Z",
+            "updatedAt": "2026-04-26T18:53:51Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "YgF3JSS-1nL3PBNdhbF8syo-ZPo",
+      "id": "UgwXjl2F661gkW6fWtV4AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "sLBbw7mDFTe-hfRKZOJupnIcmXM",
+          "id": "UgwXjl2F661gkW6fWtV4AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "Aww 😂 I can imagine MJ was a prankster ❤",
+            "textOriginal": "Aww 😂 I can imagine MJ was a prankster ❤",
+            "authorDisplayName": "@Sososthlm",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/toIpkOjwBdotSSDB1aNEqhJwNG5a4sKc2OUHsr10bfsH9yhSKHuFrIKSV6HyHO4EA3ip2ZfP_yU=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Sososthlm",
+            "authorChannelId": {
+              "value": "UCEMMtFMvmdQM64xIx3U1bpA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 287,
+            "publishedAt": "2025-06-17T03:23:29Z",
+            "updatedAt": "2025-06-17T03:23:29Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "A_rLqQENPSG1KEJYfAneXdDCg2k",
+      "id": "Ugxc4knI1fJi-WJ0-YF4AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "e9uygNtAQHJ7k58GFdq_x0QUR4A",
+          "id": "Ugxc4knI1fJi-WJ0-YF4AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "Thats a really tipical dad prank michael was a normal dad",
+            "textOriginal": "Thats a really tipical dad prank michael was a normal dad",
+            "authorDisplayName": "@Marianajackson-k6w",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/voTpLl_cqZWJ7XQegpCrJX3R85tcmV9bTOFJybhi8e5Il2tJ-M3aDQxStzua9oRHZZoIPyGZww=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Marianajackson-k6w",
+            "authorChannelId": {
+              "value": "UCNjFX4YcmoTa5cSBglDfccQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 439,
+            "publishedAt": "2026-01-28T06:38:34Z",
+            "updatedAt": "2026-01-28T06:38:34Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "7ksq_CH6VR1L1J1g56RAFmgw0Po",
+      "id": "UgwfIXmEpEOKbGCJOzx4AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "2Duw56IQakWHCmT4nGotyrnBnxk",
+          "id": "UgwfIXmEpEOKbGCJOzx4AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "Lmao 😂 Michael was always a prankster. Is he traumatized",
+            "textOriginal": "Lmao 😂 Michael was always a prankster. Is he traumatized",
+            "authorDisplayName": "@Mapala_1994",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/GuiwWB78TrxAq1C2EsaD5Nzuruouw4ti595kjz4s8UpTDIPWtv5znhaSq2IweLknY1AziPR_sUU=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Mapala_1994",
+            "authorChannelId": {
+              "value": "UCKxTsIX8sxSAic8rP8GGsaQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 148,
+            "publishedAt": "2024-12-10T15:40:25Z",
+            "updatedAt": "2024-12-10T15:40:25Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 3,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "hlY_trjNUD-Mb4fwsqB3RB1JL6o",
+      "id": "Ugz6svXOQW6RcPRsjmx4AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "6F9I0Oj0XejozlyPHvNAultYBNE",
+          "id": "Ugz6svXOQW6RcPRsjmx4AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "Michael Jackson the person was hilarious and had a great sense of humor. the videos of him and Chris tucker prove that. the kids have nothing but good memories with him.",
+            "textOriginal": "Michael Jackson the person was hilarious and had a great sense of humor. the videos of him and Chris tucker prove that. the kids have nothing but good memories with him.",
+            "authorDisplayName": "@MagicMusicMaker1",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/vzDc-GxwSp75-wLimv_erSzMakO_-QsWhXxH83lwLXYLWwQU0pKXnwTsvZ1sXmYmDNW5W5XJxA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@MagicMusicMaker1",
+            "authorChannelId": {
+              "value": "UC_ETXipsJOQk3e3TJA9THxA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 104,
+            "publishedAt": "2026-03-24T20:51:47Z",
+            "updatedAt": "2026-03-24T20:51:47Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "WyHVvbRn7QFxTEvfkMTcaKyTrFs",
+      "id": "UgwD9DIFVhedtSO_gip4AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "8Iu0hNdp7BV49VNAInmQV4auqCI",
+          "id": "UgwD9DIFVhedtSO_gip4AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "Considering his upbringing and that he’s worth around $150 million I’d say he seems pretty down to Earth.",
+            "textOriginal": "Considering his upbringing and that he’s worth around $150 million I’d say he seems pretty down to Earth.",
+            "authorDisplayName": "@ghostsquirrel8739",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mxIxgwNJNJ3orBHvpfnvNNq0V7qfF1pIW4p_kgsijc8MqFCxJiW_5VgEl7JcELOv7DGQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@ghostsquirrel8739",
+            "authorChannelId": {
+              "value": "UCaAjSnLAKPCVUAPsfJPK4ZQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 73,
+            "publishedAt": "2025-07-31T15:28:29Z",
+            "updatedAt": "2025-07-31T15:28:29Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "NLaPtWCJSlQ_emrtiWiw2NB26kw",
+      "id": "UgwGv_SgU4EiubvBw7x4AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Ui2-iI_iGr2T9PkV1KdZo50ypcE",
+          "id": "UgwGv_SgU4EiubvBw7x4AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "Imagine being a kid seeing your dad on tv turning into a fkng werewolf and he tells you that story 😮😂❤ gotta love Michael",
+            "textOriginal": "Imagine being a kid seeing your dad on tv turning into a fkng werewolf and he tells you that story 😮😂❤ gotta love Michael",
+            "authorDisplayName": "@good-win33",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lnnqzXEB5YoM6YIqlN8Gg-GgI4xfJDa-2WVLAl-PLX4SL08LlOSPCZoilDvYHVThuyjQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@good-win33",
+            "authorChannelId": {
+              "value": "UC8F1Bwk_vIe0xduOYNe613g"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 197,
+            "publishedAt": "2026-04-12T09:52:43Z",
+            "updatedAt": "2026-04-12T09:52:43Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "e8o7qwP5UuU4UAQoqfJurfi1VAI",
+      "id": "UgyHN2pY5cjaQnZqSyB4AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "4tMTgWJ86Vsm5ONIKRTqrPGncqI",
+          "id": "UgyHN2pY5cjaQnZqSyB4AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "All of MJ’s offspring are amazing",
+            "textOriginal": "All of MJ’s offspring are amazing",
+            "authorDisplayName": "@seanhassin",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/MNHaaBU5l-wZWQiV4q0BWyxZXtTvhwyNgs4QogC3jJUTpuOX9bpXWBmN6BaWq6Md9NpfwWAnsQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@seanhassin",
+            "authorChannelId": {
+              "value": "UCsVR4Mf1EAKlNwVxjdqKYwg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 54,
+            "publishedAt": "2025-12-05T12:19:25Z",
+            "updatedAt": "2025-12-05T12:19:25Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "K5h0YATZ1OD9Eqb7ExOgY0J6q0s",
+      "id": "UgzaW53PODJmYEpeqdB4AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "fqdLBQPaSLIEllmX4EgbkbCSDXU",
+          "id": "UgzaW53PODJmYEpeqdB4AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "Just imagine….Your father is Michael Jackson. You live in Neverland and watch Thriller on the big screen…🥹❤️",
+            "textOriginal": "Just imagine….Your father is Michael Jackson. You live in Neverland and watch Thriller on the big screen…🥹❤️",
+            "authorDisplayName": "@klausklaus2331",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k9UxnvSEs8JwuJDQ-mV6u1Ei1FmVZ81IqmMkbvtyEEUuGBEHgOsXdETp1IQUaanB9mRA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@klausklaus2331",
+            "authorChannelId": {
+              "value": "UCKa9LDhaJlL2IgqlWFuHG_w"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 96,
+            "publishedAt": "2025-02-15T13:56:12Z",
+            "updatedAt": "2025-02-15T13:56:12Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "MAaGOGp7cXG0g5PCr4_xW3ysRO8",
+      "id": "UgwkbSyMqTp3O2jHu8N4AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "4Bvs7XYWImIgd28DVWs4Mv2p8rQ",
+          "id": "UgwkbSyMqTp3O2jHu8N4AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "I can picture Prince and Paris running out the room🤣🤣I’m dying rn🤣🤣🤣",
+            "textOriginal": "I can picture Prince and Paris running out the room🤣🤣I’m dying rn🤣🤣🤣",
+            "authorDisplayName": "@Duckieee-z9g",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/VW6FTihsCX0vXSvt5Q1Ezkvi8upIgVkneqwN4tDIiVhRswuvzFM_cparszRA_zdzPmCS5md1IdU=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Duckieee-z9g",
+            "authorChannelId": {
+              "value": "UCatz0BgOhyJfhwdMbPSFPHw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 430,
+            "publishedAt": "2025-06-26T02:14:16Z",
+            "updatedAt": "2025-06-26T02:14:16Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "81tyv1yn2r6shjCk6RXmb7WabTU",
+      "id": "UgwGX7vfleO5EPJFcP94AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "rVXMdsW1Yqz2GZ9eNobzEOszeDo",
+          "id": "UgwGX7vfleO5EPJFcP94AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "I can hear MJ laughing 😂😂",
+            "textOriginal": "I can hear MJ laughing 😂😂",
+            "authorDisplayName": "@quintonmoore5787",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/gsGzyLHD_bUeJvypEO40ETzYbfB4xG9z4UlJpOKEzrT9dXKFzx__cRVDUFJ96jTOwO3bu67kfA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@quintonmoore5787",
+            "authorChannelId": {
+              "value": "UC4zIoQHghWAO823P0CYI_ww"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 40,
+            "publishedAt": "2025-09-17T20:23:24Z",
+            "updatedAt": "2025-09-17T20:23:24Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "xAuGBkmiYFgnSFnV05obIDpyNW0",
+      "id": "Ugyea4ARYY6E19MoQNF4AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "4Bk1rMz9pWIH5TT69Lzm2LzhxG4",
+          "id": "Ugyea4ARYY6E19MoQNF4AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "He seems like a super chill and nice person!",
+            "textOriginal": "He seems like a super chill and nice person!",
+            "authorDisplayName": "@TheStepmonkey",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kjedjYs165JQjKGIZPHJJW6XEk7Q8MpLAm0a76CPru0Q=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@TheStepmonkey",
+            "authorChannelId": {
+              "value": "UCIVW6_eWPsFfshPP8BxDGsg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 446,
+            "publishedAt": "2026-02-23T18:30:04Z",
+            "updatedAt": "2026-02-23T18:30:04Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Jc7nHb5ETqnvN5F9JyKpWC_VAEA",
+      "id": "UgysGhN-CBhgyPVWkj94AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "30M2HmxG3pgX0ByQmZVmmDynfh0",
+          "id": "UgysGhN-CBhgyPVWkj94AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "I love Prince, he grew up to be a good kind hearted loving person like his dad .. so did his other 2 children Paris n Bigi.. Michael was a great father ❤",
+            "textOriginal": "I love Prince, he grew up to be a good kind hearted loving person like his dad .. so did his other 2 children Paris n Bigi.. Michael was a great father ❤",
+            "authorDisplayName": "@Regina88-84",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lkDhfR4IQoQOti0IosPsSAEqhLLgtyGqmMmRGIpKBIdhtOTK_iy1Z_GU0MKBc9sh8dlA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Regina88-84",
+            "authorChannelId": {
+              "value": "UCwOKZ-Y8LxhDO2XFp5m3GSQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 40,
+            "publishedAt": "2026-04-24T04:14:58Z",
+            "updatedAt": "2026-04-24T04:14:58Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "t9lcfKYVmFDEEGXdk8gCl4calm0",
+      "id": "Ugy4xJFKSTppr34Yfht4AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "2rTFRuGfjQed8wrUp_EY9yn7GtI",
+          "id": "Ugy4xJFKSTppr34Yfht4AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "Such a well rounded mature adult now! ❤",
+            "textOriginal": "Such a well rounded mature adult now! ❤",
+            "authorDisplayName": "@Savealltheshelteranimals",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nxD7eTXBA5iUaLZmCQrPDXyKw9eMZ7JKRriegncRoCnn_XRrAEQ7ckpgil4YDZdF1_DQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Savealltheshelteranimals",
+            "authorChannelId": {
+              "value": "UC90Mr9vtAsl8aOxQP0cGOFA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 113,
+            "publishedAt": "2025-04-23T03:47:48Z",
+            "updatedAt": "2025-04-23T03:47:48Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "oQeGWnVHcFlAsMqk72xPylwak8s",
+      "id": "UgzivEAUsE4KsNR6yZF4AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "-ECTIXVtMRZIICB37IQNOhzfyh8",
+          "id": "UgzivEAUsE4KsNR6yZF4AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "That's hilarious 😂\nNightmare for life😂 to your kids?? Lol😂",
+            "textOriginal": "That's hilarious 😂\nNightmare for life😂 to your kids?? Lol😂",
+            "authorDisplayName": "@bphater31",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/aznjKhxV50uN3XMXgX-iOUDhFIaN19p-BiN9tE18SlvmkulOinTYHpXOwnoUULQwlL0MT-I1Pw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@bphater31",
+            "authorChannelId": {
+              "value": "UCTNXznezNjklpVBZkBHdv-g"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 66,
+            "publishedAt": "2025-06-23T22:40:26Z",
+            "updatedAt": "2025-06-23T22:40:26Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "lcB68-mjgAiHFJsgJch2n2lAVG4",
+      "id": "Ugy9nokcgnecl_oIF7h4AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "kz5oRboc_5PbnrhDQaKHIxejZgE",
+          "id": "Ugy9nokcgnecl_oIF7h4AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "Thriller was beyond monumental when it came out. We were always waiting for MTV to announce the time they'd be showing it and we watched every single time.",
+            "textOriginal": "Thriller was beyond monumental when it came out. We were always waiting for MTV to announce the time they'd be showing it and we watched every single time.",
+            "authorDisplayName": "@ginacolasacco2081",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mASlzGGYOqedXJwliARV0zWOOvSDZTmNgUpiv0SoXEzg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@ginacolasacco2081",
+            "authorChannelId": {
+              "value": "UCHC7OHqTF0EU-KXFdW9MbsA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 24,
+            "publishedAt": "2025-04-17T00:16:12Z",
+            "updatedAt": "2025-04-17T00:16:12Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "wQucIfcIAvn1JqJf99OxwZt6Kwk",
+      "id": "Ugy2syeqL9SG366hcKJ4AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "sTMzppKuM1IoNkSd6qu5MAy4RTk",
+          "id": "Ugy2syeqL9SG366hcKJ4AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "Prince and Paris were so cute as children ❤❤ I'm glad they have so many good memories with their dad",
+            "textOriginal": "Prince and Paris were so cute as children ❤❤ I'm glad they have so many good memories with their dad",
+            "authorDisplayName": "@Refugexo",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/SOhCO2rY8_IekCZ03yFVzQgccPFwaytI966uADRmOYOGKjm6wn13CfK5MtVWdbODhkOunDkm=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Refugexo",
+            "authorChannelId": {
+              "value": "UCaPRK3o1RYYgr-1PZvNPzjQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 7,
+            "publishedAt": "2026-05-22T19:41:12Z",
+            "updatedAt": "2026-05-22T19:41:12Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "GtVk0V__24KmpSBdgsblXI56td0",
+      "id": "UgwCf6iUKb65jZ8u_5x4AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "EfHCbG0_zmBF_dJCgeow9n-mInQ",
+          "id": "UgwCf6iUKb65jZ8u_5x4AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "Mike was funny😂😂😂😂😂😂😂😂😂😂😂😂😂",
+            "textOriginal": "Mike was funny😂😂😂😂😂😂😂😂😂😂😂😂😂",
+            "authorDisplayName": "@themineinfox1890",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lvOsv2YfKbDSNxo1MTZjHLZNNNyRXm-FeJ3ClJsRnyRlU=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@themineinfox1890",
+            "authorChannelId": {
+              "value": "UC6D-yfy3bjoETTnhWCecwNw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 51,
+            "publishedAt": "2025-05-15T12:48:31Z",
+            "updatedAt": "2025-05-15T12:48:31Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "wiyI91gRD4wPHqkjhZ2IhC4Ve9k",
+      "id": "Ugw92T0oBSlFpUFnUHp4AaABAg",
+      "snippet": {
+        "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+        "videoId": "hymsHNAuGPE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "n_65xMdQZ5Tr7i-m5BhGArWagn4",
+          "id": "Ugw92T0oBSlFpUFnUHp4AaABAg",
+          "snippet": {
+            "channelId": "UCsNFTe7MipWVndHyjCM2srQ",
+            "videoId": "hymsHNAuGPE",
+            "textDisplay": "Ooooh Michael you never get old 😁",
+            "textOriginal": "Ooooh Michael you never get old 😁",
+            "authorDisplayName": "@EthanE.oko644",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l4aEfh_jJF9zK20QQIgQQyFIda2bzJeFkhVjY6Xs0BwI1bV9Y4Il7Wvg0pj_SFi1Uq-A=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@EthanE.oko644",
+            "authorChannelId": {
+              "value": "UCt8BDCtewVaKtgSqEqEfvmQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 90,
+            "publishedAt": "2025-01-13T23:11:44Z",
+            "updatedAt": "2025-01-13T23:11:44Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    }
+  ]
+}
+

@@ -1,0 +1,95 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "qI3LYV9l5BAE93x_DZM3rIKmnOM",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 20
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "H8M7KFZNn_8vE0JpW1Te97ATREc",
+      "id": "Ugz4wyO7wx0-14Lwa0N4AaABAg",
+      "snippet": {
+        "channelId": "UCKYo2O51qShWtfcIG0nE1EA",
+        "videoId": "lTuKbERQMIE",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Xz55GnaxOcyku4EwLYbGxHvNq1c",
+          "id": "Ugz4wyO7wx0-14Lwa0N4AaABAg",
+          "snippet": {
+            "channelId": "UCKYo2O51qShWtfcIG0nE1EA",
+            "videoId": "lTuKbERQMIE",
+            "textDisplay": "Where can I find the full interview",
+            "textOriginal": "Where can I find the full interview",
+            "authorDisplayName": "@charitychanda1550",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_n3m7xeWn5ptA_zwpmU81y3O6-jbv8WvjnnpyQKbi9YeNOmEZNThwjQW3EwN3-DVI6pDA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@charitychanda1550",
+            "authorChannelId": {
+              "value": "UCKKOsDzeSxGzdjoiFvAgseQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 14,
+            "publishedAt": "2022-03-04T09:47:32Z",
+            "updatedAt": "2022-03-04T09:47:32Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      },
+      "replies": {
+        "comments": [
+          {
+            "kind": "youtube#comment",
+            "etag": "g4Yb855bndUaZiaXlvUp5O4YqG0",
+            "id": "Ugz4wyO7wx0-14Lwa0N4AaABAg.9Z8r_gXXTHrAWYTLuVwzI-",
+            "snippet": {
+              "channelId": "UCKYo2O51qShWtfcIG0nE1EA",
+              "videoId": "lTuKbERQMIE",
+              "textDisplay": "Prince Jackson: Haunted Hayvenhurst - Paranormalish podcast on iHeart",
+              "textOriginal": "Prince Jackson: Haunted Hayvenhurst - Paranormalish podcast on iHeart",
+              "parentId": "Ugz4wyO7wx0-14Lwa0N4AaABAg",
+              "authorDisplayName": "@Tulip-Serperior",
+              "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kZuilMfxj5PImZM1A3I8BnU3xb8QbnaemgnBUQDMYq2DP9oL_IKvimuDh7U2oAw-yNMA=s48-c-k-c0x00ffffff-no-rj",
+              "authorChannelUrl": "http://www.youtube.com/@Tulip-Serperior",
+              "authorChannelId": {
+                "value": "UCgJJFBHEI5H0QigJCcfXmBw"
+              },
+              "canRate": true,
+              "viewerRating": "none",
+              "likeCount": 1,
+              "publishedAt": "2026-05-08T12:22:22Z",
+              "updatedAt": "2026-05-08T12:22:22Z"
+            }
+          },
+          {
+            "kind": "youtube#comment",
+            "etag": "i6Q_bz8GyuZPWTs9CIdgHFq3uCo",
+            "id": "Ugz4wyO7wx0-14Lwa0N4AaABAg.9Z8r_gXXTHrAX7rhXIIE1o",
+            "snippet": {
+              "channelId": "UCKYo2O51qShWtfcIG0nE1EA",
+              "videoId": "lTuKbERQMIE",
+              "textDisplay": "\u200b@Tulip-Serperiorthank you",
+              "textOriginal": "\u200b@Tulip-Serperiorthank you",
+              "parentId": "Ugz4wyO7wx0-14Lwa0N4AaABAg",
+              "authorDisplayName": "@anuradhabanerjee5748",
+              "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mvk2sam-U72tDPug4J4FAgEMBb4IKoO7bkpNTNLaCoGhk8=s48-c-k-c0x00ffffff-no-rj",
+              "authorChannelUrl": "http://www.youtube.com/@anuradhabanerjee5748",
+              "authorChannelId": {
+                "value": "UCvss71VgrWR34zFBG4a8QxQ"
+              },
+              "canRate": true,
+              "viewerRating": "none",
+              "likeCount": 1,
+              "publishedAt": "2026-05-23T00:55:48Z",
+              "updatedAt": "2026-05-23T00:55:48Z"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
+

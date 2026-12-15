@@ -1,0 +1,46 @@
+{
+  "kind": "youtube#playlistItemListResponse",
+  "etag": "5LPlJJZlk2hpCGx01KLE-q3C1MQ",
+  "items": [
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "KV5oGX5pKeqD0oOAnouwkyqRQeY",
+      "id": "VVVZSklsN043OFlxWDZITHFMekx1UDRBLlZuLU9yci1OYmkw",
+      "contentDetails": {
+        "videoId": "Vn-Orr-Nbi0",
+        "videoPublishedAt": "2026-12-13T17:29:03Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "XyFBzOrftFF3pr313LXnxe1MKeY",
+      "id": "VVVZSklsN043OFlxWDZITHFMekx1UDRBLndrOThhX3gwdFNr",
+      "contentDetails": {
+        "videoId": "wk98a_x0tSk",
+        "videoPublishedAt": "2026-12-07T18:30:34Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "QTxMeFbKE6GdnbCsFu4O66BZ7gM",
+      "id": "VVVZSklsN043OFlxWDZITHFMekx1UDRBLjhTRDFCckhJRm9F",
+      "contentDetails": {
+        "videoId": "8SD1BrHIFoE",
+        "videoPublishedAt": "2026-11-28T17:25:15Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "7LA9D9K2Areuv_oGslCYmPY8dMg",
+      "id": "VVVZSklsN043OFlxWDZITHFMekx1UDRBLjktX2t6XzlDRHBF",
+      "contentDetails": {
+        "videoId": "9-_kz_9CDpE",
+        "videoPublishedAt": "2026-11-23T18:32:07Z"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 4,
+    "resultsPerPage": 50
+  }
+}

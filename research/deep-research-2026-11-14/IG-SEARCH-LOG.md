@@ -1729,3 +1729,83 @@ Source files: research/aw-theory-book-2026-12-05/notes/IG-LOG.md, redo/IG-SPEED-
 | 9 Dec | aw mj-family P1 books phase 2 | kw "paris jackson toys books" | No results | - |
 | 9 Dec | aw mj-family P1 books phase 2 | kw "paris jackson spoiled" | No results | - |
 | 9 Dec | aw mj-family P1 books phase 2 | kw "michael jackson books" | 24 tiles | DUoSGeBDxI8 (@_.billie.jean.babe._, 2026-02-11): 62.7k likes / 463 / 1,885 / 11.1k (books rule) |
+| 14 Dec | aw-doom14 (Doomsday pick) | kw "robert downey jr kai cenat" | 24 tiles | Dg3S0BaSfDX (@pubity, 12 Dec): 329k likes / 1,891 / 4,833 / 30.3k (RDJ ends Kai's stream; top comment "He hacked your system using Jarvis" 35,538) · Dg5soahzYB1 (@houseofhighlights, 13 Dec): 122k / 1,257 / 2,483 / 9,196 ("Doomsday cast was shook") · Dg3y0uERI-v (@thereelzero, 12 Dec): 87k / 2,313 / 2,608 / 40.5k ("the cast really didn't deserve this weird ass meet"; top comment "nobody was expecting him to curse" 22,774) |
+| 14 Dec | aw-doom14 | kw "anthony mackie chris evans shield" | No results | - |
+| 14 Dec | aw-doom14 | kw "chris evans anthony mackie" | 24 tiles | top tile = Dg3y0uERI-v (Kai backlash, above); C-v9YU_tLHs (@us_dripstudio, 16 Aug 2024): 3.9m likes / 3,115 / 513 / 8,940, Mackie + Evans, beat not verified (video not watched) |
+| 14 Dec | aw-mj14 (MJ pick) | p/DWzghMkj7vP (@_.billie.jean.babe._, 7 Apr 2026) | 1 post | Prince's Ireland paranormal story (2021 radio/podcast studio clip, 57 s, letterboxed + burned captions): 12.4k likes / 343 / 503 / 3,092; top comments "Mike was like 'I'm out'" 1,410 · "MJ said 'When I run, you run!'" 1,327 · "Come on, tell us what he saw" 180; caption names no source show |
+| 14 Dec | aw-doom14 | post check C-v9YU_tLHs (@us_dripstudio) | 1 post | now 4M likes / 3,115 comments; caption is hashtags only; comments ("Cinderella", "Weird question!", "let me borrow $20") show it is press-junket banter, NOT the shield story. So no Instagram proof for the Mackie shield story found |
+| 14 Dec | aw-mj14 (MJ pick) | kw "prince jackson paranormal" | 24 tiles | top tile = DWzghMkj7vP (above); DZkOe5tOm2S (@yasmin..., same 2021 studio clip, text "remember that michael ran away and left ... in an irish forest because he saw a ghost", not opened); DbTq_VRyW5G (@filmfamilyclips, 28 Jul 2026, Prince + Bigi on "Film Family", Men in Black): 14k / 262 / 415 / 931, not paranormal; DfFE8n4SGCz (@filmfamilyclips, 29 Oct 2026, Prince + Taj, horror movies): 933 / 22 / 32 / 20; no clean HD original of the 2021 Paranormalish clip found |
+| 14 Dec | aw-mj14 (MJ pick) | kw "jojo wright prince jackson" | 24 tiles | KIIS FM posts of the 2026 sitting and the film premiere; no 2021 Paranormalish studio clip in the grid (posts not opened) |
+| 14 Dec | aw-dog14 | reel/Dg21uBcxY9d (@dorka_bel, verified, 343k followers; Affan's link) | 1 reel | "I love her so much, she's my soul dog 💔" (Dorka's last Pup Cup, 177.5 s): 465K likes / 23.6K comments / 21.9K reposts / 59.8K shares; 3.5m views on the reels tab |
+| 14 Dec | aw-dog14 | @dorka_bel reels tab | profile grid | bio "Dorka 12/11/2026 💔 \| Retired Bomb Sniffing Dog X2"; views per tile read (3.5m on the last-day reel) |
+| 14 Dec | aw-dog14 | p/Dg5FfwEtL5l (@dorka_bel, 13 Dec) | 1 reel | "I can't believe she's really gone 💔" montage, 47.1 s: 339k views in ~22 h |
+| 14 Dec | aw-dog14 | kw "last pup cup" | grid | top tile = Dg21uBcxY9d (his reel) |
+| 14 Dec | aw-dog14 | kw "my dog's last day" | 24 tiles | a whole genre; opened DfDyoJWSMTm (below) |
+| 14 Dec | aw-dog14 | p/DfDyoJWSMTm (@michael4314734, 29 Oct 2026) | 1 reel | man crying in the car on his dog's last day: 66.6k likes / 303 / 1,060 reposts / 10.3k shares |
+| 14 Dec | aw-dog14 | p/C624PMiy7Je (doggu_paw repost) | 1 post | 347 likes (weak) |
+| 14 Dec | aw-dog14 | p/DSiAPmoATi7 · p/DgqSDq2ADtZ | 2 posts | DSiAPmoATi7 irrelevant (Starbucks); DgqSDq2ADtZ = his funny "She was just having fun" (1m views), not the beat |
+| 14 Dec ~13:25 UTC | aw-dog14 | kw "military dog last day" · kw "retired military dog" | No results (both) | stopped IG loads after these two; no block page seen, no BLOCKED flag written |
+| 14 Dec | aw-hp14 (HP pick: Isaacs x Felton father-son) | kw "jason isaacs tom felton" | No results | - |
+| 14 Dec | aw-hp14 | kw "tom felton jason isaacs" | 24 tiles | DLditdCBGZ2 (@funko, 28 Jun 2025, Felton surprises Isaacs on the Fundays stage): 30.1k / 159 / 39 / 3,359 · DO6iSHyDKnZ (@therealjasonisaacs, 22 Sep 2025, "my boy" birthday post): 178k / 808 / 1,443 · DfA4PRKy9cD (@spillnow, 27 Oct 2026): 14k / 10 / 392 / 460 |
+| 14 Dec | aw-hp14 | kw "jason isaacs dad" | No results | - |
+| 14 Dec | aw-hp14 | kw "lucius malfoy draco" | 24 tiles | DYLlBxODjz8 (@meawwofficial, 11 May 2026, Isaacs meets new Draco Lox Pratt at BAFTA TV): 24.1k / 307 / 1,240 / 7,468 |
+| 14 Dec | aw-hp14 | kw "jason isaacs cane" | No results | - |
+| 14 Dec | aw-hp14 | kw "lucius malfoy cane" | 24 tiles | top tile DbyXeb1oHne = prop replica, 5,517 likes (not the beat) |
+| 14 Dec | aw-hp14 | kw "tom felton jason isaacs broadway" | No results | - |
+| 14 Dec | aw-hp14 | kw "tom felton cursed child" | 24 tiles | DQ8B1XwDB34 (@cursedchildus, 12 Nov 2025, Felton's first Broadway entrance): 1.7m / 10.8k / 52k / 331k · DbuYPiezti2 (@gardenofarden, 7 Aug 2026, fan reel): 345k / 292 / 14.5k / 13.9k |
+| 14 Dec | aw-hp14 | p/DTtmkdUkat0 re-read | 1 post | = the Return to Hogwarts CANE story (Isaacs, "Yes, Father"): 512k / 633 / 6,205 / 24.5k (20 Jan 2026) |
+| 14 Dec ~14:50 UTC | aw-dog14 | @dorka_bel reels tab (re-check) | profile grid | 2 new reels since 13 Dec: Dg7fePUOgml 11.4k, Dg5hTC2hYoD 149k; bio still "Dorka 12/11/2026 💔" |
+| 14 Dec ~14:52 UTC | aw-dog14 | reel/Dg5hTC2hYoD (@dorka_bel, 13 Dec) | 1 reel | "She sure loves her pupcups 🐶", 9.4 s, music: 5,895 likes / 85 / 51 / 36 |
+| 14 Dec ~14:54 UTC | aw-dog14 | reel/Dg7fePUOgml (@dorka_bel, 14 Dec 12:50 UTC) | 1 reel | "The eyes 🥹🐶", 30.8 s, original audio: 1,925 likes / 65 / 17; no mention of her death in the caption |
+| 2026-12-14 | aw-hp14 (props) | jason isaacs daily prophet | 0 |
+| 2026-12-14 | aw-hp14 (props) | harry potter actors stole props | 0 |
+| 2026-12-14 | aw-hp14 (props) | harry potter props stolen | 24, grid not read (video tiles have no alt) |
+| 2026-12-14 | aw-hp14 (props) | jason isaacs puppy interview | 0 |
+| 14 Dec 17:46 PKT | aw-speed14 (Speed told story) | reel/Dg21uBcxY9d (@dorka_bel, Affan's format link) | 1 reel | 465K likes / 59.8K shares (format reference only; same reel as the aw-dog14 row) |
+| 14 Dec 17:53 PKT | aw-speed14 | kw "ishowspeed spanish teacher" | 24 tiles (no counts on grid) | DOY1fqvAJc8 (opened, below); others unopened: DgzhNjDBFUl, DgwufQuODt0, DgjzDcaBsPl, Dg0JkAXNFEp, Dg1c0yYSoeV, Dft89l7tbP-, DgpGhobSCVl |
+| 14 Dec 17:54 PKT | aw-speed14 | p/DOY1fqvAJc8 (@streamcreamtv, 9 Sep 2025) | 1 reel | Speed meets his Spanish teacher who "used to write him up": 1,844 likes / 15 / 30 / 44 |
+| 14 Dec 17:55 PKT | aw-speed14 | kw "ishowspeed old high school teacher" | No results ("We couldn't find anything"; wording refusal, signed in, the grid above loaded 1 min earlier) | - |
+| 14 Dec 18:08 PKT | aw-speed14 | kw "ishowspeed no friends school" | 24 tiles | DIdj6q8sfYX (opened, below); text tiles "Speed before his fame ... sat down at random tables to make friends because he had none" and "Old footage ... sitting alone in class ... resurfaced (2019)" |
+| 14 Dec 18:08 PKT | aw-speed14 | p/DIdj6q8sfYX (@ishowspeed_fangang, 15 Apr 2025) | 1 reel | "Speed in high school": 84.3k likes / 470 / 150 / 600; comment "Ishowspeed had no freinds now everyone wants to be his freinds til this day" |
+| 14 Dec ~19:45 PKT | aw-doom14 (re-run after Affan's re-login, hub ask) | kw "anthony mackie chris evans shield" · "anthony mackie captain america shield evans" · "anthony mackie shield" | No results ×3 (logged in, no login wall) | control kw "chris evans anthony mackie" returned 24 tiles, so the empties are real |
+| 14 Dec | aw-doom14 | post B4dtHMNAyRj (@fallontonight, 4 Nov 2019, video) | 1 post | "Chris Evans accidentally spoiled the ending of #AvengersEndgame for Anthony Mackie": 74.5k likes / 609 comments / 6 (og: 75K likes). THE SHIELD STORY, Evans's Fallon telling (our rows 2, 3, 6 source), first-party |
+| 14 Dec | aw-doom14 | post DF9d5WHqrRg (@entertainmenttonight, 11 Feb 2025, video) | 1 post | "Anthony Mackie reveals he didn't know that Chris Evans is not returning to the MCU": 7,095 / 24 / 2 / 298. Related, not the shield story |
+| 14 Dec | aw-doom14 | post ButeMY_FKYI (@chrisevansfan38, 7 Mar 2019) | 1 post | Disney-princess junket banter, 9,011 / 68 / 16. Not the story |
+| 14 Dec 19:47 PKT | aw-mj14 (round 3, 10-15 MJ family stories) | kw "michael jackson candy machine" | No results ("We couldn't find anything"; signed in) | - |
+| 14 Dec 19:48 PKT | aw-mj14 | kw "jaafar jackson candy" | 24 tiles (no alts, no counts) | CzFb39vLARf, DbEOXLhyKM_ (logged 9 Dec: 248 likes), DfNRQaux2Sw, Dd6_XztS5yt, Dc-vXmUgxgX, DbFGRQCMt97, DgS47KRoS3s, DchTIJshEOg, DbHtJftxy2N, DbDrIvGOnDn (opened), DbOzxiVmLh-, DbDNN14RuJx |
+| 14 Dec 19:50 PKT | aw-mj14 | p/DbDrIvGOnDn | refused: tab group gone before load (no page load) | - |
+| 14 Dec 19:52 PKT | aw-mj14 | p/DbDrIvGOnDn (@falandodemaico, BR fan page, 21 Jul 2026) | 1 reel | Jaafar's Kimmel favourite memory of his uncle (candy machine): **59.3k likes / 572 / 2,629 reposts / 3,195 shares** |
+| 2026-12-14 | aw-hp14 (props, signed in) | jason isaacs daily prophet | 0 |
+| 2026-12-14 | aw-hp14 (props, signed in) | harry potter actors stole props | 0 |
+| 2026-12-14 | aw-hp14 (props, signed in) | jason isaacs puppy interview | 0 |
+| 2026-12-14 | aw-hp14 (props) | alan rickman gold coins | 0 |
+| 2026-12-14 | aw-hp14 (props) | jason isaacs props | 0 |
+| 2026-12-14 | aw-hp14 (props) | jason isaacs harry potter | 24, 1 opened, off-beat |
+| 2026-12-14 | aw-hp14 (props) | harry potter props stolen (signed in) | ~45 read by screenshot; 4 on-beat opened: Collider Radcliffe 34.4k, Rupert JP 5,651, Lucius/Dobby 3,891, Felton quote card 127; no Isaacs prophet story |
+| 14 Dec 19:53 PKT | aw-mj14 | kw "prince jackson mike tyson" | 24 tiles (no alts) | Cwgs_nkoU62 (opened), CwiLbM6IhPt, CwkwU_Dp9Cg, DJzruhOS_b1, DgfSjLLupgT, CtNbt2ssKvk, C-PCviANLSn, DcjqsdKIeJU |
+| 14 Dec 19:55 PKT | aw-mj14 | p/Cwgs_nkoU62 (@hotboxinpodcast, 29 Aug 2023) | 1 reel | official promo "Mike doesn't want to be normal" (NOT the pigeons line): 10.9k likes / 156 / 6 / 21 |
+| 14 Dec 19:56 PKT | aw-mj14 | kw "prince jackson bubbles" | 24 tiles (no alts) | DgD6dkHq3-7 (opened), DX2LWJbFOXO, DW8XETGjZZG, DfFnzSDxL7N, DZc0zpRtHY-, De8ZjxMubie, DdXQWFMzZL9, DXokZKuDWFq, DguAbDJnWwr |
+| 14 Dec 19:57 PKT | aw-mj14 | p/DgD6dkHq3-7 (@michaeljackson.memories, 22 Nov 2026) | 1 post | "Bubbles and Prince, Michael is watching over them": 244 likes / 2 / 16 / 32 (small) |
+| 14 Dec 20:30 PKT | aw-dog14 | kw "military dog last day" · kw "retired military dog" (re-run after Affan's logout) | No results ×2 | same as 13:25 UTC: not the logout |
+| 14 Dec 20:32 PKT | aw-dog14 | kw "last pup cup" | 24 tiles (no alts) | contains Dg44UGwSvDT, Dg5hTC2hYoD (his) |
+| 14 Dec 20:33 PKT | aw-dog14 | kw "dorka bomb dog" | No results | |
+| 14 Dec 20:34 PKT | aw-dog14 | dorka_bel/tagged | 8 posts | @barked CpF1eyspgfh + Cq2t56SpGFG re-posts, @dogsofinstagram C02mBr-MjsH, photographers; no The Dodo post |
+| 14 Dec 20:35 PKT | aw-dog14 | reel/CpF1eyspgfh (@barked, 25 Feb 2023) | 1 reel, 26 s | "How to entertain your retired bomb sniffing dog 📹 @dorka_bel": 130k likes / 511 comments |
+| 14 Dec 20:36 PKT | aw-dog14 | kw "retired bomb sniffing dog" | 24 tiles | mostly his own posts (pupcup, "turns 11 today", new dog park) |
+| 14 Dec 20:37 PKT | aw-dog14 | p/Dg44UGwSvDT (@thegermanshepherdday, 13 Dec 2026) | 1 reel, 177 s | re-post of the whole last-day video: 34 likes / 10 comments |
+| 14 Dec 20:38 PKT | aw-dog14 | kw "dorka" | 24 tiles | his own posts (airport, Monte, bed) |
+| 14 Dec 20:39 PKT | aw-dog14 | kw "bomb detection dog misses her job" (The Dodo title) | No results | The Dodo's IG post not found |
+| 14 Dec 20:40 PKT | aw-dog14 | kw "nobody else wanted her" | 24 tiles | all unrelated (AI dramas, other dogs); nothing on Dorka |
+| 14 Dec 20:41 PKT | aw-dog14 | dorka_bel/reels (80 loaded) | play counts | top: DdrQQXMBQOO 11.5m, DdZr48bBOSF 4.2m, Dg21uBcxY9d 3.5m, DfDevZFsd4r 2.5m, Df_E9YDJhZ_ 1.6m, DcbjYgOtNkT 1.5m |
+| 14 Dec 20:42 PKT | aw-dog14 | reel/DdrQQXMBQOO · DdZr48bBOSF · DfDevZFsd4r | 3 reels | "Do I get a third dog??" 585k likes (24 Sep); "2 years since my second bomb sniffing dog" 342k likes (17 Sep); "make this harder for them" 103k likes (29 Oct) |
+| 14 Dec 19:59 PKT | aw-mj14 | kw "paris jackson zane lowe" | 24 tiles (no alts) | DcwB9dwCe-_, Dctl7inKiMD, DcoNbmfhZyB, DcvmUk3IFkF, Dd9xcTbBfaS, Dcz0hpmxKv8, Dd7FMhuBInK, DcwHfregoPv, DcxAGqtIEwB, DcywEJAkx1K (none opened) |
+| 14 Dec 19:59 PKT | aw-mj14 | kw "michael jackson i love you paris" | 24 tiles (no alts) | DcyPfGQDYQX (opened), Dcvt7hUMaDy, DOwWGVKD5CB, Deh7_JWB7qy, DNDvISxsdW4, C-VW0hVyjgF, DeF-snCBk9T, Dcn1JvBuCSk, DcywEJAkx1K |
+| 14 Dec 20:00 PKT | aw-mj14 | p/DcyPfGQDYQX (@newsplustoday2, 2 Sep 2026) | 1 reel | Paris (Zane Lowe): the home-video "I love you, Paris. I love you, Bears." story: 995 likes / 12 / 32 / 92 (small) |
+| 14 Dec 20:01 PKT | aw-mj14 | kw "michael jackson disneyland disguise" | No results (wording refusal; signed in) | - |
+| 14 Dec 20:02 PKT | aw-mj14 | kw "michael jackson disguise" | 24 tiles (no alts) | C9iFlkAKArE (opened), DYNKYJLDelh, DgaKWweFJxU, CVaCuFLhMFZ, DgYuHM9g9m8, DX287kmlkEf, B0oFOxXl91W, DYPTtj1gdwu, DfKzppBkfmA |
+| 14 Dec 20:02 PKT | aw-mj14 | p/C9iFlkAKArE (@getyoazz, 17 Jul 2024) | 1 carousel | "michael jackson in disguise pt.4" photos: 166 likes / 4 / 2 (small) |
+| 14 Dec 20:03 PKT | aw-mj14 | kw "michael jackson toy store" | 24 tiles (no alts) | DKP4LyhyUP9 (opened), DZfJRtJEu84, DgVSjLKoQJU, Db_ZKdzxOhD, Bt_05q5jsOK, DEiUoGWqL9E, DZyFzJyT0Il, Dgj2ReWE3kG, DanlR4AHO0z, De7zjvXyAjt |
+| 14 Dec 20:04 PKT | aw-mj14 | p/DKP4LyhyUP9 (@merchmotel, 29 May 2025) | 1 post | the MICHAEL biopic turned a Burbank Kmart into a Toys R Us for filming (related, not Prince's telling): 8,538 likes / 242 / 4 |
+| 14 Dec 20:05 PKT | aw-mj14 | kw "marlon jackson michael disguise" | No results (wording refusal; signed in) | - |
+| 14 Dec 20:06 PKT | aw-mj14 | kw "marlon jackson memorial speech" | No results (wording refusal) | - |
+| 14 Dec 20:07 PKT | aw-mj14 | kw "janet jackson homeless" | No results (wording refusal; signed in). Tab closed; 17 IG loads this round. | - |

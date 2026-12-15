@@ -1620,3 +1620,63 @@ Always check the EDL bash can actually see before re-splicing.
 - **Git Bash: `$(cat args.txt)` splits paths with spaces ("Claude Projects").** Read argument lists with `mapfile -t ARGS < args.txt` and pass `"${ARGS[@]}"`.
 - **Replacing a clip that has a neighbour on the same track: set the new clip's in/out to the EXACT slot length.** The usual +0.25 s tail made the overwrite eat 0.25 s of the next V2 cover (the moon swap); the read-back verifier caught it.
 - **ABW12.prproj lives several "Adobe Premiere Pro Auto-Save" folders deep on E:** (his own choice, untouched). Read the live path from `state.js`, never guess it.
+- **Topaz chr-2 (Chronos) smears fast motion:** soft in-between frames from sharp sources; apo-8 (Apollo) holds them. Scan: `projects/mj-terrified-his-kids/full/softdips.py`.
+- **Topaz `tvai_fi` with `-frames:v` dies silently:** 184-byte file, exit 0. Write the whole output, trim after.
+- **ffmpeg `-ss` half a frame early into rawvideo duplicates the first frame** (reads one frame late).
+- **`qa.py`'s motion lip check is invalid on a head-locked plate.**
+- **The cut aligner can place a word before its joint** ("NO I MEAN" showed ~0.1 s early, on the previous shot): check caption starts against joints.
+
+## 2026-12-14 · mj-daughter-refused-moonwalk full edit (code build)
+- **Topaz apo-8 over a take that contains the SOURCE's own camera switch** makes 2 ghost frames + a flash of the other shot (jp3, 103.203 s). Scan each take for internal cuts before Topaz; clamp the plate before the switch.
+- **Call Her Daddy mp4 (`jR8-dzLECUE`) first audio packet carries a stray +1001-sample stamp** (pts 0.0227, dts 0). A `first_pts=0` decode reads a false 22.7 ms offset; the mezzanine is correct.
+- **ffmpeg `alimiter` delays by its attack time unless `latency=1`** (the mixes came out 4 ms late).
+
+## 2026-12-14 · mackie-thought-marvel-dropped-him raw cut (Premiere, ABW12)
+- ABW12 now holds an empty "Sequence 02", which the build used as its clone source; leave it alone unless Affan clears it.
+- A 1080x1920 mezzanine does not work with the template's Scale 177.78 + keyed Position: the build used the 1920x1080 source instead.
+- Marvel "The Return" `Fg0jyss_YnU` is still fading up at 49.2 s (full at 49.33, cut at 50.05): a hold placed there starts dark.
+- The IMDb pull `pWvraMdyzo4` has its picture ~0.11 s ahead of its sound; delay the picture 0.1 s. Fandango's pull is ~0.06 s ahead (left as is).
+
+## 2026-12-14 · dorka-last-pup-cup (ABW12, AW raw cut)
+- **A 29.97 source in a 60 fps sequence loses up to one sequence frame on `setInPoint`**: the in point is floored to the source frame,
+  then to the 1/60 grid (all five Dodo in points read back 21-29 ms early), so a clip that should start on a shot cut shows one frame
+  of the previous shot. 30 and 60 fps files read back exact. Plan the in as `floor(frame_time*60)/60` and pick the source frame whose
+  floored time is still inside the shot: `projects/dorka-last-pup-cup/analysis/plan_cut.py` `snap_src`.
+- **"Import Files" box stuck at 0 % again**, on the first large file of a window (148 MB H.264 + PCM .mov); the other four imported,
+  the script outran the bridge's 45 s and the sequence stayed empty. Importing that one file alone in its own call worked:
+  `projects/dorka-last-pup-cup/premiere/import_one.py` (cancels the box with a posted `WM_CLOSE` if it stays past 100 s).
+
+## 2026-12-14 · lucius-caught-stealing raw cut (Premiere, ABW12)
+- AP new-cast clip `j3VhApcnDVU`: the LARGER face is the wrong boy; the speaker is the LEFT one. Picture leads sound by ~1 frame there.
+- mj-daughter's `place.tmpl.js` has no V2 covers. `projects/lucius-caught-stealing/premiere/` merges covers (with Position keys) into it and into `verify_readback.py`: fork from that one when a raw cut needs cutaways.
+- `run_window.py --run-new` still reads `premiere/create_seq.jsx`, so a fork without that file fails.
+- Position keys set linear with `setInterpolationTypeAtKey(key, 0, 1)`; the read-back does not check interpolation.
+- A1 gain peak-capped leaves quiet rows (hook rows at −20.5 LUFS): normal for a raw cut, the audio polish fixes it.
+- The live ABW12 is opened from an Auto-Save copy: `E:\Premiere Pro Exports\` + six nested `Adobe Premiere Pro Auto-Save` folders + `ABW12.prproj` (his last save 14 Dec 06:31; auto-saves land one level deeper). Affan's file, never touched; told him once.
+
+## 2026-12-14 · dorka-last-pup-cup raw cut (Premiere, ABW12)
+- The first import hung and Premiere's "Import Files" box may have sat on Affan's screen for a couple of minutes (~19:36 PKT). Details in `projects/dorka-last-pup-cup/RUN.md`.
+
+## 2026-12-15 · speed-teacher-worst-student raw cut (Premiere, ABW12)
+- One gain per row leaves two-mic speakers far apart (Speed loud, the teacher quiet). Per-speaker gains need a short ramp placed in a pause: a gain step on unbroken sound jumped 6-11 dB, and per-piece LUFS did not show the jump. `place.tmpl.js` ignores `lkeys`.
+- Placement pads the source out point +0.25 s and then trims the end, so the read-back's out point reads long (dorka too). Check length as end minus start.
+- The placement nudge leaves V2 ends and the sequence end 0.1 ms past the frame line (dorka too).
+- `anchor.py` takes the biggest face, so on a two-person row it can test the listener instead of the speaker. Pass `label@x`.
+- WhisperX on a long slice invented row-13 words before a VOD jump, and the whole-timeline pass dropped words. Transcribe per row.
+
+## 2026-12-15 · yt-dlp flag false positive (mj-bubbles-estate)
+- A block check that greps for "confirm you" also matches yt-dlp's generic warning "Confirm you are on the latest version using yt-dlp -U", which every n-challenge failure prints. That wrote a false youtube.BLOCKED (05:46 PKT, the hub cleared it at 05:48). Match the bot page's own phrase, "Sign in to confirm you're not a bot", plus HTTP 429 / 403, never a loose "confirm".
+- The deno n-challenge solver still fails ("a.addOnDisposeCallback is not a function" → "Some formats may be missing"). The -F list still reached 1080p. Never change the yt-dlp or deno versions for it.
+- yt-dlp -F on L82hbSXEaKQ listed HLS 270 at 2620k against 1453k for DASH 137, but that is a peak figure: the decoded frames are identical (PSNR inf). Don't prefer 270 for its bitrate.
+
+## 2026-12-15 · mj-disguise-marlon raw cut (Premiere, ABW12)
+- **Sync trap:** `trim=start=X,setpts=PTS-STARTPTS` on a 23.976 (or 29.97) slice, then `fps=60`, moves the first KEPT frame (495.036, not 495.000) to 0, so the picture runs one source frame (~42 ms) AHEAD of the sound. Audio-only checks pass with the fault in. Correct form: `trim=start=X:end=Y,setpts=PTS-X/TB,fps=60:round=near:start_time=0`. Prove it with a frame-offset test against the source (match pictures at the same timestamps), never with audio alone. Trimming by frame AFTER `fps=60` (as mj-giraffe-money does) is safe. Any kit carrying the old line on a 23.976 or 29.97 source must check.
+- `ProjectItem.changeMediaPath` swapped a fixed mezzanine in under the lock. Clips, trims, keys and levels all read back unchanged, so this is the way to repair a placed raw cut's media.
+- WhisperX VAD skipped a faint off-mic interviewer entirely (faster-whisper with `vad_filter=False` heard them) and put a short word on the wrong side of a 2 s pause.
+- projects/mj-siblings-found-out/transcript/memorial_end.mov was pruned. Its +8000 s offset was proved by correlating the old word file's speech mask with the source audio.
+
+## 2026-12-15 · mj-giraffe-money raw cut (Premiere, ABW12)
+- KIIS Prince interview `6mbkmGadUsk` (E:\Bullshit Folder\Henry\Prince Jackson Opens Up_ ...mp4): its first audio packet has a stray pts of 0.0227 (dts 0). `aresample=48000:first_pts=0` puts the sound 22.7 ms LATE; `asetpts=N/SR/TB` before the atrim gives 0.0 ms. Every build that reads this file checks it (Toy Stores and Bubbles were told).
+- General rule: on any new mezzanine, compare the source's first audio packet pts with its dts (ffprobe -show_packets -select_streams a -read_intervals %+#1) before using `first_pts=0`. Toy Stores' KIIS mezz measured exactly 1090 samples (22.7 ms) late from it. Its picture was clean, because fps=60 runs over the whole stream BEFORE the trim. Repairing a placed cut takes moving both clip edges with the audio, not a bare changeMediaPath.
+- Checker: `projects/mj-bubbles-estate/analysis/av_check.py` measures a mezzanine against a sample-counted decode of the source (audio, 2 s windows) and checks sampled frames against the expected source frames. Bubbles' KIIS and Hotboxin files carry the same stray pts, but they measured 0.0 ms, because that chain trims by pts and never sets first_pts=0.
+- WhisperX drops a short word that starts on sample 0 ("Any" at a cut). Re-read with 0.5 s of silence in front before calling the word clipped.

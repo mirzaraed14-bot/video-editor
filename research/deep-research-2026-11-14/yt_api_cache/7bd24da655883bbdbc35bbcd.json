@@ -1,0 +1,77 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "jLUYe-KOpSpI30puBxqiQ2vLvUE",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "MoiQW8hLG6GthTuTLf3B8P8QK3U",
+      "id": "ytBEjIza5bU",
+      "snippet": {
+        "publishedAt": "2024-07-20T19:57:50Z",
+        "channelId": "UCNbxlPvO01gDY95F0fRm0xQ",
+        "title": "It’s true, I’m always happy to see my girl 🐶 #doglover #germanshepherd",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ytBEjIza5bU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ytBEjIza5bU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ytBEjIza5bU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ytBEjIza5bU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ytBEjIza5bU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Dorka and Monte",
+        "categoryId": "19",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "It’s true, I’m always happy to see my girl 🐶 #doglover #germanshepherd",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "duration": "PT9S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "regionRestriction": {
+          "blocked": [
+            "BY",
+            "RU"
+          ]
+        },
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1745413",
+        "likeCount": "72998",
+        "favoriteCount": "0",
+        "commentCount": "2296"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 1
+  }
+}

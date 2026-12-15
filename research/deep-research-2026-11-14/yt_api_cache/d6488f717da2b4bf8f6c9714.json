@@ -1,8 +1,35 @@
 {
   "kind": "youtube#playlistItemListResponse",
-  "etag": "M9XZwyF2rjVytQDJZ85hl-Xn79Q",
-  "nextPageToken": "EAAaHlBUOkNESWlFRFkyTWtKQ01rUkdNak0wUlRRM01FRQ",
+  "etag": "53b9AkP8VNPDeShQTxJ6ysLMB2g",
+  "nextPageToken": "EAAaHlBUOkNESWlFREl6TVRaRE5qaERORE0yUkRoR01qZw",
   "items": [
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "6zo6UIrUPlCorm-ewPlsSA_VfYg",
+      "id": "VVUwRmdLbURiM3pYWXpZSGhDODV0M2l3Llo4dlhFeHlzczdZ",
+      "contentDetails": {
+        "videoId": "Z8vXExyss7Y",
+        "videoPublishedAt": "2026-12-13T14:30:02Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "CebrU5DBYnmSyZBnjPS7ocAd2ZE",
+      "id": "VVUwRmdLbURiM3pYWXpZSGhDODV0M2l3LlllcGZsUC1TR29z",
+      "contentDetails": {
+        "videoId": "YepflP-SGos",
+        "videoPublishedAt": "2026-12-10T17:30:11Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "jLqFFpGWevHP3QHQ620kYTAGokU",
+      "id": "VVUwRmdLbURiM3pYWXpZSGhDODV0M2l3LlFMNS03bERienF3",
+      "contentDetails": {
+        "videoId": "QL5-7lDbzqw",
+        "videoPublishedAt": "2026-12-09T19:30:37Z"
+      }
+    },
     {
       "kind": "youtube#playlistItem",
       "etag": "W8tcthRIWATQscF7itpcfO4BQi0",
@@ -425,37 +452,10 @@
         "videoId": "2Uvvm4iYbX4",
         "videoPublishedAt": "2026-09-09T17:06:25Z"
       }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "Y1100GqUR0j5S_qApuz9kVT6Rwk",
-      "id": "VVUwRmdLbURiM3pYWXpZSGhDODV0M2l3LmxrNC1sWDhkZEQw",
-      "contentDetails": {
-        "videoId": "lk4-lX8ddD0",
-        "videoPublishedAt": "2026-09-07T14:30:28Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "D36tWUx0tBHcZFt1UPBx8k5nbas",
-      "id": "VVUwRmdLbURiM3pYWXpZSGhDODV0M2l3LnNDWGY1aDhfdERr",
-      "contentDetails": {
-        "videoId": "sCXf5h8_tDk",
-        "videoPublishedAt": "2026-09-06T20:00:14Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "AB5wN6rVthwJf6CCX78IcIYoG6c",
-      "id": "VVUwRmdLbURiM3pYWXpZSGhDODV0M2l3Lk9sc3RZMXhJTHVj",
-      "contentDetails": {
-        "videoId": "OlstY1xILuc",
-        "videoPublishedAt": "2026-09-05T14:30:01Z"
-      }
     }
   ],
   "pageInfo": {
-    "totalResults": 133,
+    "totalResults": 136,
     "resultsPerPage": 50
   }
 }

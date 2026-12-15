@@ -1,0 +1,1383 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "BCs5xABXgukUsodI-Sqb2WyWogw",
+  "nextPageToken": "Z2V0X3JhbmtlZF9zdHJlYW1zLS1DbzRDQ0lBRUZSZTMwVGdhZ3dJS19nRUkyRjhRZ0FRWUJ5THpBZE9ZdE56UVBaaS0xQk5XbEZMVjZJaG1venFDTGVFRzlRMURITW9NQmV5LVZjbDhYX0prcFhKRVVmanlYeldJelVLRmdSQUhORkdob2pRZ3Z0bURMMlJDeUZ0WGg3cFgyXzdDNXl5RHNUSUZCQ3JSbXplaUhQaEJ5dllPWjBVakVCaWRMX3VqSzQtUTIzc3JJM01oQXVJZFphV0xiYmlGRy1oU2ZrazM4M3YxS044UVk0aWtZZ3BmQ2tKWEhxLUplRk9zNDFDanJsWWZhMEgwWlBRaXZFVHdtVHZDTVlpdW5mVE5iUUZUQ3VlSEJub1daY0VlMmJpanA3T2QwdWZHU2hXSlBkU1VXN3MzOHNxMDFxLXhad3Y4WkVvNG9RMW5DMnhDeEFzU0Z0RG1HS29KUWloN1RmQUQyOEVuUllZVU5JdHhBQkFvRWdVSXV5QVlBQklGQ0ljZ0dBQVNCUWlKSUJnQUVnVUlpQ0FZQUJJRkNLZ2dHQUFTQlFqQUlCZ0FFZ1VJaGlBWUFCSUhDSVVnRUNnWUFWQUFXQUU=",
+  "pageInfo": {
+    "totalResults": 40,
+    "resultsPerPage": 40
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "TCMg83RK_O0oQ_O9-xFuyv9Mz4M",
+      "id": "UgwNElgpVrAldiK-myN4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "rBr4EKqincw4sWdczZOHXgFkb58",
+          "id": "UgwNElgpVrAldiK-myN4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "Doom used his powers to end the stream.",
+            "textOriginal": "Doom used his powers to end the stream.",
+            "authorDisplayName": "@atajanete",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/cgOpABcSRvHX-viZF-HmvPX_dIBsZyycYIKuUPduuh80tTq90C4tRNVQtK4XEPYvepOQKEPLPA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@atajanete",
+            "authorChannelId": {
+              "value": "UCp9b3MEMyEtDVqQgSq9Zklg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 891,
+            "publishedAt": "2026-12-13T13:57:41Z",
+            "updatedAt": "2026-12-13T13:57:41Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 10,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "0xo_QVZBKNmFnaOkMcKKvs3HyQ0",
+      "id": "UgysRX392Vf23L107PB4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "lxydXedkn26umZkPWxJjatIXb_g",
+          "id": "UgysRX392Vf23L107PB4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "How RDJ was movin",
+            "textOriginal": "How RDJ was movin",
+            "authorDisplayName": "@DivineKevv",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/5vxrA7dGnImQQPvXw3Bha3rfjI9zW6P_Wq3-iAZSAKY4nN44eqDYmox_kTDRamVwaVEJ6GB_CQg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@DivineKevv",
+            "authorChannelId": {
+              "value": "UCV4coShS8bSxHB6CtOuTuIQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1561,
+            "publishedAt": "2026-12-13T08:39:22Z",
+            "updatedAt": "2026-12-13T08:39:22Z",
+            "imageUrl": "https://i.ytimg.com/c_exp/UgysRX392Vf23L107PB4AaABAg/IMGJ4LB2tUgpU_webp_animated_original_aspect_ratio.webp?sqp=CM-M_9gGGOCoAQ==&rs=AOn4CLDYZ5Sj6DWNzCiee1U7RvgR_hkeSw"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 15,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "CC-cM9jk_R6ZzFjX2auC4giAG_k",
+      "id": "Ugx-NG5t9tq17Gjsq3h4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "rua1J7_qc1FuJoYXqt7y4OhruMk",
+          "id": "Ugx-NG5t9tq17Gjsq3h4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "He took Kai for Doomsday.",
+            "textOriginal": "He took Kai for Doomsday.",
+            "authorDisplayName": "@deniz_qz",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/AcPJP9doV0HOiaxJQuagDSjCrdxM9lDvxth4J2REmtcUFezd-Bx749j1zWxo8THuUdcs7oMmMQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@deniz_qz",
+            "authorChannelId": {
+              "value": "UCTs0Ibi_RKAyYj8eBIwbHBg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 407,
+            "publishedAt": "2026-12-13T08:30:46Z",
+            "updatedAt": "2026-12-13T08:30:46Z",
+            "imageUrl": "https://i.ytimg.com/c_exp/Ugx-NG5t9tq17Gjsq3h4AaABAg/IMFFq3KrADj0M_webp_animated_original_aspect_ratio.webp?sqp=CKul_9gGGOCoAQ==&rs=AOn4CLCU_iS1P-dPP9IyV-zqChgrRN5RjA"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 3,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "newJt8zoZ5oK4iKQSYeDwZxJJuQ",
+      "id": "UgwRXvk-BsNP4COxTtt4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "wP6wyGnGBIb0mMgPx-QDyNO_zjw",
+          "id": "UgwRXvk-BsNP4COxTtt4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "I thought he was ganna go live again",
+            "textOriginal": "I thought he was ganna go live again",
+            "authorDisplayName": "@AadilLegrange-h7k",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/JmbCvGDMsBfyB4sog3N9hjBv_GVFOSnOEPWTniKMk5oEqQOIBZkxDgjgMkioZhS4RXyV2AvXFg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@AadilLegrange-h7k",
+            "authorChannelId": {
+              "value": "UC5BVhXnBh_IN6l71wIvWbiw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 265,
+            "publishedAt": "2026-12-13T08:31:38Z",
+            "updatedAt": "2026-12-13T08:31:38Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 8,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "JyqXXVGQ-Pw2XnSV631oaPDMigg",
+      "id": "Ugyt4AXgFYlyqeVfDb14AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "kYJCd1bWhlwA3K-BDuiNFB2GBPI",
+          "id": "Ugyt4AXgFYlyqeVfDb14AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "'I'm here to collect you'.  -victor von doom",
+            "textOriginal": "'I'm here to collect you'.  -victor von doom",
+            "authorDisplayName": "@omidkaveh-u2l",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/hWqocvg01A_uDFdb3Sp8NiNI-530dd4jjZrr3IRDC_10bwXoaSWoD8sVoS_LdS9NKEVKvUbVzA=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@omidkaveh-u2l",
+            "authorChannelId": {
+              "value": "UCT_eLL95S_7jPy3AqYmP_GA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 94,
+            "publishedAt": "2026-12-13T08:57:36Z",
+            "updatedAt": "2026-12-13T08:57:36Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "xf1Aaa_VsdcsJ6d5JR_-4hhSbE8",
+      "id": "UgyWsV6S1yPZL1COT4x4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "E6xQjL2yk7UyfA2RMqL8sXUAesE",
+          "id": "UgyWsV6S1yPZL1COT4x4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "Stream almost ended in 17 seconds😭😂",
+            "textOriginal": "Stream almost ended in 17 seconds😭😂",
+            "authorDisplayName": "@Famouslyreal",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/le-eeqBBTRg9tZhzxGlDFJFeSrL67YY8IcMYlEeSlU_C81CSVDiKkdv6CGLd2XOF2BCXYmjSwQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Famouslyreal",
+            "authorChannelId": {
+              "value": "UCn860IebElbqHI1R8WnHQEw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 114,
+            "publishedAt": "2026-12-13T08:36:39Z",
+            "updatedAt": "2026-12-13T08:36:39Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 11,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "R80Tjl4q7dvKGdAI8t8Bu4uTdT8",
+      "id": "UgxCTD1lSeZFEZAH36F4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "5oYbLyHjg7_uSMypBXG3xJdZ804",
+          "id": "UgxCTD1lSeZFEZAH36F4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "How RDJ was moving",
+            "textOriginal": "How RDJ was moving",
+            "authorDisplayName": "@DivineKevv",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/5vxrA7dGnImQQPvXw3Bha3rfjI9zW6P_Wq3-iAZSAKY4nN44eqDYmox_kTDRamVwaVEJ6GB_CQg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@DivineKevv",
+            "authorChannelId": {
+              "value": "UCV4coShS8bSxHB6CtOuTuIQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 73,
+            "publishedAt": "2026-12-13T09:21:51Z",
+            "updatedAt": "2026-12-13T09:21:51Z",
+            "imageUrl": "https://i.ytimg.com/c_exp/UgxCTD1lSeZFEZAH36F4AaABAg/IMMHh6Vesy9bE_webp_animated_original_aspect_ratio.webp?sqp=CKjI_9gGGOCoAQ==&rs=AOn4CLBByBc4xO4qJvN0KXAM4v_ZM1VDWw"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Vbx0fNKaf9j1rohRxe5WWl3NmLo",
+      "id": "UgyFiykjhatO6SitWZ14AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "2XrRbVxhLtKdtnpUgENlRJBRWmE",
+          "id": "UgyFiykjhatO6SitWZ14AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "How RDJ felt ending his stream",
+            "textOriginal": "How RDJ felt ending his stream",
+            "authorDisplayName": "@DivineKevv",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/5vxrA7dGnImQQPvXw3Bha3rfjI9zW6P_Wq3-iAZSAKY4nN44eqDYmox_kTDRamVwaVEJ6GB_CQg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@DivineKevv",
+            "authorChannelId": {
+              "value": "UCV4coShS8bSxHB6CtOuTuIQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 85,
+            "publishedAt": "2026-12-13T08:41:27Z",
+            "updatedAt": "2026-12-13T08:41:27Z",
+            "imageUrl": "https://i.ytimg.com/c_exp/UgyFiykjhatO6SitWZ14AaABAg/IMGEIONmrVPFk_webp_animated_original_aspect_ratio.webp?sqp=CLv-_tgGGOCoAQ==&rs=AOn4CLAEKl5XZg9kLpys-6YxBcES6D5rtw"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "aSBmqepfmwpGtLjr6_4pguSp-JA",
+      "id": "Ugxhk61AOMyMYUvuEa14AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "KWEYV2gAoYtukR24f5qBVKCpdoE",
+          "id": "Ugxhk61AOMyMYUvuEa14AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "Brotha doing anything for the clips 😂",
+            "textOriginal": "Brotha doing anything for the clips 😂",
+            "authorDisplayName": "@Probert277",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/e1VaC_BjIzBq2ENDX5NwJKrhy2S-gBhZp4mQHJ_EHlrGMfNN29N1yRW2CI-5Iay0RWN4bjhu=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Probert277",
+            "authorChannelId": {
+              "value": "UChiw-lfesNGs4hD0LnRmhFg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 110,
+            "publishedAt": "2026-12-13T08:29:12Z",
+            "updatedAt": "2026-12-13T08:29:12Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "20fi98XcOnnndkDgrTmzUXwqy4k",
+      "id": "UgyMwF6aiEOgRb_R-PZ4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "DjuQywv_GLcHQBGlTU1Wz7oziOs",
+          "id": "UgyMwF6aiEOgRb_R-PZ4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "4 year old me when my brother is in serious game😭",
+            "textOriginal": "4 year old me when my brother is in serious game😭",
+            "authorDisplayName": "@thestickman32",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/7WujIfQKAlrawF9RcXdKHToxyTUBErMbnFA4pmzM6zYCekBiTadTv4b7i3TP2S35nLg4P4pg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@thestickman32",
+            "authorChannelId": {
+              "value": "UCXDrktpWKtZvogE0k29amLA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 26,
+            "publishedAt": "2026-12-13T10:25:44Z",
+            "updatedAt": "2026-12-13T10:25:44Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "obOFQh4ZLKjHbxyRsBSU_Qwxeyo",
+      "id": "UgzJCidIxwwkuoK65p54AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "mJ3M3Jt3gHZiMARDBEFLaRKlhUQ",
+          "id": "UgzJCidIxwwkuoK65p54AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "His innocent look after clicking 😂",
+            "textOriginal": "His innocent look after clicking 😂",
+            "authorDisplayName": "@AlAmeen-s9j",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lE-2v4pt1Am5Vt4Pedf4xjFjaVCExlg_cJVl7OY2xcwvV1BhXRzUSHIHLwFa5dONFuTw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@AlAmeen-s9j",
+            "authorChannelId": {
+              "value": "UCyQShia_niVZM5Alo4wU4tw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 9,
+            "publishedAt": "2026-12-13T13:08:56Z",
+            "updatedAt": "2026-12-13T13:08:56Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Ok-Z9vLdGzM7jOD6HkDMHzVAw2E",
+      "id": "UgyOfUzg4iX4YNecmJF4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "jfh7fkrvMGOKIilyIBgfeP8wog4",
+          "id": "UgyOfUzg4iX4YNecmJF4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "Kai summoned everybody and RDJ doomed the stream..",
+            "textOriginal": "Kai summoned everybody and RDJ doomed the stream..",
+            "authorDisplayName": "@Ayan-w5y8k",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/WpDQ1qbeTBNxnctOyfOEsBC2327R7GiloJVBQQ4dOVXzxDV11E64_9bPDWCsYeK9ZD_JpSbHbLk=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Ayan-w5y8k",
+            "authorChannelId": {
+              "value": "UCfeuZWL_CfNoOKBy2ab1V4w"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 12,
+            "publishedAt": "2026-12-13T14:24:30Z",
+            "updatedAt": "2026-12-13T14:24:30Z",
+            "imageUrl": "https://i.ytimg.com/c_exp/UgyOfUzg4iX4YNecmJF4AaABAg/IMAWjpe5PHe1Y_webp_animated_original_aspect_ratio.webp?sqp=CJjB_9gGGOCoAQ==&rs=AOn4CLDCmHEy0J_x6yKK8eCRQkDQ7mbdBQ"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "WTiKk1QolcUH5OF3gzn2I9ViYts",
+      "id": "UgyFmm69VGJMnA8V6XV4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "L0jCuPOnRZhSKfACQKB6xu5H-H8",
+          "id": "UgyFmm69VGJMnA8V6XV4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "Are those people behind green screen?",
+            "textOriginal": "Are those people behind green screen?",
+            "authorDisplayName": "@d4r3r7",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/k76lxP_-D11tBzbzyDHBvx5Wuna6vNMjjZa_KykbsKQoLhQThKUzfjFugJbp85Lu9M9AbszG=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@d4r3r7",
+            "authorChannelId": {
+              "value": "UCDtontcG6EyX-MupwZg7-CQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 20,
+            "publishedAt": "2026-12-13T13:02:52Z",
+            "updatedAt": "2026-12-13T13:02:52Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 5,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "t0lO1blgRBECgd-EKNOs-4TQe9w",
+      "id": "UgyhOmCdQvJLeRfMty14AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "ciAYyy6JAi63meyudNx_peG4wt8",
+          "id": "UgyhOmCdQvJLeRfMty14AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "Doom used his powers and ended the stream 😭😭",
+            "textOriginal": "Doom used his powers and ended the stream 😭😭",
+            "authorDisplayName": "@syedafrazhusain",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/t4J1XnRt882mwapTVnyWY81D7acb4EBSV4M6mE8ZRNOwOwIW0bHes7BOWMCEIYF78ZSVuAuBdw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@syedafrazhusain",
+            "authorChannelId": {
+              "value": "UCLhWNgVnPU0YUOclq4R5tLg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 17,
+            "publishedAt": "2026-12-13T08:44:25Z",
+            "updatedAt": "2026-12-13T08:44:25Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "IjAxgS07qOnkyK0g-xB_lfUjJIo",
+      "id": "UgyUuobTRCgCCUAqjtB4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "4jzobNrLMWl3usibFPvHwnHH5MY",
+          "id": "UgyUuobTRCgCCUAqjtB4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "Dr Doom is about to go to China and collect IShowSpeed 😂",
+            "textOriginal": "Dr Doom is about to go to China and collect IShowSpeed 😂",
+            "authorDisplayName": "@lucadegabriele6394",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nfOk0qaUrbdB8dsHdnYkt0SeVfJBXQNugXrivNBXc=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@lucadegabriele6394",
+            "authorChannelId": {
+              "value": "UCtqTmCAnUvzLEVsCopiOm_Q"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 11,
+            "publishedAt": "2026-12-13T08:44:46Z",
+            "updatedAt": "2026-12-13T08:44:46Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "A7ngdPM_MLyDErAqHluC4LcyM_w",
+      "id": "Ugz1eOTPaC-_guC7M7J4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "tljX5z4do7Wf0GVxGOSixkOCgv0",
+          "id": "Ugz1eOTPaC-_guC7M7J4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "Kai cenat will return in doomsday.",
+            "textOriginal": "Kai cenat will return in doomsday.",
+            "authorDisplayName": "@SaadAhmad-cl5kv",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/J19XFIARdODX_rAvwP8E9b2yThGsbNz4nK8PWEJb0vEMZNZP8qwj91I6trqKH4XZ5vCtMnFjIHs=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@SaadAhmad-cl5kv",
+            "authorChannelId": {
+              "value": "UCE44Ytsq_JEaPn0fk1PndUg"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 5,
+            "publishedAt": "2026-12-13T09:17:52Z",
+            "updatedAt": "2026-12-13T09:17:52Z",
+            "imageUrl": "https://i.ytimg.com/c_exp/Ugz1eOTPaC-_guC7M7J4AaABAg/IMF3t-_5PNe3c_webp_animated_original_aspect_ratio.webp?sqp=CJyX_9gGGOCoAQ==&rs=AOn4CLBtdFQ3Xwx3zFW6mFY8Hz_GBAf2BA"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "Mp6XwsIPVUrNGkN-giW7Ke-sBJ0",
+      "id": "UgwYsmYXPl6Zae9g_mh4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "UrsNoQlTLiYf2BzhVqk5d2Bs2XI",
+          "id": "UgwYsmYXPl6Zae9g_mh4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "\"Aaaand cut. You guys can leave now.\"",
+            "textOriginal": "\"Aaaand cut. You guys can leave now.\"",
+            "authorDisplayName": "@txce1z",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/3JPCAQY7V9t07B0M4khSCMk1v12I0Xey5GD8o2p5M3tKD-UOejZZkiK27kIdbp8kITmDs4UoS7M=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@txce1z",
+            "authorChannelId": {
+              "value": "UCvqOM3gzxeKiYAfXzS0sF3A"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 5,
+            "publishedAt": "2026-12-13T11:54:33Z",
+            "updatedAt": "2026-12-13T11:54:33Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 1,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "jeNK02EUNQ-ay2o42lfVhVaFtwU",
+      "id": "UgzPFF9umlVkj0LGWcZ4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Xjo1MyXBEVzauDBT8d5YxcvT2pY",
+          "id": "UgzPFF9umlVkj0LGWcZ4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "Doom already found kais weakness ✌️✌️✌️",
+            "textOriginal": "Doom already found kais weakness ✌️✌️✌️",
+            "authorDisplayName": "@SpryValtry",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/53hkij1IhXDn_XUlj4pVBViM9Zv90g_jZo1wN8fTcRRtzhM3jf68a1myvu9x776KwRtFgx2H=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@SpryValtry",
+            "authorChannelId": {
+              "value": "UCGMChKz0Xv1X78gACNQweeA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 25,
+            "publishedAt": "2026-12-13T08:52:05Z",
+            "updatedAt": "2026-12-13T08:52:05Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "SmAsnrTksT3U1n8LAV5Qd84I4K4",
+      "id": "UgwSEJJaYskMOlFxU_l4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "SDB2IS-knrOhQ_kvyZfyq5c73W8",
+          "id": "UgwSEJJaYskMOlFxU_l4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "He gotten rdj in THIS ONE",
+            "textOriginal": "He gotten rdj in THIS ONE",
+            "authorDisplayName": "@overlord2003-x6l",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/NFIPxo1BBGIHIJyqp9FcPuoGXuyVaO_Duli--JoSEes0-S1lf8zDE1f6l5ceGxu9Rdce0Msd=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@overlord2003-x6l",
+            "authorChannelId": {
+              "value": "UC9fyKBsJ1Avx07B2B-hqS4Q"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 3,
+            "publishedAt": "2026-12-13T17:11:01Z",
+            "updatedAt": "2026-12-13T17:11:01Z",
+            "imageUrl": "https://i.ytimg.com/c_exp/UgwSEJJaYskMOlFxU_l4AaABAg/IMZmsGW86-Wy4_webp_animated_original_aspect_ratio.webp?sqp=COii_9gGGOCoAQ==&rs=AOn4CLAnrBGOmxUDSZYCbfLdPt9quqdvcA"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "apwjXVw-TVGuT4Rx50bo-o_pLqQ",
+      "id": "UgxGXt11bi1r6bH4Wzx4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "PCscXVNqFJz_aXbgB721aYbYu5Y",
+          "id": "UgxGXt11bi1r6bH4Wzx4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "Kai throwing his hand up like a traffic cop the second RDJ reached towards the setup had me crying, he was NOT letting that stream end like that",
+            "textOriginal": "Kai throwing his hand up like a traffic cop the second RDJ reached towards the setup had me crying, he was NOT letting that stream end like that",
+            "authorDisplayName": "@StreamerRushDailyUS",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_meLtS1C8gl1i7ctdw977aqXq65ZlRYz3nJcpNHxhajLNpRpb2AVHlBghoDuIef2xu6gQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@StreamerRushDailyUS",
+            "authorChannelId": {
+              "value": "UCYK8ouvbymWNi0BAlizg5dA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-14T02:14:27Z",
+            "updatedAt": "2026-12-14T02:14:27Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "8KewburQRIqTGmTtvkV-TOxVoAE",
+      "id": "Ugww_3a-ZxtnTLgPWFJ4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "2govuV6DleMLp51rMgXJ69NBlyc",
+          "id": "Ugww_3a-ZxtnTLgPWFJ4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "“Kai, I’m here to collect you”",
+            "textOriginal": "“Kai, I’m here to collect you”",
+            "authorDisplayName": "@JT_zola04",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/s4DMw9q8fJMUqrk_NVAjP-6bGJ7stnmnP6yYpv5fPlwVceZE2f4AmnNHXmK-xCyj_twb6vJ5bQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@JT_zola04",
+            "authorChannelId": {
+              "value": "UCGkee2QLCEWppZQ1CnZHO-Q"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-14T01:53:28Z",
+            "updatedAt": "2026-12-14T01:53:28Z",
+            "imageUrl": "https://i.ytimg.com/c_exp/Ugww_3a-ZxtnTLgPWFJ4AaABAg/IMagxJREDmiD4_webp_animated_original_aspect_ratio.webp?sqp=CKen_9gGGOCoAQ==&rs=AOn4CLASmQ51kW9w7bFAY31XS2wBlp24FA"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "q2izeeLC11oNW-kUS8xJoLfklR0",
+      "id": "UgxNgi1QPKmgxlrK7Fx4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "i9kMdvifUhqINfxQr1Kuo5fyCTY",
+          "id": "UgxNgi1QPKmgxlrK7Fx4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "This was pure honesty with zero ego, and I really felt that",
+            "textOriginal": "This was pure honesty with zero ego, and I really felt that",
+            "authorDisplayName": "@NolaBlackrose-h1f",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/k_L5wfPamBsJYL-rrZlCKy1MzJrxokswxFgIxsF40O8DuEB8Zegd09PTqS8pFTgqfttji1BNek8=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@NolaBlackrose-h1f",
+            "authorChannelId": {
+              "value": "UCb8gMN80mV8ZC6zMXYwRGIA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 24,
+            "publishedAt": "2026-12-13T08:45:20Z",
+            "updatedAt": "2026-12-13T08:45:20Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "U3EnRc3LYqZJ2iBbpDaV78DIC_U",
+      "id": "Ugy9u54JTyl_JSSphJV4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Yu8PCfjbdHawDimgvn1YUvN5Mx4",
+          "id": "Ugy9u54JTyl_JSSphJV4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "Bro let entrusive thoughts win",
+            "textOriginal": "Bro let entrusive thoughts win",
+            "authorDisplayName": "@Masonvibes-o8k",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/W2PSFnkmlF4gKeCeTjbUoIpqYsxuyvGTu2NLo0Vc27PguPtzk1aSj4k2qq9zxjdNReIjTyVljQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Masonvibes-o8k",
+            "authorChannelId": {
+              "value": "UCQZKd5_7THcvUKKuPStKP7w"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-14T03:07:00Z",
+            "updatedAt": "2026-12-14T03:07:00Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "9yMjHuxjukHwYz_pTN3oqeSo5hQ",
+      "id": "Ugz53QoCdOlPndNPXkJ4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "lo3Ke64Fv0SKF6ODVMIjgzMcZ7c",
+          "id": "Ugz53QoCdOlPndNPXkJ4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "\"Jarvis, how do I kill the stream?\"",
+            "textOriginal": "\"Jarvis, how do I kill the stream?\"",
+            "authorDisplayName": "@ThatSupportivemonkey",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/OrA8uf1J-S8JEtBrNDd3injT9hcuVryMEOJYCUY1saw4xi-zOYLQSnT94lJpCp5S81tsQCT6BQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@ThatSupportivemonkey",
+            "authorChannelId": {
+              "value": "UCHvP_1pOiQ41fCvaV_T975g"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-12-13T11:57:53Z",
+            "updatedAt": "2026-12-13T11:57:53Z",
+            "imageUrl": "https://i.ytimg.com/c_exp/Ugz53QoCdOlPndNPXkJ4AaABAg/IMCz9k1-3r-uo_webp_animated_original_aspect_ratio.webp?sqp=CIaO_9gGGOCoAQ==&rs=AOn4CLD8k_Pv4j54GL08asiAfI3-Fq3QkQ"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "ZHP7rDL2dqNiOaPjYosm0e9ILck",
+      "id": "Ugz_mMfrk6ICpA8FHEZ4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "LdB5AXMruaYC-745sdwwuKXoO9Q",
+          "id": "Ugz_mMfrk6ICpA8FHEZ4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "This is so funny 😂😂😂😂 the way kai panics while rdj just go for messed that keyboard up",
+            "textOriginal": "This is so funny 😂😂😂😂 the way kai panics while rdj just go for messed that keyboard up",
+            "authorDisplayName": "@RajahGuerreroCastillo-fl7rw",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/vMnDXSaXcH-jJsp29ZAqVH56S_kK-FJl1Gu9wCPyXB7IOGLQ27iLId2Ys5ktwD5ltMv1Ba-S_w=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@RajahGuerreroCastillo-fl7rw",
+            "authorChannelId": {
+              "value": "UCuFhl7ZbHi9hjyiLk8Oq1IA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 0,
+            "publishedAt": "2026-12-14T00:56:41Z",
+            "updatedAt": "2026-12-14T00:57:31Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "jJUqlC7jKJsb4haRP8ZqTsHhks4",
+      "id": "Ugws0_n7foe74arltbt4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "AvuVmAg9dl90JzF2BSMHryWOv90",
+          "id": "Ugws0_n7foe74arltbt4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "Doom showed Kai true definition",
+            "textOriginal": "Doom showed Kai true definition",
+            "authorDisplayName": "@prcdiscovery",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/CqjF8rgnAx9Df7rwiBRSTQpDv4ah2by07apKlrL7eXjgOBGS2lZJ2REmvCol_lhkp9hoPNyeMw=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@prcdiscovery",
+            "authorChannelId": {
+              "value": "UCm75iJ9jZChbbhRBAGpxHhQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-13T17:27:21Z",
+            "updatedAt": "2026-12-13T17:27:21Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "62LUxg3JxyojJck0YwsIz8SqTfk",
+      "id": "Ugxnk22GrtGoHPks-XJ4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "gW2sUGgWb8BBC-PiyndnOiEBZMA",
+          "id": "Ugxnk22GrtGoHPks-XJ4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "“Bro, what up with this whole set up yo” 😂😂😂",
+            "textOriginal": "“Bro, what up with this whole set up yo” 😂😂😂",
+            "authorDisplayName": "@johnsilvia1020",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mfWKAqwFlpGV_1MjeqJzYGn5n9NWpFFuEeSFF7iSvvvg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@johnsilvia1020",
+            "authorChannelId": {
+              "value": "UCnDm4h_sljOse0EocblAoGA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-12-13T14:25:24Z",
+            "updatedAt": "2026-12-13T14:25:24Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "EgD0nog9tITy2nQRscZ5FvdOwCA",
+      "id": "Ugzk9WkToK1pcCKBFm94AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "GCDe5AbSubq4TFCSKsc5k0GmCiM",
+          "id": "Ugzk9WkToK1pcCKBFm94AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "Obviously he is the villain this time😂",
+            "textOriginal": "Obviously he is the villain this time😂",
+            "authorDisplayName": "@ajanthadfdo",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/utKQsCJvIsORqRYlSG2yHDi-ye7zglj7UXmydCUIzaxWS8LWMOHw109YL5QKVtJxC1UID9b-os4=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@ajanthadfdo",
+            "authorChannelId": {
+              "value": "UCAGB2YH2NuxDuX7QSMzC3zA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-12-13T14:14:25Z",
+            "updatedAt": "2026-12-13T14:14:25Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "poqs6Fs5qAp7Wd1piwL5c_W4VQ0",
+      "id": "Ugy9abFMkYggRCJvleh4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "vbH_Qm3t8nJEFCXWY06YH6b01EA",
+          "id": "Ugy9abFMkYggRCJvleh4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "Bro actually crashed out😂",
+            "textOriginal": "Bro actually crashed out😂",
+            "authorDisplayName": "@نورةعبدالرحمن-ت3ع",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nD50Fum8j7WHUCWxuW3BOaegv83llvNoFQOSR5-wY=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@%D9%86%D9%88%D8%B1%D8%A9%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86-%D8%AA3%D8%B9",
+            "authorChannelId": {
+              "value": "UCW9CnE1uJh3U_APFEjE0xuw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-13T17:08:20Z",
+            "updatedAt": "2026-12-13T17:08:20Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "o0oXWzCkRLiNg8vqyUz0A-5Nl9I",
+      "id": "Ugx4u05pCX7F-ybewg14AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "-y3ZU5erNp0zBvk80g4QmAhhZX4",
+          "id": "Ugx4u05pCX7F-ybewg14AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "I got gifs",
+            "textOriginal": "I got gifs",
+            "authorDisplayName": "@PeriasamyPeriasamy-u2q",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l1zU22StKNf871dicTQBDk4x19Yspedvo2dT3lgfSr6SUuLOsP9TA7e55SMaN_kxlqmQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@PeriasamyPeriasamy-u2q",
+            "authorChannelId": {
+              "value": "UC37crcDJC3zwXTCLZaXHKzA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 17,
+            "publishedAt": "2026-12-13T08:55:06Z",
+            "updatedAt": "2026-12-13T08:55:06Z",
+            "imageUrl": "https://i.ytimg.com/c_exp/Ugx4u05pCX7F-ybewg14AaABAg/IMdmYcJMAp-4c_webp_animated_original_aspect_ratio.webp?sqp=COG1_9gGGOCoAQ==&rs=AOn4CLBV2_CPJniyK-8ti8n-dxO3K9A_ng"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 2,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "94x7LhAp_E0LHRPoZS6aHglR_rI",
+      "id": "UgzFyNpqe7LePMBGi754AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "jl1RUwuesd0tKjD47lcbGXVTHPY",
+          "id": "UgzFyNpqe7LePMBGi754AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "TONY BEING TONY",
+            "textOriginal": "TONY BEING TONY",
+            "authorDisplayName": "@Abhimanyuv999",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/w5PaL38IEGAbfmse8D1eeyhzH8uEVxsqpuPuQYCQKJ-IGCOGgQI8Kn5dFlXwWkpL8ZYtXMulF9k=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Abhimanyuv999",
+            "authorChannelId": {
+              "value": "UCS8VdBCVPGDg1eoS5liE4PQ"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-13T15:10:27Z",
+            "updatedAt": "2026-12-13T15:10:27Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "8DUBzXEb9LDpq-67TcMAdw2b8VQ",
+      "id": "UgxFws8jCDsmRoV8En54AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "ehxYcvuVaNEZuPp72FcAFl9w3yg",
+          "id": "UgxFws8jCDsmRoV8En54AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "Not even almost he actually did lol",
+            "textOriginal": "Not even almost he actually did lol",
+            "authorDisplayName": "@yooooo6118",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/1EiUCVBSei3btteMTm2YDX6b2lIhiW6XyNYVDnPCdObeTV-u7hldiIXixh4wH0B6N0zNQQiuibo=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@yooooo6118",
+            "authorChannelId": {
+              "value": "UCK4F2C7F_g_tC5-WAF2b9Rw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 8,
+            "publishedAt": "2026-12-13T08:29:37Z",
+            "updatedAt": "2026-12-13T08:29:37Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "nzgMngh1gkam_BKC0b5fKci6Npc",
+      "id": "Ugw_CzBrB7MIGbvKm4Z4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "sgr9hy0CO-0skmjU45ZRlQpKGDQ",
+          "id": "Ugw_CzBrB7MIGbvKm4Z4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "Like a toddler typing on a keyboard",
+            "textOriginal": "Like a toddler typing on a keyboard",
+            "authorDisplayName": "@ferrloss",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/dVG3qlr2W7w5DcPR4ICRAGJhhn9mYxJeJ7PgvFFTmUwpNypHJuRQEtfQOIVK1OHlSQ7NeMCHsg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@ferrloss",
+            "authorChannelId": {
+              "value": "UCHJnwqbmcVqAGATP4y61N0A"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-12-13T08:36:03Z",
+            "updatedAt": "2026-12-13T08:36:03Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "TZ0wfHZdXJ5-pZmoDlO6VYdW1Ng",
+      "id": "UgytppXmUKZAUte6mCt4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "Mrnb0vbcp-UHOkcnyvPnm2WNoQs",
+          "id": "UgytppXmUKZAUte6mCt4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "Kai has done every side quest possible except do a steam with Lucia😂",
+            "textOriginal": "Kai has done every side quest possible except do a steam with Lucia😂",
+            "authorDisplayName": "@Ilovegta4-08",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_m-wvAwKyNneCMdoErnw329VPrjfATdBmyawkiFTmB0Tmcb0mbPWFH98RzurWL1m0u29A=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@Ilovegta4-08",
+            "authorChannelId": {
+              "value": "UCjsQ5_hwiEJeLraCfjwY5dw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 0,
+            "publishedAt": "2026-12-13T21:54:12Z",
+            "updatedAt": "2026-12-13T21:54:22Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "FxGJ97YRzosa-ARszNbafyBUEAs",
+      "id": "UgxXd3JkaMiAVwgT56x4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "mcjcVX1v32HTy-GPdJ_dZk4Ko90",
+          "id": "UgxXd3JkaMiAVwgT56x4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "this has me weak asf every time i see it😂😂",
+            "textOriginal": "this has me weak asf every time i see it😂😂",
+            "authorDisplayName": "@sSPACE-COLD",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/PWHQQ21pjaibgvv5x3m9oUFJFIAQpn6aRtTUks2PwKP1Xuktwu6pq4y2rlV8yPwS-tWPvzbRKtY=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@sSPACE-COLD",
+            "authorChannelId": {
+              "value": "UCpqU9c3OERjpJkmTzEk19Kw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-13T16:25:41Z",
+            "updatedAt": "2026-12-13T16:25:41Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "3wElsZv4UjQM7qjoSlNn4V8YtYQ",
+      "id": "UgxNyL1LdNMtAYq8w_V4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "LaRaGPANHRMqnoLEBz4uUwQkMw0",
+          "id": "UgxNyL1LdNMtAYq8w_V4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "Bro knew what he was doing",
+            "textOriginal": "Bro knew what he was doing",
+            "authorDisplayName": "@slothgamingthe3rd",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/mR-Zhw91vi71OvGkM937CzB3ag6SEhXfF4o2dMQzmIkxEtYQ-Znp0XNMue9NEzUPcKkUSQ-dQWM=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@slothgamingthe3rd",
+            "authorChannelId": {
+              "value": "UCAdYeeRtJ93gPL9VoOk844w"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-13T13:56:08Z",
+            "updatedAt": "2026-12-13T13:56:08Z",
+            "imageUrl": "https://i.ytimg.com/c_exp/UgxNyL1LdNMtAYq8w_V4AaABAg/IMVF3gXC-k6Rk_webp_animated_original_aspect_ratio.webp?sqp=CMaD_9gGGOCoAQ==&rs=AOn4CLAIaYS4hwHMncf3QkJuv2TX1IDXIA"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "HG0u3b5Vs0xMHxpnZj84DfuqT-E",
+      "id": "UgxlTzmCENxfdM_fv9B4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "laR8eKE1av5B-mtqY4DYFQ5NsMg",
+          "id": "UgxlTzmCENxfdM_fv9B4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "Do you have media response..or your insides response",
+            "textOriginal": "Do you have media response..or your insides response",
+            "authorDisplayName": "@takingyoubackintime2453",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k_iHRN_l0TsKsAqRXBnKvUhZMHXsLhXvCXgVIQHJzdJTRw7Wt_G9XEs4chamQySZQzjQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@takingyoubackintime2453",
+            "authorChannelId": {
+              "value": "UC4_rfVTSy5T8PeYtpRpyMXw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 0,
+            "publishedAt": "2026-12-13T22:01:11Z",
+            "updatedAt": "2026-12-13T22:01:11Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "IQbFu5M8FXL4tY6nTgXaOxAYFy4",
+      "id": "UgwvVLiZb239m-8XLOx4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "a-JTl4L1CNKP6whKVWnbDFIych8",
+          "id": "UgwvVLiZb239m-8XLOx4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "Watching this live was hilarious rdj is truely goated for real, btw thats such a rdj thing to do 😂😂😂",
+            "textOriginal": "Watching this live was hilarious rdj is truely goated for real, btw thats such a rdj thing to do 😂😂😂",
+            "authorDisplayName": "@TTTGAMES67",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/YFy5wsp0pNYFAUZBfJ-sMb8yP7lCSD1MwrPGDTCtoVn1t-7zll83rfTzGshg7uUSoYiTHrJ99GU=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@TTTGAMES67",
+            "authorChannelId": {
+              "value": "UCis2PQRF6miiKDLodKZYa6w"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-13T13:38:51Z",
+            "updatedAt": "2026-12-13T13:38:51Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "db5GkLCVtndVrM_Jx3hPLbS0i_w",
+      "id": "UgyIxFbbCmdJLLiW49J4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "xD0iVHpWfuTYT34ZGcYTuPAcdI4",
+          "id": "UgyIxFbbCmdJLLiW49J4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "Bro knows everyone",
+            "textOriginal": "Bro knows everyone",
+            "authorDisplayName": "@ITZSNOTJAMESCHARLES",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/_d-pFtsPO2nQXhQ4-lBYErzSmI7rn11aZ0s2Zhm5-vm3TUktEPSPsoH2WL-ErivH6hhfGMAJdQ=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@ITZSNOTJAMESCHARLES",
+            "authorChannelId": {
+              "value": "UCrF0MQTP-9kgkbsx9MYJxwA"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-13T17:52:13Z",
+            "updatedAt": "2026-12-13T17:52:13Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "irm1Hj6kGij3BAQ1q-53qDPPPN4",
+      "id": "Ugy4Q55a9RvUD6nIExN4AaABAg",
+      "snippet": {
+        "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+        "videoId": "bG4zn5hUZGs",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "7mW_UDUX1v33ANSWdyWYVXleIh0",
+          "id": "Ugy4Q55a9RvUD6nIExN4AaABAg",
+          "snippet": {
+            "channelId": "UCvCfpQXRXdJdL07pzTIA6Cw",
+            "videoId": "bG4zn5hUZGs",
+            "textDisplay": "Paul Rudd is LOVING this lmao he’s cracking up",
+            "textOriginal": "Paul Rudd is LOVING this lmao he’s cracking up",
+            "authorDisplayName": "@brockfuller2074",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_md-5ES027QpeliSL0ouhl4wJZCy3iaFqhEwPfDS0E=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@brockfuller2074",
+            "authorChannelId": {
+              "value": "UCtyT0rXsTXH7RNTl-Wtzrzw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 0,
+            "publishedAt": "2026-12-13T21:52:53Z",
+            "updatedAt": "2026-12-13T21:52:53Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 0,
+        "isPublic": true
+      }
+    }
+  ]
+}
+

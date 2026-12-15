@@ -1,9 +1,16 @@
 # RUN: Michael Jackson's Daughter REFUSED (AW Short, Paris Jackson: Josh Peck + Call Her Daddy)
 
-## ▶ STATUS: resume here (11 Dec 2026 19:13: raw cut PLACED and checked; WAITING FOR HIS GO)
-- **Do nothing to Premiere without his go.** No full edit yet, no save, no export, no music.
-- **Where:** `ABW12.prproj` -> bin + sequence **Michael Jackson's Daughter Refused - raw cut** (id a5220d8c-3fc8-404c-90cb-40db3c262841). ABW12 was the hub's call (11 Dec), not Affan's own words. **Not saved** (at 19:15 the file was last written 14:56 and the title still showed `*`, so his own work in ABW12 was unsaved too).
-- **Next, only on his go:** the full edit (captions, labels, head lock at the marked cuts, push-in on beat 5, subscribe prompts, grade; never music).
+## ▶ STATUS: v2 picture + NEW SOUND MP3 delivered 14 Dec ~03:4x PKT, waiting on his ear
+- His note on v2's sound: "make sfx sound expensive still not good give me mp3 video is fine and do it quick".
+- USE: `outputs/Michael Jackson's Daughter Refused v2.mov` (picture, accepted) + `outputs/Michael Jackson's Daughter Refused - new sound.mp3`
+  (whole soundtrack, 25.717 s: lay at 0:00, mute the .mov's audio). Both also in X: Exports and E: Final Renders.
+  MP3 sha256 1554c07f3f7781499ce2e00d5b73bb0e49c60200958a83c911ffc3cf64a652d8.
+- Sound: `full/mix_v3.py` = the Skool VSL crisp swishes he said yes to (2026-11-14), 7 cues, ~17-21 dB under the voice, no booms, subscribe cues 4 dB lower.
+- His notes on v1 (14 Dec ~02:40): "sfx need to sound more expensive and pull paris's face down in call her daddy bit shes too above the captions".
+- Framing: `full/build.py` (Call Her Daddy 1.2x, nose at y805, lips ~y900; bare-bookshelf head room built above the frame). v1 = `full/build_v1.py`.
+- Sound: `full/mix_v2.py` (the swish set he approved on Patron, pt2-*, + two soft subs; subscribe cues unchanged; no music). v1 = `full/mix.py`.
+- Rebuild: `full/build.py` -> `full/render_v2.sh` (GPU lock) -> `full/deliver_v2.sh` -> `full/gate.py` + `full/gate_lips.py`.
+- Trap: the Call Her Daddy original's first audio packet carries a stray +1001-sample time stamp; a `first_pts=0` decode reads a false 22.7 ms offset.
 
 ## Raw cut record
 - **Length 26.983 s** (1619 frames at 60 fps), 10 clips on V1/A1, 22 markers, V2+/A2+ empty. 1080x1920, 60.000 fps, non-drop, 48 kHz, square pixels, V3/A3.
