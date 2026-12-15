@@ -1,8 +1,35 @@
 {
   "kind": "youtube#playlistItemListResponse",
-  "etag": "fX7JhNbCuFm_TuLfQcyvd9vLR7g",
-  "nextPageToken": "EAAaHlBUOkNESWlFREkwTlRVM09UWkNNelk1UVRJMk5EUQ",
+  "etag": "TOV7zlU0S1MJMIdNY14KzvzjV-k",
+  "nextPageToken": "EAAaHlBUOkNESWlFRUV4T0RreU0wTTVOekZEUlVRME1rVQ",
   "items": [
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "M5Ndfad5xFpvm2iUHojq7Ejv-l8",
+      "id": "VVVUUzNIZmwtNWtsWmlEWEpDYUhTMExRLk1wSWN6M2czLVZ3",
+      "contentDetails": {
+        "videoId": "MpIcz3g3-Vw",
+        "videoPublishedAt": "2026-12-15T11:00:15Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "eUlpWx4R2oe5QbnbDO3Ow_ANJC8",
+      "id": "VVVUUzNIZmwtNWtsWmlEWEpDYUhTMExRLjFkRjJEa2hOdlBV",
+      "contentDetails": {
+        "videoId": "1dF2DkhNvPU",
+        "videoPublishedAt": "2026-12-15T04:25:36Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "paBtD7mJTUPTTDrJsawdpMytriA",
+      "id": "VVVUUzNIZmwtNWtsWmlEWEpDYUhTMExRLnM2WE1OWlpzUGxz",
+      "contentDetails": {
+        "videoId": "s6XMNZZsPls",
+        "videoPublishedAt": "2026-12-14T17:00:08Z"
+      }
+    },
     {
       "kind": "youtube#playlistItem",
       "etag": "VgqLL0zHtgxS48PoYSQmpgQuB2U",
@@ -425,37 +452,10 @@
         "videoId": "hjjv43amDbw",
         "videoPublishedAt": "2026-11-24T17:00:20Z"
       }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "V4x7VTvZoEy1UDZeervTeRLh3Nk",
-      "id": "VVVUUzNIZmwtNWtsWmlEWEpDYUhTMExRLlRRbjVBS3NmUXhv",
-      "contentDetails": {
-        "videoId": "TQn5AKsfQxo",
-        "videoPublishedAt": "2026-11-24T11:00:21Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "NudXniMtSnEh6E0avFLYmg52xyw",
-      "id": "VVVUUzNIZmwtNWtsWmlEWEpDYUhTMExRLjh0UU1fSGVNajVJ",
-      "contentDetails": {
-        "videoId": "8tQM_HeMj5I",
-        "videoPublishedAt": "2026-11-24T03:00:17Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "GwxjPYKPM4jPkDyV6XlxzkbvcbM",
-      "id": "VVVUUzNIZmwtNWtsWmlEWEpDYUhTMExRLlV3NjNVR09vNFJr",
-      "contentDetails": {
-        "videoId": "Uw63UGOo4Rk",
-        "videoPublishedAt": "2026-11-23T17:00:19Z"
-      }
     }
   ],
   "pageInfo": {
-    "totalResults": 952,
+    "totalResults": 955,
     "resultsPerPage": 50
   }
 }

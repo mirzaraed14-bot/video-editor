@@ -1,20 +1,18 @@
 # RUN: dorka-last-pup-cup (AW Short, "Bomb Dog's Last Pup Cup 💔", out-of-niche TEST)
 
-## ▶ STATUS: resume here (15 Dec 2026 ~12:55 machine clock, THE FULL EDIT IS BEING BUILT; his go = the Tella walkthrough + "start the build")
-- **His go (typed in the run session):** https://www.tella.com/video/video-editing-walkthrough-760n80k9 + "start the build". Walkthrough read from audio +
-  sampled frames only (never opened in a browser): `walkthrough/`, brief resolved in `BRIEF.md` (N1-N12), creative pass in `CATALOG-PASS.md`.
-- **His live timeline = the picture lock** (read-only read-back 12:20 and 12:38, identical: `premiere/readback_1220.tsv`, `readback_1238.tsv`).
-  His Premiere is NOT touched by this build: code-built render, review copy only, nothing saved or exported there.
-- **Built so far:** `build/make_timeline.py` (19 shots, 44.383 s, 2663 frames at 60; the one 1.14 s pause trimmed, his title blurred while it
-  shows, head lock on the hook, all Dodo in the AW letterbox, ending 100 -> 50 % ramp + grey + end text + fade), `renders/dialogue.wav` (his clip
-  Levels, per-source gain in `build/gain.json`), captions (`captions/captions.txt`, 59, via `captions/words_dorka.py`), `build/fx/render_dorka.py`
-  (E17b light leak at 14.033 + the end text), `build/topaz.py` plan (Chronos on every shot, Iris only on his large-face shots).
-- **Order from here (GPU steps via `bash build/gpu_run.sh "<what>" <log> <cmd>`):** stage A render (`stage_a.py render renders/stageA.mov`) ->
-  Topaz (`build/topaz.py`, check one output for the watermark first) -> caption pass (`captions/capcut_pass.py renders/caps_code.mov
-  renders/caps_capcut.mov`) -> `render_dorka.py sfx` + `build/mix.py` (two passes for the static gain) -> `win/finish_chunks.sh` ->
-  `build/export_cta.py` -> `build/qa.py` -> `win/deliver.sh` (review copy to `outputs/` and `X:\Claude Projects\Exports\`, NOT Final Renders).
-- **Re-read his timeline right before the final render** (`python -I premiere/run_window.py --readback`, diff against `readback_1220.tsv`).
-- **Cost:** quoted 3-5 % of the weekly cap (about $65-110), no subagents; advisor called once.
+## ▶ STATUS: resume here (15 Dec 2026 16:23 machine clock, THE FULL EDIT IS BUILT, QA'd and DELIVERED as a review copy)
+- **Deliverable:** `outputs/Bomb Dogs Last Pup Cup - review v2.mov` = `X:\Claude Projects\Exports\Bomb Dogs Last Pup Cup - review.mov` (sha256 2f30ac1f...d762,
+  audio md5 a1871605d41265609caecd717bf39961). 1080x1920, 60 fps, 2663 frames = 44.383 s, H.264 ~71 Mb/s, PCM 24-bit 48 kHz, -14.0 LUFS, -1.6 dBTP.
+  `build/qa.py` PASS (`logs/qa2.log`, sheets `proof/qa/`), `build/qa_extra.py` run (ramp: 0 repeated frames, 0 judder spikes; letterbox rows are never black).
+  `outputs/... review v1.mov` is the first internal pass (captions across Dorka's face in C1 and the ending), superseded, never delivered.
+- **His go (typed in the run session):** the Tella walkthrough + "start the build". Brief `BRIEF.md` (N1-N12), creative pass `CATALOG-PASS.md`, open calls `DELIVERY.md`.
+- **His Premiere was never touched:** read-only read-backs 12:20, 12:38, 13:42, 16:21 (`premiere/readback_*.tsv`): our sequence's key columns identical every time.
+  Code-built render only; nothing saved or exported in Premiere.
+- **Not done / his call (see DELIVERY.md):** the picture lift in C1 (Y 882 -> 682) and the ending (DK2, Y 750) beyond his 78 px; both CTA pills on a grief Short;
+  Dodo letterbox crop; ending audio unstretched; rule 1 margin thin (our render pw8AGnc1ulk 74.3 %, Dodo 25.7 %).
+- **To rebuild a part:** edit `build/make_timeline.py`, then ONE lock hold with `bash win/gpu_lock_run.sh "<what>" bash build/redo_gpu.sh` (centers -> stage A -> Topaz
+  `--only` the changed shots -> `ONLY="<chunk starts>" win/finish_chunks.sh`), then `build/export_cta.py renders/finish.mp4 renders/mix.wav outputs/<name>.mov` and `build/qa.py`.
+- **Cost:** quoted 3-5 % of the weekly cap (about $65-110), mostly GPU time, no subagents; advisor called once.
 
 ## (superseded) STATUS 14 Dec 2026 19:47 PKT, RAW CUT DONE
 - Sequence **"Dorka last Pup Cup - raw cut"** in ABW12, 53.50 s (3210 frames, 60 fps): V1+A1 16 clips (rows 1-9), V2 7 muted

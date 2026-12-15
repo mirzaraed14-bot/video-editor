@@ -28,3 +28,4 @@ for a mechanism he doesn't know, and a stuck flag silently killed a whole day of
   - DONE 12-08 on his "yes make the change": `yt_api_screen.py frames` no longer stops on the yt-dlp flag, only on 3 refusals
     from i.ytimg.com. The daily task's SKILL.md step 3 says the same.
 - Related: [[feedback-criteria-have-holes]] (API out = keep going in Chrome), [[feedback-build-dont-block-on-questions]].
+- **No sign-in, his decision (15 Dec 2026):** he asked whether signing in could end the blocks for good. Told him yt-dlp with cookies ties automated downloads to a Google account (ban risk; his main account owns his channels) and a spare account would be the only option. His answer: "Keep it". So: no cookies, no sign-in, no spare account for yt-dlp. Don't re-offer unless he raises it.

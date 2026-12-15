@@ -14,3 +14,5 @@ say where it is. No `.phone.mp4` / small review encodes and no file push unless 
 
 2026-10-22: he asked "give me a version I can look at from my phone" (MJ siblings v5) → when HE asks, encode a copy under 30 MiB
 (SendUserFile's phone limit: ~3.5 Mbit/s video + 128k AAC for a 58 s short = 25 MB) into the job's `outputs/`, and send it.
+
+2026-12-16 (AW Shorts): every gated review version gets a <30 MiB copy posted in the hub, standing request. See [[feedback-reviews-in-the-hub]].

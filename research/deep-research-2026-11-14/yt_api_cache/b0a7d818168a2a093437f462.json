@@ -1,0 +1,3929 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "9_4CR34tFSClhRJZsePnrZPWSyk",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "QR8QciEMaj8A-VpG6F_eCQmlLDY",
+      "id": "9dcVOmEQzKA",
+      "snippet": {
+        "publishedAt": "2009-12-25T01:07:59Z",
+        "channelId": "UC20vb-R_px4CguHzzBPhoyQ",
+        "title": "Eminem - Just Lose It (Official Music Video)",
+        "description": "REMASTERED IN HD!\nPlaylist Best of Eminem: https://goo.gl/AquNpo\nSubscribe for more: https://goo.gl/DxCrDV\n\nMusic video by Eminem performing Just Lose It. (C) 2004 Aftermath Entertainment/Interscope Records\n\n#Eminem #JustLoseIt #Remastered",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/9dcVOmEQzKA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/9dcVOmEQzKA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/9dcVOmEQzKA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/9dcVOmEQzKA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/9dcVOmEQzKA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "EminemVEVO",
+        "tags": [
+          "EMINEM",
+          "EMINEM JUST LOSE IT",
+          "JUST LOSE IT",
+          "JUST LOSE IT EMINEM",
+          "JUST LOSE IT official music video",
+          "JUST LOSE IT remastered video",
+          "EMINEM remastered",
+          "EMINEM remastered videos",
+          "#remastered",
+          "hd music videos",
+          "remastered music videos",
+          "SLIM SHADY",
+          "MARSHALL MATHERS"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Eminem - Just Lose It (Official Music Video)",
+          "description": "REMASTERED IN HD!\nPlaylist Best of Eminem: https://goo.gl/AquNpo\nSubscribe for more: https://goo.gl/DxCrDV\n\nMusic video by Eminem performing Just Lose It. (C) 2004 Aftermath Entertainment/Interscope Records\n\n#Eminem #JustLoseIt #Remastered"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT4M4S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "true",
+        "licensedContent": true,
+        "regionRestriction": {
+          "allowed": [
+            "AD",
+            "AE",
+            "AF",
+            "AG",
+            "AI",
+            "AL",
+            "AM",
+            "AO",
+            "AQ",
+            "AR",
+            "AS",
+            "AT",
+            "AU",
+            "AW",
+            "AX",
+            "AZ",
+            "BA",
+            "BB",
+            "BD",
+            "BE",
+            "BF",
+            "BG",
+            "BH",
+            "BI",
+            "BJ",
+            "BL",
+            "BM",
+            "BN",
+            "BO",
+            "BQ",
+            "BR",
+            "BS",
+            "BT",
+            "BV",
+            "BW",
+            "BY",
+            "BZ",
+            "CA",
+            "CC",
+            "CD",
+            "CF",
+            "CG",
+            "CH",
+            "CI",
+            "CK",
+            "CL",
+            "CM",
+            "CN",
+            "CO",
+            "CR",
+            "CU",
+            "CV",
+            "CW",
+            "CX",
+            "CY",
+            "CZ",
+            "DE",
+            "DJ",
+            "DK",
+            "DM",
+            "DO",
+            "DZ",
+            "EC",
+            "EE",
+            "EG",
+            "EH",
+            "ER",
+            "ES",
+            "ET",
+            "FI",
+            "FJ",
+            "FK",
+            "FM",
+            "FO",
+            "FR",
+            "GA",
+            "GB",
+            "GD",
+            "GE",
+            "GF",
+            "GG",
+            "GH",
+            "GI",
+            "GL",
+            "GM",
+            "GN",
+            "GP",
+            "GQ",
+            "GR",
+            "GS",
+            "GT",
+            "GU",
+            "GW",
+            "GY",
+            "HK",
+            "HM",
+            "HN",
+            "HR",
+            "HT",
+            "HU",
+            "ID",
+            "IE",
+            "IL",
+            "IM",
+            "IN",
+            "IQ",
+            "IR",
+            "IS",
+            "IT",
+            "JE",
+            "JM",
+            "JO",
+            "JP",
+            "KE",
+            "KG",
+            "KH",
+            "KI",
+            "KM",
+            "KN",
+            "KR",
+            "KW",
+            "KY",
+            "KZ",
+            "LA",
+            "LB",
+            "LC",
+            "LI",
+            "LK",
+            "LR",
+            "LS",
+            "LT",
+            "LU",
+            "LV",
+            "LY",
+            "MA",
+            "MC",
+            "MD",
+            "ME",
+            "MF",
+            "MG",
+            "MH",
+            "MK",
+            "ML",
+            "MM",
+            "MN",
+            "MO",
+            "MP",
+            "MQ",
+            "MR",
+            "MS",
+            "MT",
+            "MU",
+            "MV",
+            "MW",
+            "MX",
+            "MY",
+            "MZ",
+            "NA",
+            "NC",
+            "NE",
+            "NF",
+            "NG",
+            "NI",
+            "NL",
+            "NO",
+            "NP",
+            "NR",
+            "NU",
+            "NZ",
+            "OM",
+            "PA",
+            "PE",
+            "PF",
+            "PG",
+            "PH",
+            "PK",
+            "PL",
+            "PM",
+            "PN",
+            "PR",
+            "PS",
+            "PT",
+            "PW",
+            "PY",
+            "QA",
+            "RE",
+            "RO",
+            "RS",
+            "RU",
+            "RW",
+            "SA",
+            "SB",
+            "SC",
+            "SD",
+            "SE",
+            "SG",
+            "SH",
+            "SI",
+            "SJ",
+            "SK",
+            "SL",
+            "SM",
+            "SN",
+            "SO",
+            "SR",
+            "ST",
+            "SV",
+            "SX",
+            "SY",
+            "SZ",
+            "TC",
+            "TD",
+            "TF",
+            "TG",
+            "TH",
+            "TJ",
+            "TK",
+            "TL",
+            "TM",
+            "TN",
+            "TO",
+            "TR",
+            "TT",
+            "TV",
+            "TW",
+            "TZ",
+            "UA",
+            "UG",
+            "UM",
+            "US",
+            "UY",
+            "UZ",
+            "VA",
+            "VC",
+            "VE",
+            "VG",
+            "VI",
+            "VN",
+            "VU",
+            "WF",
+            "WS",
+            "YE",
+            "YT",
+            "ZA",
+            "ZM",
+            "ZW"
+          ]
+        },
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "338365365",
+        "likeCount": "1960043",
+        "favoriteCount": "0",
+        "commentCount": "109041"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "IAWQlFDrXDydppTcEPMtmYz4Yc8",
+      "id": "0M0RbaPxq2k",
+      "snippet": {
+        "publishedAt": "2012-04-02T21:48:54Z",
+        "channelId": "UCMu5gPmKp5av0QCAajKTMhw",
+        "title": "Michael Jackson vs Elvis Presley. Epic Rap Battles of History",
+        "description": "Michael Jackson vs Elvis Presley. Epic Rap Battles of History\nWant to help ERB? Support us here: http://patreon.com/erb\n\nYou can listen to this track on multiple streaming platforms: \nhttps://social.tunecore.com/linkShare?linkid=iXbk8zQ7qycqYDcYUfXYXQ\n\nWant to go behind the scenes and see how we made this ERB video? Check out this video:  ► http://bit.ly/jackelvis ◄\n\nSee all the recent videos from ERB at: https://bit.ly/2Uud3dw\nBuy ERB Season 5 Autographed CD's: https://erbmerch.com\nAnd don't forget to subscribe to our channel: https://bit.ly/2zBQU53\n\nThank you!\nnp & eL\n#erb #epicrapbattles #EpicRapBattlesOfHistory #michaeljackson #elvis\n\n▼ CAST ▼\n=========\nYoung Michael Jackson: Bentley Green \nhttp://www.youtube.com/BentleyGreen\n\nOld Michael Jackson: Nice Peter\nhttp://www.youtube.com/NicePeter\n\nYoung and Old Elvis Presley: EpicLLOYD \nhttp://www.youtube.com/EpicLLOYD\n\nSpecial thanks to La Tonya, Brenda and Ashley Planks.\n\n▼ CREW ▼\n=========\nExecutive Producers: \nPeter Shukoff & Lloyd Ahlquist\n\nWritten by: \nNice Peter, EpicLLOYD, Lauren Flans and Zach Sherwin aka MC Mr. Napkins\n\nBeat Production by: \nAllrounda Productions\nhttp://allrounda.com\n\nRecorded and Mixed by: \nRafael Serrano and Nice Peter \nhttp://www.youtube.com/heyrafael\n\nDirected by: \nDave McCary\n\nDirector of Photography: \nJon Na\n\nCamera Operator: \nSam Haskell\n\nAdditional Compositing by: \nSean Barrett \nhttp://www.youtube.com/gnarlywich\n\nEdited by: \nDave McCary, Andrew Sherman and Nice Peter\n\nAssistant Editor: \nMarc Chester\nhttp://www.youtube.com/thatssomarc\n\nGaffer: \nArthur Hong\n\nMusic Supervisor: \nDante Cimadamore\nhttp://www.youtube.com/givememotion\n\nArt Direction and Costumes:\nMary Gutfleisch\nhttp://youtube.com/marydoodles\n\nSweet homemade Michael Jackson Pants by: \nNatalia Fedner\nhttp://youtube.com/nataliafedner\n\nMakeup and Hair: \nAshlyn Melancon\nhttp://www.makeupbyashlyn.com\n\nProduction Coordinator: \nAtul Singh\n\nScript Supervisor and Production Assistant: \nChris Miller\n\nProduction Assistant: \nJose Mendoza\n\nProduced by: \nGabe Michael\n\nExecutive Producer: \nMickey Meyer for Maker Studios \n\n▼ LINKS ▼\n=========\nhttp://erbofhistory.com/\nhttp://erbmerch.com\nhttp://twitter.com/ERBofHistory\nhttp://instagram.com/erb\nhttp://facebook.com/erb\nhttp://nicepeter.com\nhttp://epiclloyd.com",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/0M0RbaPxq2k/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/0M0RbaPxq2k/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/0M0RbaPxq2k/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          }
+        },
+        "channelTitle": "ERB",
+        "tags": [
+          "jackson vs presley",
+          "elvis rap battle",
+          "elvis rap",
+          "jackson vs elvis",
+          "elvis vs jackson",
+          "presley vs jackson",
+          "elvis presley vs michael jackson",
+          "michael jackson vs elvis presley",
+          "erb elvis",
+          "erb elvis presley",
+          "erb michael jackson",
+          "elvis vs jackson epic rap battle",
+          "jacko rap battle",
+          "rap battles of history",
+          "epic rap battles of history",
+          "michael jackson",
+          "elvis presley",
+          "epic rap battles",
+          "rap battles",
+          "epic battles of history",
+          "ERB",
+          "epiclloyd",
+          "nice peter",
+          "erb of history",
+          "epic rap"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Michael Jackson vs Elvis Presley. Epic Rap Battles of History",
+          "description": "Michael Jackson vs Elvis Presley. Epic Rap Battles of History\nWant to help ERB? Support us here: http://patreon.com/erb\n\nYou can listen to this track on multiple streaming platforms: \nhttps://social.tunecore.com/linkShare?linkid=iXbk8zQ7qycqYDcYUfXYXQ\n\nWant to go behind the scenes and see how we made this ERB video? Check out this video:  ► http://bit.ly/jackelvis ◄\n\nSee all the recent videos from ERB at: https://bit.ly/2Uud3dw\nBuy ERB Season 5 Autographed CD's: https://erbmerch.com\nAnd don't forget to subscribe to our channel: https://bit.ly/2zBQU53\n\nThank you!\nnp & eL\n#erb #epicrapbattles #EpicRapBattlesOfHistory #michaeljackson #elvis\n\n▼ CAST ▼\n=========\nYoung Michael Jackson: Bentley Green \nhttp://www.youtube.com/BentleyGreen\n\nOld Michael Jackson: Nice Peter\nhttp://www.youtube.com/NicePeter\n\nYoung and Old Elvis Presley: EpicLLOYD \nhttp://www.youtube.com/EpicLLOYD\n\nSpecial thanks to La Tonya, Brenda and Ashley Planks.\n\n▼ CREW ▼\n=========\nExecutive Producers: \nPeter Shukoff & Lloyd Ahlquist\n\nWritten by: \nNice Peter, EpicLLOYD, Lauren Flans and Zach Sherwin aka MC Mr. Napkins\n\nBeat Production by: \nAllrounda Productions\nhttp://allrounda.com\n\nRecorded and Mixed by: \nRafael Serrano and Nice Peter \nhttp://www.youtube.com/heyrafael\n\nDirected by: \nDave McCary\n\nDirector of Photography: \nJon Na\n\nCamera Operator: \nSam Haskell\n\nAdditional Compositing by: \nSean Barrett \nhttp://www.youtube.com/gnarlywich\n\nEdited by: \nDave McCary, Andrew Sherman and Nice Peter\n\nAssistant Editor: \nMarc Chester\nhttp://www.youtube.com/thatssomarc\n\nGaffer: \nArthur Hong\n\nMusic Supervisor: \nDante Cimadamore\nhttp://www.youtube.com/givememotion\n\nArt Direction and Costumes:\nMary Gutfleisch\nhttp://youtube.com/marydoodles\n\nSweet homemade Michael Jackson Pants by: \nNatalia Fedner\nhttp://youtube.com/nataliafedner\n\nMakeup and Hair: \nAshlyn Melancon\nhttp://www.makeupbyashlyn.com\n\nProduction Coordinator: \nAtul Singh\n\nScript Supervisor and Production Assistant: \nChris Miller\n\nProduction Assistant: \nJose Mendoza\n\nProduced by: \nGabe Michael\n\nExecutive Producer: \nMickey Meyer for Maker Studios \n\n▼ LINKS ▼\n=========\nhttp://erbofhistory.com/\nhttp://erbmerch.com\nhttp://twitter.com/ERBofHistory\nhttp://instagram.com/erb\nhttp://facebook.com/erb\nhttp://nicepeter.com\nhttp://epiclloyd.com"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT2M17S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "99207145",
+        "likeCount": "737099",
+        "favoriteCount": "0",
+        "commentCount": "267220"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "hK1m0Z915-PO7mE0HFp18_WXrR0",
+      "id": "kF47eDcZZO0",
+      "snippet": {
+        "publishedAt": "2022-09-13T14:00:17Z",
+        "channelId": "UC3iwxKMRg5l2aDG_8XK2nSQ",
+        "title": "White Rappers be like #TheManniiShow.com/series iB@RyzeHendricksTV",
+        "description": "Go behind-the-lens to see Influencer Life EXPOSED! \nTHE MANNII SHOW ON YOUTUBE Weekly Series!  https://TheManniiShow.com/series\n\nThanks for supporting https://TheManniiStore.com \n#shorts \nSong credit @RyzeHendricksTV",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/kF47eDcZZO0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/kF47eDcZZO0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/kF47eDcZZO0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/kF47eDcZZO0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/kF47eDcZZO0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "The Mannii Show",
+        "tags": [
+          "comedy",
+          "TheManniiShow",
+          "influencer",
+          "tiktok",
+          "youtube",
+          "behind the scenes",
+          "unplugged",
+          "MJ",
+          "sketch",
+          "improv",
+          "celebrity",
+          "mockumentary",
+          "free comedy",
+          "series",
+          "youtube series",
+          "comedy series",
+          "TheManiShow",
+          "TheMani",
+          "TheManni",
+          "TheManniShow",
+          "The Manni",
+          "The Manny Show",
+          "TheMannyShow",
+          "tiktokker",
+          "#shorts",
+          "DubbedWithAloud",
+          "the mannii show voice reveal",
+          "comedy series on youtube",
+          "youtube series shows",
+          "youtube series free",
+          "the mannii show real voice",
+          "the manny show tiktok",
+          "the mani show",
+          "español",
+          "Português",
+          "shorts"
+        ],
+        "categoryId": "23",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "White Rappers be like #TheManniiShow.com/series iB@RyzeHendricksTV",
+          "description": "Go behind-the-lens to see Influencer Life EXPOSED! \nTHE MANNII SHOW ON YOUTUBE Weekly Series!  https://TheManniiShow.com/series\n\nThanks for supporting https://TheManniiStore.com \n#shorts \nSong credit @RyzeHendricksTV"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT31S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "85808796",
+        "likeCount": "3194213",
+        "favoriteCount": "0",
+        "commentCount": "68747"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "zPZG12TlLdP8qyMyh3AIqdJjTaQ",
+      "id": "QTZTsiRiO0o",
+      "snippet": {
+        "publishedAt": "2023-10-06T23:05:33Z",
+        "channelId": "UCWQrSQ0wJ3oZshXsZcl_Srg",
+        "title": "Snoop Dogg on Michael Jackson 😳",
+        "description": "SONG\nMichael Jackson - Billie Jean\nDr. Dre - Still D.R.E. ft. Snoop Dogg\n\nLYRICS / SUBTITLES\ndid you ever meet and spend any time with Michael Jackson yeah me and Mike got a song together i don't know if it ever came out he called me hey it's it's Michael i'm like what's happening cuh then he's like my mom says that like you look like someone in my family we could be related i'm like serious cuh so what you need me to do Mike i have this particular track and i want you to sing on it and you know just do whatever you wanna do i'm like alright cuh i'ma holla and i'll get back at you cuh that was it you know i was infatuated when i hung up i was like ***** you know who i was just on the phone with ***** ***** that was Michael Jackson ***** he would spend 3 4 hundred thousand dollars to have you come perform Michael Jackson's trailer was right next to mine we was blowing like a broke stoge Mike opened the curtain and looked over and said hi Snoop i said you want some Mike no thank you",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/QTZTsiRiO0o/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/QTZTsiRiO0o/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/QTZTsiRiO0o/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/QTZTsiRiO0o/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/QTZTsiRiO0o/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Music Media",
+        "tags": [
+          "michael jackson",
+          "snoop dogg",
+          "rap",
+          "hiphop",
+          "edit"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Snoop Dogg on Michael Jackson 😳",
+          "description": "SONG\nMichael Jackson - Billie Jean\nDr. Dre - Still D.R.E. ft. Snoop Dogg\n\nLYRICS / SUBTITLES\ndid you ever meet and spend any time with Michael Jackson yeah me and Mike got a song together i don't know if it ever came out he called me hey it's it's Michael i'm like what's happening cuh then he's like my mom says that like you look like someone in my family we could be related i'm like serious cuh so what you need me to do Mike i have this particular track and i want you to sing on it and you know just do whatever you wanna do i'm like alright cuh i'ma holla and i'll get back at you cuh that was it you know i was infatuated when i hung up i was like ***** you know who i was just on the phone with ***** ***** that was Michael Jackson ***** he would spend 3 4 hundred thousand dollars to have you come perform Michael Jackson's trailer was right next to mine we was blowing like a broke stoge Mike opened the curtain and looked over and said hi Snoop i said you want some Mike no thank you"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT45S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "55271721",
+        "likeCount": "3418976",
+        "favoriteCount": "0",
+        "commentCount": "8555"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "GSMN0t7u2rL_z0cSPOkzgC1WD14",
+      "id": "14WE3A0PwVs",
+      "snippet": {
+        "publishedAt": "2015-08-09T13:00:00Z",
+        "channelId": "UCUsN5ZwHx2kILm84-jPDeXw",
+        "title": "Key & Peele - Rap Album Confessions",
+        "description": "A cop tries to draw a connection between a rapper's lyrics and a heinous murder.\n\nAbout Key & Peele: \nKey & Peele showcases the fearless wit of stars Keegan-Michael Key and Jordan Peele as the duo takes on everything from \"Gremlins 2\" to systemic racism. With an array of sketches as wide-reaching as they are cringingly accurate, the pair has created a bevy of classic characters, including Wendell, the players of the East/West Bowl and President Obama's Anger Translator.\n \nSubscribe to Comedy Central: https://www.youtube.com/channel/UCUsN5ZwHx2kILm84-jPDeXw?sub_confirmation=1\n\nWatch more Comedy Central: https://www.youtube.com/comedycentral\n \nFollow Key & Peele:\nFacebook: https://www.facebook.com/KeyAndPeele/\nTwitter: https://twitter.com/keyandpeele\nWatch full episodes of Key & Peele: http://www.cc.com/shows/key-and-peele\n\nFollow Comedy Central:\nTwitter: https://twitter.com/ComedyCentral\nFacebook: https://www.facebook.com/ComedyCentral/\nInstagram: https://www.instagram.com/comedycentral/\n\n#KeyandPeele",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/14WE3A0PwVs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/14WE3A0PwVs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/14WE3A0PwVs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/14WE3A0PwVs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/14WE3A0PwVs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Comedy Central",
+        "tags": [
+          "Key & Peele",
+          "Key and Peele",
+          "Jordan Peele",
+          "Keegan Michael Key",
+          "Key & Peele episodes",
+          "Key & Peele full episodes",
+          "key and peel",
+          "rapper interrogation",
+          "rap lyrics",
+          "long-ass gun",
+          "hip hop",
+          "murder",
+          "guns",
+          "comedy central",
+          "comedy",
+          "funny",
+          "funny video",
+          "comedy videos",
+          "criminals caught lying",
+          "police interrogation",
+          "police videos",
+          "rap parody",
+          "rap parody song",
+          "thug life",
+          "song lyrics",
+          "criminal caught",
+          "funny rapper",
+          "confessions",
+          "lyrics",
+          "rap fail",
+          "key and peele gangster",
+          "comedians",
+          "loco gangster"
+        ],
+        "categoryId": "23",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Key & Peele - Rap Album Confessions",
+          "description": "A cop tries to draw a connection between a rapper's lyrics and a heinous murder.\n\nAbout Key & Peele: \nKey & Peele showcases the fearless wit of stars Keegan-Michael Key and Jordan Peele as the duo takes on everything from \"Gremlins 2\" to systemic racism. With an array of sketches as wide-reaching as they are cringingly accurate, the pair has created a bevy of classic characters, including Wendell, the players of the East/West Bowl and President Obama's Anger Translator.\n \nSubscribe to Comedy Central: https://www.youtube.com/channel/UCUsN5ZwHx2kILm84-jPDeXw?sub_confirmation=1\n\nWatch more Comedy Central: https://www.youtube.com/comedycentral\n \nFollow Key & Peele:\nFacebook: https://www.facebook.com/KeyAndPeele/\nTwitter: https://twitter.com/keyandpeele\nWatch full episodes of Key & Peele: http://www.cc.com/shows/key-and-peele\n\nFollow Comedy Central:\nTwitter: https://twitter.com/ComedyCentral\nFacebook: https://www.facebook.com/ComedyCentral/\nInstagram: https://www.instagram.com/comedycentral/\n\n#KeyandPeele"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT4M13S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "true",
+        "licensedContent": true,
+        "regionRestriction": {
+          "blocked": [
+            "AU",
+            "CA"
+          ]
+        },
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "37135544",
+        "likeCount": "400094",
+        "favoriteCount": "0",
+        "commentCount": "12716"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "RlmFRtW5jODjOlyvebNhrAfo6eU",
+      "id": "g0OdmRtuQew",
+      "snippet": {
+        "publishedAt": "2014-10-01T19:34:48Z",
+        "channelId": "UCQBM4xr6y0JjQGB0puF7evQ",
+        "title": "Snoop Dogg impersonates today's rappers sound-alike flow",
+        "description": "50 Cent and G-Unit sit down with Snoop Dogg on GGN Talk Show and discuss how artists should be themselves in order to be able to innovate.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/g0OdmRtuQew/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/g0OdmRtuQew/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/g0OdmRtuQew/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/g0OdmRtuQew/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/g0OdmRtuQew/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "JimmyNikricket",
+        "categoryId": "1",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Snoop Dogg impersonates today's rappers sound-alike flow",
+          "description": "50 Cent and G-Unit sit down with Snoop Dogg on GGN Talk Show and discuss how artists should be themselves in order to be able to innovate."
+        }
+      },
+      "contentDetails": {
+        "duration": "PT42S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "34465023",
+        "likeCount": "739116",
+        "favoriteCount": "0",
+        "commentCount": "27366"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "sGgj0QYHQxHI1siE-IjxzzKJhqs",
+      "id": "gxXCfSN3YYY",
+      "snippet": {
+        "publishedAt": "2021-11-12T06:12:28Z",
+        "channelId": "UC0ifXd2AVf1LMYbqwB5GH4g",
+        "title": "Polo G - Bad Man (Smooth Criminal) [Official Video]",
+        "description": "Official music video for “Bad Man (Smooth Criminal)” by Polo G.\n\nListen & Download \"Bad Man (Smooth Criminal)\" out now: https://polog.lnk.to/BadManSmoothCriminal\n \nPre-Save ‘Hall Of Fame 2.0’: https://polog.lnk.to/HOFDeluxe\n \nAmazon Music - https://polog.lnk.to/BadManSmoothCriminal/amazonmusic\nApple Music - https://polog.lnk.to/BadManSmoothCriminal/applemusic\nAudiomack - https://polog.lnk.to/BadManSmoothCriminal/audiomack\nDeezer - https://polog.lnk.to/BadManSmoothCriminal/deezer\niTunes - https://polog.lnk.to/BadManSmoothCriminal/itunes\nSoundCloud - https://polog.lnk.to/BadManSmoothCriminal/soundcloud\nSpotify - https://polog.lnk.to/BadManSmoothCriminal/spotify\nTidal - https://polog.lnk.to/BadManSmoothCriminal/tidal\nYouTube Music - https://polog.lnk.to/BadManSmoothCriminal/youtubemusic\n\nDirector: Arrad\nProduction Company: Riveting Entertainment\nExecutive Producer: Andrew Listermann\nExecutive Producer / PM: Emerald Listermann\nProducer / HOP: Kevin Boston\n1st AD: Jamar Hawkins\nDP: Corey Jennings\nProduction Designer: Rick Ramirez\nEditor: Joan Pabon\nProd Coordinator: Nick Jackson\nStunts Coordinator James Zahnd\nStunts Choreographer: William Washington\nDancer: Kelly Frydman\nColorist: Loren White\nDirectors Rep: Tommy Labuda\nGlam / Wardrobe: Nikki Parisi, Tilomai Hill\nCasting: E Mills\nBarber: JC\nStylist: Taisha Suero\nLabel: Saul Levitz @ Columbia Records\n \nFollow Polo G\nFacebook - https://www.facebook.com/pologofficial\nInstagram - https://www.instagram.com/polo.capalot\nTwitter - https://twitter.com/Polo_Capalot\nTikTok - https://www.tiktok.com/@pologofficial\n \nhttps://www.polocapalot.com/\n \n#PoloG #BadMan #SmoothCriminal #HallOfFame",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/gxXCfSN3YYY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/gxXCfSN3YYY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/gxXCfSN3YYY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/gxXCfSN3YYY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/gxXCfSN3YYY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Polo G",
+        "tags": [
+          "Polo G",
+          "Bad Man (Smooth Criminal)",
+          "Bad Man",
+          "Smooth Criminal",
+          "Annie Are You Okay",
+          "Michael Jackson",
+          "MJ",
+          "Michael Jackson Smooth Criminal",
+          "Polo G Smooth Criminal",
+          "Michael Jackson Polo G",
+          "Polo G TikTok",
+          "Smooth Criminal TikTok",
+          "Michael Jackson Bad",
+          "Bad"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Polo G - Bad Man (Smooth Criminal) [Official Video]",
+          "description": "Official music video for “Bad Man (Smooth Criminal)” by Polo G.\n\nListen & Download \"Bad Man (Smooth Criminal)\" out now: https://polog.lnk.to/BadManSmoothCriminal\n \nPre-Save ‘Hall Of Fame 2.0’: https://polog.lnk.to/HOFDeluxe\n \nAmazon Music - https://polog.lnk.to/BadManSmoothCriminal/amazonmusic\nApple Music - https://polog.lnk.to/BadManSmoothCriminal/applemusic\nAudiomack - https://polog.lnk.to/BadManSmoothCriminal/audiomack\nDeezer - https://polog.lnk.to/BadManSmoothCriminal/deezer\niTunes - https://polog.lnk.to/BadManSmoothCriminal/itunes\nSoundCloud - https://polog.lnk.to/BadManSmoothCriminal/soundcloud\nSpotify - https://polog.lnk.to/BadManSmoothCriminal/spotify\nTidal - https://polog.lnk.to/BadManSmoothCriminal/tidal\nYouTube Music - https://polog.lnk.to/BadManSmoothCriminal/youtubemusic\n\nDirector: Arrad\nProduction Company: Riveting Entertainment\nExecutive Producer: Andrew Listermann\nExecutive Producer / PM: Emerald Listermann\nProducer / HOP: Kevin Boston\n1st AD: Jamar Hawkins\nDP: Corey Jennings\nProduction Designer: Rick Ramirez\nEditor: Joan Pabon\nProd Coordinator: Nick Jackson\nStunts Coordinator James Zahnd\nStunts Choreographer: William Washington\nDancer: Kelly Frydman\nColorist: Loren White\nDirectors Rep: Tommy Labuda\nGlam / Wardrobe: Nikki Parisi, Tilomai Hill\nCasting: E Mills\nBarber: JC\nStylist: Taisha Suero\nLabel: Saul Levitz @ Columbia Records\n \nFollow Polo G\nFacebook - https://www.facebook.com/pologofficial\nInstagram - https://www.instagram.com/polo.capalot\nTwitter - https://twitter.com/Polo_Capalot\nTikTok - https://www.tiktok.com/@pologofficial\n \nhttps://www.polocapalot.com/\n \n#PoloG #BadMan #SmoothCriminal #HallOfFame"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT1M59S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "31854393",
+        "likeCount": "689874",
+        "favoriteCount": "0",
+        "commentCount": "24470"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "_KQDhxfDmGmgCjOMhR7UCAyccJ4",
+      "id": "AoPbnbcHnPw",
+      "snippet": {
+        "publishedAt": "2022-08-31T09:03:10Z",
+        "channelId": "UC03Yal14yoDsyLHUAambBig",
+        "title": "Snoop Dogg Talks About Michael Jackson 💯😭#shorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/AoPbnbcHnPw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/AoPbnbcHnPw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/AoPbnbcHnPw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/AoPbnbcHnPw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/AoPbnbcHnPw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Rapleaks 100",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Snoop Dogg Talks About Michael Jackson 💯😭#shorts",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "duration": "PT53S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "29744431",
+        "likeCount": "2501715",
+        "favoriteCount": "0",
+        "commentCount": "7210"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "toN9yBsGSj5Ndoxtg6yLzOexirU",
+      "id": "cv9AshOUym0",
+      "snippet": {
+        "publishedAt": "2024-09-26T18:00:19Z",
+        "channelId": "UCcn63DRekN4LhgilyPPiIHw",
+        "title": "Eddie Griffin tells the story of Michael Jackson buying the Beatles 😂",
+        "description": "Eddie Griffin tells the story of Michael Jackson buying the Beatles 😂\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWasn't nobody badder than Mike 💯\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCredit: Dj Vlad tv \n\n\n\n\n\n\n\n\n\n\n\n#eddiegriffin #michaeljackson #thebeatles #hollywood #music \n\n\n\n\n\n\n\n\n\n\n\n\n**This video abides by fair use**",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/cv9AshOUym0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/cv9AshOUym0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/cv9AshOUym0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/cv9AshOUym0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/cv9AshOUym0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Ventures of the kurious mind",
+        "tags": [
+          "Eddie Griffin",
+          "Michael Jackson",
+          "will Smith",
+          "Charleston White",
+          "rap",
+          "rapper",
+          "hip hop",
+          "club shay shay",
+          "Shannon Sharpe",
+          "lil Durk",
+          "lil baby",
+          "nba Youngboy",
+          "lil Wayne",
+          "Kendrick Lamar",
+          "P Diddy",
+          "Meek mill",
+          "drake",
+          "Sean Combs",
+          "polo g",
+          "lil woody",
+          "ysl woody",
+          "woody",
+          "young thug",
+          "ysl",
+          "adin ross",
+          "ishowspeed",
+          "kevin Gates",
+          "Tupac Shakur",
+          "50 Cent",
+          "saycheese tv",
+          "dj vlad tv",
+          "WorldstarHipHoptv",
+          "the breakfast club",
+          "dj Akademiks",
+          "million dollaz worth of game",
+          "Kanye West",
+          "Chris rock",
+          "Katt Williams"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Eddie Griffin tells the story of Michael Jackson buying the Beatles 😂",
+          "description": "Eddie Griffin tells the story of Michael Jackson buying the Beatles 😂\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWasn't nobody badder than Mike 💯\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCredit: Dj Vlad tv \n\n\n\n\n\n\n\n\n\n\n\n#eddiegriffin #michaeljackson #thebeatles #hollywood #music \n\n\n\n\n\n\n\n\n\n\n\n\n**This video abides by fair use**"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT41S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "25543285",
+        "likeCount": "1081190",
+        "favoriteCount": "0",
+        "commentCount": "12000"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "0JSi7PkKgOix4gRVnGulPMzVRPk",
+      "id": "lKO2pCZWRwg",
+      "snippet": {
+        "publishedAt": "2026-08-04T17:48:52Z",
+        "channelId": "UCw1A1eSa9nkAHxYCYoJhhJQ",
+        "title": "Michael Jackson vs. Prince: Rappers Choose the True King of Music 👀🔥",
+        "description": "Who's the true King of Music—Michael Jackson or Prince? 👑🎤 Watch rappers and artists like Akon, Ty Dolla $ign, Scarface, Swae Lee, Chris Brown, Nelly, and more choose their side in one of music's biggest debates. Who do you agree with? Let us know in the comments!\n\n#michaeljackson  #prince  #MichaelJacksonVsPrince #PrinceVsMichaelJackson #kingofmusic  #KingOfPop #goat  #MusicGOAT #musicdebate  #greatestofalltime  #musiclegends  #poplegends  #icon  #legend  #hiphop  #rap  #rappers  #rapculture  #hiphopculture  #akon  #tydollasign   #scarface  #swaelee  #chrisbrown  #nelly  #music  #entertainment  #podcast  #interview  #celebrity  #celebritydebate  #classicmusic  #90smusic  #80smusic  #rnb  #soul  #funk  #viral  #trending  #youtubeshorts  #shorts  #BarsOrBetter",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/lKO2pCZWRwg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/lKO2pCZWRwg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/lKO2pCZWRwg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/lKO2pCZWRwg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/lKO2pCZWRwg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "BarsOrBetter",
+        "tags": [
+          "Michael Jackson",
+          "Prince",
+          "Michael Jackson vs Prince",
+          "Prince vs Michael Jackson",
+          "King of Music",
+          "King of Pop",
+          "greatest musician",
+          "greatest entertainer",
+          "music debate",
+          "hip hop",
+          "rap",
+          "rappers choose",
+          "Akon",
+          "Ty Dolla $ign",
+          "Ty Dolla Sign",
+          "Scarface",
+          "Swae Lee",
+          "Chris Brown",
+          "Nelly",
+          "R&B",
+          "pop music",
+          "funk",
+          "soul",
+          "legendary artists",
+          "music legends",
+          "GOAT debate",
+          "celebrity opinions",
+          "rapper interviews",
+          "music icons",
+          "BarsOrBetter",
+          "shorts",
+          "YouTube Shorts",
+          "viral",
+          "trending",
+          "entertainment",
+          "podcast",
+          "interview clips"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Michael Jackson vs. Prince: Rappers Choose the True King of Music 👀🔥",
+          "description": "Who's the true King of Music—Michael Jackson or Prince? 👑🎤 Watch rappers and artists like Akon, Ty Dolla $ign, Scarface, Swae Lee, Chris Brown, Nelly, and more choose their side in one of music's biggest debates. Who do you agree with? Let us know in the comments!\n\n#michaeljackson  #prince  #MichaelJacksonVsPrince #PrinceVsMichaelJackson #kingofmusic  #KingOfPop #goat  #MusicGOAT #musicdebate  #greatestofalltime  #musiclegends  #poplegends  #icon  #legend  #hiphop  #rap  #rappers  #rapculture  #hiphopculture  #akon  #tydollasign   #scarface  #swaelee  #chrisbrown  #nelly  #music  #entertainment  #podcast  #interview  #celebrity  #celebritydebate  #classicmusic  #90smusic  #80smusic  #rnb  #soul  #funk  #viral  #trending  #youtubeshorts  #shorts  #BarsOrBetter"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT1M4S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "5572671",
+        "likeCount": "100509",
+        "favoriteCount": "0",
+        "commentCount": "8420"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "nIPDTJWQe0PikDZCT-aspAu_uok",
+      "id": "d8wbBHu34oo",
+      "snippet": {
+        "publishedAt": "2024-12-19T04:00:21Z",
+        "channelId": "UCKnH25P8FidxlLml_N6x-wQ",
+        "title": "Pharrell on Michael Jackson TROLLING 😂",
+        "description": "Pharrell Williams shares stories of his two encounters with legend, Michael Jackson. One over the phone while in the studio with Justin Timberlake and one in person in his trailer. #shorts #pharrellwilliams #pharrell #hiphop #music #rap #pop #justintimberlake #michaeljackson \n\nSource: OTHERtone",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/d8wbBHu34oo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/d8wbBHu34oo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/d8wbBHu34oo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/d8wbBHu34oo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/d8wbBHu34oo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Drum Plant",
+        "tags": [
+          "shorts",
+          "pharell",
+          "pharrell",
+          "pharrell williams",
+          "michael jackson",
+          "music",
+          "studio"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Pharrell on Michael Jackson TROLLING 😂",
+          "description": "Pharrell Williams shares stories of his two encounters with legend, Michael Jackson. One over the phone while in the studio with Justin Timberlake and one in person in his trailer. #shorts #pharrellwilliams #pharrell #hiphop #music #rap #pop #justintimberlake #michaeljackson \n\nSource: OTHERtone"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT49S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "16475555",
+        "likeCount": "817044",
+        "favoriteCount": "0",
+        "commentCount": "4392"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "BqNOUZQazVPhxiioMtxs7lXT1SM",
+      "id": "pvGiDEJt5WE",
+      "snippet": {
+        "publishedAt": "2022-08-30T01:04:04Z",
+        "channelId": "UCg8xaLuLPSqDki04Ulo2ywg",
+        "title": "Why 2pac REFUSED to work with Michael Jackson | #shorts",
+        "description": "2pac's associate, Napoleon, recently went on an interview iwth Cam Capone News to tells us this wild story about 2pac and Michael Jackson's unreleased collaboration! \n\nPlease like and subscribe if you enjoyed!\n\ninstagram:\nhttps://www.instagram.com/louaista/\n\nTwitter\nhttps://twitter.com/Louaista\n\nTikTok:\nhttps://www.tiktok.com/@louaista?lang=en\n\n#michaeljackson #2pac",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/pvGiDEJt5WE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/pvGiDEJt5WE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/pvGiDEJt5WE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/pvGiDEJt5WE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/pvGiDEJt5WE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Louaista",
+        "tags": [
+          "hip hop",
+          "canvas",
+          "canvas man",
+          "louaista"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Why 2pac REFUSED to work with Michael Jackson | #shorts",
+          "description": "2pac's associate, Napoleon, recently went on an interview iwth Cam Capone News to tells us this wild story about 2pac and Michael Jackson's unreleased collaboration! \n\nPlease like and subscribe if you enjoyed!\n\ninstagram:\nhttps://www.instagram.com/louaista/\n\nTwitter\nhttps://twitter.com/Louaista\n\nTikTok:\nhttps://www.tiktok.com/@louaista?lang=en\n\n#michaeljackson #2pac"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT32S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "13562785",
+        "likeCount": "652868",
+        "favoriteCount": "0",
+        "commentCount": "7363"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "Iw41arq7OlvDUwj9HJl6bo1XLCs",
+      "id": "0yxzCCZ4cbY",
+      "snippet": {
+        "publishedAt": "2022-12-19T03:21:03Z",
+        "channelId": "UCAURI9aCzKBTRsXx6gXnddg",
+        "title": "Michael Jordan HATES Rappers 😱",
+        "description": "👇 SUBSCRIBE FOR MORE VIDEOS 👇\nhttps://www.youtube.com/helloyassine?sub_confirmation=1\n\n-------------------------------------------------------------------------------------------------------------\nSubscribe:https://www.youtube.com/helloyassine?sub_confirmation=1\n\nTwitch: https://www.twitch.tv/helloyassine\nTwitter: https://twitter.com/TheMindOfHY\nInstagram: https://www.instagram.com/helloyassine/",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/0yxzCCZ4cbY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/0yxzCCZ4cbY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/0yxzCCZ4cbY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/0yxzCCZ4cbY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/0yxzCCZ4cbY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "helloyassine",
+        "tags": [
+          "helloyassine",
+          "michael jordan",
+          "michael jordan highlights",
+          "michael jordan mix",
+          "jordan",
+          "michael jordan the last dance",
+          "michael jordan interview",
+          "lebron james vs michael jordan",
+          "michael",
+          "michael jordan whoopty",
+          "michael jordan rap",
+          "erb michael jordan",
+          "nba michael jordan",
+          "michael b jordan",
+          "michael jordan song",
+          "flow michael jordan",
+          "michael jackson",
+          "hiphop jordan",
+          "michael b. jordan",
+          "michael jordan dunks",
+          "michael jordan theme",
+          "rap de michael jordan",
+          "michael jordan bulls"
+        ],
+        "categoryId": "27",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Michael Jordan HATES Rappers 😱",
+          "description": "👇 SUBSCRIBE FOR MORE VIDEOS 👇\nhttps://www.youtube.com/helloyassine?sub_confirmation=1\n\n-------------------------------------------------------------------------------------------------------------\nSubscribe:https://www.youtube.com/helloyassine?sub_confirmation=1\n\nTwitch: https://www.twitch.tv/helloyassine\nTwitter: https://twitter.com/TheMindOfHY\nInstagram: https://www.instagram.com/helloyassine/"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT1M",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "10506917",
+        "likeCount": "365498",
+        "favoriteCount": "0",
+        "commentCount": "15430"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "w5SUUiwrSxAFADOYhcUesOOwLYg",
+      "id": "lxilJhxTZdQ",
+      "snippet": {
+        "publishedAt": "2022-06-15T23:00:15Z",
+        "channelId": "UCu45_MsWTgas2J0vBfmWskA",
+        "title": "Lil Wayne Names His Top 5 Rappers of All Time 💯",
+        "description": "Wayne says he's not top 5. What y'all think?\n\nFollow us on our socials! Instagram, Tik Tok, and YouTube links:\nlinktr.ee/dripped.tv\n\nWe post the funniest hip hop & streaming content and put our own twists on it 💦 \nAll of our videos are edited to add comedic effect and comply with YouTube's fair use policy.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/lxilJhxTZdQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/lxilJhxTZdQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/lxilJhxTZdQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/lxilJhxTZdQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/lxilJhxTZdQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Dripped Shorts",
+        "tags": [
+          "dripped",
+          "dripped tv",
+          "dripped shorts",
+          "lil weezy",
+          "lil wayne",
+          "lil wayne deep",
+          "lil wayne interview",
+          "lil wayne funny moments",
+          "lil wayne funniest moments",
+          "lil wayne compilation",
+          "lil wayne best compilation",
+          "lil wayne lyrics",
+          "lil wayne freestyle",
+          "lil wayne talking",
+          "lil wayne lollipop",
+          "lil wayne 6 foot 7 foot",
+          "lil wayne carter 5",
+          "lil wayne eminem",
+          "lil wayne interrogation",
+          "lil wayne deposition",
+          "lil wayne funny videos",
+          "lil wayne clips",
+          "lil wayne emotional",
+          "lil wayne deepest songs"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Lil Wayne Names His Top 5 Rappers of All Time 💯",
+          "description": "Wayne says he's not top 5. What y'all think?\n\nFollow us on our socials! Instagram, Tik Tok, and YouTube links:\nlinktr.ee/dripped.tv\n\nWe post the funniest hip hop & streaming content and put our own twists on it 💦 \nAll of our videos are edited to add comedic effect and comply with YouTube's fair use policy."
+        }
+      },
+      "contentDetails": {
+        "duration": "PT31S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "10336648",
+        "likeCount": "407034",
+        "favoriteCount": "0",
+        "commentCount": "8530"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "8L6rszREgYqr7GUxW33irZLONB8",
+      "id": "jjKjsLOJTKs",
+      "snippet": {
+        "publishedAt": "2023-01-01T17:00:19Z",
+        "channelId": "UC0GPhm-v6Otwgj9Th8-j3vg",
+        "title": "Mike Tyson Didn't Like Michael Jackson at First!",
+        "description": "SUBSCRIBE ▶︎ https://bit.ly/expediTIouslySubscribe\n\nListen to the full episode now on \nApple Podcasts ▶︎ https://apple.co/expediTIouslypod\nSpotify ▶︎ https://spoti.fi/expediTIously\nPodcastOne ▶︎ https://bit.ly/expeditiouslypodone\n\nFollow expediTIously and Tip on social media:\nIG ▶︎ https://www.instagram.com/expeditiouslyti/?hl=en\nTW ▶︎ https://twitter.com/expeditiouslyti\nTip IG ▶︎ https://www.instagram.com/troubleman31/?hl=en\nTip TW ▶︎ https://twitter.com/Tip?s=20\n\nexpediTIously merch now available🔥 🔥 ▶︎ https://titrapstore.com/\n\nThe multi-hyphenate rapper, actor, entrepreneur, family man, philanthropist and activist, Tip “T.I.” Harris is bridging the gap and shedding light on important social topics and much more in an authentic, eyebrow-raising dialogue that might make you want to pull out your dictionary…Expeditiously.\n\n#expediTIously",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/jjKjsLOJTKs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/jjKjsLOJTKs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/jjKjsLOJTKs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/jjKjsLOJTKs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/jjKjsLOJTKs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "expediTIously with Tip T.I. Harris",
+        "tags": [
+          "T.I.",
+          "Tip",
+          "Harris",
+          "Podcast",
+          "Hip-Hop",
+          "Atlanta",
+          "ATL",
+          "Rap",
+          "kodak black",
+          "tip harris",
+          "podcast clips",
+          "podcasts",
+          "expeditiously podcast",
+          "expeditiously",
+          "ti podcast",
+          "ti expeditiously",
+          "expeditiously ti",
+          "podcast ti",
+          "expediTIously with Tip T.I. Harris",
+          "ti harris",
+          "ti tip harris",
+          "Mike Tyson",
+          "Michael Jackson",
+          "Shorts",
+          "Short",
+          "TikTok"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Mike Tyson Didn't Like Michael Jackson at First!",
+          "description": "SUBSCRIBE ▶︎ https://bit.ly/expediTIouslySubscribe\n\nListen to the full episode now on \nApple Podcasts ▶︎ https://apple.co/expediTIouslypod\nSpotify ▶︎ https://spoti.fi/expediTIously\nPodcastOne ▶︎ https://bit.ly/expeditiouslypodone\n\nFollow expediTIously and Tip on social media:\nIG ▶︎ https://www.instagram.com/expeditiouslyti/?hl=en\nTW ▶︎ https://twitter.com/expeditiouslyti\nTip IG ▶︎ https://www.instagram.com/troubleman31/?hl=en\nTip TW ▶︎ https://twitter.com/Tip?s=20\n\nexpediTIously merch now available🔥 🔥 ▶︎ https://titrapstore.com/\n\nThe multi-hyphenate rapper, actor, entrepreneur, family man, philanthropist and activist, Tip “T.I.” Harris is bridging the gap and shedding light on important social topics and much more in an authentic, eyebrow-raising dialogue that might make you want to pull out your dictionary…Expeditiously.\n\n#expediTIously"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT58S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "6284629",
+        "likeCount": "249509",
+        "favoriteCount": "0",
+        "commentCount": "1750"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "gd2LJXPjCDrcXFxNIlAHtWbpa7I",
+      "id": "9pypMiMf9C0",
+      "snippet": {
+        "publishedAt": "2016-01-08T13:00:00Z",
+        "channelId": "UC8-Th83bH_thdKZDJCrn88g",
+        "title": "Kendrick Lamar Doesn't Want to Surpass Michael Jackson",
+        "description": "Kendrick Lamar explains why he is glad he didn't break the record for most Grammy nominations and how 1974 and 1975 music influenced his album To Pimp a Butterfly.\n\nSubscribe NOW to The Tonight Show Starring Jimmy Fallon: http://bit.ly/1nwT1aN\n\nWatch The Tonight Show Starring Jimmy Fallon Weeknights 11:35/10:35c\nGet more Jimmy Fallon: \nFollow Jimmy: http://Twitter.com/JimmyFallon\nLike Jimmy: https://Facebook.com/JimmyFallon\n\nGet more The Tonight Show Starring Jimmy Fallon: \nFollow The Tonight Show: http://Twitter.com/FallonTonight\nLike The Tonight Show: https://Facebook.com/FallonTonight\nThe Tonight Show Tumblr: http://fallontonight.tumblr.com/\n\nGet more NBC: \nNBC YouTube: http://bit.ly/1dM1qBH\nLike NBC: http://Facebook.com/NBC\nFollow NBC: http://Twitter.com/NBC\nNBC Tumblr: http://nbctv.tumblr.com/\n\nThe Tonight Show Starring Jimmy Fallon features hilarious highlights from the show including: comedy sketches, music parodies, celebrity interviews, ridiculous games, and, of course, Jimmy's Thank You Notes and hashtags! You'll also find behind the scenes videos and other great web exclusives.\n\nKendrick Lamar Doesn't Want to Surpass Michael Jackson\nhttp://www.youtube.com/fallontonight",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/9pypMiMf9C0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/9pypMiMf9C0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/9pypMiMf9C0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/9pypMiMf9C0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/9pypMiMf9C0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "The Tonight Show Starring Jimmy Fallon",
+        "tags": [
+          "highlight",
+          "The Roots",
+          "variety",
+          "clip",
+          "funny video",
+          "NBC TV",
+          "jokes",
+          "Kendrick Lamar",
+          "talent",
+          "Jimmy Fallon",
+          "youtube",
+          "show",
+          "Funny",
+          "The Tonight Show",
+          "video",
+          "Surpass",
+          "sketch comedy",
+          "BIANNUALGROUP",
+          "celebrities",
+          "comedy sketches",
+          "To Pimp a Butterfly",
+          "humor",
+          "music comedy",
+          "interview",
+          "Fallon Stand-up",
+          "tonight",
+          "talking",
+          "Talk Show",
+          "Television",
+          "Michael Jackson",
+          "music",
+          "Tonight Show Starring Jimmy Fallon",
+          "To Pimp a Butterfly Album",
+          "NBC",
+          "2016ONLY",
+          "stand-up",
+          "Fallon monologue",
+          "snl",
+          "musical performance",
+          "comedic"
+        ],
+        "categoryId": "23",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Kendrick Lamar Doesn't Want to Surpass Michael Jackson",
+          "description": "Kendrick Lamar explains why he is glad he didn't break the record for most Grammy nominations and how 1974 and 1975 music influenced his album To Pimp a Butterfly.\n\nSubscribe NOW to The Tonight Show Starring Jimmy Fallon: http://bit.ly/1nwT1aN\n\nWatch The Tonight Show Starring Jimmy Fallon Weeknights 11:35/10:35c\nGet more Jimmy Fallon: \nFollow Jimmy: http://Twitter.com/JimmyFallon\nLike Jimmy: https://Facebook.com/JimmyFallon\n\nGet more The Tonight Show Starring Jimmy Fallon: \nFollow The Tonight Show: http://Twitter.com/FallonTonight\nLike The Tonight Show: https://Facebook.com/FallonTonight\nThe Tonight Show Tumblr: http://fallontonight.tumblr.com/\n\nGet more NBC: \nNBC YouTube: http://bit.ly/1dM1qBH\nLike NBC: http://Facebook.com/NBC\nFollow NBC: http://Twitter.com/NBC\nNBC Tumblr: http://nbctv.tumblr.com/\n\nThe Tonight Show Starring Jimmy Fallon features hilarious highlights from the show including: comedy sketches, music parodies, celebrity interviews, ridiculous games, and, of course, Jimmy's Thank You Notes and hashtags! You'll also find behind the scenes videos and other great web exclusives.\n\nKendrick Lamar Doesn't Want to Surpass Michael Jackson\nhttp://www.youtube.com/fallontonight"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT2M7S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "5325129",
+        "likeCount": "122018",
+        "favoriteCount": "0",
+        "commentCount": "4268"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "N91fNeSglKOSHf2Nj5raP7YGuV4",
+      "id": "20BW20Iq99w",
+      "snippet": {
+        "publishedAt": "2023-11-26T20:16:08Z",
+        "channelId": "UCj0YhOqloU16EB_AqFwUTyA",
+        "title": "Chris Brown Denies Any Comparison With ' Michael Jackson' ! 👀❌",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/20BW20Iq99w/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/20BW20Iq99w/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/20BW20Iq99w/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/20BW20Iq99w/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/20BW20Iq99w/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "It's All About West Coast",
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Chris Brown Denies Any Comparison With ' Michael Jackson' ! 👀❌",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "duration": "PT48S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "6491256",
+        "likeCount": "376412",
+        "favoriteCount": "0",
+        "commentCount": "12006"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "WMEfR8s9c96zazO8R-O7W2RHCMk",
+      "id": "yhKVmys79nY",
+      "snippet": {
+        "publishedAt": "2022-03-19T16:10:45Z",
+        "channelId": "UC16Ne7V6Fe_bp1omKLiymFg",
+        "title": "Michael Jackson is one of the coldest dudes ever",
+        "description": "@miketyson was humbled real quick 😂",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/yhKVmys79nY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/yhKVmys79nY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/yhKVmys79nY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/yhKVmys79nY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/yhKVmys79nY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "MILLION DOLLAZ WORTH OF GAME",
+        "tags": [
+          "mike tyson michael jackson",
+          "mike tyson interview 2022",
+          "mike tyson funny stories",
+          "mike tyson million dollaz worth of game",
+          "mike tyson podcast",
+          "tyson mj",
+          "mj tyson",
+          "michael jackson funny moments",
+          "mike tyson jackson",
+          "michael jackson stories from celebrities",
+          "michael jackson stories funny",
+          "michael jackson songs",
+          "michael jackson",
+          "mike tyson",
+          "gillie da king",
+          "wallo267"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Michael Jackson is one of the coldest dudes ever",
+          "description": "@miketyson was humbled real quick 😂"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT1M",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "5247332",
+        "likeCount": "307774",
+        "favoriteCount": "0",
+        "commentCount": "4503"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "ShzBkogJMFH8GGskYrpek4da3OY",
+      "id": "F6ExAhDp7W4",
+      "snippet": {
+        "publishedAt": "2025-08-13T16:00:25Z",
+        "channelId": "UCDcxunpHMK0y0rEY1uaF1kQ",
+        "title": "Michael Jackson loves rap music Chris Tucker #shorts",
+        "description": "Michael Jackson loves rap music Chris Tucker #shorts\n\nMichael Jackson wasn’t just the King of Pop—he also had a soft spot for rap music. In this hilarious moment with Chris Tucker, the two share laughs and vibes, showing MJ’s fun side that fans rarely saw.\n\n\n#MichaelJackson #ChrisTucker #MJ #KingOfPop #RapMusic #HipHop #FunnyMoments #MJFans #Comedy #PopCulture #MusicLegends #ViralShorts #MJHumor #CelebMoments #BehindTheScenes #viralshorts",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/F6ExAhDp7W4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/F6ExAhDp7W4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/F6ExAhDp7W4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/F6ExAhDp7W4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/F6ExAhDp7W4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "The Seeker Soulfuel Daily ",
+        "tags": [
+          "Michael Jackson, Chris Tucker, Michael Jackson loves rap, MJ funny moments, Michael Jackson comedy, King of Pop rap, Michael Jackson hip hop, Michael Jackson Chris Tucker moment, Michael Jackson behind the scenes, MJ humor, Michael Jackson laughing, Chris Tucker MJ, MJ rare footage, MJ and rap music, viral Michael Jackson shorts"
+        ],
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Michael Jackson loves rap music Chris Tucker #shorts",
+          "description": "Michael Jackson loves rap music Chris Tucker #shorts\n\nMichael Jackson wasn’t just the King of Pop—he also had a soft spot for rap music. In this hilarious moment with Chris Tucker, the two share laughs and vibes, showing MJ’s fun side that fans rarely saw.\n\n\n#MichaelJackson #ChrisTucker #MJ #KingOfPop #RapMusic #HipHop #FunnyMoments #MJFans #Comedy #PopCulture #MusicLegends #ViralShorts #MJHumor #CelebMoments #BehindTheScenes #viralshorts"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT55S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "8267407",
+        "likeCount": "214440",
+        "favoriteCount": "0",
+        "commentCount": "698"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "H_Rj0NWhJ7yze0a1flaD77x28HQ",
+      "id": "-uomY-VYQlM",
+      "snippet": {
+        "publishedAt": "2025-08-05T18:45:21Z",
+        "channelId": "UCaiXlXOldcHLgNWUiY3mf5A",
+        "title": "“IZZO” Beat Breakdown | Jay Z, Kanye West, Michael Jackson",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-uomY-VYQlM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-uomY-VYQlM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-uomY-VYQlM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-uomY-VYQlM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-uomY-VYQlM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Dissect Podcast",
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "“IZZO” Beat Breakdown | Jay Z, Kanye West, Michael Jackson",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT46S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "7653629",
+        "likeCount": "81009",
+        "favoriteCount": "0",
+        "commentCount": "1745"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "KHJ1zj9ao0EwXGHf9znRAgRblr8",
+      "id": "Q_boi6majIA",
+      "snippet": {
+        "publishedAt": "2023-01-10T23:13:41Z",
+        "channelId": "UCBs5YS0JTDAU5hwN9bGVk_A",
+        "title": "Dennis Rodman: I never talked to Michael Jordan or Scottie Pippen",
+        "description": "#shorts",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Q_boi6majIA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Q_boi6majIA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Q_boi6majIA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Q_boi6majIA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Graham Bensinger",
+        "tags": [
+          "Graham Bensinger",
+          "In Depth with Graham Bensinger",
+          "Sports Interview",
+          "Feature Interview",
+          "Sports Journalism",
+          "Dennis Rodman",
+          "chicago bulls",
+          "Michael Jordan",
+          "scottie pippen",
+          "nba",
+          "basketball"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Dennis Rodman: I never talked to Michael Jordan or Scottie Pippen",
+          "description": "#shorts"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT48S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "4464711",
+        "likeCount": "102054",
+        "favoriteCount": "0",
+        "commentCount": "2148"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "2cT_RR23BNKHj1jxPRodui8FaMI",
+      "id": "mikKyphc8YU",
+      "snippet": {
+        "publishedAt": "2025-04-21T23:46:19Z",
+        "channelId": "UC0UpxtDnri_fa5fB_PoAYhw",
+        "title": "That one time Michael Jackson got in a fight with 2Pac",
+        "description": "Tupac vs Michael Jackson\n\n🔴Follow Xevi Socials:\nTiktok:    https://www.tiktok.com/@xeviuniverse\nTwitter :   https://x.com/xeviuniverse\nInstagram:   https://www.instagram.com/xeviuniverse/\n#Xevi #Xeviuniverse",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/mikKyphc8YU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/mikKyphc8YU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/mikKyphc8YU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/mikKyphc8YU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/mikKyphc8YU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Xevi",
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "That one time Michael Jackson got in a fight with 2Pac",
+          "description": "Tupac vs Michael Jackson\n\n🔴Follow Xevi Socials:\nTiktok:    https://www.tiktok.com/@xeviuniverse\nTwitter :   https://x.com/xeviuniverse\nInstagram:   https://www.instagram.com/xeviuniverse/\n#Xevi #Xeviuniverse"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT3M",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "6020931",
+        "likeCount": "513040",
+        "favoriteCount": "0",
+        "commentCount": "7127"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "y0uumKxYbuYZtH9W7u1C8mbw874",
+      "id": "c3H55RYAsiU",
+      "snippet": {
+        "publishedAt": "2025-10-02T17:00:50Z",
+        "channelId": "UCnxGkOGNMqQEUMvroOWps6Q",
+        "title": "Lionel Richie Says Michael Jackson Was So Famous That People Would Steal His Clothes",
+        "description": "JRE #2388 w/Lionel Richie\nYouTube: https://youtu.be/MiDNZJgnRRQ\nJRE on Spotify: https://open.spotify.com/show/4rOoJ6Egrf8K2IrywzwOMk",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/c3H55RYAsiU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/c3H55RYAsiU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/c3H55RYAsiU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/c3H55RYAsiU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/c3H55RYAsiU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "JRE Clips",
+        "tags": [
+          "Joe Rogan",
+          "JRE",
+          "Joe Rogan Experience",
+          "JRE Clips",
+          "PowerfulJRE",
+          "Joe Rogan Fan Page",
+          "Joe Rogan Podcast",
+          "podcast",
+          "MMA",
+          "Joe Rogan MMA Show",
+          "UFC",
+          "comedy",
+          "comedian",
+          "stand up",
+          "funny",
+          "clip",
+          "favorite",
+          "best of"
+        ],
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Lionel Richie Says Michael Jackson Was So Famous That People Would Steal His Clothes",
+          "description": "JRE #2388 w/Lionel Richie\nYouTube: https://youtu.be/MiDNZJgnRRQ\nJRE on Spotify: https://open.spotify.com/show/4rOoJ6Egrf8K2IrywzwOMk"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT8M50S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "3588068",
+        "likeCount": "44018",
+        "favoriteCount": "0",
+        "commentCount": "6898"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "TJUHipkyn0xEm183lsfgJnpm-zM",
+      "id": "AoSwHpmy2Sk",
+      "snippet": {
+        "publishedAt": "2022-11-23T22:50:37Z",
+        "channelId": "UCrypwTggKZBmwno0fGAjZWw",
+        "title": "Prince Exposes the Music Industry",
+        "description": "Welcome to Rap Money! Our goal is to give education and motivation to artists & entrepreneurs through all our content.\n\nToday the one and only Prince, shares his thoughts on labels taking 80% of an artists earnings and expresses a need for balance between the artists, creators of the art, and the labels.\n\nStay Hungry💪\n\nOriginal Video: https://youtu.be/EDUhHwTLZpE\n\nFollow us on Instagram: https://www.instagram.com/rapmoneymedia\n\nFollow us on Tiktok: https://vm.tiktok.com/TTPd6ULF1Q/\n\nAre you an Artist that needs distribution? We trust Distrokid for distribution to Spotify, Apple Music & more. Click the link to join Distrokid for 7% off! : https://distrokid.com/vip/seven/1582749",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/AoSwHpmy2Sk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/AoSwHpmy2Sk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/AoSwHpmy2Sk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/AoSwHpmy2Sk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/AoSwHpmy2Sk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Rap Money",
+        "tags": [
+          "Prince",
+          "Prince interviews",
+          "Music business",
+          "Exposes",
+          "Rap money",
+          "Rap shorts",
+          "Complex",
+          "Worldstar",
+          "Motivation",
+          "Inspiring",
+          "Music industry exposed",
+          "Hip hop dx",
+          "Hot new hip hop",
+          "Music blog"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Prince Exposes the Music Industry",
+          "description": "Welcome to Rap Money! Our goal is to give education and motivation to artists & entrepreneurs through all our content.\n\nToday the one and only Prince, shares his thoughts on labels taking 80% of an artists earnings and expresses a need for balance between the artists, creators of the art, and the labels.\n\nStay Hungry💪\n\nOriginal Video: https://youtu.be/EDUhHwTLZpE\n\nFollow us on Instagram: https://www.instagram.com/rapmoneymedia\n\nFollow us on Tiktok: https://vm.tiktok.com/TTPd6ULF1Q/\n\nAre you an Artist that needs distribution? We trust Distrokid for distribution to Spotify, Apple Music & more. Click the link to join Distrokid for 7% off! : https://distrokid.com/vip/seven/1582749"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT1M1S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "4071504",
+        "favoriteCount": "0",
+        "commentCount": "3550"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "jcMt3elRF8TYs4mBF05DkDrtuEM",
+      "id": "MKXY35Y1yeE",
+      "snippet": {
+        "publishedAt": "2024-04-18T16:00:23Z",
+        "channelId": "UCUnxiP7q4RDDyeioZFZLnXA",
+        "title": "This is how cold MJ was. Untold stories of Michael Jordan on and off the court #nba #mj",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/MKXY35Y1yeE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/MKXY35Y1yeE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/MKXY35Y1yeE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/MKXY35Y1yeE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/MKXY35Y1yeE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "The Pivot Podcast",
+        "categoryId": "17",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "This is how cold MJ was. Untold stories of Michael Jordan on and off the court #nba #mj",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT42S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "3107502",
+        "likeCount": "130894",
+        "favoriteCount": "0",
+        "commentCount": "1488"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "GZMwHD4El2dtIivIumADPrJGZmE",
+      "id": "Yvhl7bvVEDE",
+      "snippet": {
+        "publishedAt": "2024-11-15T02:07:45Z",
+        "channelId": "UCSuYNvfvk894YNBBLgjIHbw",
+        "title": "Michael Jackson reacted on Eminem's diss #eminem #hiphop #michaeljackson",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Yvhl7bvVEDE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Yvhl7bvVEDE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Yvhl7bvVEDE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Yvhl7bvVEDE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Yvhl7bvVEDE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Flow Legends",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Michael Jackson reacted on Eminem's diss #eminem #hiphop #michaeljackson",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "duration": "PT20S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "3119861",
+        "likeCount": "223661",
+        "favoriteCount": "0",
+        "commentCount": "6237"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "lODZnsftp0YVj8qK1DI4wOS4Erc",
+      "id": "v64Y5Ka7Pbk",
+      "snippet": {
+        "publishedAt": "2025-03-31T18:01:47Z",
+        "channelId": "UCEagMPZLRiNGlVVZmeJ6qew",
+        "title": "Why Rampage Can’t Stand 50 Cent 🤬",
+        "description": "Former UFC Light Heavyweight Champion and MMA legend, Quinton Rampage Jackson, talks about his beef with rapper, 50 Cent, while filming on the set of Fire with Fire!\n\nWelcome to the official HJR Podcast YouTube Channel 👊  \n \nHosted by Harrison Rogers, The HJR Podcast brings you candid conversations with some of the biggest names in fighting, sports, and business! Featuring interviews with some of the biggest names in MMA like Quinton \"Rampage\" Jackson, Frank Mir, Henry Cejudo, Benson Henderson, Mark Kerr, Tito Ortiz, and more!     \n\nJoin our community by subscribing and turning on notifications so you don't miss any of our episodes and highlights!            \n\nSubscribe to the Channel - 👇    \nhttps://www.youtube.com/channel/UCEagMPZLRiNGlVVZmeJ6qew?sub_confirmation=1        \n\nSpotify - spoti.fi/3QeYDwu          \nApple Podcasts - apple.co/3tKDFOy        \niHeartRadio - ihr.fm/475MroQ      \nInstagram - https://www.instagram.com/hjrpodcast/       \nTikTok - https://www.tiktok.com/@hjrpodcast        \nFacebook - https://www.facebook.com/hjrpodcast       \nX - https://twitter.com/theHJRpodcast           \n\n#RampageJackson #UFC #MMA",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/v64Y5Ka7Pbk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/v64Y5Ka7Pbk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/v64Y5Ka7Pbk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/v64Y5Ka7Pbk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/v64Y5Ka7Pbk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Calm The Noise Podcast",
+        "tags": [
+          "rampage jackson",
+          "rampage",
+          "50 cent",
+          "rampage jackson interview",
+          "rampage jackson funny moments",
+          "rampage jackson podcast",
+          "rampage jackson 50 cent",
+          "rampage jackson 50 cent beef",
+          "rampage jackson 50 cent movie",
+          "fire with fire",
+          "rampage jackson fire with fire",
+          "50 cent fire with fire",
+          "mma podcast",
+          "hjr podcsat",
+          "podcast",
+          "mma",
+          "ufc"
+        ],
+        "categoryId": "17",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "Why Rampage Can’t Stand 50 Cent 🤬",
+          "description": "Former UFC Light Heavyweight Champion and MMA legend, Quinton Rampage Jackson, talks about his beef with rapper, 50 Cent, while filming on the set of Fire with Fire!\n\nWelcome to the official HJR Podcast YouTube Channel 👊  \n \nHosted by Harrison Rogers, The HJR Podcast brings you candid conversations with some of the biggest names in fighting, sports, and business! Featuring interviews with some of the biggest names in MMA like Quinton \"Rampage\" Jackson, Frank Mir, Henry Cejudo, Benson Henderson, Mark Kerr, Tito Ortiz, and more!     \n\nJoin our community by subscribing and turning on notifications so you don't miss any of our episodes and highlights!            \n\nSubscribe to the Channel - 👇    \nhttps://www.youtube.com/channel/UCEagMPZLRiNGlVVZmeJ6qew?sub_confirmation=1        \n\nSpotify - spoti.fi/3QeYDwu          \nApple Podcasts - apple.co/3tKDFOy        \niHeartRadio - ihr.fm/475MroQ      \nInstagram - https://www.instagram.com/hjrpodcast/       \nTikTok - https://www.tiktok.com/@hjrpodcast        \nFacebook - https://www.facebook.com/hjrpodcast       \nX - https://twitter.com/theHJRpodcast           \n\n#RampageJackson #UFC #MMA"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT40S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "4366784",
+        "likeCount": "81364",
+        "favoriteCount": "0",
+        "commentCount": "6454"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "-_En2FwIEtkKJpOWwQzVgnu4ecY",
+      "id": "LLES6QXc5vY",
+      "snippet": {
+        "publishedAt": "2024-07-23T21:00:20Z",
+        "channelId": "UCqISR0F9-nCth-V2r4Qy75Q",
+        "title": "Michael Jackson: Secret Crip? DJ Quik Drops Bombshell About the King of Pop",
+        "description": "#DJQuik shocks Drink Champs hosts by suggesting #MichaelJackson had Crip affiliations, referencing pre-AI era photos showing Mike with alleged gang members. Quik interprets this as Jackson identifying with and relating to Black culture.\n\nFind REVOLT on TV here: https://revolt.tv/providers\n\nStay connected with REVOLT here: \n\nDownload our app for more exclusive content!\nhttps://revolt.onelink.me/7Lb8/e6zon0g1\n\n+ Subscribe now: http://bit.ly/REVOLT_Subscribe_Now\n\nWebsite: http://www.revolt.tv/?utm_source=YouTube&utm_medium=Organic_Referral (Surf) \n\nInstagram: http://Instagram.com/REVOLTTV (Follow) \n\nTwitter: http://twitter.com/REVOLTTV (Follow) \n\nFacebook: http://www.facebook.com/REVOLT (Like) \n\nText us! Someone from the squad will text you back. https://my.community.com/revolt\n\nSnapchat: Revolt.TV (Add)\n\nTikTok: REVOLT\n\nAbout REVOLT :\n\nREVOLT.TV is #1 destination in hip hop. Focused on expertly curating the best of the best in music and engaging youth in social conversation, the multi-genre, multi-platform network offers breaking music news, videos, artist interviews, exclusive performances, and original programming. Artists REVOLT.TV covers include: Joe Budden, Drake, Chance the Rapper, Jay-Z, French Montana, Lil Wayne, Future, Rick Ross, Remy Ma, Nicki Minaj, Beyonce, Rihanna, Lil Yachty, Kendrick Lamar, Kanye West, Solange, and many more.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/LLES6QXc5vY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/LLES6QXc5vY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/LLES6QXc5vY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/LLES6QXc5vY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/LLES6QXc5vY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "REVOLT",
+        "tags": [
+          "DJ Quik",
+          "Michael Jackson",
+          "Crips",
+          "Drink Champs",
+          "celebrity gossip",
+          "gang culture",
+          "pop culture",
+          "music history",
+          "controversial claims",
+          "Black culture",
+          "hip-hop",
+          "unexpected revelations"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Michael Jackson: Secret Crip? DJ Quik Drops Bombshell About the King of Pop",
+          "description": "#DJQuik shocks Drink Champs hosts by suggesting #MichaelJackson had Crip affiliations, referencing pre-AI era photos showing Mike with alleged gang members. Quik interprets this as Jackson identifying with and relating to Black culture.\n\nFind REVOLT on TV here: https://revolt.tv/providers\n\nStay connected with REVOLT here: \n\nDownload our app for more exclusive content!\nhttps://revolt.onelink.me/7Lb8/e6zon0g1\n\n+ Subscribe now: http://bit.ly/REVOLT_Subscribe_Now\n\nWebsite: http://www.revolt.tv/?utm_source=YouTube&utm_medium=Organic_Referral (Surf) \n\nInstagram: http://Instagram.com/REVOLTTV (Follow) \n\nTwitter: http://twitter.com/REVOLTTV (Follow) \n\nFacebook: http://www.facebook.com/REVOLT (Like) \n\nText us! Someone from the squad will text you back. https://my.community.com/revolt\n\nSnapchat: Revolt.TV (Add)\n\nTikTok: REVOLT\n\nAbout REVOLT :\n\nREVOLT.TV is #1 destination in hip hop. Focused on expertly curating the best of the best in music and engaging youth in social conversation, the multi-genre, multi-platform network offers breaking music news, videos, artist interviews, exclusive performances, and original programming. Artists REVOLT.TV covers include: Joe Budden, Drake, Chance the Rapper, Jay-Z, French Montana, Lil Wayne, Future, Rick Ross, Remy Ma, Nicki Minaj, Beyonce, Rihanna, Lil Yachty, Kendrick Lamar, Kanye West, Solange, and many more."
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT46S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "2196330",
+        "likeCount": "95094",
+        "favoriteCount": "0",
+        "commentCount": "2496"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "bfsLMkXfM90JV9W08po6scs-f04",
+      "id": "EL1PYDoJH64",
+      "snippet": {
+        "publishedAt": "2023-08-30T20:05:36Z",
+        "channelId": "UCHPa4RRKxOJBiDIqt_KVZ6Q",
+        "title": "Michael Jackson even inspired rappers like Master P 💰",
+        "description": "Reacting to @TruRich \n\nThis is definitely big thinker advice. I’m also surprised to find out it came from Michael Jackson’s camp. He inspired rappers like Master P 💰",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/EL1PYDoJH64/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/EL1PYDoJH64/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/EL1PYDoJH64/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/EL1PYDoJH64/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/EL1PYDoJH64/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Demi Grace",
+        "tags": [
+          "shorts",
+          "record deal",
+          "record deal history",
+          "record deals",
+          "michael jackson",
+          "master p",
+          "distribution deal",
+          "independent",
+          "independent artist",
+          "artist deals",
+          "get your money",
+          "rappers",
+          "rich forever"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Michael Jackson even inspired rappers like Master P 💰",
+          "description": "Reacting to @TruRich \n\nThis is definitely big thinker advice. I’m also surprised to find out it came from Michael Jackson’s camp. He inspired rappers like Master P 💰"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT53S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1911167",
+        "likeCount": "98373",
+        "favoriteCount": "0",
+        "commentCount": "613"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "lS7ChgPjnju7jnGdd4ZabB3as6A",
+      "id": "gDhI6-moJto",
+      "snippet": {
+        "publishedAt": "2023-08-17T16:42:55Z",
+        "channelId": "UCYa2xx9ov06MNlS8x3UgfuQ",
+        "title": "Eminem On Why He Dissed Michael Jackson #shorts #eminem",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/gDhI6-moJto/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/gDhI6-moJto/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/gDhI6-moJto/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/gDhI6-moJto/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/gDhI6-moJto/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Jroid Curtain ",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Eminem On Why He Dissed Michael Jackson #shorts #eminem",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT44S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "regionRestriction": {
+          "blocked": [
+            "AS",
+            "GU",
+            "MP",
+            "PR",
+            "UM",
+            "US",
+            "VI"
+          ]
+        },
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1898473",
+        "likeCount": "78461",
+        "favoriteCount": "0",
+        "commentCount": "2259"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "nIJT9pOdwMdYpptIPdTDm9EOyB4",
+      "id": "UZj4bU37zWY",
+      "snippet": {
+        "publishedAt": "2025-06-05T20:12:45Z",
+        "channelId": "UCySHdidxLnUddkR2HfFa60A",
+        "title": "When MJ hyped up Kanye on his singing voice for “Good Life” and “808s & Heartbreak” 🤣🤣",
+        "description": "🎵 Welcome to thatrnb lifeline - reassurance beyond the charts\n—\n📲 Follow us on Instagram\n@thatrnb\n\n📩 For submissions, collabs and other inquiries\nthatrnb@gmail.com\n\nSubscribe for more!\n\nCopyright Disclaimer:\nWe do not own the rights to the music featured in this video. All rights are held by the respective copyright holders, artists and/or creators. This content is shared for entertainment and educational purposes only.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/UZj4bU37zWY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/UZj4bU37zWY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/UZj4bU37zWY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/UZj4bU37zWY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/UZj4bU37zWY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "thatrnb",
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "When MJ hyped up Kanye on his singing voice for “Good Life” and “808s & Heartbreak” 🤣🤣",
+          "description": "🎵 Welcome to thatrnb lifeline - reassurance beyond the charts\n—\n📲 Follow us on Instagram\n@thatrnb\n\n📩 For submissions, collabs and other inquiries\nthatrnb@gmail.com\n\nSubscribe for more!\n\nCopyright Disclaimer:\nWe do not own the rights to the music featured in this video. All rights are held by the respective copyright holders, artists and/or creators. This content is shared for entertainment and educational purposes only."
+        }
+      },
+      "contentDetails": {
+        "duration": "PT16S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "3847081",
+        "likeCount": "140871",
+        "favoriteCount": "0",
+        "commentCount": "1370"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "IZmfKay9usbKJVqJHwr1t2-V3pg",
+      "id": "QIhHu8p2_dg",
+      "snippet": {
+        "publishedAt": "2024-04-08T00:00:44Z",
+        "channelId": "UCIHh4q1PkEKnCeeXXhjYM8w",
+        "title": "JANNET JACKSON about 2PAC and what it was like working with him on POETIC JUSTICE",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/QIhHu8p2_dg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/QIhHu8p2_dg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/QIhHu8p2_dg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/QIhHu8p2_dg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/QIhHu8p2_dg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Tech Rap Trends",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "JANNET JACKSON about 2PAC and what it was like working with him on POETIC JUSTICE",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "duration": "PT38S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1957211",
+        "likeCount": "80323",
+        "favoriteCount": "0",
+        "commentCount": "3578"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "XueZMzCO3hE7pBukqKu0KBbLBHM",
+      "id": "k6XtoQnzsKQ",
+      "snippet": {
+        "publishedAt": "2025-04-15T02:34:47Z",
+        "channelId": "UCL0u5uz7KZ9q-pe-VC8TY-w",
+        "title": "Michael Jackson, Kanye West, Justin Bieber, and Prince all shared this sentiment...",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/k6XtoQnzsKQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/k6XtoQnzsKQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/k6XtoQnzsKQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/k6XtoQnzsKQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/k6XtoQnzsKQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Candace Owens",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "Michael Jackson, Kanye West, Justin Bieber, and Prince all shared this sentiment...",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT1M18S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "2461710",
+        "likeCount": "83501",
+        "favoriteCount": "0",
+        "commentCount": "2355"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "gLA4PMVuw6DjClg_-L5L4dAcJlc",
+      "id": "qiMzs9bQLyI",
+      "snippet": {
+        "publishedAt": "2023-06-01T02:00:18Z",
+        "channelId": "UCAjmXPKv1zpYftSDAMeJz8A",
+        "title": "Michael Jackson, Michael Jordan, Bill Gates or the President - Who Would You Rather Be?",
+        "description": "Watch Full Episode - https://youtu.be/TGx_HUPwyIw\n\nFlagrant is a comedy show that delivers unfiltered, unapologetic, and unruly hot takes directly to your dome piece. In an era dictated by political correctness, hosts Andrew Schulz and Akaash Singh, along with AlexxMedia and Mark Gagnon, could care less about sensitivities. If it’s funny and flagrant it flies. If you are sensitive this podcast is not for you. But if you miss the days of comedians actually being funny instead of preaching to a choir then welcome to The Flagrancy.\n\nJoin the Patreon Army:\nhttp://bit.ly/2xQwHYf\n\n#AndrewSchulz #AkaashSingh\n\nFind Andrew Schulz at:\nhttps://www.instagram.com/andrewschulz/\nhttps://www.facebook.com/AndrewSchulzNY/\nhttps://www.youtube.com/@TheAndrewSchulz\nhttps://twitter.com/andrewschulz?lang=en\nhttps://www.theandrewschulz.com/\nWatch his Special 'INFAMOUS' at: https://youtu.be/rCZkp023MdY\nWatch him in 'You People' starring Eddie Murphy & Jonah Hill on Netflix\n\nFind Akaash Singh at:\nhttps://www.instagram.com/akaashsingh/\nhttps://www.facebook.com/akaashsinghcomedian/\nhttps://www.youtube.com/@AkaashSinghComedy\nhttps://twitter.com/akaashsingh?lang=en\nhttps://www.akaashsingh.com/\nWatch his Special 'BRING BACK APU' at: https://youtu.be/fk3svL0GPWI\n\nFind Mark Gagnon at:\nhttps://www.instagram.com/markygagnon/?hl=en\nhttps://twitter.com/markygags?lang=en\nhttps://www.youtube.com/@markgagnon\n\nFind AlexxMedia at:\nhttps://www.instagram.com/alexxmedia/?hl=en\nhttps://twitter.com/alexxmedia?lang=en\nhttps://www.alexx.media/\nBook studio time at WTF Media Studios here: https://www.wtfmediastudios.com/home",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/qiMzs9bQLyI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/qiMzs9bQLyI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/qiMzs9bQLyI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/qiMzs9bQLyI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/qiMzs9bQLyI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "FLAGRANT CLIPS",
+        "tags": [
+          "andrew",
+          "andrew schulz",
+          "andrew schultz",
+          "akaash singh",
+          "alexxmedia",
+          "alex media",
+          "alexx media",
+          "michael jordan",
+          "mj",
+          "jordan doc",
+          "espn",
+          "dennis rodman",
+          "goat",
+          "flagrant 2",
+          "comedy",
+          "funny",
+          "sports",
+          "basketball",
+          "baseball",
+          "football",
+          "golf",
+          "tennis",
+          "championship",
+          "finals",
+          "world series",
+          "superbowl",
+          "mark gagnon"
+        ],
+        "categoryId": "23",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Michael Jackson, Michael Jordan, Bill Gates or the President - Who Would You Rather Be?",
+          "description": "Watch Full Episode - https://youtu.be/TGx_HUPwyIw\n\nFlagrant is a comedy show that delivers unfiltered, unapologetic, and unruly hot takes directly to your dome piece. In an era dictated by political correctness, hosts Andrew Schulz and Akaash Singh, along with AlexxMedia and Mark Gagnon, could care less about sensitivities. If it’s funny and flagrant it flies. If you are sensitive this podcast is not for you. But if you miss the days of comedians actually being funny instead of preaching to a choir then welcome to The Flagrancy.\n\nJoin the Patreon Army:\nhttp://bit.ly/2xQwHYf\n\n#AndrewSchulz #AkaashSingh\n\nFind Andrew Schulz at:\nhttps://www.instagram.com/andrewschulz/\nhttps://www.facebook.com/AndrewSchulzNY/\nhttps://www.youtube.com/@TheAndrewSchulz\nhttps://twitter.com/andrewschulz?lang=en\nhttps://www.theandrewschulz.com/\nWatch his Special 'INFAMOUS' at: https://youtu.be/rCZkp023MdY\nWatch him in 'You People' starring Eddie Murphy & Jonah Hill on Netflix\n\nFind Akaash Singh at:\nhttps://www.instagram.com/akaashsingh/\nhttps://www.facebook.com/akaashsinghcomedian/\nhttps://www.youtube.com/@AkaashSinghComedy\nhttps://twitter.com/akaashsingh?lang=en\nhttps://www.akaashsingh.com/\nWatch his Special 'BRING BACK APU' at: https://youtu.be/fk3svL0GPWI\n\nFind Mark Gagnon at:\nhttps://www.instagram.com/markygagnon/?hl=en\nhttps://twitter.com/markygags?lang=en\nhttps://www.youtube.com/@markgagnon\n\nFind AlexxMedia at:\nhttps://www.instagram.com/alexxmedia/?hl=en\nhttps://twitter.com/alexxmedia?lang=en\nhttps://www.alexx.media/\nBook studio time at WTF Media Studios here: https://www.wtfmediastudios.com/home"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT39S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1386535",
+        "likeCount": "54301",
+        "favoriteCount": "0",
+        "commentCount": "1266"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "OlTI6OhABb6zdCnPwDoSk_m42bM",
+      "id": "b-70TRzTTow",
+      "snippet": {
+        "publishedAt": "2026-07-30T03:30:34Z",
+        "channelId": "UC42yMCYBiveCu3_E34mYfqQ",
+        "title": "The crazy story behind this MICHAEL JACKSON song!",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/b-70TRzTTow/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/b-70TRzTTow/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/b-70TRzTTow/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/b-70TRzTTow/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/b-70TRzTTow/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Aevy Video School",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "The crazy story behind this MICHAEL JACKSON song!",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT46S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "2107579",
+        "likeCount": "86481",
+        "favoriteCount": "0",
+        "commentCount": "198"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "LTw0Br2gjVboUBLVXmvSC66MdNY",
+      "id": "Ee1wLENbN2Y",
+      "snippet": {
+        "publishedAt": "2022-11-02T19:00:04Z",
+        "channelId": "UCg7lal8IC-xPyKfgH4rdUcA",
+        "title": "Akon Goes Off on Vlad for Saying Michael Jackson Had Inappropriate Relationships with Kids (Part 16)",
+        "description": "Watch the full interview now as a VladTV Youtube Member - https://www.youtube.com/channel/UCg7lal8IC-xPyKfgH4rdUcA/join\n\nPart 15: https://youtu.be/pvgpjVgQc38\nPart 17: https://youtu.be/k_kMp2COWvs\nPart 1: https://youtu.be/zZnfxIHolxA\n--------\nIn this clip, Akon went off on Vlad after he suggested the King of Pop had inappropriate dealings with children. Akon said that it's important to protect Michael's legacy against the false allegations that were peddled to tarnish his legacy. Akon reiterated how genuine of a person Michael was and that his love for children largely stemmed from elements of his own childhood that weren't ideal.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Ee1wLENbN2Y/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Ee1wLENbN2Y/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Ee1wLENbN2Y/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Ee1wLENbN2Y/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Ee1wLENbN2Y/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "djvlad",
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Akon Goes Off on Vlad for Saying Michael Jackson Had Inappropriate Relationships with Kids (Part 16)",
+          "description": "Watch the full interview now as a VladTV Youtube Member - https://www.youtube.com/channel/UCg7lal8IC-xPyKfgH4rdUcA/join\n\nPart 15: https://youtu.be/pvgpjVgQc38\nPart 17: https://youtu.be/k_kMp2COWvs\nPart 1: https://youtu.be/zZnfxIHolxA\n--------\nIn this clip, Akon went off on Vlad after he suggested the King of Pop had inappropriate dealings with children. Akon said that it's important to protect Michael's legacy against the false allegations that were peddled to tarnish his legacy. Akon reiterated how genuine of a person Michael was and that his love for children largely stemmed from elements of his own childhood that weren't ideal."
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT2M58S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1203364",
+        "likeCount": "25519",
+        "favoriteCount": "0",
+        "commentCount": "7808"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "TbN-ZaAzHBthQVe49EG2bWGk3QM",
+      "id": "YkG1OttQLUs",
+      "snippet": {
+        "publishedAt": "2026-08-22T18:10:49Z",
+        "channelId": "UC_RsKS68WyrD9TWitMlaJCg",
+        "title": "Dr. Dre: Michael Jackson vs. Prince — Who Was Better? # #michaeljackson #kingofpopforever #prince",
+        "description": "Dr. Dre breaks down what made Michael Jackson and Prince so different — and who he thinks was better. Two legends. One impossible choice. 👑🎸\n\n#DrDre #MichaelJackson #Prince #HipHop #MusicLegends #shorts #mj #dance #funny",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/YkG1OttQLUs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/YkG1OttQLUs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/YkG1OttQLUs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/YkG1OttQLUs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/YkG1OttQLUs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Booglock",
+        "tags": [
+          "MichaelJackson",
+          "Prince",
+          "Hiphop"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Dr. Dre: Michael Jackson vs. Prince — Who Was Better? # #michaeljackson #kingofpopforever #prince",
+          "description": "Dr. Dre breaks down what made Michael Jackson and Prince so different — and who he thinks was better. Two legends. One impossible choice. 👑🎸\n\n#DrDre #MichaelJackson #Prince #HipHop #MusicLegends #shorts #mj #dance #funny"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT1M15S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "2299229",
+        "likeCount": "68399",
+        "favoriteCount": "0",
+        "commentCount": "4737"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "Voz56sJyyx7zjWZFTpArtu-CQAs",
+      "id": "LLZQboejEAU",
+      "snippet": {
+        "publishedAt": "2025-09-24T23:40:00Z",
+        "channelId": "UCZRoRIa9nEajFDScAxQA8Cg",
+        "title": "Big Daddy Kane Explains Why 2Pac Would Have Been The Michael Jackson Of Hip Hop",
+        "description": "Big Daddy Kane Explains Why 2Pac Would Have Been The Michael Jackson Of Hip Hop\n\n#bigdaddykane #2Pac #biggie #michaeljackson #elvispresley",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/LLZQboejEAU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/LLZQboejEAU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/LLZQboejEAU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/LLZQboejEAU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/LLZQboejEAU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Change The Game TV",
+        "categoryId": "26",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Big Daddy Kane Explains Why 2Pac Would Have Been The Michael Jackson Of Hip Hop",
+          "description": "Big Daddy Kane Explains Why 2Pac Would Have Been The Michael Jackson Of Hip Hop\n\n#bigdaddykane #2Pac #biggie #michaeljackson #elvispresley"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT57S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1895438",
+        "likeCount": "51040",
+        "favoriteCount": "0",
+        "commentCount": "2243"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "qoSFugSRedMIZ6368Ro6LfDmrOk",
+      "id": "A47h6l6yKmA",
+      "snippet": {
+        "publishedAt": "2025-08-06T02:56:21Z",
+        "channelId": "UCcDuJXdzWQrYaG4yyYPER0A",
+        "title": "The Death of Michael Jackson Explained #michaeljackson #celebrity #sad",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/A47h6l6yKmA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/A47h6l6yKmA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/A47h6l6yKmA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/A47h6l6yKmA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/A47h6l6yKmA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "YESTERDAY.",
+        "categoryId": "25",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "The Death of Michael Jackson Explained #michaeljackson #celebrity #sad",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT48S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1493309",
+        "likeCount": "18571",
+        "favoriteCount": "0",
+        "commentCount": "376"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "qbN2VZ1pOOXPcA9ehgcIfUawA4A",
+      "id": "3nAj02G7pGY",
+      "snippet": {
+        "publishedAt": "2026-05-28T15:27:24Z",
+        "channelId": "UCJ7mpe6q1_mcAYI3vqDehwg",
+        "title": "Rappers who met Michael Jackson and never looked at Fame the same again",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/3nAj02G7pGY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/3nAj02G7pGY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/3nAj02G7pGY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/3nAj02G7pGY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/3nAj02G7pGY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Artist Lara",
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Rappers who met Michael Jackson and never looked at Fame the same again",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "duration": "PT1M20S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1290599",
+        "likeCount": "74429",
+        "favoriteCount": "0",
+        "commentCount": "391"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "4mCrvTSKEfEiHP7DulxWliqDZqQ",
+      "id": "zdBn3hBTTfU",
+      "snippet": {
+        "publishedAt": "2022-06-02T14:01:40Z",
+        "channelId": "UCPDV03MHuLpyBo4PFQJrsKA",
+        "title": "What did Biggie say about Michael Jackson?",
+        "description": "Watch when Charlie Bahama asks Biggie Smalls, 'The Notorious BIG' about working with Michael Jackson...\n\nPLEASE HIT that SUBSCRIBE button to get all these iconic interviews, shows and clips.\n\nCharlie Bahama, all that same flair with a little less hair...\n\nearthbeat films",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/zdBn3hBTTfU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/zdBn3hBTTfU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/zdBn3hBTTfU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/zdBn3hBTTfU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/zdBn3hBTTfU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "CHARLIE BAHAMA",
+        "tags": [
+          "notorious big",
+          "big",
+          "biggie smalls",
+          "p diddy",
+          "diddy",
+          "charlie bahama",
+          "biggie",
+          "puff daddy",
+          "hip hop",
+          "90s hip hop",
+          "rap music",
+          "electric air",
+          "earthbeat films",
+          "the bahamas",
+          "the charlie bahama show",
+          "iconic hip hop",
+          "classic rap music",
+          "icons",
+          "bad boy records",
+          "michael jackson",
+          "puffy",
+          "jackson five",
+          "jackson 5",
+          "this is it",
+          "the king of pop",
+          "junior maffia",
+          "bad boy"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "What did Biggie say about Michael Jackson?",
+          "description": "Watch when Charlie Bahama asks Biggie Smalls, 'The Notorious BIG' about working with Michael Jackson...\n\nPLEASE HIT that SUBSCRIBE button to get all these iconic interviews, shows and clips.\n\nCharlie Bahama, all that same flair with a little less hair...\n\nearthbeat films"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT23S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "930580",
+        "likeCount": "12316",
+        "favoriteCount": "0",
+        "commentCount": "1556"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "areh1yJhva-0onFFS2UGRfCALuc",
+      "id": "KcMbdnNdmVE",
+      "snippet": {
+        "publishedAt": "2020-08-22T20:38:13Z",
+        "channelId": "UCkqtsUVaTvcaXJfNLnqh1-Q",
+        "title": "Michael Jackson Talking About Tupac (2pac) | NO.1 RAPPER ALL THE TIME",
+        "description": "Subcribe please!!!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/KcMbdnNdmVE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/KcMbdnNdmVE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/KcMbdnNdmVE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/KcMbdnNdmVE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/KcMbdnNdmVE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Mirza Gulfam",
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Michael Jackson Talking About Tupac (2pac) | NO.1 RAPPER ALL THE TIME",
+          "description": "Subcribe please!!!"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT3M25S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "864876",
+        "likeCount": "17885",
+        "favoriteCount": "0",
+        "commentCount": "2199"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "jO9vVzOSgrHr19hFiC2RPHnUkF0",
+      "id": "p9oTTSKS2MY",
+      "snippet": {
+        "publishedAt": "2022-10-26T17:30:04Z",
+        "channelId": "UCg7lal8IC-xPyKfgH4rdUcA",
+        "title": "Jason Lee on Michael Jackson Calling Him at 15: Michael Talked Like a N***a (Part 4)",
+        "description": "Watch the full interview now as a VladTV Youtube Member - https://www.youtube.com/channel/UCg7lal8IC-xPyKfgH4rdUcA/join\n\nPart 3: https://youtu.be/lQ80i8JlVIA\nPart 5: https://youtu.be/rbmcMeTWeG0\nPart 1: https://youtu.be/ySGUDclcH1w\n--------\nIn this clip, Jason Lee spoke about leaving the foster care system and moving back in with his mother when he was 14, and he explained that while he missed her after 5 years, he also had animosity toward her. Jason explained that this led him to seek out and form relationships with his father’s side of the family, and he also spoke about how his mother was verbally abusive. Speaking more about the abuse, Jason detailed how his mother reacted to his brother’s death by telling Jason that it should’ve been him. \r\n\r\nMoving along, Jason spoke about Michael Jackson coming to his elementary school in Stockton after a gunman shot and killed 5 kids and himself, and he also wounded 32 others. Jason explained that Michael told his fellow students that their lives mattered, and Jason added that he fell in love with Michael after that day. Jason then went on to speak about how he called Michael’s studio every day as a kid, trying to get in touch with him. Jason revealed that he developed a relationship with Michael’s assistant after calling so much, and one day Michael called him back. Jason then detailed their conversation, including Michael telling him that he was “special,” and Jason added that he never called Michael again. Jason also spoke about Michael being attacked after his death, which you can hear more about above.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/p9oTTSKS2MY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/p9oTTSKS2MY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/p9oTTSKS2MY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/p9oTTSKS2MY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/p9oTTSKS2MY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "djvlad",
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Jason Lee on Michael Jackson Calling Him at 15: Michael Talked Like a N***a (Part 4)",
+          "description": "Watch the full interview now as a VladTV Youtube Member - https://www.youtube.com/channel/UCg7lal8IC-xPyKfgH4rdUcA/join\n\nPart 3: https://youtu.be/lQ80i8JlVIA\nPart 5: https://youtu.be/rbmcMeTWeG0\nPart 1: https://youtu.be/ySGUDclcH1w\n--------\nIn this clip, Jason Lee spoke about leaving the foster care system and moving back in with his mother when he was 14, and he explained that while he missed her after 5 years, he also had animosity toward her. Jason explained that this led him to seek out and form relationships with his father’s side of the family, and he also spoke about how his mother was verbally abusive. Speaking more about the abuse, Jason detailed how his mother reacted to his brother’s death by telling Jason that it should’ve been him. \r\n\r\nMoving along, Jason spoke about Michael Jackson coming to his elementary school in Stockton after a gunman shot and killed 5 kids and himself, and he also wounded 32 others. Jason explained that Michael told his fellow students that their lives mattered, and Jason added that he fell in love with Michael after that day. Jason then went on to speak about how he called Michael’s studio every day as a kid, trying to get in touch with him. Jason revealed that he developed a relationship with Michael’s assistant after calling so much, and one day Michael called him back. Jason then detailed their conversation, including Michael telling him that he was “special,” and Jason added that he never called Michael again. Jason also spoke about Michael being attacked after his death, which you can hear more about above."
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT7M31S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "856581",
+        "likeCount": "12946",
+        "favoriteCount": "0",
+        "commentCount": "2088"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "CSx3Fbxu_XOIm3JwkWQ327HXg-k",
+      "id": "knR3NApxSfI",
+      "snippet": {
+        "publishedAt": "2026-05-02T16:55:30Z",
+        "channelId": "UCDy5XHbCuV9qyuf4hkwTFtw",
+        "title": "When Kobe Bryant met Michael Jackson 👀",
+        "description": "Kobe Bryant thought he was working hard until he met Michael Jackson 👀",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/knR3NApxSfI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/knR3NApxSfI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/knR3NApxSfI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/knR3NApxSfI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/knR3NApxSfI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Kobe Bryant Motivation & Stories",
+        "tags": [
+          "Kobe Bryant",
+          "Michael Jackson",
+          "Neverland ranch",
+          "Young kobe"
+        ],
+        "categoryId": "17",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "When Kobe Bryant met Michael Jackson 👀",
+          "description": "Kobe Bryant thought he was working hard until he met Michael Jackson 👀"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT1M10S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1349909",
+        "likeCount": "50284",
+        "favoriteCount": "0",
+        "commentCount": "1077"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "Ct0I_3gP2yGhwAeDBZ20jkq5z1o",
+      "id": "094P2w_WsdA",
+      "snippet": {
+        "publishedAt": "2025-06-10T06:15:00Z",
+        "channelId": "UCjgIAGIGhMyNs2eSf6piqhg",
+        "title": "Spike Lee reveals Michael Jackson's real voice #shorts",
+        "description": "Many remember the “King of Pop” for his high-pitched and soft voice, but in reality he had a very deep and lower voice...\n\nYour favorite celebrities never stop, and luckily, neither do we. Find out everything you want to know about them by subscribing to our channel https://bit.ly/yt-upsoclicons\n\nWatch more Icons + videos on our Facebook https://bit.ly/fb-upsoclicons\n\nContent distributed by Upsocl.com.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/094P2w_WsdA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/094P2w_WsdA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/094P2w_WsdA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/094P2w_WsdA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/094P2w_WsdA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Icons +",
+        "tags": [
+          "news",
+          "trivia",
+          "history",
+          "biography",
+          "celebrities",
+          "famous people",
+          "hollywood celebrities",
+          "hollywood actors",
+          "hollywood actresses",
+          "viral",
+          "viral video",
+          "video viral",
+          "shorts",
+          "short",
+          "spike lee michael jackson",
+          "spike lee michael jackson documentary",
+          "spike lee michael jackson voice",
+          "spike lee talks about michael jackson",
+          "michael jackson and spike lee",
+          "spike lee on michael jackson",
+          "viral videos on youtube",
+          "viral videos of all time"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Spike Lee reveals Michael Jackson's real voice #shorts",
+          "description": "Many remember the “King of Pop” for his high-pitched and soft voice, but in reality he had a very deep and lower voice...\n\nYour favorite celebrities never stop, and luckily, neither do we. Find out everything you want to know about them by subscribing to our channel https://bit.ly/yt-upsoclicons\n\nWatch more Icons + videos on our Facebook https://bit.ly/fb-upsoclicons\n\nContent distributed by Upsocl.com."
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT28S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1468939",
+        "likeCount": "26553",
+        "favoriteCount": "0",
+        "commentCount": "399"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "FW_eFi5115AXrV3iEYX-lj-AWz8",
+      "id": "olqA8oFIQAc",
+      "snippet": {
+        "publishedAt": "2024-10-15T10:00:58Z",
+        "channelId": "UC6UL29enLNe4mqwTfAyeNuw",
+        "title": "Michael OLISE's Favourite Rappers 👀🎶",
+        "description": "Enjoy this blind ranking of Olise's favourites rappers! #shorts",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/olqA8oFIQAc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/olqA8oFIQAc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/olqA8oFIQAc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/olqA8oFIQAc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/olqA8oFIQAc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Bundesliga",
+        "categoryId": "17",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Michael OLISE's Favourite Rappers 👀🎶",
+          "description": "Enjoy this blind ranking of Olise's favourites rappers! #shorts"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT53S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1116112",
+        "likeCount": "39194",
+        "favoriteCount": "0",
+        "commentCount": "368"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "HmLwOZ1U8dVTWVF-G_dF_Ka0O5k",
+      "id": "oKatDqlD8f8",
+      "snippet": {
+        "publishedAt": "2025-10-07T15:18:57Z",
+        "channelId": "UC0bcklFKnBGDYdjsNGWXJHA",
+        "title": "Finding out Michael Jackson has a favorite song of yours gotta feel insane @neyo",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/oKatDqlD8f8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/oKatDqlD8f8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/oKatDqlD8f8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/oKatDqlD8f8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/oKatDqlD8f8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Joe and Jada",
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "Finding out Michael Jackson has a favorite song of yours gotta feel insane @neyo",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT1M53S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "924093",
+        "likeCount": "47995",
+        "favoriteCount": "0",
+        "commentCount": "1336"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "guMzhQk2ujFwyjKE4xsIiNZLDU8",
+      "id": "-35RZD-6eKk",
+      "snippet": {
+        "publishedAt": "2025-04-09T13:10:39Z",
+        "channelId": "UCumduBtmAdTQtnoOGn6_GSw",
+        "title": "Chris Brown ”MJ Called Me on My 18th Birthday” 🎉",
+        "description": "I talked to Michael Jackson when I call me on my 18th birthday my manager was like yo Michael Jackson on the phone I said Stop playing It's with me No Michael's on the phone so I got the phone Please hold for Michael Jackson Then I waited for maybe like two minutes but then he actually got on phone Hello? Hello hello hello He Thought I'm the next one He was yeah man  You know I'm really digging your stuff out of everybody I think you understand You got it That was probably the most humbling experience for me And I was like a little girl like oh man this is Michael Jackson talking to me Yeah",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-35RZD-6eKk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-35RZD-6eKk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-35RZD-6eKk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-35RZD-6eKk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-35RZD-6eKk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "BreezyNews",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Chris Brown ”MJ Called Me on My 18th Birthday” 🎉",
+          "description": "I talked to Michael Jackson when I call me on my 18th birthday my manager was like yo Michael Jackson on the phone I said Stop playing It's with me No Michael's on the phone so I got the phone Please hold for Michael Jackson Then I waited for maybe like two minutes but then he actually got on phone Hello? Hello hello hello He Thought I'm the next one He was yeah man  You know I'm really digging your stuff out of everybody I think you understand You got it That was probably the most humbling experience for me And I was like a little girl like oh man this is Michael Jackson talking to me Yeah"
+        },
+        "defaultAudioLanguage": "eu"
+      },
+      "contentDetails": {
+        "duration": "PT26S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1227512",
+        "likeCount": "52506",
+        "favoriteCount": "0",
+        "commentCount": "562"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "5xvqmjhje35xWUNmyKfAp1ORGXY",
+      "id": "1e-quu4dmmc",
+      "snippet": {
+        "publishedAt": "2026-05-10T14:15:01Z",
+        "channelId": "UCJdskEUZj4OKJK8hRGzoS6w",
+        "title": "Michael Jackson's FIGHT with Sony Music 🔥",
+        "description": "Michael Jacksons' fight with Sony Music Publishing began when he accused Sony and its CEO Tommy Mattola of trying to sabotage his album. However,  it was more than just a war over power, record labels, and one of the most valuable music rights catalogue in the world. However, Michael Jackson had actually started to confront a world of predatory music label contracts, corruption in the entertainment business, and career sabotage attempts that many other artists had been warning about - including Tupac Shakur, Prince, George Michael, and Courtney Love.\n\nFrom the Invincible album, to the feud over Sony ATV rights, Michael Jackson found himself standing against the very same industry establishment that had made him a generational music star beloved by billions. This commentary by Elites Exposed tries to understand Michael Jackson's story through the benefit of hindsight, and creates a broad narrative story that has never been told like this before.\n\n#michaeljackson #sonymusic #musicindustry \n\n📢 This is my opinion and commentary.\n\nDisagree? Good. Elites Exposed always welcomes bold yet respectful debate!\n\n🎬 All clips used are licensed, in the public domain, or utilized under Fair Use.\n\nIf you are the legal content owner of any clips featured here and wish to have them removed, please reach out to contact@elitesexposed.tv\n\nThanks for watching!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/1e-quu4dmmc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/1e-quu4dmmc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/1e-quu4dmmc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/1e-quu4dmmc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/1e-quu4dmmc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Elites Exposed",
+        "tags": [
+          "hollywood drama",
+          "hollywood secrets",
+          "truth about hollywood",
+          "real hollywood stories",
+          "trending celebrity news",
+          "Michael Jackson",
+          "Michael Jackson Movie",
+          "Living With Michael Jackson",
+          "Michael Jackson documentary",
+          "Michael Jackson fight",
+          "Michael Jackson Sony",
+          "Sony Music",
+          "Michael Jackson Invincible",
+          "Michael Jackson True Story"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Michael Jackson's FIGHT with Sony Music 🔥",
+          "description": "Michael Jacksons' fight with Sony Music Publishing began when he accused Sony and its CEO Tommy Mattola of trying to sabotage his album. However,  it was more than just a war over power, record labels, and one of the most valuable music rights catalogue in the world. However, Michael Jackson had actually started to confront a world of predatory music label contracts, corruption in the entertainment business, and career sabotage attempts that many other artists had been warning about - including Tupac Shakur, Prince, George Michael, and Courtney Love.\n\nFrom the Invincible album, to the feud over Sony ATV rights, Michael Jackson found himself standing against the very same industry establishment that had made him a generational music star beloved by billions. This commentary by Elites Exposed tries to understand Michael Jackson's story through the benefit of hindsight, and creates a broad narrative story that has never been told like this before.\n\n#michaeljackson #sonymusic #musicindustry \n\n📢 This is my opinion and commentary.\n\nDisagree? Good. Elites Exposed always welcomes bold yet respectful debate!\n\n🎬 All clips used are licensed, in the public domain, or utilized under Fair Use.\n\nIf you are the legal content owner of any clips featured here and wish to have them removed, please reach out to contact@elitesexposed.tv\n\nThanks for watching!"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT2M15S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "916401",
+        "likeCount": "38580",
+        "favoriteCount": "0",
+        "commentCount": "927"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "4fhTTs_pTfeB7kV4_OsAt_pCne0",
+      "id": "pOxE-t8TCUQ",
+      "snippet": {
+        "publishedAt": "2025-05-30T19:00:52Z",
+        "channelId": "UC5RwNJQSINkzIazWaM-lM3Q",
+        "title": "Akon shares an incredible story about Michael Jackson",
+        "description": "SUBSCRIBE: http://bit.ly/HOT97Subscribe\n\n#hot97",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/pOxE-t8TCUQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/pOxE-t8TCUQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/pOxE-t8TCUQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/pOxE-t8TCUQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/pOxE-t8TCUQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "HOT 97",
+        "tags": [
+          "hot97",
+          "hip hop",
+          "New York",
+          "NY",
+          "US",
+          "United States",
+          "HOT97.com",
+          "#hot97"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Akon shares an incredible story about Michael Jackson",
+          "description": "SUBSCRIBE: http://bit.ly/HOT97Subscribe\n\n#hot97"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT1M31S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1070251",
+        "likeCount": "33632",
+        "favoriteCount": "0",
+        "commentCount": "389"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 50,
+    "resultsPerPage": 50
+  }
+}

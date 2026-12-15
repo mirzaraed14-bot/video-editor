@@ -1,8 +1,44 @@
 {
   "kind": "youtube#playlistItemListResponse",
-  "etag": "ebolBfYVJOoU2xnIQZYgjWr81Uk",
-  "nextPageToken": "EAAaHlBUOkNESWlFRGd4TVVSQk5USkNOak5HTUVNek5qSQ",
+  "etag": "QfP9VJW6W-gP4qW-nKdSR5HCQxQ",
+  "nextPageToken": "EAAaHlBUOkNESWlFRVkyTWpNeE9UVTNPVU0zT1VZelJEQQ",
   "items": [
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "jpudXcny4ekPv2s4BR61OLaGQCw",
+      "id": "VVVYLUgwdy1xY2ZLTXBLZUotal9GZUJ3Lm5OQjI0cEZLTk44",
+      "contentDetails": {
+        "videoId": "nNB24pFKNN8",
+        "videoPublishedAt": "2026-12-15T07:05:36Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "Jkbuq3g_Ywb-TtuG2HLiD5UgCv8",
+      "id": "VVVYLUgwdy1xY2ZLTXBLZUotal9GZUJ3Lk83R0lmMm1YVF84",
+      "contentDetails": {
+        "videoId": "O7GIf2mXT_8",
+        "videoPublishedAt": "2026-12-15T03:05:29Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "-wJBhn8tHjhBfZo37Sri0dc8AK4",
+      "id": "VVVYLUgwdy1xY2ZLTXBLZUotal9GZUJ3LjlwdEpyRnBtQmVN",
+      "contentDetails": {
+        "videoId": "9ptJrFpmBeM",
+        "videoPublishedAt": "2026-12-14T22:05:34Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "chnaTUxkJYG56yw--XEixcGqsOQ",
+      "id": "VVVYLUgwdy1xY2ZLTXBLZUotal9GZUJ3LnFXNVJrLWpob3o4",
+      "contentDetails": {
+        "videoId": "qW5Rk-jhoz8",
+        "videoPublishedAt": "2026-12-14T17:05:04Z"
+      }
+    },
     {
       "kind": "youtube#playlistItem",
       "etag": "NTHdiYO2_Dl1KPwxV7USI8NLCis",
@@ -416,46 +452,10 @@
         "videoId": "avDM0aUZqyo",
         "videoPublishedAt": "2026-11-23T15:00:28Z"
       }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "ORZjYYbmurb9EYwi-GpQh6Xi5QA",
-      "id": "VVVYLUgwdy1xY2ZLTXBLZUotal9GZUJ3LkE2TGFGRzhMdDNZ",
-      "contentDetails": {
-        "videoId": "A6LaFG8Lt3Y",
-        "videoPublishedAt": "2026-11-23T03:05:07Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "Uv5ESaA9U7W8jz83-Yl0FXqCiSU",
-      "id": "VVVYLUgwdy1xY2ZLTXBLZUotal9GZUJ3LkpRLTM3UF9TVGg0",
-      "contentDetails": {
-        "videoId": "JQ-37P_STh4",
-        "videoPublishedAt": "2026-11-22T22:05:04Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "aZtL2gp7HYayimuin4AWzN6duWs",
-      "id": "VVVYLUgwdy1xY2ZLTXBLZUotal9GZUJ3LmJFTGZkUUN0OFRz",
-      "contentDetails": {
-        "videoId": "bELfdQCt8Ts",
-        "videoPublishedAt": "2026-11-22T03:05:30Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "dCBnP4yqeqGSUvkJKnbHZMMui04",
-      "id": "VVVYLUgwdy1xY2ZLTXBLZUotal9GZUJ3Lk5zTzNtdm9OWmVr",
-      "contentDetails": {
-        "videoId": "NsO3mvoNZek",
-        "videoPublishedAt": "2026-11-21T22:05:08Z"
-      }
     }
   ],
   "pageInfo": {
-    "totalResults": 149,
+    "totalResults": 153,
     "resultsPerPage": 50
   }
 }

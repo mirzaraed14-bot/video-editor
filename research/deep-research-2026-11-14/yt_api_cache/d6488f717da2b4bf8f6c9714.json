@@ -1,8 +1,17 @@
 {
   "kind": "youtube#playlistItemListResponse",
-  "etag": "53b9AkP8VNPDeShQTxJ6ysLMB2g",
-  "nextPageToken": "EAAaHlBUOkNESWlFREl6TVRaRE5qaERORE0yUkRoR01qZw",
+  "etag": "cjU0d5ugr3pO1EX96i3ikkHLlp0",
+  "nextPageToken": "EAAaHlBUOkNESWlFREEyTlRZMU9UUkRNVGN6TVVFM00wUQ",
   "items": [
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "4mHehPjj2jF7j7-ux481cwc_SNk",
+      "id": "VVUwRmdLbURiM3pYWXpZSGhDODV0M2l3LlVWNHBac3pDcTVJ",
+      "contentDetails": {
+        "videoId": "UV4pZszCq5I",
+        "videoPublishedAt": "2026-12-14T18:31:41Z"
+      }
+    },
     {
       "kind": "youtube#playlistItem",
       "etag": "6zo6UIrUPlCorm-ewPlsSA_VfYg",
@@ -443,19 +452,10 @@
         "videoId": "A66JGAzW7jw",
         "videoPublishedAt": "2026-09-10T18:30:24Z"
       }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "Tqw0mJgreSNOoBmafa3_7ZzfgHA",
-      "id": "VVUwRmdLbURiM3pYWXpZSGhDODV0M2l3LjJVdnZtNGlZYlg0",
-      "contentDetails": {
-        "videoId": "2Uvvm4iYbX4",
-        "videoPublishedAt": "2026-09-09T17:06:25Z"
-      }
     }
   ],
   "pageInfo": {
-    "totalResults": 136,
+    "totalResults": 134,
     "resultsPerPage": 50
   }
 }

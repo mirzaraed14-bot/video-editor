@@ -18,3 +18,4 @@ Cost: these jobs run inside one long caption session, so a per-job % is not mete
 | 2026-12-11 | **ABW12** · Seq 01 | `abw12-seq01-short` | normal ("caps", a rant with a live phone call) | 94 | delivered |
 | 2026-12-12 | ABW12 · Seq 02 | `abw12-seq02-short` | normal ("CAPS", a talk; A2 music bed not captioned) | 33 | delivered |
 | 2026-12-15 | ABW12 · Seq 03 | `abw12-seq03-short` | normal ("caps", a talk; new source folder X:\Recordings\PBU) | 50 | delivered; v2 retimed same day for his 0.7x/0.8x slow-mos |
+| 2026-12-15 | ABW12 · Seq 04 | `abw12-seq04-short` | normal (tab screenshot only; a comedy rant on Avengers Doomsday, A2 Undertaker theme not captioned) | 40 | delivered; ASR fought a memory-starved PC (single-load `work/asr_once.py`) |

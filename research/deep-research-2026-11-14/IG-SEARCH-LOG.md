@@ -1809,3 +1809,27 @@ Source files: research/aw-theory-book-2026-12-05/notes/IG-LOG.md, redo/IG-SPEED-
 | 14 Dec 20:05 PKT | aw-mj14 | kw "marlon jackson michael disguise" | No results (wording refusal; signed in) | - |
 | 14 Dec 20:06 PKT | aw-mj14 | kw "marlon jackson memorial speech" | No results (wording refusal) | - |
 | 14 Dec 20:07 PKT | aw-mj14 | kw "janet jackson homeless" | No results (wording refusal; signed in). Tab closed; 17 IG loads this round. | - |
+| 15 Dec, evening PKT (clock not read) | aw-doom15 | kw "chris hemsworth daughter doomsday" | No results (wording refusal; signed in) | - |
+| 15 Dec, evening PKT (clock not read) | aw-doom15 | kw "chris hemsworth daughter" | 24 tiles | recent: Dg7AUMrOVpP (opened), DeBtxf_kh-R (ID, bull riding), De9IemTjh9C, Dd7ixKyoegl, DeF40ErkXeS, Dd-LfX8hcJr |
+| 15 Dec, evening PKT (clock not read) | aw-doom15 | p/Dg7AUMrOVpP (@timeinamerica, 14 Dec) | 1 post | "Chris Hemsworth had to BRIBE his own daughter to be in Avengers: Doomsday" (the Sam Pang telling): 5 likes |
+| 15 Dec, evening PKT (clock not read) | aw-doom15 | kw "india hemsworth" | 24 tiles | DeF40ErkXeS, Dd-LfX8hcJr, Dd_dK7WuL_l, DeCVwLkNYAf, Dd_gFM6klbZ, Dd76kPyq8am, DeBK6HjCM39 (Oct 2026 bull-riding wave) + 2020-2023 fan posts |
+| 15 Dec, evening PKT (clock not read) | aw-doom15 | p/DeF40ErkXeS (@ibtimescouk, 5 Oct) | 1 post | India wins an all-boys bull riding competition: 20 likes / 1 comment |
+| 15 Dec, evening PKT (clock not read) | aw-doom15 | p/Dd-LfX8hcJr (@dailymailau, 2 Oct) | 1 reel | India's 9-second bull ride, the all-boy win (Hemsworth's own footage): 10k likes / 181 comments / 602 shares |
+| 15 Dec, evening PKT (clock not read) | aw-doom15 | /cinevault.mp4/reels/ | "page isn't available" (the handle on Cine Vault's YouTube Short is not an IG account). Tab closed; 7 IG loads this round. | - |
+| 15 Dec ~eve PKT | aw-hp15 | kw "david holmes stunt double" | 24 tiles | Holmes's own posts, reunion re-posts |
+| 15 Dec ~eve PKT | aw-hp15 | profile @davidholmes83 | profile | "David Holmes MBE", 165k followers |
+| 15 Dec ~eve PKT | aw-hp15 | p/DgidvhKETfm (@davidholmes83, 4 Dec 2026) | 1 post | reunion photo with Radcliffe by a Christmas tree: 63.6k likes / 246 / 373 |
+| 15 Dec ~eve PKT | aw-hp15 | kw "daniel radcliffe stunt double" | 24 tiles | reunion re-posts, doc trailer clips |
+| 15 Dec ~eve PKT | aw-hp15 | p/Dgu2jqQz06Z (Life Has a Plot, 9 Dec 2026) | 1 reel | AI-voice reel, "back through the full-cast audiobooks" (unverified): 41 / 1 / 5 |
+| 15 Dec ~eve PKT | aw-hp15 | p/DCUJIsfCO2u (crisiswhatcrisispodcast, 13 Nov 2024) | 1 post | Holmes on training Radcliffe: 3 likes / 2 (small). 7 IG loads this round (6 itemised). |
+| 15 Dec 19:47 PKT | aw-mj15 (one more MJ Short: Tucker + Jaafar "would give you anything") | kw "michael jackson rolls royce" | 24 tiles | 3 Chris Tucker × Michael posts among them; DXzEmgcvsHs and DXJo1cfFX8m opened |
+| 15 Dec 19:51 PKT | aw-mj15 | p/DXzEmgcvsHs (nmc27181, 1 May 2026) | 1 reel | Tucker Rolls-Royce story: 43 / 72 (weak) |
+| 15 Dec 19:53 PKT | aw-mj15 | p/DXJo1cfFX8m (neo.feedforce, 15 Apr 2026) | 1 reel | Tucker TV + Rolls-Royce ("go buy one"): **157k likes / 297 / 5,219 reposts / 12.3k shares** |
+| 15 Dec 19:54 PKT | aw-mj15 | kw "chris tucker rolls royce" | 24 tiles | top tile = DXJo1cfFX8m again. 4 IG loads this round, each after a bare `pace.sh instagram`. |
+| 15 Dec 19:51 PKT | aw-speed15 (Speed Short: Unc → bodyguard birthday) | kw "speed bodyguard birthday uncle" | No results | - |
+| 15 Dec 19:52 PKT | aw-speed15 | kw "ishowspeed bodyguard cake" | No results | - |
+| 15 Dec 19:54 PKT | aw-speed15 | kw "speed uncle goose" | 24 tiles | Unc taxi chase, Shenzhen, Balun shoes gift, "Speed gets emotional while reuniting with 'Chinese Unc'", translator reel, DgzkMCLPPQ- (bodyguard cry) |
+| 15 Dec 19:55 PKT | aw-speed15 | p/DgzkMCLPPQ- (dopimuzik_, IG-labelled AI-generated profile, 11 Dec) | 1 reel | "How did Uncle Goose make Speed's bodyguard cry": ~2,404 likes (span counts 2,404;17;41;59) |
+| 15 Dec 19:57 PKT | aw-speed15 | kw "ishowspeed rudi" | No results | 5 IG loads this round, each after a bare `pace.sh instagram`. Folder log: research/aw-speed-2026-12-15/IG-LOG.md |
+| 15 Dec ~21:59 PKT | aw-hp15 (Fallon ask) | fallontonight/reels/ grid | 12 tiles | first tile Dg9SJEUB9Sl = the HP kids on the couch, 6.7m at 11 h; no other HP tile |
+| 15 Dec ~22:00 PKT | aw-hp15 (Fallon ask) | reel/Dg9SJEUB9Sl (fallontonight) | 1 reel | 88.2 s, the "Fives" game, not Alastair's books line; comment "They are really Harry, Ron and Hermione" 4,973 likes. 2 IG loads, each after a bare `pace.sh instagram`. Folder log: research/aw-hp-2026-12-15/ig/LOADS.log |

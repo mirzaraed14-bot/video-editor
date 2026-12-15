@@ -210,3 +210,122 @@ Two related traps from the same job:
 - **The E05 eye-line demo hook hard-coded cut frame 452.** Every job builds its own hook on its own cut frame (here 43.150 s). Never reuse the demo's number.
 - **A forked `win/deliver.sh` defaulted to Final Renders.** Fixed in this job: it delivers to `X:\Claude Projects\Exports\` only, refuses to overwrite, and proves the copy with sha256. Fork from `projects/gambon-felton-ferrari/win/`, not older kits.
 - **`sfx_transitions` is a hand list and missed a cover entrance (18.017),** so v1 shipped one picture entrance with no sound (memory `feedback-sfx-on-every-graphic`). The QA gate should check that every entrance into a new picture has a cue in `sfx_transitions` or `sfx_extra`.
+
+## 2026-12-15 · AW code-built full edits under memory pressure (from the Mackie full edit, written by the AW hub)
+- **A piped render hid a failed render.** `render.sh` ran `finish.py | grep | tail` without `set -o pipefail`, so a render that died at 536 of 2367 frames exited 0 and looked done. Rule: every render script sets `set -o pipefail` and checks the output's frame count (ffprobe `nb_frames`) against the cut before it reports. The hub gate checks nb_frames against his cut length.
+- **Topaz `tvai_fi` "Unable to parse option value 0 as video rate" and OpenCV "Insufficient memory"** appear intermittently when free commit is low (8 Shorts building at once, Premiere 10-12 GB, Chrome ~20 GB). Same cause killed `build.py` twice (ENOMEM). Workaround: retry the Topaz step (4 x 20 s), make the build resumable per segment, and start heavy steps only at 8 GB+ free commit.
+- **`ffmpeg -ss` on a mezzanine with no timeout hung 47 min** under the same memory pressure. Every gate subprocess gets a timeout.
+- **Never hand-edit `.locks/gpu.lock`'s owner file** to keep the lock across steps: release and re-take it through `lock.sh`.
+
+## 2026-12-15 (b) · AW code-built full edits: from the Speed teacher full edit (written by the AW hub)
+- **This ffmpeg's `delogo` has no `band` option** (x, y, w, h only). A burned-in stream logo (YouTube mark + channel name) survives a clock/chat clean: take it out of the PLATE (`projects/speed-teacher-worst-student/build/clean_ac.sh`).
+- **A cleaned, picture-only plate breaks any audio lookup that reads the source path** (dialogue.py RAW, qa.py piece-sync). Map the audio back to the original stream.
+- **`fx/e05_match_cut.py` is copied job to job with LITERAL frame numbers** (`n < 452`, `tap(451)`, `tap(452)` in hook()/main), so changing `CUT` alone does not move the cut. On reuse, derive every frame from CUT, N0/N1 and the eye lists. The patched copy: `projects/speed-teacher-worst-student/build/fx/e05_match_cut.py`. E05's eye taps need `build/zoom_layers.json` (`finish.py centers`, CPU) first; YuNet needs opencv: run `detect` via `uv --with opencv-python-headless`.
+- **topaz.py: a failed `tvai` call leaves a partial segment with no moov atom**, and the next run crashes in the probe (KeyError 'streams'). Check each segment is valid before reuse and retry (4x).
+- **gpu.lock waits**: multi-stage holds of 20-35 min by other sessions cost this job ~1.5 h. Rule sent to all builds: one GPU step per hold. A FIFO ticket in lock.sh is the hub's TO DO (only when no job runs inside it).
+- **Memory**: commit sat at 82-90 of 91 GB, mostly ~40 idle earshot MCP python servers (~0.25 GB each). Renders died with MemoryError until in-place retries were added (stage_a.py, render_caps.py, topaz.py). Pagefile or stale earshot servers: Affan's call.
+
+## 2026-12-15 (c) · AW code-built full edits: from the Lucius full edit (written by the AW hub)
+- **Topaz `tvai_fi` duplicate-frame removal (`rdt`) must be 0 on slow dark film and near-static shots.** With rdt=0.01 the Snape plate came out 59 frames instead of 72 (and AP 96 instead of 101): the timeline shortened and the lips drifted. `plates.py` defaults rdt=0.0 now (`projects/lucius-caught-stealing/full/plates.py`).
+- **A 23.976 or 50 fps clip on the 60 fps timeline: map native frames the way the 60 fps mezzanine's `fps=60:round=near` does.** For output frame time t: mm = round(t*60); native frame = ceil((mm+0.5)/(60/fps)) - 1. Plain floor put 3 frames at a cutaway start where his cut had 2.
+- **Premiere readback.tsv: the `out` column (and end=0 on some rows) is unreliable;** read start/end from the first two numeric columns (same family as the ~0.233-0.25 s outPoint over-read).
+- **OOM looks like data errors on this box** (numpy 'Unable to allocate', x264 malloc, OpenCV, Topaz 'Unable to parse option value 0 as video rate'): retry the step (`full/retry.sh <n> <cmd>`), never kill another session's process.
+
+## 2026-12-15 (d) · from the Toy Stores full edit (projects/mj-shut-down-toy-stores/full/)
+- **A transcript word can be stretched over the pause before it.** large-v3 + wav2vec2 put THEY at 12.324 s; the voice stem is silent
+  12.40-12.48 and the real onset is 12.506. The energy-rise measure catches it (FAIL on both measures). Fix it in the job's words FIX
+  list and re-render the captions; never shift the caption layer downstream.
+- **Camera switches land one frame AFTER the cut frame in the plate** (source lag + the one-frame timeline shift). Zoom shots started on
+  the cut frames make the last frame before each camera cut pop back to zoom 1.0: a one-frame twitch that YAVG does not see. Build the
+  zoom shot list from the PLATE's switch frames (here 412/457/662/752, not 411/456/661/751). In gate_lips, a small diff at the cut and a
+  big one on the next frame = off by one.
+- **Head lock on a large head:** the "smallest scale that covers the plate, nose pinned" solver can push the hair into the top band. Use
+  a fixed scale per speaker (Prince 0.8889 x 1.04, host x 1.15) and clamp the offset to what the plate covers (0 mirrored px, hair top
+  stays inside y200+); for a large head, a lower nose target (y815) and the zoom pivot on the lips line.
+- **Topaz under a shared gpu.lock: queue, then run ONE hold.** Per-take lock waits starved for 95 min because the 8 GB free-commit window
+  lasts only seconds. Set VE_TOPAZ_DEFER=1 to queue jobs, then run them all in one glock hold with `full/topaz_batch.py` (13 jobs, 515 s).
+- **Whole GPU finish in one hold:** caption pass + finish render as `full/gpu_steps.sh` through glock.sh; render.sh checks nb_frames and
+  stops on a short file (pipefail rule).
+- **gpu.lock is for GPU work only.** A CPU int8 ASR step held under gpu.lock (seen from another job) blocks every GPU build for nothing.
+
+## 2026-12-15 (e) · from the Lucius v2 full edit (projects/lucius-caught-stealing/full/)
+- **aw_layers.isolate on a coloured backdrop:** the matte edge leaves a pink rim at 100 % (ears/jaw): erode 3 px and steepen the matte
+  ((m-.45)/.30) in the wrapper (`isolate_layer` in `full/finish.py`). That alone is not enough on HAIR: the backdrop's colour spills into
+  the hair strands inside the matte, so once the wall goes grey the hair reads as a magenta outline, with a thin dark cut-out halo from
+  the erode. Despill the backdrop hue in an inner band of the matte and soften the halo; check a 1x head crop, not the contact sheet.
+  The matte must also be zoomed with the picture when the isolate runs before the push-ins.
+  **The fix that passed (Lucius v3, `_iso_edge` in `full/finish.py`):** erode 1 px (not 3) with a (m-.40)/.35 ramp; despill the wall hue
+  (about -35..+12 deg) 0-32 px inside the edge and 0-8 px outside, rotated toward the hair's own hue (16 deg), sat -30 %, val -25 %, full
+  strength; ease the luma 0-6 px outside the edge 85 % toward a wall-only blur; scale all three by the layer's per-pixel drain factor so
+  they fade when the colour floods back. Tune on a CPU preview first, then one GPU hold for the window only.
+- **E05 outside the Speed + MJ engine** needs per-frame YuNet eye pairs (`full/e05_eyes.py`) and the outgoing frame taken from its
+  UNZOOMED version, or the zoom edge smears.
+- **A tile contact sheet of a whole Short at once (1944 frames) can segfault** on this memory-starved box: select every 60th frame first.
+
+## 2026-12-15 (f) · AW head lock = the cause of "jittery / motion sick" (Mackie diagnosis, Affan's review of four full edits)
+- **The shared kit pins the NOSE at x540 on every frame.** Every head sway then moves the whole background: Mackie measured rms
+  400-990 px/s sideways on most takes. Affan: "the camera tracking is so aggressive that it makes me motion sick". The fix is a heavily
+  smoothed camera path on the face-box centre with a capped head excursion (small in y so captions stay under the lips), with the
+  head-to-camera offset continuous across same-camera jump cuts.
+- **The face pick is x-only, so it can lock onto a false face** (a face on a jacket for 0.3 s at Mackie 1.3-1.6 s yanked the picture
+  340 px). Follow ONE face by continuity (IoU / distance to the previous box), never the best detection per frame.
+- A tiny face magnified a lot by Topaz (~100 px source face, 3.9x) reads "moved in in a bad way": prefer less magnification there.
+
+## 2026-12-15 (g) · from the Dorka v3 diagnosis
+- **A source can carry its own camera cut a few frames after your in-point** (Dorka 28.93 s: 3 frames of an empty back seat before the
+  real shot). Start the shot on the first frame after that cut (`floor_src`); a 60 fps strip at every cut finds it, a contact sheet does not.
+- **The flow cut-guard can miss a low-contrast source cut** (Dorka 30.65 s: diff 23.5 at that frame, yet the > 22 guard did not fire there) and blend a
+  ghost across it: mark `cut_after` on that source frame.
+- **The Horn-Schunck 30->60 in-between garbles camera whips** (warped headrest, double dog; median flow 13-42 half-res px at bad pairs vs
+  1.4-5.4 at clean ones). Guard in `interp_frame`: median flow > 9 or p90 > 40 -> use the nearest real frame.
+- **"Jittery face" can be the SOURCE cadence**: an upload at ~20 fps with every 3rd frame duplicated (dup share 33 % per 5 s window)
+  makes the head move 2-on-1-held even under a calm lock. Measure the dup share per window at intake; dedup + interpolate, then check
+  the mouth at 1:1.
+
+## 2026-12-15 (h) · measuring camera motion: textured gear only (Toy Stores v3 host shots)
+- **Never measure motion on flat panels.** On a smooth purple wall, +-1-2 grey-level noise after Topaz reads as 160-400 px/s (d2 up to 9.5)
+  in phase correlation and LK, while the frame difference is near black. Measure on TEXTURED static objects (gear, poles, consoles, racks),
+  several tiles, and check they agree (Pearson r of the wobble): rigid camera shake moves every tile together; uncorrelated tiles = noise.
+- **Control first:** run the same estimator on a known-static plate; if it reads motion there, the number is noise.
+- **A cumulative shift across a camera cut is garbage:** split native ranges at every cut before correlating position series.
+- Odd crop widths in yuv420 change the frame size; use even crops.
+- The hub's quick side-strip jitter script has the flat-wall flaw: use it only as a coarse flag, never as a PASS.
+
+## 2026-12-15 (i) · memory starvation inside a gpu hold (Toy Stores v4 attempt 1)
+- A finish render died mid-hold with ffmpeg "Cannot allocate memory" (a 6.2 MB packet alloc) because another session's heavy CPU job
+  ate the commit charge while the hold ran (free commit read 7.5 GB, RAM 3.7 GB right after). glock checks memory only at the START of
+  a hold. Until the lock gets a fix: heavy CPU jobs (stage A chains, finish renders) run under guard_mem.sh-style checks too, and a
+  failed hold is reported, never looped. The hub's lock.sh rework (ticket queue) should re-check commit during long holds.
+
+## 2026-12-15 (j) · gpu.lock is now a QUEUE: `lanes/chat-only/gpuq.sh <label> <command...>`
+- lock.sh / per-job glock.sh are an mkdir race: a chain that re-takes gpu.lock straight after releasing it always wins, so Lucius
+  waited 45 min and Bubbles over an hour for 3-4 min holds (15 Dec). gpuq.sh takes a numbered ticket in `.locks/gpu.queue/`; only
+  the oldest ticket may take `.locks/gpu.lock` (same lock dir, same owner file, so old callers still see it held). Each call = ONE
+  GPU step; your next step calls it again and goes to the back. CPU-only steps (stage A, ffmpeg finish) never take gpu.lock.
+- Dead waiters' tickets drop after 120 s without a heartbeat; a lock older than 90 min is taken over (as lock.sh). Tested FIFO with
+  three callers on a test lock name (GPUQ_NAME).
+- ~20:27 PST: old mkdir-loop waiters (glock.sh/gpu_run.sh copies) still jumped the head ticket, because they poll faster than gpuq.sh's 2 s.
+  gpuq.sh now polls every 0.2 s while it is head (2 s otherwise). It was swapped in by atomic rename, never edited in place, so running
+  instances keep the old copy. Stopping an old waiter can leave a stale gpu.lock if it dies just after taking the lock: remove it ONLY when the
+  owner line is yours and its pid is dead (Toy Stores did this right at 20:25).
+
+## 2026-12-15 (k) · the glide camera moves the problem to the JOINTS (Mackie v2)
+- Carrying the camera offset across same-camera jump cuts keeps the background steady but lets the HEAD jump at the cut (Mackie 0.850 s about 90 px sideways; Evans 6.100 s eyes about 60 px down, face smaller). Affan's head-steady rule wants the head matched at the cut. So glide between cuts, plus the per-joint correction (half each side, cosine about 45 base frames) at every same-camera joint where the eyes step more than 20 px in y or more than 5 % in size. Gate it on the EYES in the delivered frames, never on the smoothed camera path.
+- Size = eye-to-mouth distance or face-box height, NEVER inter-eye distance: a head turn shrinks eye spacing (Toy Stores 504: eyeD -24 % on a yaw, eye-to-mouth -4.9 %, box -1.4 %; no correction). A same-person joint with a full-screen graphic between the two faces (Toy Stores 1847, 122 frames) is not a visible jump cut; don't correct it. Different people either side = the rule doesn't apply.
+
+## 2026-12-15 (l) · AW letterbox twin scale is per band, not a fixed 198 %
+- The blurred twin behind a letterbox band covers ± (bandH/2 × scale) around the band centre cy. At 1.98 a band under ~900 px leaves black above and below (Toy Stores ovB, band y658-1266, black outside y360-1564). Use twin_scale = 2 × max(cy, 1920 − cy) / bandH × 1.04 (ovB 3.30, ovD 2.50), twin_blur 26. Gate: the top and bottom rows of every letterbox frame must not be black.
+
+### (m) gpuq.sh now has a MEMORY GATE (AW hub, 16 Dec 2026 ~03:05 PKT / 15 Dec 22:05 PST)
+- **Why:** on 15 Dec ~22:00 PST Windows COMMIT ran out (headroom 0.2-1.2 GB of a 92.6 GB limit = 31.7 GB RAM + 60.9 GB auto pagefile on C:). Bubbles' Topaz chunk died 3x with CUDA OOM while the GPU itself had 6.5 GB free, and git-bash forks failed (0xC000012D). A job that takes gpu.lock into that state crashes, or waits for memory INSIDE the hold and stalls the whole queue.
+- **Fix:** the HEAD ticket takes gpu.lock only when commit headroom >= `GPUQ_MIN_COMMIT_MB` (default 6000) and free RAM >= 2000 MB, read every 5 s by `lanes/chat-only/memfree.py` (GlobalMemoryStatusEx). It keeps its head place while it waits and writes `.locks/gpu.memwait` (reading + head label), removed once memory is back. A failed probe (fork failure) counts as no memory, never as a pass.
+- **Rules:** a job whose measured peak is higher sets `GPUQ_MIN_COMMIT_MB=<peak + 1500>` on its own gpuq call. NO memory waits inside a hold any more: if a step OOMs inside the hold, exit (releasing the lock) and re-queue. Waiters started before the swap run the old code and are NOT gated: re-queue them.
+- **Where the memory was (15 Dec 22:05 PST, private bytes):** Chrome 53 procs 16.5 GB (Affan's own browser, no headless renders; its GPU process had crashed 3x), Premiere 11.5 GB, abw12-seq04 asr_once.py large-v3 7.3 GB (another hub's job, outside gpu.lock), Media Encoder 2.8 GB, 3 earshot MCP servers ~2 GB each (children of the LIVE Dorka, Marlon and Speed-teacher build sessions, so not orphans: never kill), QA pythons (mouth_onset x2, measure_joints, head_excursion) ~4.6 GB, 28 Claude Code sessions ~450 MB each. Sum of private bytes 80.5 GB of 89.5 GB committed; the rest is kernel/driver. Archiving 30 idle sessions barely moved it. The structural fix is a second pagefile on X: (574 GB free), a system setting that needs Affan's OK.
+- Tested: probe OK + threshold met = runs and clears the marker; threshold unmet = waits as head, no lock; probe missing = waits (reads as '?'), no lock.
+
+### (n) Mackie v2b lessons (AW hub, 16 Dec 2026)
+- **A far-away 24 fps face (~100 px) is NOT interpolated.** Apollo/Chronos to 60 blend the lip shapes across every frame (mouth region changes on 30 of 30 frames vs 12 of 30 native), which Affan saw as "lips morphing together and in slow motion". Keep the native cadence on the 60 fps grid, with a softer Iris (details .25, compression .4, blur .15).
+- **Joint match:** measure the face box plus the eye midpoint (3-frame medians each side), and confirm the APPLIED transform detector-free with ORB. YuNet box height is ±10 % noisy on profile faces and under captions on the beard, so a size 'step' that ORB reads as scale 1.000 is noise.
+- **Lock line:** place it from the real head excursion and the exact push-in curve, per shot, not a flat offset. Never change another shot's zoom depth to make room.
+- **Edge-row luma scan for letterbox gaps:** limited-range video, so black = Y 16. Flag frames whose top or bottom 6 rows have YAVG < 19 while the middle band is > 35, then look at them: dark wardrobe, transitions and fades also trip it.
+

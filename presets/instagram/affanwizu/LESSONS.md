@@ -3,6 +3,16 @@
 Format: *lesson → change made → file*. Newest first. A lesson that repeats becomes a rule in
 `deep-talks-style.md` / `roman-urdu.md` / `PLAYBOOK.md`.
 
+## 2026-12-15: the PC ran out of commit mid-job (ABW12 Sequence 04)
+- **What happened:** 82 of 91 GB commit was held by other sessions' renders, ~80 Chrome processes, 41 Claude sessions and three idle earshot MCP servers (~2 GB each). Every separate large-v3 load died on `mkl_malloc`: 16 loads in an hour, then a decode died mid-run, then a child ffmpeg could not even start (0xC0000142) and the finished decode was lost because it lived only in memory. The PowerShell memory check also failed to start.
+- **Change:** `projects/abw12-seq04-short/work/asr_once.py`:
+  - ONE process loads the model ONCE and runs transcribe → windows → codeswitch (the preset script with the model handed in), then alignment.
+  - Memory is read in-process (`GlobalMemoryStatusEx`); the load retries whenever ≥ 3.5 GB commit is free.
+  - Each decode step retries with the model still loaded. `segments.json` is written the moment the decode ends. Child processes retry.
+  - The lost decode was recovered from the log's `[fw]` lines. Copy this script for the next job on a busy PC.
+- **Also:** a single word in a slowed clip (0.8x "execution", 1.2 s) passed caption_qa once the cue started at the word's real onset (the level profile). `qa-allow.json` was not needed.
+- **File:** `projects/abw12-seq04-short/RUN.md`.
+
 ## 2026-12-15: "retime them": he slowed clips after the captions shipped (ABW12 Sequence 03)
 - **What changed:** two clips went to 0.7x and 0.8x, and 0.15 s came off the head. Every cue after a slowed clip slides by its stretch (+0.33 s, then +0.67 s).
 - **Change:** don't re-transcribe. Re-read the sequence into scratch, diff the clip source ranges against the old `sequence.json`, then map each cue old cut → source → new cut.

@@ -1,0 +1,776 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "v5OQ6rLwX2LeNTNTfJEdxOwpiPU",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "lNlOC0s5qzPH27N24LUXNVPbaGQ",
+      "id": "jQY_QL_wvQU",
+      "snippet": {
+        "publishedAt": "2009-10-03T04:46:57Z",
+        "channelId": "UCulYu1HEIa7f70L2lYZWHOw",
+        "title": "Michael Jackson - Will You Be There (Official Video - Upscaled)",
+        "description": "Official Upscaled Video for “Will You Be There” by Michael Jackson\nListen to Michael Jackson: https://MichaelJackson.lnk.to/_listenYD\n\nMichael Jackson’s “Will You Be There” short film combines live footage from the Dangerous World Tour with clips from the motion picture Free Willy, which featured the song as its main theme.\n\nFollow Michael Jackson:\nFacebook: https://MichaelJackson.lnk.to/_followYS/facebook\nTwitter: https://MichaelJackson.lnk.to/_followYS/twitter\nInstagram: https://MichaelJackson.lnk.to/_followYS/instagram\nWebsite: https://MichaelJackson.lnk.to/_followYS/websitegeneral\nSpotify: https://MichaelJackson.lnk.to/_followYS/spotify\n\n#MichaelJackson #Dangerous #WillYouBeThere #OfficialUpscaledVideo",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/jQY_QL_wvQU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/jQY_QL_wvQU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/jQY_QL_wvQU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/jQY_QL_wvQU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/jQY_QL_wvQU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "michaeljacksonVEVO",
+        "tags": [
+          "1991",
+          "new jack swing",
+          "Dangerous",
+          "Teddy Riley",
+          "fourth album",
+          "ocean way studios",
+          "record one studios",
+          "michael jackson",
+          "michael jackson Will You Be There",
+          "michael jackson dangerous live",
+          "michael jackson dangerous album",
+          "michael jackson dangerous tour",
+          "michael jackson dangerous lyrics",
+          "michael jackson songs",
+          "beat it",
+          "billie jean",
+          "michael jackson pyt",
+          "michael jackson thriller",
+          "michael jackson black or white",
+          "smooth criminal",
+          "man in the mirror",
+          "why you wanna trip on me"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Michael Jackson - Will You Be There (Official Video - Upscaled)",
+          "description": "Official Upscaled Video for “Will You Be There” by Michael Jackson\nListen to Michael Jackson: https://MichaelJackson.lnk.to/_listenYD\n\nMichael Jackson’s “Will You Be There” short film combines live footage from the Dangerous World Tour with clips from the motion picture Free Willy, which featured the song as its main theme.\n\nFollow Michael Jackson:\nFacebook: https://MichaelJackson.lnk.to/_followYS/facebook\nTwitter: https://MichaelJackson.lnk.to/_followYS/twitter\nInstagram: https://MichaelJackson.lnk.to/_followYS/instagram\nWebsite: https://MichaelJackson.lnk.to/_followYS/websitegeneral\nSpotify: https://MichaelJackson.lnk.to/_followYS/spotify\n\n#MichaelJackson #Dangerous #WillYouBeThere #OfficialUpscaledVideo"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT3M38S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "regionRestriction": {
+          "allowed": [
+            "AD",
+            "AE",
+            "AF",
+            "AG",
+            "AI",
+            "AL",
+            "AM",
+            "AO",
+            "AQ",
+            "AR",
+            "AS",
+            "AT",
+            "AU",
+            "AW",
+            "AX",
+            "AZ",
+            "BA",
+            "BB",
+            "BD",
+            "BE",
+            "BF",
+            "BG",
+            "BH",
+            "BI",
+            "BJ",
+            "BL",
+            "BM",
+            "BN",
+            "BO",
+            "BQ",
+            "BR",
+            "BS",
+            "BT",
+            "BV",
+            "BW",
+            "BY",
+            "BZ",
+            "CA",
+            "CC",
+            "CD",
+            "CF",
+            "CG",
+            "CH",
+            "CI",
+            "CK",
+            "CL",
+            "CM",
+            "CN",
+            "CO",
+            "CR",
+            "CU",
+            "CV",
+            "CW",
+            "CX",
+            "CY",
+            "CZ",
+            "DE",
+            "DJ",
+            "DK",
+            "DM",
+            "DO",
+            "DZ",
+            "EC",
+            "EE",
+            "EG",
+            "EH",
+            "ER",
+            "ES",
+            "ET",
+            "FI",
+            "FJ",
+            "FK",
+            "FM",
+            "FO",
+            "FR",
+            "GA",
+            "GB",
+            "GD",
+            "GE",
+            "GF",
+            "GG",
+            "GH",
+            "GI",
+            "GL",
+            "GM",
+            "GN",
+            "GP",
+            "GQ",
+            "GR",
+            "GS",
+            "GT",
+            "GU",
+            "GW",
+            "GY",
+            "HK",
+            "HM",
+            "HN",
+            "HR",
+            "HT",
+            "HU",
+            "ID",
+            "IE",
+            "IL",
+            "IM",
+            "IN",
+            "IO",
+            "IQ",
+            "IR",
+            "IS",
+            "IT",
+            "JE",
+            "JM",
+            "JO",
+            "JP",
+            "KE",
+            "KG",
+            "KH",
+            "KI",
+            "KM",
+            "KN",
+            "KP",
+            "KR",
+            "KW",
+            "KY",
+            "KZ",
+            "LA",
+            "LB",
+            "LC",
+            "LI",
+            "LK",
+            "LR",
+            "LS",
+            "LT",
+            "LU",
+            "LV",
+            "LY",
+            "MA",
+            "MC",
+            "MD",
+            "ME",
+            "MF",
+            "MG",
+            "MH",
+            "MK",
+            "ML",
+            "MM",
+            "MN",
+            "MO",
+            "MP",
+            "MQ",
+            "MR",
+            "MS",
+            "MT",
+            "MU",
+            "MV",
+            "MW",
+            "MX",
+            "MY",
+            "MZ",
+            "NA",
+            "NC",
+            "NE",
+            "NF",
+            "NG",
+            "NI",
+            "NL",
+            "NO",
+            "NP",
+            "NR",
+            "NU",
+            "NZ",
+            "OM",
+            "PA",
+            "PE",
+            "PF",
+            "PG",
+            "PH",
+            "PK",
+            "PL",
+            "PM",
+            "PN",
+            "PR",
+            "PS",
+            "PT",
+            "PW",
+            "PY",
+            "QA",
+            "RE",
+            "RO",
+            "RS",
+            "RU",
+            "RW",
+            "SA",
+            "SB",
+            "SC",
+            "SD",
+            "SE",
+            "SG",
+            "SH",
+            "SI",
+            "SJ",
+            "SK",
+            "SL",
+            "SM",
+            "SN",
+            "SO",
+            "SR",
+            "SS",
+            "ST",
+            "SV",
+            "SX",
+            "SY",
+            "SZ",
+            "TC",
+            "TD",
+            "TF",
+            "TG",
+            "TH",
+            "TJ",
+            "TK",
+            "TL",
+            "TM",
+            "TN",
+            "TO",
+            "TR",
+            "TT",
+            "TV",
+            "TW",
+            "TZ",
+            "UA",
+            "UG",
+            "UM",
+            "US",
+            "UY",
+            "UZ",
+            "VA",
+            "VC",
+            "VE",
+            "VG",
+            "VI",
+            "VN",
+            "VU",
+            "WF",
+            "WS",
+            "YE",
+            "YT",
+            "ZA",
+            "ZM",
+            "ZW"
+          ]
+        },
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "207967532",
+        "likeCount": "1171807",
+        "favoriteCount": "0",
+        "commentCount": "60587"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "Tp2URYSYX990OxRHp_gk2kdUgVk",
+      "id": "3DopQyufLD4",
+      "snippet": {
+        "publishedAt": "2026-05-31T13:34:50Z",
+        "channelId": "UClD6WONO_a-N0dusWg1yH8Q",
+        "title": "Can You Pick the Best Michael Jackson Song? #shorts",
+        "description": "Musical Instruments\n1. Billie Jean : Drum, Digital Brass\n2. The Way You Make Me Feel : Full Force Synth\n3. Thriller : Grand Piano\n\n#music #marblemusic #satisfying #instrument #michaeljackson",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/3DopQyufLD4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/3DopQyufLD4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/3DopQyufLD4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/3DopQyufLD4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/3DopQyufLD4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "HAPIKATO",
+        "tags": [
+          "music",
+          "marblemusic",
+          "satisfying",
+          "instrument",
+          "michaeljackson"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "Can You Pick the Best Michael Jackson Song? #shorts",
+          "description": "Musical Instruments\n1. Billie Jean : Drum, Digital Brass\n2. The Way You Make Me Feel : Full Force Synth\n3. Thriller : Grand Piano\n\n#music #marblemusic #satisfying #instrument #michaeljackson"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT51S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "17831954",
+        "likeCount": "143352",
+        "favoriteCount": "0",
+        "commentCount": "1325"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "yXMXke0NL9aZStnbCMws-RqcUtY",
+      "id": "pvhYEPKFNqg",
+      "snippet": {
+        "publishedAt": "2025-10-19T12:21:47Z",
+        "channelId": "UC2_9LdDqRDEEJhRMo6z_HNA",
+        "title": "Michael Jackson with and Without Autotune 😳🔥",
+        "description": "Michael Jackson with and Without Autotune 😳🔥\n\nCredits: 🎥 Michael Jackson 🎥ZahidMJ 🎥Mj Kingdom\nWe respect copyright laws and promptly address takedown requests. If you believe your rights have been impacted, please contact us for immediate assistance. Our content aligns with \"Fair Use\" principles, focusing on commentary, critique, and educational value.\n\nSong:\nMichael Jackson - Beat It 🎵\n\nLyrics \\ Captions:\nDid you know what Michael Jackson sounds like without autotune? starting with the autotune voice You better run, you better do what you can Don't wanna see no blood, don't be a macho man and now without autotune You better run, you better do what you can Don't wanna see no blood, don't be a macho man\n\nVideo Production Process: This video highlights iconic interviews, legendary artist moments, and major shifts in hip-hop culture — all with a fresh and creative approach. We carefully choose powerful clips, build a clear and engaging story, and enhance each scene with custom visuals and sound. Our editing turns raw footage into smooth, high-energy content using clean graphics, bold subtitles, and fitting music. Every moment is crafted to keep the viewer interested, with great pacing, strong style, and high replay value.\n\nDescription Tags: michael jackson, beat it, michael jackson beat it, beat it michael jackson, michael jackson songs, just beat it, maicol jackson, mickelson jackson, beat it michael jackson lyrics, michael jackson billie jean, michael jackson thriller, billie jean, michael jackson dance, thriller, smooth criminal, man in the mirror, janet jackson, the jacksons, wham!, official michael jackson, official video, pop, halloween music, new years eve, nye,new years eve party, party",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/pvhYEPKFNqg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/pvhYEPKFNqg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/pvhYEPKFNqg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/pvhYEPKFNqg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/pvhYEPKFNqg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Music Mine",
+        "tags": [
+          "michael jackson",
+          "beat it",
+          "michael jackson beat it",
+          "beat it michael jackson",
+          "michael jackson songs",
+          "just beat it",
+          "maicol jackson",
+          "mickelson jackson",
+          "beat it michael jackson lyrics",
+          "michael jackson billie jean",
+          "michael jackson thriller",
+          "billie jean",
+          "michael jackson dance",
+          "smooth criminal",
+          "man in the mirror",
+          "janet jackson",
+          "the jacksons",
+          "wham!",
+          "official michael jackson",
+          "pop",
+          "halloween music",
+          "new years eve",
+          "nye",
+          "new years eve party",
+          "party",
+          "mj",
+          "mj 2025",
+          "michael jackson just beat it"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Michael Jackson with and Without Autotune 😳🔥",
+          "description": "Michael Jackson with and Without Autotune 😳🔥\n\nCredits: 🎥 Michael Jackson 🎥ZahidMJ 🎥Mj Kingdom\nWe respect copyright laws and promptly address takedown requests. If you believe your rights have been impacted, please contact us for immediate assistance. Our content aligns with \"Fair Use\" principles, focusing on commentary, critique, and educational value.\n\nSong:\nMichael Jackson - Beat It 🎵\n\nLyrics \\ Captions:\nDid you know what Michael Jackson sounds like without autotune? starting with the autotune voice You better run, you better do what you can Don't wanna see no blood, don't be a macho man and now without autotune You better run, you better do what you can Don't wanna see no blood, don't be a macho man\n\nVideo Production Process: This video highlights iconic interviews, legendary artist moments, and major shifts in hip-hop culture — all with a fresh and creative approach. We carefully choose powerful clips, build a clear and engaging story, and enhance each scene with custom visuals and sound. Our editing turns raw footage into smooth, high-energy content using clean graphics, bold subtitles, and fitting music. Every moment is crafted to keep the viewer interested, with great pacing, strong style, and high replay value.\n\nDescription Tags: michael jackson, beat it, michael jackson beat it, beat it michael jackson, michael jackson songs, just beat it, maicol jackson, mickelson jackson, beat it michael jackson lyrics, michael jackson billie jean, michael jackson thriller, billie jean, michael jackson dance, thriller, smooth criminal, man in the mirror, janet jackson, the jacksons, wham!, official michael jackson, official video, pop, halloween music, new years eve, nye,new years eve party, party"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT19S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "13576353",
+        "likeCount": "125316",
+        "favoriteCount": "0",
+        "commentCount": "3720"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "m4PyRPFvIQfr_-r51NBa80dXz_E",
+      "id": "9su9vQj7y3Y",
+      "snippet": {
+        "publishedAt": "2025-05-10T10:06:48Z",
+        "channelId": "UCmPqkuY9N70bEL-q13OgXhQ",
+        "title": "How to Draw Michael Jackson 🔥😱",
+        "description": "How to Draw Michael Jackson in 30 Seconds?😱🔥 YES—it’s possible.\nThis short and powerful video shows you exactly how to draw the King of Pop step-by-step using a simple trick. From sketching his iconic hair and sharp jawline to nailing the eyes, eyebrows, nose, lips, and that legendary outfit—this easy Michael Jackson drawing tutorial is perfect for beginners and artists of all levels.\n\nWhether you’re searching for how to draw Michael Jackson face,Easy trick to draw Michael Jackson  , or just want to draw celebrities fast—this video is made to blow your mind. And the best part?\nIt’s all done in just 30 SECONDS.\n\nWatch till the end to see the final shaded version—it’ll give you chills!\n\n\n#art #drawing #draw #sketch #michaeljackson #pencildrawing #shorts #short #shortsvideo #shortvideo #shortsfeed",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/9su9vQj7y3Y/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/9su9vQj7y3Y/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/9su9vQj7y3Y/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/9su9vQj7y3Y/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/9su9vQj7y3Y/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Artist Aslam",
+        "tags": [
+          "how to draw michael jackson",
+          "michael jackson drawing tutorial",
+          "michael jackson drawing",
+          "easy michael jackson sketch",
+          "easy michael jackson drawing",
+          "draw michael jackson step by step",
+          "30 second drawing challenge",
+          "realistic michael jackson drawing",
+          "how to draw face easy",
+          "pencil drawing tutorial",
+          "how to draw",
+          "celebrity drawing",
+          "face drawing",
+          "art drawing",
+          "drawing pictures",
+          "easy drawing trick",
+          "michael jackson",
+          "michael jackson drawing easy",
+          "drawing Michael Jackson face"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "How to Draw Michael Jackson 🔥😱",
+          "description": "How to Draw Michael Jackson in 30 Seconds?😱🔥 YES—it’s possible.\nThis short and powerful video shows you exactly how to draw the King of Pop step-by-step using a simple trick. From sketching his iconic hair and sharp jawline to nailing the eyes, eyebrows, nose, lips, and that legendary outfit—this easy Michael Jackson drawing tutorial is perfect for beginners and artists of all levels.\n\nWhether you’re searching for how to draw Michael Jackson face,Easy trick to draw Michael Jackson  , or just want to draw celebrities fast—this video is made to blow your mind. And the best part?\nIt’s all done in just 30 SECONDS.\n\nWatch till the end to see the final shaded version—it’ll give you chills!\n\n\n#art #drawing #draw #sketch #michaeljackson #pencildrawing #shorts #short #shortsvideo #shortvideo #shortsfeed"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT32S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1663026",
+        "likeCount": "20257",
+        "favoriteCount": "0",
+        "commentCount": "233"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "U3bgZen0NxVXsQyRvnky83T1GC4",
+      "id": "xMnwmrH2RIs",
+      "snippet": {
+        "publishedAt": "2025-03-03T12:01:27Z",
+        "channelId": "UCmHaoQ2DvTZ7dZq7hFrr7fg",
+        "title": "Michael Jackson Told His Surgeon He Wanted to Look Like WHO? #celebrity #plasticsurgery #nose",
+        "description": "Check out this episode and more on our Youtube channel and be sure to subscribe, comment, and click the notifications bell for our latest! \n\nPlease visit https://rajamohanmd.com for more information on Dr. Raj \n\nBe sure to FOLLOW US:\nInstagram: https://www.instagram.com/rajamohanmd\nFacebook: https://www.facebook.com/rajamohanmd\n\nCONTACT US TO SCHEDULE YOUR CONSULTATION TODAY!\ninfo@rajamohanmd.com\n469-301-1725\n7777 Forest Ln c820 Dallas, TX 75230",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/xMnwmrH2RIs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/xMnwmrH2RIs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/xMnwmrH2RIs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/xMnwmrH2RIs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/xMnwmrH2RIs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Raja Mohan, M.D.",
+        "categoryId": "27",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Michael Jackson Told His Surgeon He Wanted to Look Like WHO? #celebrity #plasticsurgery #nose",
+          "description": "Check out this episode and more on our Youtube channel and be sure to subscribe, comment, and click the notifications bell for our latest! \n\nPlease visit https://rajamohanmd.com for more information on Dr. Raj \n\nBe sure to FOLLOW US:\nInstagram: https://www.instagram.com/rajamohanmd\nFacebook: https://www.facebook.com/rajamohanmd\n\nCONTACT US TO SCHEDULE YOUR CONSULTATION TODAY!\ninfo@rajamohanmd.com\n469-301-1725\n7777 Forest Ln c820 Dallas, TX 75230"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT25S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1205946",
+        "likeCount": "10665",
+        "favoriteCount": "0",
+        "commentCount": "391"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "eHOJJKB_PxgNt2r8ZfRLvsGEbFQ",
+      "id": "2K7hG1NZgGE",
+      "snippet": {
+        "publishedAt": "2026-11-05T01:32:59Z",
+        "channelId": "UCotLiZHrrXBry2YsSggiukA",
+        "title": "Can You Sing Michael Jackson’s “BAD” in the RIGHT KEY?! 🎤",
+        "description": "Katherine tries to sing Michael Jackson's “Bad” in its ORIGINAL key! 🎤\n\nCan Lake Anthony use his perfect pitch to tell whether she's singing it correctly? 🎹🤯\n\nThink you could sing it in MJ's original key? Play along!\n\n#MichaelJackson #PerfectPitch #MJChallenge #Shorts",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/2K7hG1NZgGE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/2K7hG1NZgGE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/2K7hG1NZgGE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/2K7hG1NZgGE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/2K7hG1NZgGE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Lake Anthony Music",
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Can You Sing Michael Jackson’s “BAD” in the RIGHT KEY?! 🎤",
+          "description": "Katherine tries to sing Michael Jackson's “Bad” in its ORIGINAL key! 🎤\n\nCan Lake Anthony use his perfect pitch to tell whether she's singing it correctly? 🎹🤯\n\nThink you could sing it in MJ's original key? Play along!\n\n#MichaelJackson #PerfectPitch #MJChallenge #Shorts"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT1M3S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "652823",
+        "likeCount": "7546",
+        "favoriteCount": "0",
+        "commentCount": "290"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "uQd_4FMgyYmHBjcTFUncdn2D5XY",
+      "id": "E1B-oBkkIMM",
+      "snippet": {
+        "publishedAt": "2026-12-13T00:33:34Z",
+        "channelId": "UCbaj6dP_E01gdxwd6-Aet8A",
+        "title": "😭🤣 Michael Jackson Gave Chris Tucker EVERYTHING He Wanted",
+        "description": "Credit: Eminem 🔊, Lopez Tonight 🎬, Michael Jackson 🎬\n\nCopyright Disclaimer:\nThis video contains edited and transformed content for entertainment purposes under fair use (Section 107 of the Copyright Act 1976). All rights belong to their respective owners. No copyright infringement intended.\n\nSong: Eminem - Without Me\n\nLyrics:\nmichael was just so nice man you'd be around him and you just get happy he would give you anything if you liked something i was just complimenting a flat screen tv and he gave it to me i was like michael i didn't want the tv but then the black came out of me i started liking everything after that i said michael i like that rolls royce that's a bad rolls royce not the old one the new rolls royce right there he was like you like it chris i said yeah i like it he said are you sure you like it i said yeah i like it he said well you better go buy one cause i ain't giving you mine\n\nDescription Tags:\nchris tucker michael jackson chris tucker michael jackson story michael jackson and chris tucker chris tucker interview michael jackson interview michael jackson gifts michael jackson friendship chris tucker stories chris tucker funny story michael jackson stories michael jackson gave chris tucker a car michael jackson rolls royce rolls royce story michael jackson flat screen tv michael jackson gave chris tucker a flat screen tv\n\nWatch this video on other platforms:\nTikTok - https://www.tiktok.com/@vibeversefx\nInstagram - https://www.instagram.com/vibeversefx/\nX - https://x.com/vibeversefx\n\nVIBEVERSEFX 🎬✨",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/E1B-oBkkIMM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/E1B-oBkkIMM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/E1B-oBkkIMM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/E1B-oBkkIMM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/E1B-oBkkIMM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Vibe Verse",
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "😭🤣 Michael Jackson Gave Chris Tucker EVERYTHING He Wanted",
+          "description": "Credit: Eminem 🔊, Lopez Tonight 🎬, Michael Jackson 🎬\n\nCopyright Disclaimer:\nThis video contains edited and transformed content for entertainment purposes under fair use (Section 107 of the Copyright Act 1976). All rights belong to their respective owners. No copyright infringement intended.\n\nSong: Eminem - Without Me\n\nLyrics:\nmichael was just so nice man you'd be around him and you just get happy he would give you anything if you liked something i was just complimenting a flat screen tv and he gave it to me i was like michael i didn't want the tv but then the black came out of me i started liking everything after that i said michael i like that rolls royce that's a bad rolls royce not the old one the new rolls royce right there he was like you like it chris i said yeah i like it he said are you sure you like it i said yeah i like it he said well you better go buy one cause i ain't giving you mine\n\nDescription Tags:\nchris tucker michael jackson chris tucker michael jackson story michael jackson and chris tucker chris tucker interview michael jackson interview michael jackson gifts michael jackson friendship chris tucker stories chris tucker funny story michael jackson stories michael jackson gave chris tucker a car michael jackson rolls royce rolls royce story michael jackson flat screen tv michael jackson gave chris tucker a flat screen tv\n\nWatch this video on other platforms:\nTikTok - https://www.tiktok.com/@vibeversefx\nInstagram - https://www.instagram.com/vibeversefx/\nX - https://x.com/vibeversefx\n\nVIBEVERSEFX 🎬✨"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT27S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "258742",
+        "favoriteCount": "0",
+        "commentCount": "12"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 7,
+    "resultsPerPage": 7
+  }
+}

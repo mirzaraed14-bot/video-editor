@@ -1,0 +1,49 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "W2ffxdEVeEr962l9ZRhCKdSN4n8",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "LsjoKioPHlnClKr3KAj8ub83xHI",
+      "id": "UCaZwCBvSowGcnLLo3E96wvQ",
+      "snippet": {
+        "title": "Zmjjkk",
+        "description": "Your go-to destination for news and trending entertainment updates. We cover breaking headlines, celebrity buzz, pop culture moments, and viral stories from across the internet — fast, clear, and straight to the point. Subscribe to stay updated on the news and entertainment everyone’s talking about.",
+        "customUrl": "@mrraeremix-o9k",
+        "publishedAt": "2025-12-13T23:13:14.596389Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/neVYqMGGhtXTyjRtxFpa_i6PA-Kv7xCpYcwq0vCr59IAi2neDbwnR843cqFETfDLhW9-aWRC=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/neVYqMGGhtXTyjRtxFpa_i6PA-Kv7xCpYcwq0vCr59IAi2neDbwnR843cqFETfDLhW9-aWRC=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/neVYqMGGhtXTyjRtxFpa_i6PA-Kv7xCpYcwq0vCr59IAi2neDbwnR843cqFETfDLhW9-aWRC=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Zmjjkk",
+          "description": "Your go-to destination for news and trending entertainment updates. We cover breaking headlines, celebrity buzz, pop culture moments, and viral stories from across the internet — fast, clear, and straight to the point. Subscribe to stay updated on the news and entertainment everyone’s talking about."
+        },
+        "country": "US"
+      },
+      "statistics": {
+        "viewCount": "15023072",
+        "subscriberCount": "9630",
+        "hiddenSubscriberCount": false,
+        "videoCount": "253"
+      }
+    }
+  ]
+}

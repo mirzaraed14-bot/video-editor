@@ -1,6 +1,6 @@
 ---
 name: feedback-minors-rule-hp-film-ok
-description: "Affan 2026-11-10: the AW no-minors-on-frame rule does not block Harry Potter FILM footage of the young cast (his words were about Radcliffe in the duel); the wider BTS/press scope is Claude's default, to confirm"
+description: "Affan 2026-11-10: HP FILM footage of the young cast is OK on AW; 2026-11-14: a public figure's own teen content is OK; 2026-12-16: child cast at talk shows/press interviews is OK too; other children still flagged"
 metadata:
   node_type: memory
   type: feedback
@@ -37,3 +37,7 @@ when he was a teen (Speed streaming at 15-17, his mom yelling off camera) is OK 
   10 Nov HP exception".
 - If Studio shows comments disabled on an HP Short, report it.
 - Related: [[feedback-pitch-checklist]], [[project-abundance-shorts-automation]].
+
+**Third ruling, Affan 16 Dec 2026 (the Fallon new-HP-cast pitch, his own turn in the AW hub):** asked "Are talk-show clips of the child cast OK for AW?" he answered "Yes, they're OK". So child cast members appearing AS THEMSELVES at talk shows and press interviews (the new HBO trio on Fallon, Dominic at an ET junket) are OK on frame, used normally. This replaces the earlier "press events not covered" default. No flag needed; state the age once in the notes.
+- Still flagged (Claude's default, not his words): other children (siblings, kids in a crowd, fans), home or private footage of any child (e.g. a cast member's baby photos or home video), and anything sensitive.
+

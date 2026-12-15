@@ -1,0 +1,77 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "nB7yEaE3CaXsxJQMgLseLaX4PCo",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "BCjCpB6gogd2JNbmSODpLv0ldNA",
+      "id": "Z3xir2HrlIU",
+      "snippet": {
+        "publishedAt": "2026-12-09T21:31:53Z",
+        "channelId": "UCIleiZvKmqVcNc9k5gjnOvw",
+        "title": "Rockstar CEO Makes A Shocking Announcement As GTA 6 Is Dying",
+        "description": "Rockstar CEO Makes A Shocking Announcement As GTA 6 Is Dying",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Z3xir2HrlIU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Z3xir2HrlIU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Z3xir2HrlIU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Z3xir2HrlIU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Z3xir2HrlIU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/Z3xir2HrlIU/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Spazz Gaming",
+        "categoryId": "23",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Rockstar CEO Makes A Shocking Announcement As GTA 6 Is Dying",
+          "description": "Rockstar CEO Makes A Shocking Announcement As GTA 6 Is Dying"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT18M21S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "369708",
+        "likeCount": "2146",
+        "favoriteCount": "0",
+        "commentCount": "1992"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 1
+  }
+}

@@ -87,7 +87,7 @@
 - [Shorts titles: 5 words max](feedback-shorts-titles-five-words.md) — blunt statement, 21-40 chars; overrides ENGINE title format
 - [Build, don't block on questions](feedback-build-dont-block-on-questions.md) — build on defaults, questions in the note; sequences still need his OK
 - [Pre-pitch checklist](feedback-pitch-checklist.md) — no AW pitch until PITCH-CHECKLIST.md passes; a fail is logged
-- [Minors rule: HP film OK](feedback-minors-rule-hp-film-ok.md) — HP film cast and a public figure's own teen footage OK; other children flagged
+- [Minors rule: HP film OK](feedback-minors-rule-hp-film-ok.md) — HP film cast, child cast on talk shows/press (16 Dec), a public figure's own teen footage OK; other children + home footage flagged
 - [Checklist shape is a gate](feedback-checklist-shape-is-a-gate.md) — first filter = Instagram virality; two facts = two topics
 - [No below-bar pitches](feedback-no-below-bar-pitches.md) — if nothing clears the bar, say "no pick" first
 - [The Michael Jackson of each space](feedback-mega-famous-per-niche.md) — AW wins on the most famous thing per space; new lanes name it first
@@ -149,3 +149,4 @@
 - [Afterhours faceless Shorts](project-afterhours-faceless-shorts.md) — 9 Dec: AW-system faceless GTA 6 Shorts on Afterhours; own logs in presets/youtube-shorts/afterhours-faceless/; style approved 10 Dec, keep it going
 - [Rules only from viral Shorts](feedback-rules-only-from-viral-shorts.md) — never turn his pitch notes into a rule; rules need 500K+ evidence, and he decides (12-11)
 - [Raw build = framing only](feedback-raw-build-no-head-tracking.md) — no head tracking/follow/pan keys on a raw cut; tracking starts on his full-edit go (15 Dec, his words)
+- [Reviews play in the hub](feedback-reviews-in-the-hub.md) — every gated Short is posted in the hub as a <30 MiB playable file; his notes forwarded verbatim (16 Dec)

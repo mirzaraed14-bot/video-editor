@@ -100,3 +100,38 @@ Two snapshots give two counts for Swore: 1,054,461 in the uploads read (`api/aw_
    - What wins for siblings outside is MICHAEL being funny with his brothers on 1970s TV. That is a different lane: archival comedy, with Michael on screen.
    - The ready sibling test is Janet "DONKEY" (`research/aw-next-three-2026-12-11/SEQ-1-janet-dunk.md`). Janet tells it, and its proven ending is her quoting Michael, "He says, I love you too, Dunk" (4,277,395).
    - Affan saw it on 11 and 12 Dec and chose Thriller. Its row 1 (Michael's voice over a Grammys picture) is an open rule-3 question.
+
+---
+
+## 15 Dec 2026 update (aw-mj15, read 15 Dec 14:34 UTC = 19:34 PKT)
+
+These are YouTube API counts (`research/aw-mj-2026-12-15/aw_diff_14_15.tsv`, `api/aw_now_15dec.json`), compared with the 14 Dec read above (~17:45 PKT). They are NOT Studio numbers, and they don't match the Studio figures in the hub's brief (Neverland 1,286,341, Swore 720,971 in Studio on 14 Dec).
+
+### Our MJ Shorts, 14 Dec → 15 Dec (about 26 h)
+| Short | Who tells it | 14 Dec | 15 Dec | Gain |
+|---|---|---|---|---|
+| Only Time Michael Jackson SWORE 🤣 | Paris | 1,055,420 | 1,395,541 | +340,121 |
+| Michael Jackson's Daughter Didn't Find This Funny 😬 (moonwalk fan) | Paris | 40,041 | 258,317 | +218,276 |
+| Why Michael Jackson ACTUALLY Built Neverland 🥹 | Paris + Michael | 1,575,043 | 1,780,331 | +205,288 |
+| Michael Jackson Became The BEST Dad 🥹 | the kids + Michael | 979,343 | 1,085,282 | +105,939 |
+| Michael Jackson's Daughter Said THIS 🥹 | Paris | 171,849 | 188,725 | +16,876 |
+| Michael Jackson Scared The Sh*t Out Of His Kids 🤣 (Thriller prank) | Prince | 258,416 | 268,723 | +10,307 |
+| The Tour Michael Jackson Never Played 💔 | | 32,641 | 34,328 | +1,687 |
+
+**What changed since 14 Dec:**
+- The moonwalk Short (Paris; Michael does nothing in it) went from 40,041 to 258,317 in a day. That undercuts the 14 Dec note in § 1 that "Michael does nothing" = a slow start. It was one data point at 0 days then, and it still is.
+- Thriller (Prince, the prank) has stalled: +10,307 in a day, at 268,723.
+- Paris-told Shorts keep gaining. All four of the biggest gainers have Paris or the kids telling the story.
+
+### Other channels, last 7 days (`research/aw-mj-2026-12-15/peers_7d.tsv`, 33 peer channels, 441 uploads since 8 Dec; `api/s01_mj_7d.json`, 50 results of a 7-day "michael jackson" search)
+- **Our Shorts are at the top of the week's Paris search** (`api/s02_paris_7d.json`): Neverland 1,780,579 · Swore 1,395,541 · the moonwalk Short 258,317. The only outside Paris Short near them is SLY's London-tour clip, 509,769.
+- **Prince this week** (`api/s03_prince_7d.json`): "evolution" montages (Age Prime 837,654 · 602,153). Our Thriller Short, 268,723, is the only Prince story.
+- **The week's top MJ Shorts** are Michael himself on archival footage being funny with his brothers:
+  - RapKindaFire "Called Marlon 'Fred'" 5,350,932;
+  - RapKindaFire "Voice Crack and Joe's Reaction" 2,143,714;
+  - LackReal "Order His Food Like THis" 1,527,026;
+  - RapKindaFire "What Did Young Michael Jackson Just Say?!" 1,162,670.
+
+  Spanish and Portuguese meme and impression Shorts also rank high: Federico Millan 13,161,089; "Slash le salvó la vida" 2,597,456. The archival brothers' footage is 1970s SD TV, so it fails SOP rule 3 for us.
+- **Paris in the news this week:** "Paris Jackson Just Won $1M Against Her Father's Estate" 311,422 (Daily Money Brief); NBC News, 9 Dec, "accuses estate of mismanaging father's funds", 34,041. This is legal news, not a story beat.
+- **Chris Tucker × Michael is live this week:** Vibe Verse "Michael Jackson Gave Chris Tucker EVERYTHING He Wanted" (`E1B-oBkkIMM`), posted 13 Dec: 258,742 in about 2 days (`api/s09_give_anything.json`).
