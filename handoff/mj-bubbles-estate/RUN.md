@@ -1,6 +1,14 @@
 # RUN: mj-bubbles-estate (AW Short, "Michael's Estate Still Feeds Bubbles")
 
-## ▶ STATUS: resume here (15 Dec 2026 ~08:00, RAW CUT PLACED AND CHECKED; waiting for Affan's creative direction)
+## ▶ STATUS: resume here (15 Dec 2026 ~14:20 PKT: FULL EDIT IN PROGRESS; timeline, dialogue, captions plan built; head-lock tracking and the YouTube pulls are queued; NO RENDER YET)
+- **His go (typed in this chat, ~13:36):** "https://www.tella.com/video/video-editing-review-and-notes-btj176bs start the edit base stylle + creative". Resolved item by item in **`BRIEF.md`** (his words, slots, sources, catalog pass, cost quote).
+- **His live cut is the base: 29.633 s** (`premiere/readback.tsv`). ABW12 stays READ-ONLY; no save, no export; review copy to `X:\Claude Projects\Exports\` only. Engine = no-clobber fork of the RDJ v2 engine (`build/FORKED_FROM.txt`); the shell wrappers (`win/gpu_lock_run.sh`, `win/finish_chunks.sh`, `build/gpu_run.sh`) are repointed at THIS job; the other `win/*.sh` are RDJ's and must never be run (`win/DO_NOT_RUN_RDJ_SCRIPTS.txt`).
+- **Built:** `build/make_timeline.py` (his cut + listening takes `build/listen.json`: lis1 0-1.45, lis2 1.45-2.5; E17b light leak at 10.733 as transition type `leak`, `build/fx_leak.py`, Film Burn cue in `build/mix.py`; CTA pills 11.2 and 20.0), `renders/dialogue.wav` (29.633 s, -17.0 LUFS), `captions/captions-plan.json` (46 layers, forced alignment + large-v3 word times), `build/overlays/ovdef.json` (FILM only).
+- **Running / queued:** `build/track_run.sh` (head lock, one shot at a time, CPU); `dl/pulls3.sh` (pace.sh youtube: rat scene `r-9HQ5MR7fg`, then Bubbles today `E2Qy3EKzbvI`); a Movieclips series search for the Bubbles scene. YouTube is CLEARED (hub, 13:39): one stream, sections <= 2 min, no cookies, stop and flag at the first bot page / 429 / 403.
+- **Slots still on the speaker picture until a file is verified at full size:** BUB 4.40-5.77, RAT 16.95-18.63. FILM row uses the fan copy `film_m.mov` (1080p, watermark stays in frame, listed in the report).
+- **Next:** (1) when the pulls land: check each at full size, make `_m` mezzanines, add BUB / RAT to `ovdef.json`, re-run `make_timeline.py`; (2) `bash win/chain_bub.sh` (stage A -> captions -> finish -> mix -> export -> qa), each GPU step under `gpu.lock`; (3) sync / flash / source-share gates; (4) review copy to Exports; (5) report with every HUB DELIVERY GATE item by name.
+
+## (older) STATUS at the raw-cut hand-off, 15 Dec 2026 ~08:00, RAW CUT PLACED AND CHECKED; waiting for Affan's creative direction
 - **Sequence** `Michael's Estate Still Feeds Bubbles - raw cut` (same-named bin), ABW12, 1080x1920 @60, **33.967 s**,
   V1/A1 11 pieces, V2 2 muted covers, 18 markers. **Not saved, not exported.** His active sequence ("Sequence 03") and
   playhead restored, ticks identical; "Sequence 02" untouched.

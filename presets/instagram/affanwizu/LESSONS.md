@@ -3,6 +3,14 @@
 Format: *lesson → change made → file*. Newest first. A lesson that repeats becomes a rule in
 `deep-talks-style.md` / `roman-urdu.md` / `PLAYBOOK.md`.
 
+## 2026-12-15: "retime them": he slowed clips after the captions shipped (ABW12 Sequence 03)
+- **What changed:** two clips went to 0.7x and 0.8x, and 0.15 s came off the head. Every cue after a slowed clip slides by its stretch (+0.33 s, then +0.67 s).
+- **Change:** don't re-transcribe. Re-read the sequence into scratch, diff the clip source ranges against the old `sequence.json`, then map each cue old cut → source → new cut.
+  - Source start = `i0 * sp`. Map back with `s + (src - a) / sp`.
+  - Map the `start` and `end` times in `words.json` and `codeswitch.json` the same way so caption_qa checks against the new cut.
+  - Keep the old files in `v1/`.
+- **File:** `projects/abw12-seq03-short/RUN.md`.
+
 ## 2026-12-11: a live phone call in the reel, part of it sped up 4x (ABW12 Sequence 01)
 - **New project:** ABW12 holds the reels from here on (Sequence 01 first). Same caption route.
 - **A phone held to the mic is speech too.** transcript_check flagged DROP 66-77 s, and caption_qa failed a blank cue there (UNCAPTIONED 1.64 s).

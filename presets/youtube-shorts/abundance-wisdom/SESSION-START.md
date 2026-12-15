@@ -29,6 +29,10 @@ Seven mandatory rules. For a build:
 - Captions: max 3 words per layer, about 1 in 3 coloured (`<red>`, `<yellow>`, `<blue>`), no commas or full stops (? ! ok,
   inside the colour tag), interviewer lines italic (`i: `), stacked second line `+`, the f-word censored `F*CK`.
 - Creator's edits are decisions. YouTube blocks this PC on and off: never bypass it (no cookies, proxies, client switching). When Affan says "download them yourself", try plain yt-dlp through `bash projects/_onyx-batch2-2026-10/pace.sh youtube yt-dlp ...` (180 s FIFO; not lock.sh, whose 20 s cool-down predates the 14 Nov rule), and stop on a bot check (2026-11-06; route fixed 10 Dec).
+- **The raw cut is a raw build, not an edit (Affan, 15 Dec 2026).** No head tracking, follow or pan keys on a raw cut:
+  framing only. His words (Speed teacher Tella, ~190 s): "don't head track stuff when I've not given you the full build
+  prompt". Tracking, zooms and the rest start only on his full-edit go. A picture problem in an approved row (watermark,
+  soft copy) is a note in the raw-cut report, never a stop: "You're supposed to give me the raw build" (Bubbles, 15 Dec).
 
 ## How to run things
 - **AE script:** write the .jsx with Python `.replace()` from a template (never sed; in heredocs build backslashes with

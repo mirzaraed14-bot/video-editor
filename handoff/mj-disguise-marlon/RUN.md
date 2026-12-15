@@ -1,6 +1,24 @@
 # RUN: mj-disguise-marlon (AW Short, "Michael's Disguise Didn't Fool Marlon", S5)
 
-## ▶ STATUS: resume here (15 Dec 2026 ~06:20 PKT, THE RAW CUT IS DONE: waiting for his creative direction)
+## ▶ STATUS: resume here (15 Dec 2026 ~13:30 PKT: HIS DIRECTION ARRIVED and is resolved in `BRIEF.md`; the full edit waits for his go + the credit OK)
+- 13:12 he sent the Tella `affans-video-bznv0biy` (bare link). Read silently, resolved item by item in **`BRIEF.md`** (slots, shot list, quote).
+- **He re-cut our sequence himself: 34.58 s now (we delivered 39.67 s), 7 clips dragged up to V2 = the overlay slots.** His active sequence is now ours.
+  Read-only readback 13:13: `premiere/readback.tsv` (his), `premiere/readback_delivered_0616.tsv` (ours). His playhead 34.32 s, unchanged.
+- Direction in one line: S1 Paris 3.93-9.17 and S2 Marlon 16.18-19.02 = Higgsfield AI, slow motion, vintage 2000s, close to realistic; S3 walking
+  23.33-24.33, S4 laughing/talking while walking 24.33-25.68, S5 paparazzi swarm 31.83-34.58 = REAL footage, best quality; then fade to black; AW house style on top.
+- **CORRECTION (advisor catch, 13:40): there are NO doubled words in his edit.** The readback `outPoint` over-reads by ~0.233 s; the true span is `in + (end - start)`. All 127 words are still in clips.
+- **13:50 the hub ruled the Tella = the full-edit go** (his words in aw-mj14, 2026-12-15T00:28:42Z, quoted in BRIEF.md). **Higgsfield stays on HOLD** until his own yes (3 clips, 26.25 credits, up to ~53); the two AI slots keep the speaker's picture. Building the full edit in code on his 34.58 s cut; ABW12 read-only; review copy to `X:\Claude Projects\Exports\` only. Cost quote: an AW Short built fully in code is about 4-6 % of the week.
+- Still: no write to the sequence, nothing saved or exported, no generation, no download.
+- **BUILD STATE 15 Dec ~13:50 (code-built full edit, ABW12 read-only):** kit forked from the RDJ job into `build/ captions/ win/` (RDJ untouched,
+  its job data parked in `build/_rdj_data/`). Done: `build/make_timeline.py` -> 19 shots (S01..S19, his 34.58 s cut, 7 slots) + pieces; `stage_a.py track`
+  (all 19 shots, fused lock error under 2.3 src px); `renders/dialogue.wav` -17.0 LUFS from the `_m` originals (static gain + his trims);
+  `captions/align_dialogue.py` (wav2vec2, 127 words) -> `captions.txt` (50 layers) -> `captions-plan.json`. Reading rule: `readback.tsv` A1 col 8 = Level keys,
+  not a position; true source span = in + (t1 - t0). CATALOG-PASS.md is written (no edit started before it).
+  Waiting on: gpu.lock (held by the Lucius plates job since 13:22) for the stage A sheet + render, the medium.en ASR cross-check of the caption times,
+  Topaz Chronos (+ Iris only after a full-size A/B), then caption layer, finish, mix, export, QA. Footage scout (Sonnet) is searching local files for S3 / S4 / S5.
+  AI1 (S04-S05) and AI2 (S09-S10) hold the speaker's picture with the final structure (purple dips at the slot edges, zoom layers split there).
+
+## (older) STATUS at hand-off, 15 Dec 2026 ~06:20 PKT: THE RAW CUT IS DONE
 - `Michael's Disguise Didn't Fool Marlon - raw cut` in ABW12.prproj (bin of the same name), 39.67 s, V1/A1 14 clips each,
   18 markers, V2+/A2+ empty, 1080x1920 60 fps. Read-back = plan, no mismatches (`premiere/READBACK.md`).
 - His state unchanged: active "Her Worst Student Got Famous - raw cut", playhead 0. NEVER saved, nothing exported:
@@ -67,3 +85,7 @@ The question (0.0); Paris in, "I would probably say" (2.98); Paris out (14.18); 
 - 05:35 build started; cost quoted about 1.5 % of the week.
 - 05:47 placement window (15 s), `premiere/run_window.log`.
 - 06:16 swap window (`premiere/swap_window.py`, after waiting for 150 s idle): par_v1 -> par2_v1 in the bin and on the clips.
+- 13:12 Tella page saved (`direction/tella_page.html`), word times pulled from it (`direction/tella_words.json`), stream pulled to `direction/guide.mp4`
+  (H.264 1080p, 3:10, never played), 26 frames + timecode sheet in `direction/frames/`.
+- 13:13 one read-only lock window (`run_window.py --readback`): his active sequence is now ours, playhead unchanged, no lock left.
+- 13:25 Higgsfield preflight only (balance 1057, quote 8.75 credits for 5 s Kling 3.0 9:16); nothing generated.

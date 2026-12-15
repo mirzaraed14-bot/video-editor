@@ -1,10 +1,15 @@
 # RUN: speed-teacher-worst-student (AW Short, "Her Worst Student Got Famous 😭")
 
-## ▶ STATUS: resume here (15 Dec 2026 ~03:45 PKT, THE RAW CUT IS DONE: waiting for his notes)
-- `Her Worst Student Got Famous - raw cut` in ABW12.prproj, built 02:53, clip levels corrected 03:08, joins ramped 03:40. 53.03 s, V1/A1 17,
-  V2 2, 22 markers. Read-back = plan, no mismatches (`premiere/READBACK.md`). His Sequence 03 + playhead restored
-  identical every time. NEVER saved, nothing exported: the sequence is in the open project only until he saves.
-- **Stop here.** Nothing past the raw cut, and no write to the sequence, without his go.
+## ▶ STATUS: resume here (15 Dec 2026, THE FULL EDIT IS BEING BUILT: his go "go full edit bas style + creative effort editing", ~12:40 PKT)
+- Picture lock = HIS live 45.183 s cut (read-only read-back 12:47, `premiere/readback_1247.tsv`: V1 25 clips, V2 2 commercial covers; spans = in + dur).
+  Re-read and diff it right before the final render (`python -I premiere/run_window.py --readback`, premiere.lock). NEVER save / export / move his playhead.
+- Build = forked Dorka engine (`build/FORKED_FROM.txt`): `build/make_timeline.py` (his cut -> timeline.json / track.json / pieces.json), `build/levels.json` (measured per-clip dB
+  on top of his A1 keys), `build/clean_ac.sh` (classroom plate with the burned-in clock + chat median-filtered out -> `seq_src/a_class_clean_v1.mov`), `captions/` (words_stw.py,
+  captions.txt), `build/layers.json` (Hidden Answer), `build/fx/` (E05 eye-line match cut at 19.55: `e05_eyes.py` then `render_stw.py`).
+- Order: dialogue.py (done) -> stage A -> Topaz -> caption pass (capcut_pass) -> `e05_eyes.py` -> mix.py -> `win/finish_chunks.sh` -> export_cta.py -> qa.py -> `win/deliver.sh` (review copy to Exports only).
+- Creative layers (README § 14, max 3): A1 Hidden Answer at "What's his name? ... Darren Watkins" (tl 28.55-32.58); A2 E05 at 19.55. Offered, not built: Colour Isolate, Ghost Dissolve.
+- Faces: lips target y858 by zoom (OC 2.30, Speed 2.70, SP1 1.78, hug 1.94 / 2.80) + <=200 px mirror-filled top band; the cost is zoom vs his 177.78.
+- GPU: all jobs through `build/gpu_run.sh` (1 s poll on the shared gpu.lock). No git, no Premiere writes, no export.
 
 ## The plan (`analysis/make_cutjson.py` -> `cut.json` -> `plan_cut.py` -> `premiere/plan.json`)
 53.03 s, 1080x1920 60 fps, V1/A1 17 pieces (13 rows), V2 two muted cutaways, 22 markers. File time = VOD time - 1048

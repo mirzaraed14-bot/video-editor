@@ -1,6 +1,22 @@
 # RUN: dorka-last-pup-cup (AW Short, "Bomb Dog's Last Pup Cup 💔", out-of-niche TEST)
 
-## ▶ STATUS: resume here (14 Dec 2026 19:47 PKT, RAW CUT DONE, waiting for Affan's notes / the finish decision)
+## ▶ STATUS: resume here (15 Dec 2026 ~12:55 machine clock, THE FULL EDIT IS BEING BUILT; his go = the Tella walkthrough + "start the build")
+- **His go (typed in the run session):** https://www.tella.com/video/video-editing-walkthrough-760n80k9 + "start the build". Walkthrough read from audio +
+  sampled frames only (never opened in a browser): `walkthrough/`, brief resolved in `BRIEF.md` (N1-N12), creative pass in `CATALOG-PASS.md`.
+- **His live timeline = the picture lock** (read-only read-back 12:20 and 12:38, identical: `premiere/readback_1220.tsv`, `readback_1238.tsv`).
+  His Premiere is NOT touched by this build: code-built render, review copy only, nothing saved or exported there.
+- **Built so far:** `build/make_timeline.py` (19 shots, 44.383 s, 2663 frames at 60; the one 1.14 s pause trimmed, his title blurred while it
+  shows, head lock on the hook, all Dodo in the AW letterbox, ending 100 -> 50 % ramp + grey + end text + fade), `renders/dialogue.wav` (his clip
+  Levels, per-source gain in `build/gain.json`), captions (`captions/captions.txt`, 59, via `captions/words_dorka.py`), `build/fx/render_dorka.py`
+  (E17b light leak at 14.033 + the end text), `build/topaz.py` plan (Chronos on every shot, Iris only on his large-face shots).
+- **Order from here (GPU steps via `bash build/gpu_run.sh "<what>" <log> <cmd>`):** stage A render (`stage_a.py render renders/stageA.mov`) ->
+  Topaz (`build/topaz.py`, check one output for the watermark first) -> caption pass (`captions/capcut_pass.py renders/caps_code.mov
+  renders/caps_capcut.mov`) -> `render_dorka.py sfx` + `build/mix.py` (two passes for the static gain) -> `win/finish_chunks.sh` ->
+  `build/export_cta.py` -> `build/qa.py` -> `win/deliver.sh` (review copy to `outputs/` and `X:\Claude Projects\Exports\`, NOT Final Renders).
+- **Re-read his timeline right before the final render** (`python -I premiere/run_window.py --readback`, diff against `readback_1220.tsv`).
+- **Cost:** quoted 3-5 % of the weekly cap (about $65-110), no subagents; advisor called once.
+
+## (superseded) STATUS 14 Dec 2026 19:47 PKT, RAW CUT DONE
 - Sequence **"Dorka last Pup Cup - raw cut"** in ABW12, 53.50 s (3210 frames, 60 fps): V1+A1 16 clips (rows 1-9), V2 7 muted
   cutaways, V3 end text, 7 markers. Read-back = plan, no mismatches (`premiere/READBACK.md`). **Project NOT saved, nothing exported.**
 - Brief = `research/aw-dog-2026-12-14/BUILD-BRIEF.md`. Not done in this pass: captions, grade, Topaz, head lock, SFX, music, CTA.

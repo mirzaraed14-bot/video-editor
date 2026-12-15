@@ -1,6 +1,23 @@
 # RUN: mj-shut-down-toy-stores (AW Short, "Michael Shut Down Toy Stores")
 
-## ▶ STATUS: resume here (15 Dec 2026 ~05:50 PKT, THE RAW CUT IS DONE: waiting for his creative direction)
+## ▶ STATUS: resume here (15 Dec 2026 ~13:35 PKT, THE FULL EDIT IS IN PROGRESS, code-built, his go received)
+His go: "go full edit base style + creative" + his Tella (`guide/guide.vtt`, frames `guide/frames`, direction resolved in BRIEF.md).
+He EDITED the raw-cut sequence in place (33.017 s, 12 V1 + 7 V2 slots, 19 A1 clips); `premiere/readback.tsv` is that live cut (read-only, 12:50).
+His Premiere is NOT touched by the build: the full edit is a code render under `full/` (Paris recipe). His sequence stays as he left it.
+Chain: `full/his_cut.py` (cut.json + a1.wav, sound placed 22.7 ms earlier than its picture = the sync fix in code) -> `full/plates.py`
+(Topaz per take, nose tracks; l0 = Prince listening, file 1041.874-1043.334) -> `full/overlays.py` -> `full/build.py`
+(stageA.mp4 + timeline.json) -> `full/captions/` (words.py, make_plan.py, render_caps.py, capcut_pass.py) -> `finish.py render` -> `render.sh`
+-> `mix_v3.py` -> `deliver.sh` -> `gate.py`. GPU steps go through `full/glock.sh` (gpu.lock + a memory gate). Logs: `full/logs/`.
+SLOTS (frames at 60 fps): 0-83 Prince listening (l0) | 504-661 Prince's own footage (no private toy-store clip exists: fallback, said so to him) |
+775-968 AI cardboard clip B (Higgsfield Kling, vintage grade in code, letterboxed on its own band) | 1225-1323 Prince's own footage
+(no clean child-Prince video exists, helper report in `sourcing/prince-kid/SHORTLIST.md`) | 1725-1847 crowd, Take Two 1721.75 s, letterboxed, 3 soft flashes.
+Done: his_cut.py, words/captions plan (55 captions), plates.py + build.py (head-lock solver, per-shot bands) + mix_v3.py adapted, gate.py pointed at the KIIS
+original (plain sample-count decode), Higgsfield cardboard clips (2 x 8.75 credits, he said yes; B chosen).
+YouTube: pace.sh pull of the Tom's Toys clip hit a bot page, `youtube.BLOCKED` written, hub told (13:27). NO more YouTube from this job.
+Waiting: gpu.lock (another job holds it); my chain `full/glock.sh ... plates.py && overlays.py ovB ovD` is queued (log `full/logs/gpu_chain1.log`).
+Not done: plates, overlays, stage A, captions render, finish render, mix, delivery, gate, report.
+
+## (old) STATUS at the raw cut, kept for the record (15 Dec 2026 ~05:50 PKT, THE RAW CUT IS DONE: waiting for his creative direction)
 - `Michael Shut Down Toy Stores - raw cut` in ABW12.prproj (bin of the same name), 47.05 s, 1080x1920 60 fps, V1/A1 10 clips, 11 markers.
   Read-back = plan, no mismatches (`premiere/READBACK.md`). His active sequence ("Her Worst Student Got Famous - raw cut") and
   playhead restored identical. NEVER saved, nothing exported: the sequence is in the open project only until he saves.

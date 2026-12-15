@@ -148,3 +148,4 @@
 - [Broken premise = a stop](feedback-premise-conflict-is-a-stop.md) — GTA 51: his main claim vs its own source → his call BEFORE delivery, never a delivery-note item (12-09)
 - [Afterhours faceless Shorts](project-afterhours-faceless-shorts.md) — 9 Dec: AW-system faceless GTA 6 Shorts on Afterhours; own logs in presets/youtube-shorts/afterhours-faceless/; style approved 10 Dec, keep it going
 - [Rules only from viral Shorts](feedback-rules-only-from-viral-shorts.md) — never turn his pitch notes into a rule; rules need 500K+ evidence, and he decides (12-11)
+- [Raw build = framing only](feedback-raw-build-no-head-tracking.md) — no head tracking/follow/pan keys on a raw cut; tracking starts on his full-edit go (15 Dec, his words)

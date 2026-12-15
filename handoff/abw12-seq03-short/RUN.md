@@ -1,11 +1,16 @@
 # RUN: abw12-seq03-short (@affanwizu captions, ABW12)
 
 ## ▶ STATUS: resume here
-**2026-12-15: DONE, caption_qa PASS, hand-off sent.**
-- File: `abw12-seq03-short.srt`, 50 cues, 0 → 51.083 s.
-- Style: NORMAL yellow single-line (he said only "caps").
-- Baseline: **y1209** (median chin y1094 + 115; lowest chin y1192 at 47.8 s, clear).
-- Sequence: **ABW12 · Sequence 03**, 18 V1/A1 clips of `X:\Recordings\PBU\C1550.MP4`, 60 fps, voice only (no A2+).
+**2026-12-15 (v2): RETIMED for his speed changes, caption_qa PASS, hand-off sent.**
+- File: `abw12-seq03-short.srt`, 50 cues, 0 → **51.750 s**.
+- Style: NORMAL yellow single-line.
+- Baseline: **y1209** (same footage; the v1 measure stands).
+- His changes to Sequence 03, now 19 clips:
+  - 5.42-7.02 slowed to **0.7x** ("bench press kitna karte ho");
+  - 29.33-31.02 slowed to **0.8x** ("kangla bh*rwa hai aapka larka");
+  - 0.15 s trimmed off the head.
+- How: no new transcription. Every cue, and every word in `words.json` and `codeswitch.json`, was mapped old cut → source → new cut. A clip with `sp` stores `i0` in sped time, so its source start is `i0 * sp`.
+- v1 (51.083 s) is kept in `v1/`. `work/redecode.txt` and `work/probe.txt` still carry v1 times.
 - It was read only; nothing changed in Premiere.
 
 ## Content

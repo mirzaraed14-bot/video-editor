@@ -1,10 +1,11 @@
 # RUN: Mackie Thought Marvel DROPPED Him (Abundance Wisdom Short, Hook B)
 
 ## ▶ STATUS: resume here
-- **14 Dec 2026, 19:41: the raw cut is placed. STOPPED: wait for Affan's go.** Sequence `Mackie Thought Marvel DROPPED Him - raw cut` (bin of the same name) in `ABW12.prproj`, **not saved, nothing exported**.
-- Read-back PASS (`premiere/READBACK.md`): 14 clips on V1/A1, 4 covers on V2, 27 markers, 41.333 s. His sequence "Michael Jackson's Daughter Refused - raw cut" and his playhead restored (ticks identical). His "Sequence 02" untouched.
-- Nothing more is written to that sequence without his go. Not started: captions, labels, SFX, grade, zooms, head lock, the full edit.
-- If Premiere closed without a save, the sequence is gone: rebuild with `python -I premiere/run_window.py --run` (inputs below; nothing needs redoing).
+- **15 Dec 2026 ~13:05: FULL EDIT IN PROGRESS (code-built, AW house kit), on HIS tightened cut.** His go came through the hub (his Tella walkthrough, notes word for word in `BRIEF.md`). Premiere is READ ONLY: his live sequence `Mackie Thought Marvel DROPPED Him - raw cut` was read back once (`premiere/readback_his_cut.tsv`, 39.4501 s = 2367 frames at 60, V1/A1 19 clips, V2 5) and nothing was written to Premiere (no new sequence, no save, no export, no app.open). ABW12 is still UNSAVED: do nothing that could close or reload it.
+- Playhead note: the readback once reported "PLAYHEAD CHANGED" = Affan moving his own playhead in the Speed sequence, not me. Any further Premiere read goes behind the 150 s idle gate and `premiere.lock`.
+- Build lives in `full/`: `his_cut.py` (readback to `cut.json` + `a1.wav`), `takes.py` (his visible runs per camera), `plates.py` (Topaz Iris x4 + Apollo 60 fps per take from the NATIVE files, YuNet nose track), `overlays.py` (ovShield, ovLook, ovEnd plates), `build.py` (nose-locked picture, timeline.json, zoom_layers.json), `captions/` (captions.txt, make_plan, render_caps, capcut_pass), `finish.py` (grade, glow bars, zoom, transitions, labels, fade), `mix.py`, `render.sh`, `deliver.sh`. Labels and transitions: `full/labels.json`.
+- Order: plates (gpu.lock) -> overlays -> CapCut caption pass (gpu.lock) -> `build.py` -> re-read his cut once and diff (his newer cut wins) -> `render.sh` -> gate checks -> `deliver.sh`. Output: `outputs/Mackie Thought Marvel DROPPED Him.mov` + sha256-verified copies in `X:\Claude Projects\Exports\` and `E:\Shorts\Abudance Wisdom Shorts Exports\Final Renders\`.
+- Not done yet: the render, the gate checks, the delivery, the report to the hub.
 
 ## Affan's go
 "Go with Hook B, build the Mackie raw cut" (14 Dec, typed in the aw-doom14 session).

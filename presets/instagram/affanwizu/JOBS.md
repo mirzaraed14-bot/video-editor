@@ -17,4 +17,4 @@ Cost: these jobs run inside one long caption session, so a per-job % is not mete
 | 2026-12-10 | ABW11 · Seq 39 | `abw11-seq39-short` | normal ("caps", a talk) | 46 | delivered |
 | 2026-12-11 | **ABW12** · Seq 01 | `abw12-seq01-short` | normal ("caps", a rant with a live phone call) | 94 | delivered |
 | 2026-12-12 | ABW12 · Seq 02 | `abw12-seq02-short` | normal ("CAPS", a talk; A2 music bed not captioned) | 33 | delivered |
-| 2026-12-15 | ABW12 · Seq 03 | `abw12-seq03-short` | normal ("caps", a talk; new source folder X:\Recordings\PBU) | 50 | delivered |
+| 2026-12-15 | ABW12 · Seq 03 | `abw12-seq03-short` | normal ("caps", a talk; new source folder X:\Recordings\PBU) | 50 | delivered; v2 retimed same day for his 0.7x/0.8x slow-mos |
