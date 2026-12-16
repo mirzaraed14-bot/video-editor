@@ -3,6 +3,14 @@
 Format: *lesson → change made → file*. Newest first. A lesson that repeats becomes a rule in
 `deep-talks-style.md` / `roman-urdu.md` / `PLAYBOOK.md`.
 
+## 2026-12-16: second echo request ("clean the audio up also its echoing a bit", ABW12 Sequence 03 C1553)
+- **Lesson:** his "clean the audio up" on a caption job means the echo. On a tight cut, the hum, rumble and hiss checks came up empty, and with no real gaps the denoiser had nothing to profile. The Seq 31 settings (taps 30, delay 2, `SUP=1 GMIN=-9`) again gave about 42 % faster decay with no warble. Stronger suppression (`GMIN=-12 T60=0.45`) bought 9 % more decay for measurable warble.
+- **Change:** these settings are now the @affanwizu default for an echo request.
+  - Run: `SUP=1 GMIN=-9 <whisperx-venv python> -I dereverb_voice.py <A1 rebuild> <out> 30 2`.
+  - First re-read the sequence, so the A1 rebuild is current.
+  - Deliver the WAV and offer A3 + mute A1. Placement is still unanswered (Seq 31, and now this one).
+- **File:** `projects/abw12-c1553-short/RUN.md`.
+
 ## 2026-12-15: the PC ran out of commit mid-job (ABW12 Sequence 04)
 - **What happened:** 82 of 91 GB commit was held by other sessions' renders, ~80 Chrome processes, 41 Claude sessions and three idle earshot MCP servers (~2 GB each). Every separate large-v3 load died on `mkl_malloc`: 16 loads in an hour, then a decode died mid-run, then a child ffmpeg could not even start (0xC0000142) and the finished decode was lost because it lived only in memory. The PowerShell memory check also failed to start.
 - **Change:** `projects/abw12-seq04-short/work/asr_once.py`:

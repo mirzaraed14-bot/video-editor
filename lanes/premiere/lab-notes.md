@@ -1680,3 +1680,10 @@ Always check the EDL bash can actually see before re-splicing.
 - General rule: on any new mezzanine, compare the source's first audio packet pts with its dts (ffprobe -show_packets -select_streams a -read_intervals %+#1) before using `first_pts=0`. Toy Stores' KIIS mezz measured exactly 1090 samples (22.7 ms) late from it. Its picture was clean, because fps=60 runs over the whole stream BEFORE the trim. Repairing a placed cut takes moving both clip edges with the audio, not a bare changeMediaPath.
 - Checker: `projects/mj-bubbles-estate/analysis/av_check.py` measures a mezzanine against a sample-counted decode of the source (audio, 2 s windows) and checks sampled frames against the expected source frames. Bubbles' KIIS and Hotboxin files carry the same stray pts, but they measured 0.0 ms, because that chain trims by pts and never sets first_pts=0.
 - WhisperX drops a short word that starts on sample 0 ("Any" at a cut). Re-read with 0.5 s of silence in front before calling the word clipped.
+
+## 2026-12-16 · gta6-is-it-dead (video 54) gaze tools
+- `uv run --with "mediapipe==0.10.14"` no longer resolves (no such version for this resolver). `mediapipe==0.10.21` on Python 3.11 still
+  has `mp.solutions.face_mesh` and runs the kai-tiktok-money gaze/pose tools unchanged (7,297 samples at 10 fps in ~3 min on CPU).
+- eye-line.py's head-yaw split is not a reading detector on every shoot: on C1561 its "reading" side (69 % of the cut, 2.11 SD) was him
+  talking to the lens with a slight head turn. The real off-lens signal was lids down / head pitch / iris aside
+  (projects/gta6-is-it-dead/review/tools/eyes_down.py). Check eye-line's labels on frames before using them as a cover mask.

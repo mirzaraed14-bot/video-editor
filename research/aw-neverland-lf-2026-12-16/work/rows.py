@@ -10,21 +10,21 @@ sys.stdout.reconfigure(encoding='utf-8')
 WPS = 2.99
 
 A = {
- 'A1': "Most people only know the second half of that answer. We even made a Short about it. This video is about the first word. Myself.",
- 'A2': "And that part starts with a little boy in a recording studio.",
+ 'A1': "Most people only know the second half of that answer. We even made a Short about it. This video starts with the first word. Myself.",
+ 'A2': "In that same interview, Oprah asked him if his childhood was really lost.",
  'A3': "So in 1988, he bought a ranch in California's Santa Ynez Valley. It was called Sycamore Valley Ranch. He gave it a new name.",
  'A4': "He named it after Peter Pan.",
  'A4full': "He named it after Peter Pan, the boy who never grew up.",
  'A5': "About twenty-seven hundred acres. A Ferris wheel, a roller coaster, arcades, a train, a zoo. And a movie theater, with something built into its walls. We'll come back to that.",
  'A6': "Not every guest was famous. Here's the rest of his answer to Oprah.",
  'A12': "Then he grew up. And the park got even further away.",
- 'A13': "Don't take his word for it. Here's what the people who went there say.",
- 'A7': "In our Short, we cut this next clip fourteen seconds early. Here's how he actually finished it.",
- 'A8': "Remember what Paris said at the start?",
- 'A11': "Back in 1993, Oprah asked him one more thing.",
- 'A9': "He said that in 2003. Two years later, he left Neverland, and he never lived there again. Most of the rides were sold. In 2009, he died. The ranch went back to its old name, Sycamore Valley Ranch, and it was listed for a hundred million dollars. In 2020, it sold for a reported twenty-two million, to a businessman who had known Michael.",
+ 'A13': "And here's what the people who went through those gates say.",
+ 'A7': "In our Short, we cut this next clip fourteen seconds early. We cut the most important part.",
+ 'A8': "So the rides weren't theirs. But his kids could earn a turn.",
+ 'A11': "Back in 1993, Oprah asked him about the childhood he lost.",
+ 'A9': "He said that in 2003. Two years later, he left Neverland, and he never lived there again. Most of the rides were sold. In 2009, he died. The ranch went back to its old name, Sycamore Valley Ranch, and it was listed for a hundred million dollars. In 2020, it sold for a reported twenty-two million.",
  'A10opt': "So both answers were true. He built it for the boy who cried at that park across the street. Then he opened the gates to children who couldn't go to a park either.",
- 'A9v2': "He said that in 2003. In 2005, he was acquitted at his trial, and he left Neverland for good. Most of the rides were sold. In 2009, he died. The ranch went back to its old name, Sycamore Valley Ranch, and it was listed for a hundred million dollars. In 2020, it sold for a reported twenty-two million, to a businessman who had known Michael.",
+ 'A9v2': "He said that in 2003. In 2005, he was acquitted at his trial, and he left Neverland for good. Most of the rides were sold. In 2009, he died. The ranch went back to its old name, Sycamore Valley Ranch, and it was listed for a hundred million dollars. In 2020, it sold for a reported twenty-two million.",
 }
 
 # (row, chapter, kind, source, [(in, out, speaker), ...], flags)   kind: CLIP | PULL | AFFAN-CAM | AFFAN-VO
@@ -35,7 +35,7 @@ R = [
  ('R4', '0 COLD OPEN', 'CLIP', 'OPRAH', [(2441.69, 2443.03, 'Oprah'), (2443.55, 2443.95, 'Michael'), (2445.69, 2446.85, 'Michael')], ''),
  ('R5', '0 COLD OPEN', 'AFFAN-CAM', 'A1', [], ''),
  ('R6', '1 THE PARK', 'AFFAN-VO', 'A2', [], ''),
- ('R7', '1 THE PARK', 'CLIP', 'OPRAH', [(618.32, 646.06, 'Michael')], ''),
+ ('R7', '1 THE PARK', 'CLIP', 'OPRAH', [(615.76, 646.06, 'Michael')], ''),
  ('R8', '1 THE PARK', 'CLIP', 'OPRAH', [(763.71, 780.91, 'Michael')], ''),
  ('R9', '1 THE PARK', 'CLIP', 'OPRAH', [(545.36, 551.60, 'Michael'), (552.10, 554.46, 'Oprah'), (554.92, 557.28, 'Michael')], ''),
  ('R10', '1 THE PARK', 'CLIP', 'KATPMH', [(470.04, 474.36, 'Katherine')], ''),
@@ -83,7 +83,8 @@ NOPULL = {
 # Decision 7 fallback: Prince keeps only what he saw himself (no "brings kids and families").
 R40_FALLBACK = [(4167.18, 4170.88, 'Tyson'), (4170.90, 4174.02, 'Prince'), (4187.81, 4192.57, 'Prince'), (4204.60, 4208.50, 'Prince')]
 # Decision 2 swap: 60 Minutes out -> Take Two 6:28.8-6:53.1 (question + whole answer) replaces R17.
-TAKE2_SWAP = [(388.80, 392.80, 'Interviewer'), (392.80, 413.10, 'Michael')]
+TAKE2_SWAP = [(392.80, 413.10, 'Michael')]   # Michael only: the question is Bashir's voice (on-screen card "Voice Of Martin Bashir")
+TT_PP = [(712.10, 730.10, 'Michael')]        # Take Two: Michael's own camera of the Bashir interview, chunk times, est
 
 
 def affan_len(k):
@@ -150,6 +151,7 @@ if __name__ == '__main__':
     report('A with 60 Minutes swapped for Take Two (decision 2)', alt={'R17': TAKE2_SWAP})
     report('A with bridge v2 (decision 1)', a9='A9v2')
     report('A with the optional on-camera line', opt=True)
+    report('A with the Take Two Peter Pan answer (decision 3)', alt={'R19': TT_PP})
     report('A without Bashir (R19 out; A4 runs straight into A5)', alt={'R19': None}, a4='A4full')
     report('B without Bashir', pulls=False, alt=dict(NOPULL, R19=None), a4='A4full')
     # gaps: longest stretch with no Affan at all, and with no Affan on camera (default A)

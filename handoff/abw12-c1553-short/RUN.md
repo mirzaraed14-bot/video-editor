@@ -2,6 +2,18 @@
 
 ## ▶ STATUS: resume here
 **2026-12-16: DELIVERED. caption_qa PASS, .srt sent.**
+- **2026-12-16 23:24, echo removed** ("can you clean the audio up also its echoing a bit"): `outputs/abw12-c1553-short.voice-no-echo.wav`, sent. NOT placed in Premiere (asked him). Placement = A3 at 00:00 + mute A1.
+  - Re-read the sequence first (scratch s03clean): V1/A1 unchanged, and the A1 rebuild was byte-identical. New since the captions: his caption track (85 clips on V4) and one clip on V5 running to 89.03 s.
+  - `presets/instagram/affanwizu/dereverb_voice.py` with the Seq 31 settings (`SUP=1 GMIN=-9`, taps 30, delay 2) on `work/a1-lossless.wav`, 73 s.
+  - Measured, not heard:
+    - fastest falls -290 → -412 dB/s, about 42 % faster;
+    - the tail 100-150 ms after a stop -10.7 → -13.2 dB;
+    - the quiet-frame floor -4.4 dB;
+    - bin jumps 3.86 → 4.06 dB with flatness unchanged, so no warble.
+  - Verified: xcorr lag 0 at 5/30/60/80 s; 4159200 samples in and out; speech frames -0.27 dB median (p5 -1.79, p95 +0.80); level-matched +1.09 dB; peak -3.56 dBFS.
+  - Variants tried: `GMIN=-12 T60=0.45` was 51 % faster, but bin jumps rose to 4.14 and flatness fell to 0.331. Taps 40 was the same as taps 30. Kept the Seq 31 settings.
+  - No hum (50/60 Hz and their harmonics level with their neighbours) and no rumble (< 70 Hz at -47 dB). Hiss is small.
+  - The cut is tight, with no real gaps, so the denoiser had nothing to profile and wasn't run.
 - File: `abw12-c1553-short.srt`, 85 cues, 0 → **86.650 s**. Style: NORMAL yellow single-line (he said "caps").
 - Baseline: **y1225** (median chin y1110 + 115).
 - Read only; nothing changed in Premiere.
