@@ -1,0 +1,78 @@
+{
+  "kind": "youtube#commentThreadListResponse",
+  "etag": "tGU8TJFuHfucYXFRLtgKnsPo9Fw",
+  "pageInfo": {
+    "totalResults": 2,
+    "resultsPerPage": 100
+  },
+  "items": [
+    {
+      "kind": "youtube#commentThread",
+      "etag": "NZObcezqzKmAQof0daV-DRr-uUU",
+      "id": "UgygfXjcHvcSkcF8n754AaABAg",
+      "snippet": {
+        "channelId": "UCTfyfcK9w6vphYWEiZW8BLw",
+        "videoId": "y_ptx4RGxDI",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "gwRiHnEbieIzaycXenZeAp4_I3w",
+          "id": "UgygfXjcHvcSkcF8n754AaABAg",
+          "snippet": {
+            "channelId": "UCTfyfcK9w6vphYWEiZW8BLw",
+            "videoId": "y_ptx4RGxDI",
+            "textDisplay": "Camila or Faber — who sent her? 👇",
+            "textOriginal": "Camila or Faber — who sent her? 👇",
+            "authorDisplayName": "@NexiesTV",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/KDeQnt0mfinTEn_8iQf9m2xoB4b1Dxjpg04jCHVly0fCx3E4dbnafUcp0pLualQk8tKIiGMUpg=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@NexiesTV",
+            "authorChannelId": {
+              "value": "UCTfyfcK9w6vphYWEiZW8BLw"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 1,
+            "publishedAt": "2026-12-09T17:47:24Z",
+            "updatedAt": "2026-12-09T17:47:24Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 9,
+        "isPublic": true
+      }
+    },
+    {
+      "kind": "youtube#commentThread",
+      "etag": "3gZy-tVNEcELZi43W8nh_2EvaRM",
+      "id": "UgwoPtnghn5vTBYq-U94AaABAg",
+      "snippet": {
+        "channelId": "UCTfyfcK9w6vphYWEiZW8BLw",
+        "videoId": "y_ptx4RGxDI",
+        "topLevelComment": {
+          "kind": "youtube#comment",
+          "etag": "d8pEqtuNJQ-bQE_nUyN_67fiDm0",
+          "id": "UgwoPtnghn5vTBYq-U94AaABAg",
+          "snippet": {
+            "channelId": "UCTfyfcK9w6vphYWEiZW8BLw",
+            "videoId": "y_ptx4RGxDI",
+            "textDisplay": "Great, thanks for the spoiler",
+            "textOriginal": "Great, thanks for the spoiler",
+            "authorDisplayName": "@IxChestyLaRuexI",
+            "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kwlmGvB57DcUTpOd7TJSNgSE6thBe1a0mvMUQnwsxxwSc=s48-c-k-c0x00ffffff-no-rj",
+            "authorChannelUrl": "http://www.youtube.com/@IxChestyLaRuexI",
+            "authorChannelId": {
+              "value": "UCrDCq-v7gvhsrpDSpmKfs3A"
+            },
+            "canRate": true,
+            "viewerRating": "none",
+            "likeCount": 2,
+            "publishedAt": "2026-12-10T22:42:27Z",
+            "updatedAt": "2026-12-10T22:42:27Z"
+          }
+        },
+        "canReply": true,
+        "totalReplyCount": 3,
+        "isPublic": true
+      }
+    }
+  ]
+}

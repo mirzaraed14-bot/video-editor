@@ -36,7 +36,7 @@ Times are positions in each source. They come from the YouTube transcript panel 
   - No ages.
 - **Source share:** Fallon ~18.4 s (44 %), GQ ~23 s (56 %).
 - **Cut out:**
-  - 2:47-3:26: the "movie four / a young boy getting killed" lines (cold-read hook 4/10, a tangent from the books premise) and the burned NAME lower-third at ~3:12;
+  - 2:47-3:26: the "movie four / a young boy getting killed" lines (cold-read hook 4/10, a tangent from the books premise) and (the show's burned name banner, first logged at ~3:12, is more likely near 2:48-2:52: that frame's CC showed the 2:47 line);
   - 3:45-4:38: Dominic's Radcliffe letter, already posted by AW.
 - **Words to ear-check:**
   - "wanted", "one in", "GCSEs" (the transcript panel wrote "what", "on", "GSEs");

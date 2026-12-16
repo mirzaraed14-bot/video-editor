@@ -1,6 +1,7 @@
 # One Doomsday Short for 14-15 Dec: the pitch (aw-doom14)
 
 ## ▶ STATUS: resume here
+- **16 Dec: DONE. Affan approved v2c as the final.** The file is `E:\Shorts\Abudance Wisdom Shorts Exports\Final Renders\Mackie Thought Marvel DROPPED Him v2c.mov`; its sha256 starts 372b9ba8, which I checked against the job's RUN.md. The title is his pick.
 - **15 Dec ~15:20 PKT: the full edit is delivered** as a finished file, not a Premiere sequence: `projects/mackie-thought-marvel-dropped-him/outputs/Mackie Thought Marvel DROPPED Him.mov` (39.45 s, 60 fps), copied to `X:\Claude Projects\Exports\`. Its gates passed. It waits on Affan's review (see that job's RUN.md).
 - **14 Dec 19:41 PKT: the raw cut is placed** in ABW12 as `Mackie Thought Marvel DROPPED Him - raw cut` (41.33 s). It read back clean and is not saved or exported (`projects/mackie-thought-marvel-dropped-him/RUN.md`). Waiting on Affan's watch and his go for the full edit, which he gives in the mackie-raw-build session.
 - **14 Dec ~18:45 PKT, AFFAN'S GO (typed in this session): "Go with Hook B, build the Mackie raw cut".** The build session is mackie-raw-build `local_e6d5f5f3-0fde-41e2-9e93-996997d5ebb0` (Sonnet), on `projects/mackie-thought-marvel-dropped-him/BUILD-BRIEF.md`. Raw cut only: no save, no export. The title is still his pick. Upload order (rule 5) is the hub's call.

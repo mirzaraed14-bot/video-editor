@@ -13,6 +13,9 @@ for the 5-of-7 rule; (11) the title is not checked against AW's full title list.
 # AW MJ Short: music's biggest stars on Michael (Affan's idea, 15 Dec 2026)
 
 ## ▶ STATUS: resume here
+- **16 Dec: Affan asked for the final text WITH The Weeknd included** → the sequence is rows 1-6 in order (6 voices,
+  about 62 s). The Weeknd's picture flag (fan upload, subtitles in the picture) still stands: crop above the subtitles at
+  build, or swap in his original if the build finds it.
 - **State (15 Dec ~21:45 PST), second pass on the hub's send-back:** recommended cut = 5 voices (Chris Brown, Justin
   Bieber, Kendrick Lamar, Usher, Berry Gordy), The Weeknd optional. Chris Brown's ORIGINAL interview is found (BigBoyTV, 4K). The cold read of this
   version is applied (see the end). Text sequence below is a PITCH for Affan's OK. **No build, no Premiere, nothing

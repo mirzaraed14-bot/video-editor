@@ -5,6 +5,12 @@
   rule): normalise at intake with `aresample=async=1:first_pts=0` (details: `.claude/skills/rough-cut/SKILL.md` § Gotchas).
   Found on batch 1 of the Onyx samples (`projects/mindsetmentor-23k-call`, 52 ms; `pomp-blockfi-ftx`, 4.86 s).
 
+## 2026-12-16 · Demucs (htdemucs) crashes on this PC unless threads are capped (written by the AW hub)
+
+- `demucs` 4.1.0 on torch 2.3.1+cpu (venv `~/.cache/video-editor/demucs-venv`) dies with a Windows access violation (segfault, exit 139) inside `nn.MultiheadAttention`'s native fast path at the default 20 threads, at 0 % of the first chunk. Basic ops (matmul, SDPA, a small MHA) run fine at 1 thread. Workaround: `OMP_NUM_THREADS=4`, `torch.set_num_threads(4)` and `torch.backends.mha.set_fastpath_enabled(False)`; it then separates ~1 s of audio per s of CPU. Always go through `workflows/vocal-stem.py`, which applies the fix, keeps the input rate and exact length, and was checked at lag 0. The model is the Hugging Face copy `adefossez/HTDemucs` (81 MB), fetched on first `get_model`.
+- Same day: for ROOM ECHO and noise (not music) use `workflows/speech-clean.py` (DeepFilterNet3, `deepfilternet` 0.5.6 in the same demucs venv; the model was already cached in %LOCALAPPDATA%/DeepFilterNet). Importing it prints a torchaudio `backend.common` deprecation warning, which is harmless on torchaudio 2.3.1. The install downgraded `packaging` to 23.2 in that venv; demucs still runs. **Correction (Speed v3c):** the speech-level drop is NOT even across pieces (-0.5 to -10.6 dB, worst on the most reverberant pieces). Re-level each piece with its own static clip gain to its pre-clean speech level, then one overall gain (v3c-bal). One overall gain leaves 6 dB jumps.
+- Same day, Lucius build: it still segfaulted ONCE under heavy memory pressure (commit-starved PC), and an identical retry ran clean. Treat a silent exit 139 as "retry once". numpy-heavy check scripts on this PC also need `OPENBLAS_NUM_THREADS=1` (OpenBLAS alloc failures otherwise).
+
 ## 2026-10-06 — finalize.sh promotes a `--preview` render
 `./finalize.sh <job>` picks the NEWEST render in `outputs/`, and the Onyx kits (`ig_build.py`/`yt_build.py --preview`) write the 720p
 `*.preview.mp4` a moment after the full file, so the dry run said `PROMOTE <job>.sample-ig.v6.preview.mp4 -> <job>.final.mp4` and would have
@@ -327,5 +333,16 @@ Two related traps from the same job:
 - **A far-away 24 fps face (~100 px) is NOT interpolated.** Apollo/Chronos to 60 blend the lip shapes across every frame (mouth region changes on 30 of 30 frames vs 12 of 30 native), which Affan saw as "lips morphing together and in slow motion". Keep the native cadence on the 60 fps grid, with a softer Iris (details .25, compression .4, blur .15).
 - **Joint match:** measure the face box plus the eye midpoint (3-frame medians each side), and confirm the APPLIED transform detector-free with ORB. YuNet box height is ±10 % noisy on profile faces and under captions on the beard, so a size 'step' that ORB reads as scale 1.000 is noise.
 - **Lock line:** place it from the real head excursion and the exact push-in curve, per shot, not a flat offset. Never change another shot's zoom depth to make room.
-- **Edge-row luma scan for letterbox gaps:** limited-range video, so black = Y 16. Flag frames whose top or bottom 6 rows have YAVG < 19 while the middle band is > 35, then look at them: dark wardrobe, transitions and fades also trip it.
+- **Letterbox rows: measure darkness, not pure black.** [Corrected same night: a YAVG < 19 threshold on 6 edge rows PASSED Mackie v2b's ovEnd, whose bands are near-black (Y 21.6-24.9 limited, ~89 % of pixels < 12/255 full range).] The working check, per letterbox shot: convert to full range, take the top and bottom 60 rows, report the mean and the % of pixels < 12/255, and look at a still. A twin that covers the frame geometrically (twin_scale >= formula) can still read as black bars when it copies the dark edges of the plate at low opacity under the grade: lift the twin (opacity ~.85, brightness) or move twin_cy so it samples the middle of the picture.
+
+### (o) Bubbles v3 lessons (AW hub, 16 Dec 2026)
+- **Native-fps Chronos to 60: rdt=0, not the house 0.01.** On native 23.976/29.97 files, rdt=0.01 drifts the picture up to 1.4 frames late; rdt=0 gave a timing error of 0.00 ± 0.2 frames and 0 % repeats. The root cause of 'jittery' face shots was 3-2-3-2 held frames in the mezzanines under a 60 fps head lock and zoom. Interpolate from the NATIVE file, re-track the head lock on the new unique frames, and never run a second Chronos on already-60 faces.
+- **Still photos skip the grade.** The house grade plus sharpen made a sharp 1536 px photo crunchy. A still in the letterbox band goes in ungraded.
+- **The chunk render loop waits for commit headroom before EVERY try** (memfree.py), not just the first. The 22:00 commit exhaustion caused fork failures and a CUDA OOM at 0.5 GB of free virtual memory.
+
+### (p) The vignette is what blackens letterbox twins (AW hub, 16 Dec 2026, proven on Mackie v2c)
+- The AE S_Vignette mask multiplies the WHOLE frame, twin included: its mean is ~0.19 in the top and bottom 60 rows and 0.04 in the corners, and the AW grade then acts like a ~1.7 gamma on a dimmed twin. So a twin with twin_scale >= the formula still reads as black bars at any sane opacity.
+- Fix: grade the twin region (outside the band) WITHOUT the vignette (`twin_novig`), with the band keeping it; twin opacity ~.8, twin_blur 26. Mackie ovEnd went from 77-94 % to 0.0 % of edge-row pixels below 12/255. Toy Stores adds a `twin_floor` lift before the grade for very dark plates.
+- Measuring a rendered zoom: an ORB scale fit between two versions of the finished frames needs a mask ABOVE the caption band, or the static captions pull the fit to identity. A YuNet box top is not a safe-line measure on finished frames: model the forehead from the zoom curve, the plate geometry and the real head excursion.
+- Gate scripts reusable for any AW build (CPU, VER env): projects/lucius-caught-stealing/analysis/{joints,zoom_table,lb_rows}.py.
 
