@@ -1,0 +1,55 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "CdKuo-secJJA3y8rzvRh79aXGBQ",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "fstWu75pnP5DvYH8VaEtaShBYbI",
+      "id": "UCIEv3lZ_tNXHzL3ox-_uUGQ",
+      "snippet": {
+        "title": "Gordon Ramsay",
+        "description": "The home of Gordon Ramsay on YouTube. Recipe tutorials, tips, techniques and the best bits from the archives. New uploads every week - subscribe now to stay up to date!",
+        "customUrl": "@gordonramsay",
+        "publishedAt": "2006-04-29T00:58:53Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/iu8M-gugkNvz-lHxC1sMEfAlL7ONWbP91c5SM9bb98oCJAcYUl0HIAMZFFR2Dd-soGag1Y1y8A=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/iu8M-gugkNvz-lHxC1sMEfAlL7ONWbP91c5SM9bb98oCJAcYUl0HIAMZFFR2Dd-soGag1Y1y8A=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/iu8M-gugkNvz-lHxC1sMEfAlL7ONWbP91c5SM9bb98oCJAcYUl0HIAMZFFR2Dd-soGag1Y1y8A=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Gordon Ramsay",
+          "description": "The home of Gordon Ramsay on YouTube. Recipe tutorials, tips, techniques and the best bits from the archives. New uploads every week - subscribe now to stay up to date!"
+        }
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUIEv3lZ_tNXHzL3ox-_uUGQ"
+        }
+      },
+      "statistics": {
+        "viewCount": "4749748439",
+        "subscriberCount": "22100000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "2169"
+      }
+    }
+  ]
+}
+

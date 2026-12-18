@@ -1,0 +1,11 @@
+{
+ "tool": "search_research_database",
+ "input": {
+  "includedKeywords": "Dumbledore",
+  "is_short": true,
+  "publishedWithinDays": 30,
+  "searchPriority": "upload-date-desc"
+ },
+ "result": "{\"query\":{\"includedKeywords\":\"Dumbledore\",\"is_short\":true,\"exactToBroad\":50,\"publishedWithinDays\":30,\"searchPriority\":\"upload-date-desc\",\"page\":0},\"results\":[]}",
+ "note": "saved verbatim from the session transcript, 18 Dec 2026"
+}

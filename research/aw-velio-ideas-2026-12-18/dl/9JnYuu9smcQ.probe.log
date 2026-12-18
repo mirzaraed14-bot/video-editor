@@ -1,0 +1,22 @@
+[youtube] Extracting URL: https://www.youtube.com/watch?v=9JnYuu9smcQ
+[youtube] 9JnYuu9smcQ: Downloading webpage
+[youtube] 9JnYuu9smcQ: Downloading tv samsung player API JSON
+[youtube] 9JnYuu9smcQ: Downloading visionos player API JSON
+[youtube] 9JnYuu9smcQ: Downloading web embedded client config
+[youtube] 9JnYuu9smcQ: Downloading player 32ecd6ef-main
+[youtube] 9JnYuu9smcQ: Downloading web embedded player API JSON
+[youtube] [jsc:deno] Solving JS challenges using deno
+WARNING: [youtube] [jsc] Error solving 2 challenge requests using "deno" provider: Error running deno process (returncode: 1): [0m[1m[31merror[0m: Uncaught (in promise) TypeError: a.addOnDisposeCallback is not a function
+    at [0m[1m[3mObject.g.G[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m4265[0m:[0m[33m7[0m)
+    at new [0m[1m[3mzC[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m21048[0m:[0m[33m7[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m95572[0m:[0m[33m13[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m134391[0m:[0m[33m3[0m)
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6289[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6295[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/[0m[0m[36m$deno$stdin.js[0m:[0m[33m59[0m:[0m[33m36[0m.
+         requests = [JsChallengeRequest(type=<JsChallengeType.N: 'n'>, input=NChallengeInput(player_url='https://www.youtube.com/s/player/32ecd6ef/player_ias.vflset/en_US/base.js', challenges=['iQnQGJBqVOHH5xjV', 'RCt7OyTaXf0IpBDD', 's6egLYyyTu5ByHkj', 'SCIMqvmoBMDNux5Y']), video_id='9JnYuu9smcQ'), JsChallengeRequest(type=<JsChallengeType.SIG: 'sig'>, input=SigChallengeInput(player_url='https://www.youtube.com/s/player/32ecd6ef/player_ias.vflset/en_US/base.js', challenges=['\x00\x01\x02\x03\x04\x05\x06\x07\x08\t\n\x0b\x0c\r\x0e\x0f\x10\x11\x12\x13\x14\x15\x16\x17\x18\x19\x1a\x1b\x1c\x1d\x1e\x1f !"#$%&\'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghi', '\x00\x01\x02\x03\x04\x05\x06\x07\x08\t\n\x0b\x0c\r\x0e\x0f\x10\x11\x12\x13\x14\x15\x16\x17\x18\x19\x1a\x1b\x1c\x1d\x1e\x1f !"#$%&\'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklm', '\x00\x01\x02\x03\x04\x05\x06\x07\x08\t\n\x0b\x0c\r\x0e\x0f\x10\x11\x12\x13\x14\x15\x16\x17\x18\x19\x1a\x1b\x1c\x1d\x1e\x1f !"#$%&\'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdef']), video_id='9JnYuu9smcQ')]
+         Please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+WARNING: [youtube] 9JnYuu9smcQ: Signature solving failed: Some formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
+WARNING: [youtube] 9JnYuu9smcQ: n challenge solving failed: Some formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
+WARNING: [youtube] 9JnYuu9smcQ: Some web_embedded client https formats have been skipped as they are missing a URL. YouTube may have enabled the SABR-only streaming experiment for the current session. See  https://github.com/yt-dlp/yt-dlp/issues/12482  for more details
+ERROR: [youtube] 9JnYuu9smcQ: This video is not available

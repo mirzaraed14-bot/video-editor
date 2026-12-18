@@ -1,0 +1,8 @@
+{
+ "tool": "resolve_youtube_video_link",
+ "input": {
+  "youtubeUrlOrVideoId": "HxIE7EYjcDQ"
+ },
+ "result": "{\"rows\":[{\"source\":\"database\",\"url\":\"https://www.youtube.com/watch?v=HxIE7EYjcDQ\",\"video_id\":\"HxIE7EYjcDQ\",\"title\":\"They Thought Her Father Was Hiding Millions… 14-Year-Old Paris Paid the Price\",\"channel\":\"@truecrimeconsequence\",\"view_count\":\"399574\",\"published_at\":\"2026-12-14T02:17:42.000Z\",\"views_per_hour\":3215,\"multiplier\":\"72.2949158675593\"}],\"rowCount\":1,\"matchedDatabaseVideo\":{\"id\":\"HxIE7EYjcDQ\",\"title\":\"They Thought Her Father Was Hiding Millions… 14-Year-Old Paris Paid the Price\",\"thumbnail_url\":\"https://i.ytimg.com/vi/HxIE7EYjcDQ/hqdefault.jpg\",\"view_count\":\"399574\",\"views_per_hour\":3215,\"published_at\":\"2026-12-14T02:17:42.000Z\",\"multiplier\":\"72.2949158675593\",\"custom_url\":\"@truecrimeconsequence\",\"duration\":\"1601\"}}",
+ "note": "pass 2, saved verbatim from the session transcript, 18 Dec 2026"
+}

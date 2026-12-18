@@ -1,0 +1,21 @@
+{
+ "tool": "search_research_database",
+ "input": {
+  "includedKeywords": "demonetized",
+  "publishedWithinDays": 21,
+  "searchPriority": "outlier-desc",
+  "is_short": true,
+  "exactToBroad": 0
+ },
+ "result": {
+  "query": {
+   "includedKeywords": "demonetized",
+   "is_short": true,
+   "exactToBroad": 0,
+   "publishedWithinDays": 21,
+   "searchPriority": "outlier-desc",
+   "page": 0
+  },
+  "results": []
+ }
+}

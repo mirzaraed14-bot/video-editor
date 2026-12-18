@@ -13,6 +13,14 @@ for the 5-of-7 rule; (11) the title is not checked against AW's full title list.
 # AW MJ Short: music's biggest stars on Michael (Affan's idea, 15 Dec 2026)
 
 ## ▶ STATUS: resume here
+- **18 Dec 07:13 PKT: FULL EDIT DELIVERED to the hub's gate**: master `X:\Claude Projects\Exports\nobody-compares-to-michael.mov`
+  (37.9 s, 1080x1920, 60 fps), phone copy in `projects/mj-nobody-compares/outputs/`; gate table in that job's `REPORT.md`.
+  Affan cut Kendrick's "No. No." in his own timeline, which settles the question below. No music (his job).
+- **17 Dec ~19:00 PKT: RAW CUT PLACED** in ABW12 as "Nobody Compares To MICHAEL - raw cut" (49.6 s, 6 rows, not saved);
+  the build's state is `projects/mj-nobody-compares/RUN.md`. **Correction to this pitch:** row 4's "Want to go past that,
+  though?" is Kendrick's own line ("I wouldn't want to go past that, though. No. No."), not Fallon's: it was read from
+  captions with the speaker guessed. The build kept it whole. Open question to Affan: keep that line, or cut straight from
+  Fallon to "I can't fathom…".
 - **16 Dec: Affan asked for the final text WITH The Weeknd included** → the sequence is rows 1-6 in order (6 voices,
   about 62 s). The Weeknd's picture flag (fan upload, subtitles in the picture) still stands: crop above the subtitles at
   build, or swap in his original if the build finds it.

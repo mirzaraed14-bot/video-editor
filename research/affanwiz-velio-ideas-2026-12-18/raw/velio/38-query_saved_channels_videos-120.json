@@ -1,0 +1,87 @@
+{
+ "tool": "query_saved_channels_videos",
+ "input": {
+  "listId": "eac22146-47cc-4dd9-9936-99dc3296aab7",
+  "sourceType": "saved_channels",
+  "videoType": "both",
+  "publishedWithinDays": 120,
+  "titleContains": "Rick",
+  "orderBy": "view_count",
+  "orderDirection": "desc",
+  "limit": 20
+ },
+ "result": {
+  "resolvedSource": {
+   "id": "eac22146-47cc-4dd9-9936-99dc3296aab7",
+   "name": "Short-Form Creator Growth",
+   "sourceType": "saved_channels",
+   "itemCount": 57,
+   "nicheDescription": "Channels teaching short-form content creation, growth, and monetization through entertaining videos built around proven viral formats rather than standard explainers.",
+   "llmDescription": "Channels teaching short-form content creation, growth, and monetization through entertaining videos built around proven viral formats rather than standard explainers.\n\nQuestion: Should step-by-step tutorials on recreating viral Shorts count, or must channels regularly teach through experiments and challenges rather than standard tutorials?\nUser answer: Step by step tutorials on recreating viral short I'm not really a fan of plus I'm looking to make videos which are very efficient to make something that I can pretty much make daily that's why II like sit down videos so much and just talk But I want to package that quote UN quote talking in a way that people will actually watch and cover topics that people will actually watch in the niche that I'm targeting",
+   "isUserCreatedDatabase": true
+  },
+  "rows": [
+   {
+    "id": "WTqUoZt4k8g",
+    "title": "You Will Never Make Shorts like RicksClips (Here's Why)",
+    "view_count": "107090",
+    "views_per_hour": 11,
+    "published_at": "2026-11-15T15:52:41.000Z",
+    "custom_url": "@miromotions",
+    "multiplier": "8.14992389649924",
+    "views_per_sub": "15.7717231222386",
+    "duration": "477",
+    "thumbnail_url": "https://i.ytimg.com/vi/WTqUoZt4k8g/hqdefault.jpg"
+   },
+   {
+    "id": "PoJnX--du6U",
+    "title": "🔥 2 मिनट में USA Shorts Viral कैसे करें? 🇺🇸 | USA Shorts Viral Kaise Kare? | USA Shorts Viral Trick",
+    "view_count": "6023",
+    "views_per_hour": null,
+    "published_at": "2026-12-11T02:06:24.000Z",
+    "custom_url": "@ytsecrets04",
+    "multiplier": "1.17544886807182",
+    "views_per_sub": "0.14039627039627",
+    "duration": "797",
+    "thumbnail_url": "https://i.ytimg.com/vi/PoJnX--du6U/hqdefault.jpg"
+   },
+   {
+    "id": "4pgTEyTn4tc",
+    "title": "😲 101% Short डालते ही Viral 📈 | How to Viral Short Video | Short Video Viral Tips & Tricks #Shorts",
+    "view_count": "5839",
+    "views_per_hour": null,
+    "published_at": "2026-09-10T12:41:52.000Z",
+    "custom_url": "@ytsecrets04",
+    "multiplier": "0.846477239779646",
+    "views_per_sub": "0.136107226107226",
+    "duration": "1044",
+    "thumbnail_url": "https://i.ytimg.com/vi/4pgTEyTn4tc/hqdefault.jpg"
+   },
+   {
+    "id": "5zIUDbS4ImQ",
+    "title": "How to Upload YouTube Shorts in 2026 (Secret Trick 🤫)",
+    "view_count": "4102",
+    "views_per_hour": 1,
+    "published_at": "2026-10-04T14:16:43.000Z",
+    "custom_url": "@tubetechieofficial",
+    "multiplier": "1.22192433720584",
+    "views_per_sub": "0.426403326403326",
+    "duration": "281",
+    "thumbnail_url": "https://i.ytimg.com/vi/5zIUDbS4ImQ/hqdefault.jpg"
+   },
+   {
+    "id": "tGQlOyHV7UE",
+    "title": "How to Make Viral \"RicksClips\" Animations Like Using Claude (FREE)",
+    "view_count": "316",
+    "views_per_hour": 1,
+    "published_at": "2026-12-11T03:01:11.000Z",
+    "custom_url": "@criyashunx",
+    "multiplier": "2.65546218487395",
+    "views_per_sub": "0.682505399568035",
+    "duration": "402",
+    "thumbnail_url": "https://i.ytimg.com/vi/tGQlOyHV7UE/hqdefault.jpg"
+   }
+  ],
+  "rowCount": 5
+ }
+}

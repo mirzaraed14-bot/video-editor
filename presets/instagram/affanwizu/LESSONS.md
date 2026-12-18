@@ -3,6 +3,12 @@
 Format: *lesson → change made → file*. Newest first. A lesson that repeats becomes a rule in
 `deep-talks-style.md` / `roman-urdu.md` / `PLAYBOOK.md`.
 
+## 2026-12-18: `uv run` broke mid-session (ABW12 Sequence 06)
+- **What happened:** every `uv run` failed with "too many temporary files exist at path …\AppData\Local\uv\cache", even though the cache held only 7 `.tmp*` folders. That broke `chin-line.py` and `build.py`.
+- **Change:** run the script with its cached environment's python. For example, `C:/Users/affan/AppData/Local/uv/cache/environments-v2/chin-line-*/Scripts/python.exe workflows/chin-line.py <cut>`, and the same for `build-*` with `build.py`. `caption_qa.py` and `transcript_check.py` have no dependencies, so plain `python` runs them. The uv cache was not touched, because other sessions share it.
+- **Also:** when you copy `asr_once.py` and `probe.py` to a new job, set `W =` in asr_once.py ONLY. A sed over both files rewrote probe.py's `W = [...sys.argv...]` line, and the probe re-read the full windows.
+- **File:** `projects/abw12-seq06-short/RUN.md`.
+
 ## 2026-12-16: second echo request ("clean the audio up also its echoing a bit", ABW12 Sequence 03 C1553)
 - **Lesson:** his "clean the audio up" on a caption job means the echo. On a tight cut, the hum, rumble and hiss checks came up empty, and with no real gaps the denoiser had nothing to profile. The Seq 31 settings (taps 30, delay 2, `SUP=1 GMIN=-9`) again gave about 42 % faster decay with no warble. Stronger suppression (`GMIN=-12 T60=0.45`) bought 9 % more decay for measurable warble.
 - **Change:** these settings are now the @affanwizu default for an echo request.

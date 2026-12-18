@@ -1,0 +1,21 @@
+{"calls":[
+{"_call":{"tool":"search_research_database","args":{"includedKeywords":"Michael Jackson Super Bowl","is_short":true,"publishedWithinDays":730,"searchPriority":"relevance","page":0},"run":"2026-12-18","note":"trimmed on save; 7 results"},
+ "_columns":["id","title","channel","published","views","subs","median_views","multiplier","likes","comments","duration_s"],
+ "results":[
+ ["n2D8eJTZRyo","Even The Super Bowl Is Not Bigger Than Michael Jackson","@formulapioneer","2026-11-23",98808,4130,35379,2.79,1057,8,11],
+ ["M1IP9GDZw30","Michael Jackson FROZE at the Super Bowl 😰🎤","@musicmediaco","2025-05-26",11360787,6680000,4910479,2.31,415172,2005,40],
+ ["rBwKQbAioUY","Michael Jackson Super Bowl (OWNED THE STAGE)","@wealthhacker","2025-02-12",12606344,418000,8475,1487.47,506120,4659,91],
+ ["Y1rHwa0uo80","Michael Jackson’s legendary Super Bowl power move 👑","@foeko","2026-04-25",9534133,1700000,2440885,3.91,296994,4872,128],
+ ["NPcWpzAMQic","Michael Jackson Made Super Bowl Crowd Wait 2 Minutes","@podcutchronicles","2026-05-23",1378852,292000,119125,11.57,16277,101,7],
+ ["9YUmUA-LoHI","Michael Jackson’s Super Bowl halftime show of 1993","@fyfsports","2025-02-10",1326492,167000,8415,157.63,58194,1972,128],
+ ["A69OcQqIHII","Michael Jackson DELAYED The Super Bowl Over His Glasses 😳🔥","@sunflowrstudio","2026-05-05",2537717,87400,67731,37.47,33139,64,61]
+ ]},
+{"_call":{"tool":"search_research_database","args":{"includedKeywords":"Jaafar Jackson","is_short":true,"publishedWithinDays":120,"searchPriority":"relevance","page":0},"run":"2026-12-18","note":"trimmed on save; 4 results"},
+ "_columns":["id","title","channel","published","views","subs","median_views","multiplier","likes","comments","duration_s"],
+ "results":[
+ ["iT4Jcaml6eg","Michael Jackson's Son SURPRISED Jaafar Jackson 💖😄","@abundancewisdom","2026-09-07",284565,543000,60113,4.73,8840,55,33],
+ ["AqvK1XUUmZE","Jaafar Jackson on being in the spotlight! #michaeljackson #thejacksons #movie #characterbreakdown","@stilettojill","2026-11-15",45892,16500,1228,37.37,2843,146,96],
+ ["H2LvOQ77c3I","Jaafar Jackson Opens Up About the Hardest Part of Becoming the King of Pop!","@fcce_entertainment","2026-11-20",69681,19300,1374,50.71,3491,118,105],
+ ["tQ3VJMIe3rs","Prince Michael Jackson talks seeing cousin Jaafar perform as his late dad #MichaelJackson.","@extratv","2026-08-31",301432,981000,5101,59.09,1075,94,108]
+ ]}
+]}

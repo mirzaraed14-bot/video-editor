@@ -1,0 +1,33 @@
+{
+ "tool": "resolve_youtube_video_link",
+ "input": {
+  "youtubeUrlOrVideoId": "6uZVfN8gymw"
+ },
+ "result": {
+  "rows": [
+   {
+    "source": "database",
+    "url": "https://www.youtube.com/watch?v=6uZVfN8gymw",
+    "video_id": "6uZVfN8gymw",
+    "title": "How Rockstar Plans to EXPAND the GTA 6 Map (Explained!)",
+    "channel": "@felipeperigo2",
+    "view_count": "334073",
+    "published_at": "2026-12-02T14:00:32.000Z",
+    "views_per_hour": 441,
+    "multiplier": "450.233153638814"
+   }
+  ],
+  "rowCount": 1,
+  "matchedDatabaseVideo": {
+   "id": "6uZVfN8gymw",
+   "title": "How Rockstar Plans to EXPAND the GTA 6 Map (Explained!)",
+   "thumbnail_url": "https://i.ytimg.com/vi/6uZVfN8gymw/hqdefault.jpg",
+   "view_count": "334073",
+   "views_per_hour": 441,
+   "published_at": "2026-12-02T14:00:32.000Z",
+   "multiplier": "450.233153638814",
+   "custom_url": "@felipeperigo2",
+   "duration": "846"
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "tool": "query_saved_channels_videos",
+ "input": {
+  "listId": "c094308e-bf37-44c6-b195-9dc2c04224c6",
+  "publishedWithinDays": 14,
+  "titleContains": "Point of",
+  "orderBy": "multiplier",
+  "orderDirection": "desc",
+  "limit": 50,
+  "videoType": "long"
+ },
+ "result": {
+  "resolvedSource": {
+   "id": "c094308e-bf37-44c6-b195-9dc2c04224c6",
+   "name": "GTA News, Theories & Commentary",
+   "sourceType": "saved_channels",
+   "itemCount": 247,
+   "nicheDescription": "This channel of mine is based on GTA6 Solely GTA I cover news I cover theory I cover tin foil hatch theories around the game I cover pretty much anything that is GTA The reason I like the news format or like the justice sit down format really a lot is just because it's easy for me to make because I run a lot of channels and I can just get these out quick so that's why I try to stick to topics which are easy for me to do just sitting down and I don't even have to touch the game because right now I'm not that famous so people won't really watch me playing the game So that's why I cover news that's why I cover I think topics around the game topics in the game something that is trending maybe reacting to some funny moments",
+   "llmDescription": "This channel of mine is based on GTA6 Solely GTA I cover news I cover theory I cover tin foil hatch theories around the game I cover pretty much anything that is GTA The reason I like the news format or like the justice sit down format really a lot is just because it's easy for me to make because I run a lot of channels and I can just get these out quick so that's why I try to stick to topics which are easy for me to do just sitting down and I don't even have to touch the game because right now I'm not that famous so people won't really watch me playing the game So that's why I cover news that's why I cover I think topics around the game topics in the game something that is trending maybe reacting to some funny moments\n\nQuestion: Should channels mainly posting GTA gameplay, challenges or playthroughs belong too, or should channels regularly cover GTA news, theories or commentary to qualify?\nUser answer: Require regular GTA news, theories or commentary",
+   "isUserCreatedDatabase": true
+  },
+  "rows": [
+   {
+    "id": "ozwjwVHsfaY",
+    "title": "Modern Doom Trilogy Misses The Point Of Doom",
+    "view_count": "92",
+    "views_per_hour": 0,
+    "published_at": "2026-12-12T11:00:21.000Z",
+    "custom_url": "@jgamindood5769",
+    "multiplier": "0.736",
+    "views_per_sub": "0.13855421686747",
+    "duration": "461",
+    "thumbnail_url": "https://i.ytimg.com/vi/ozwjwVHsfaY/hqdefault.jpg"
+   },
+   {
+    "id": "3IDlLhmNQcM",
+    "title": "You Missed the Point of Mattia in GTA 6",
+    "view_count": "303128",
+    "views_per_hour": 1715,
+    "published_at": "2026-12-15T12:49:42.000Z",
+    "custom_url": "@tgg_",
+    "multiplier": "0.433041237260678",
+    "views_per_sub": "0.126303333333333",
+    "duration": "2458",
+    "thumbnail_url": "https://i.ytimg.com/vi/3IDlLhmNQcM/hqdefault.jpg"
+   }
+  ],
+  "rowCount": 2
+ }
+}

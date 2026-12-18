@@ -1,0 +1,30 @@
+[youtube] Extracting URL: https://www.youtube.com/watch?v=qmlkXuJ9sBg
+[youtube] qmlkXuJ9sBg: Downloading webpage
+[youtube] qmlkXuJ9sBg: Downloading tv samsung player API JSON
+[youtube] qmlkXuJ9sBg: Downloading visionos player API JSON
+[youtube] qmlkXuJ9sBg: Downloading player 32ecd6ef-main
+[youtube] [jsc:deno] Solving JS challenges using deno
+WARNING: [youtube] [jsc] Error solving n challenge request using "deno" provider: Error running deno process (returncode: 1): [0m[1m[31merror[0m: Uncaught (in promise) TypeError: a.addOnDisposeCallback is not a function
+    at [0m[1m[3mObject.g.G[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m4265[0m:[0m[33m7[0m)
+    at new [0m[1m[3mzC[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m21048[0m:[0m[33m7[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m95572[0m:[0m[33m13[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m134391[0m:[0m[33m3[0m)
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6289[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6295[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/[0m[0m[36m$deno$stdin.js[0m:[0m[33m59[0m:[0m[33m36[0m.
+         input = NChallengeInput(player_url='https://www.youtube.com/s/player/32ecd6ef/player_ias.vflset/en_US/base.js', challenges=['UYcEZlm3KX2fwdsP', '5xburxKuU1v7c80s'])
+         Please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+WARNING: [youtube] qmlkXuJ9sBg: n challenge solving failed: Some formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
+[youtube] qmlkXuJ9sBg: Downloading m3u8 information
+[info] qmlkXuJ9sBg: Downloading 1 format(s): 399+251
+[info] qmlkXuJ9sBg: Downloading 1 time ranges: 365.0-418.0
+[info] Writing video metadata as JSON to: X:\Claude Projects\video-editor-client\video-editor\research\aw-velio-ideas-2026-12-18\dl\qmlkXuJ9sBg\qmlkXuJ9sBg.info.json
+[download] Destination: X:\Claude Projects\video-editor-client\video-editor\research\aw-velio-ideas-2026-12-18\dl\qmlkXuJ9sBg\qmlkXuJ9sBg.mkv
+[https @ 000002359ad6f340] HTTP error 403 Forbidden
+[in#0 @ 000002359ad6e6c0] Error opening input: Server returned 403 Forbidden (access denied)
+Error opening input file https://rr5---sn-jtcxg-3ipk.googlevideo.com/videoplayback?expire=1797578953&ei=aYwka6KvL_vSmLAPg7ng-Q4&ip=103.244.175.64&id=o-ANmnrqXdYTqLq9ww0WJyceVhpEw16fN9E_y9OZ3W3leI&itag=399&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=241&met=1797557353%2C&mh=9f&mm=31%2C29&mn=sn-jtcxg-3ipk%2Csn-ajhju5-59&ms=au%2Crdu&mv=m&mvi=5&pl=24&rms=au%2Cau&pcm2=no&initcwndbps=743625&bui=AZIlyCihLfmlsZn7DN86CnXLWtFJPAWVuK4sboxhCTcbK-IVzgq0a84Zt9_OY0TQ9H90vEtVbIhFra_9&spc=nfZ8ZuDY5m5CZ9U1a3x_LHk8VEDVUygIBkFQ6ByHWSwQOOYPnuiVW70urxAL8l4OeA&vprv=1&svpuc=1&mime=video%2Fmp4&rqh=1&gir=yes&clen=40069140&dur=449.099&lmt=1781998419625504&mt=1797556927&fvip=4&epbp=1&keepalive=yes&fexp=51565115%2C52227522&c=VISIONOS&txp=5319224&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cpcm2%2Cbui%2Cspc%2Cvprv%2Csvpuc%2Cmime%2Crqh%2Cgir%2Cclen%2Cdur%2Clmt&sig=AE0s2JYwRAIgD5XS8Zl-OrttYRU0n_0BLYDg3dKCajKX7sw4bXJ4sjsCIBHvpBWtofy4SCdwr_gzs55KT56YZ2hWTfmiZ5WHeyzV&lsparams=cps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps&lsig=APaTxxMwRAIgZqYyNFfB9ONuEbjK5avsCWN4p3un7brf42WzX31FAFkCIDKQxDufartvKEmqWl2xfhAELx37sFlkMQtOru4q4sxV.
+Error opening input files: Server returned 403 Forbidden (access denied)
+
+
+ERROR: ffmpeg exited with code 3436169992
+

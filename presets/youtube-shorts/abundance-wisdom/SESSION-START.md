@@ -49,6 +49,11 @@ transitions, captions, mix, and his AE grade (`grade_mode 'ae'`). The parameters
 Motivation differs (those differences are his call, not defaults), are in `research/bolt-style-2026-11-12/findings.md`.
 Adopted from Bolt on 12 Nov: **stacked splits on comparison beats and reaction cutaways** (README § 13), at sequencing.
 
+**Base style + creative layer (Affan, 18 Dec 2026):** every full edit adds a creative layer on top of the house style above:
+creative transitions, VFX, motion graphics, an SFX on every graphic. A full edit with only the base style is not finished.
+His reason: the goal is 1M subscribers by the end of 2027, and only a high-effort channel that stands out gives viewers a
+reason to subscribe. His Tella notes come first; raw cuts stay framing only. Memory: `memory/feedback-aw-shorts-base-plus-creative.md`.
+
 ## Recipes (newest working example = `projects/abw10-comp04/`, see its RUN.md)
 | Job | Steps | Templates |
 |---|---|---|

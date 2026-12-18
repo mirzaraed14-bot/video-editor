@@ -1,0 +1,55 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "HhkMcJaDK8xC0vpY041sQpB3Ol0",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "2TY48A0cx0rBrm_8Mve5dhD2xEI",
+      "id": "UCe_FhoPnvWiyrJdkoDbTRQw",
+      "snippet": {
+        "title": "Adin Clips",
+        "description": "\n",
+        "customUrl": "@rossadinclips",
+        "publishedAt": "2023-12-28T21:43:17.103331Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/UXfLyB2h916pnIwmY-yFtloWWXHywytiNibX3EaUOqlv4htx-fVwL-wqPbVmtfAmz0aM2Pzlsw=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/UXfLyB2h916pnIwmY-yFtloWWXHywytiNibX3EaUOqlv4htx-fVwL-wqPbVmtfAmz0aM2Pzlsw=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/UXfLyB2h916pnIwmY-yFtloWWXHywytiNibX3EaUOqlv4htx-fVwL-wqPbVmtfAmz0aM2Pzlsw=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Adin Clips",
+          "description": "\n"
+        }
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUe_FhoPnvWiyrJdkoDbTRQw"
+        }
+      },
+      "statistics": {
+        "viewCount": "34366714",
+        "subscriberCount": "66800",
+        "hiddenSubscriberCount": false,
+        "videoCount": "580"
+      }
+    }
+  ]
+}
+

@@ -1,0 +1,50 @@
+{
+ "tool": "search_research_database",
+ "input": {
+  "includedKeywords": "needs to be investigated",
+  "publishedWithinDays": 14,
+  "searchPriority": "outlier-desc",
+  "is_short": false,
+  "exactToBroad": 0
+ },
+ "result": {
+  "query": {
+   "includedKeywords": "needs to be investigated",
+   "is_short": false,
+   "exactToBroad": 0,
+   "publishedWithinDays": 14,
+   "searchPriority": "outlier-desc",
+   "page": 0
+  },
+  "results": [
+   {
+    "id": "JlEYhy68g-0",
+    "url": "https://www.youtube.com/watch?v=JlEYhy68g-0",
+    "title": "tiktok's most disturbing account needs to be investigated (qcute_dog)",
+    "thumbnail_url": "https://i.ytimg.com/vi/JlEYhy68g-0/hqdefault.jpg",
+    "channel_id": "UCiOdvpSCH87OGmYp6TySjgQ",
+    "custom_url": "@heretoyap",
+    "channel_thumbnail_url": "https://yt3.ggpht.com/G2G8fnBuUY3UiyJCH90JJ2tvYbgGVXLOND5VxCoJ1gDy27EhNeHL7l1ygLEHCGba4FODsLOs5Aw=s800-c-k-c0x00ffffff-no-rj",
+    "published_at": "2026-12-13T16:01:27.000Z",
+    "channel_published_at": "2023-07-31T15:06:21.000Z",
+    "view_count": 278699,
+    "subscriber_count": 20300,
+    "subscribers_when_published": 20300,
+    "multiplier": 1.86533029917676,
+    "relative_outlier": 3.89377243246647,
+    "median_views": 149410,
+    "views_per_sub": 13.7290147783251,
+    "views_per_hour": 1257,
+    "like_count": 4723,
+    "comment_count": 751,
+    "engagement_rate": 1.9641261719633,
+    "engagement_rate_v2": 1.9641261719633,
+    "duration": 791,
+    "is_short": false,
+    "is_livestream": false,
+    "channel_view_count": 3910385,
+    "channel_video_count": 115
+   }
+  ]
+ }
+}

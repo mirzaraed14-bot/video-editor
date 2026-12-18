@@ -1,0 +1,24 @@
+{
+ "tool": "query_saved_channels_videos",
+ "input": {
+  "listId": "eac22146-47cc-4dd9-9936-99dc3296aab7",
+  "sourceType": "saved_channels",
+  "titleContains": "Hated",
+  "orderBy": "view_count",
+  "orderDirection": "desc",
+  "limit": 20
+ },
+ "result": {
+  "resolvedSource": {
+   "id": "eac22146-47cc-4dd9-9936-99dc3296aab7",
+   "name": "Short-Form Creator Growth",
+   "sourceType": "saved_channels",
+   "itemCount": 57,
+   "nicheDescription": "Channels teaching short-form content creation, growth, and monetization through entertaining videos built around proven viral formats rather than standard explainers.",
+   "llmDescription": "Channels teaching short-form content creation, growth, and monetization through entertaining videos built around proven viral formats rather than standard explainers.\n\nQuestion: Should step-by-step tutorials on recreating viral Shorts count, or must channels regularly teach through experiments and challenges rather than standard tutorials?\nUser answer: Step by step tutorials on recreating viral short I'm not really a fan of plus I'm looking to make videos which are very efficient to make something that I can pretty much make daily that's why II like sit down videos so much and just talk But I want to package that quote UN quote talking in a way that people will actually watch and cover topics that people will actually watch in the niche that I'm targeting",
+   "isUserCreatedDatabase": true
+  },
+  "rows": [],
+  "rowCount": 0
+ }
+}

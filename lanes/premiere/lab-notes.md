@@ -1687,3 +1687,12 @@ Always check the EDL bash can actually see before re-splicing.
 - eye-line.py's head-yaw split is not a reading detector on every shoot: on C1561 its "reading" side (69 % of the cut, 2.11 SD) was him
   talking to the lens with a slight head turn. The real off-lens signal was lids down / head pitch / iris aside
   (projects/gta6-is-it-dead/review/tools/eyes_down.py). Check eye-line's labels on frames before using them as a cover mask.
+- **2026-12-17, job drivers forked from drive5x.py: the shared-lock wait line breaks the read.** When another session holds
+  `premiere.lock`, the job's `pp.py` prints `premiere.lock held by: ... (waiting 15 s)` on stdout BEFORE the script's result, so
+  `json.loads` in `state()` failed ("state unreadable", exit 4) and `active()` would have taken that text as his sequence id.
+  Workaround (projects/gta6-is-it-dead/premiere/drive54.py `pp()`): drop lines starting `premiere.lock held by:` before parsing.
+  Any other forked driver (51, 53, ...) still has the bug; patch `pp()` there the same way before its next run.
+- **2026-12-17, swapping cleaned media under a placed timeline:** `projectItem.changeMediaPath(path, true)` on the camera item and on
+  each scene item, with every clip's start/end/in read before and after (any change = refuse), moved 239 V1 + 239 A1 + 44 V6 clips
+  onto new files in ~30 s with no activation, his playhead untouched; `isOffline()` false on all 80 media after. The bin item keeps its
+  OLD name, and the readback's media basename is the new file: verifiers must check the path, not the item name.

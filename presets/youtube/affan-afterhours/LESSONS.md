@@ -1012,3 +1012,51 @@ Build: `X:/Claude Projects/GTA 6/thumbnails/gta48-pc/` (README ▶ STATUS, STYLE
 - **Shared b-roll traps (gta6-pc-release/broll, used by every GTA job):** Trailer 1: 0-2.7 ESRB card, "ROCKSTAR GAMES PRESENTS" burned into the beach aerial from between 14.0 (clean) and 14.8 (text up) to the cut at 18.4 (11.0-13.4 used clean), 21.7-23.3 beach thong close-ups, 29.0-30.0 strip-club pole dancer, 24.9-27.4 the short-dress dance on a car (mild, avoided). Trailer 2: 80.0-81.4 bikini close-up, 69.2-71.7 fade to black, 122 a bed scene; v2 IGN clips I1a dissolves from 4.05, I1b from 2.63; Trailer 1 at 53 a nude NPC. Extended Gameplay 470-479 the Prairie Sandwich ad. → **change:** pick in-points off a grab sheet AND a scene-cut scan; work/scenes/shotcheck54.py MINP raised 0.5 → 0.7 s (0.5 let a 0.57 s fragment through). → files: projects/gta6-is-it-dead/work/scenes/plan54.py, shotcheck54.py.
 - **A list card must not sit under the line that negates it:** his "what I thought we'd get to buy: houses, a garage, penthouses, businesses ... but that didn't come" — garages DID come, so a card still up on "didn't" shows a false claim. → **change:** the card ends on "But"; the face carries the negation. → file: plan54.py BUY.
 - **Bleep edges are measured, not ASR:** WhisperX ran ~50 ms late on both swears (10 ms RMS on the cleaned voice). → **change:** tone + the A1 mute use the measured edges, and the mute is baked into raw/<cam>_clean.mov (work/cut/bake_bleeps.py) so no Premiere rebuild can lose it. → files: sound54.py RAW table, bake_bleeps.py.
+- A forked job tool carries the last job's constants: 54's verify54.py (forked from 51) still wanted Amplify 0.7153 (51's +7 dB) and flagged all 239
+  chains. Change made: it now reads work/cut/gain.json. Rule: after forking premiere/ from the last job, grep the fork for the old job's numbers.
+
+## 17 Dec 2026 · video 54, his notes after watching: "clean up the audio" + "dandruff on my beard through my video"
+- **Beard dandruff is its own detector, not the hair one.** Video 50's hair segmenter does not mark a beard. → **change:** work/beard/beardlib.py
+  in the 54 job: a FaceMesh jaw oval (+40 px, so flakes on the jaw edge and collar line count), lips and the mic cap cut out, nothing above the
+  cheek line; flakes up to 60 px (the hair pass capped 28). Tracked and painted with 50's method (never brighter, chroma inpaint).
+- **Decide colour per TRACK, never per frame.** A speck whose U sits on the threshold was painted on one frame and not the next (flicker).
+  → the U gate (>= 112) and a wall test (a track whose detections sit next to wall-coloured chroma, U < 110 and V < 145, in >= 30 % of its
+  frames = the green wall seen between curls/beard hairs) drop a track whole. Coasting uses the detector's caps and a LOCAL reference (the
+  patch median failed at the jaw edge, half wall), and where coasting finds nothing the nearest detection's footprint is stamped.
+- **Measure flicker against the footage's own shimmer.** pops.py: bright specks popping in frame to frame in the beard box. The camera file
+  itself pops 3.5/frame (T=50) from beard motion; the clean must not exceed it (54: 2.9). blink.py (painted in f, visible in f+1) finds the
+  track-end blinks to look at; after_win.py counts strong flakes left inside the beard mask (54 fastest window: 11.7 -> 3.6 per frame).
+- **Audio "dirt" here was not noise.** The stationary floor was already -78 dB; what he hears between words is speech-like (breaths, the
+  room's 120-240 ms tail, -18.5 dB on 54 vs -23.4 on 51), which DFN keeps as speech. His own fix on this channel is Enhance Speech v2 (LESSONS
+  541/791). → run it on his account when he asks (he signs in himself), bake the bleep mutes into the upload, align the result to lag 0 and
+  level-match it to the placed voice so A1's chain value still holds.
+
+## 17 Dec 2026 · video 54, his note on the LNR freeze frame ("change this freeze frame man wtf i look like an idiot")
+- **Lesson (a still of HIS face is picked, never taken at the quote's timestamp):** the July-Short panel used the frame at 7.0 s because
+  the caption "and 67%" was there; mid-word it caught him squinting with his teeth showing. The caption runs 6.25-7.9 s: inside that span
+  pick the frame where his eyes are open and his mouth is closed (7.40 s), and look at every candidate at full size before rendering. ->
+  Change: `projects/gta6-is-it-dead/assets/his/steroids_67_t740.png` (same crop), plan54.py STER, LNR re-rendered as out/LNR_v2.mov
+  (only the panel pixels changed: frames 0-433 and 814-883), relinked on V6. -> File: this entry; any graphic that freezes his face.
+- **Lesson (grabbing a frame of his own Short while yt-dlp is bot-blocked):** in his Chrome, open the youtube.com tab, set
+  `sessionStorage['yt-player-volume']` to muted BEFORE loading /shorts/<id> (the player then starts muted; his localStorage is full so the
+  session copy is what it reads), pause, `setPlaybackQualityRange('hd1080')`, seek, draw the frame 1:1 on a page canvas, and save it with
+  the Chrome `zoom` action (`save_to_disk`, region in screenshot coordinates) at native pixels. The embed URL fails (Error 153/152) and a
+  fetch to a localhost receiver hangs on Chrome's local-network permission: don't use either. Close the tab after.
+- **Lesson (his own Enhance Speech bounce lands LATE; check it before calling it done):** on 54 he exported the voice, ran Enhance
+  Speech himself (esv2, 9 % background, 10 % music, mp3 128k) and laid it on A1 at 0 with in 0. Measured against our cut voice: +67 ms
+  (4 frames at 59.94) late, constant over the whole 498 s; Premiere's decode of the mp3 (its .cfa in the media cache, planar float blocks of
+  65536) is sample-identical to ffmpeg's, so the slip is real on his timeline. -> Change: after any bounce of his lands, cross-correlate it
+  with the cut's voice at 6-9 points and offer the exact in-point slip; check bleep spans stay silent after the shift. -> File: this entry.
+
+
+## 17 Dec 2026 · video 54 thumbnail ("Is GTA 6 dead?"; text: WHY IT'S GETTING HATED?)
+Build: `X:/Claude Projects/GTA 6/thumbnails/gta54-dead/` (README ▶ STATUS). Round 1 rejected, round 2 sent.
+- **Lesson ("generate" means a brand-new picture, never an edited one):** round 1 added tears to an official screenshot → "this is so bad ... I told you to artificially generate a clear brand new image of Lucia ... you just manipulated 1 image". → Change: left side is a freshly generated picture. A new copy of Rockstar's Lucia is not drawn: say so in the FIRST message, before any work, and offer an original character. Do not swap in an edit and call it the answer. **SUPERSEDED the same day by the last bullet: he rejected the original character; an AI edit of Rockstar's own shot is the route.**
+- **Lesson (text = the video 48 drawing code, and huge):** round 1 (49/50/51 pink drawing, two small lines, 42 % of the height) → "the text looks so AI ish ... look at how you made the text for my previous video ... it's so big it's so nice". → Change (pending his pick; that he meant video 48 is my assumption): reuse `gta48-pc/compose.py` `text_layer` (hard black drop shadow, rough texture), three justified lines, 75 % of the height. A 16-letter line cannot be big: show the split version next to his wording. → File: gta54-dead/compose_v5.py.
+- **Lesson (game-render crying face from a prompt alone):** nano_banana_pro 2k 3:4, "in-game screenshot ... high-end game engine character render ... NOT a photograph", with the sadness spelled out (inner brows raised and together, glassy reddened lids, mouth corners down, tears with wet highlights). 2 pictures, 4 credits, both usable first time.
+- **Lesson (he wants HER, and an edit of Rockstar's picture gets her):** an original character was rejected at once → "I want lucia i dint care how u do it no one will click this random girl". → Change: for a new expression on a game character, give the image model Rockstar's own screenshot (head crop) and ask it to change ONLY the emotion. Do this FIRST: not a hand-made warp with painted tears (round 1), not a new character (round 2). 2 credits per picture; both came out clean (his verdict pending). An edit that also turns the head drifts the face: keep the source angle. A crop without the gun, and the prompt removes it: a pistol under a crying face reads as self-harm. → File: gta54-dead/README.md.
+- **Lesson (likeness = her signature look, not just the right character):** AI edits of the martini shot (head turned, bangs) and the police-light shot (blue light, pale skin) were both rejected → "That looks nothinh like lucua and i want 2 lines and only [HATED] in the last line". → Change: start from the warm golden-light close-up (Rockstar screenshot 13: tan skin, hair back, hoops), keep the head angle and lighting, change only the expression, and compare side by side with the original before building. For sunlit loose hair, a second AI edit onto flat navy beats any cut-out tool. Two dictated text lines stay two lines. Verdict on this version pending. → File: gta54-dead/compose_v8.py.
+- **Lesson (clean face, tall text):** round 4 drew "Can her be straight not this dirtty curly an text looks horrible so much space keft up an down of it". → Change: straight clean hair, no grime (one AI edit, 2 credits); a two-line block fills about 80 % of the thumbnail height, by squeezing the video 48 font narrower (0.42-0.46), not by leaving navy above and below. **WRONG, see the next bullet.** → File: gta54-dead/compose_v9.py.
+- **Lesson (never stretch thumbnail letters):** squeezing the font to 0.42-0.46 to fill the height → "You just stretched the text brh it looks bad". → Change: keep the video 48 shapes (0.80 short lines, 0.74 a long line). A 16-letter line plus one short line can only fill about 55 %; say so and show a three-line version beside the two-line one. → File: gta54-dead/compose_v10.py.
+- **Final (17 Dec):** he picked the three-line stack and had the question mark removed: WHY IT'S / GETTING / HATED.
+  → File: gta54-dead/out/v11_final.

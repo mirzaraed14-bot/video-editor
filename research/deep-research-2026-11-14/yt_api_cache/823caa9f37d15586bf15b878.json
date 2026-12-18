@@ -1,0 +1,55 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "Tu8GGpiyy8ZVhXHT0vtCC7A0FL4",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "_DcMBF6IDobb6VlydPqy-QQBnYc",
+      "id": "UCheh35iXf6XytvCeQ9HAegg",
+      "snippet": {
+        "title": "The Rake",
+        "description": "Rap, Music, Love, Little bit of everything.\n\nProgress over perfection",
+        "customUrl": "@therake",
+        "publishedAt": "2014-04-16T20:30:39Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_kwdCNXOM5frnUqFBjvcYFWoDzz-WrMM4e3GdnlN3SRz8Y=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_kwdCNXOM5frnUqFBjvcYFWoDzz-WrMM4e3GdnlN3SRz8Y=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/ytc/AIdro_kwdCNXOM5frnUqFBjvcYFWoDzz-WrMM4e3GdnlN3SRz8Y=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "The Rake",
+          "description": "Rap, Music, Love, Little bit of everything.\n\nProgress over perfection"
+        },
+        "country": "CA"
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUheh35iXf6XytvCeQ9HAegg"
+        }
+      },
+      "statistics": {
+        "viewCount": "2335",
+        "subscriberCount": "111",
+        "hiddenSubscriberCount": false,
+        "videoCount": "6"
+      }
+    }
+  ]
+}

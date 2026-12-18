@@ -1,0 +1,21 @@
+{
+ "tool": "search_research_database",
+ "input": {
+  "includedKeywords": "Way Worse Than I Thought",
+  "publishedWithinDays": 30,
+  "searchPriority": "upload-date-desc",
+  "is_short": false,
+  "exactToBroad": 0
+ },
+ "result": {
+  "query": {
+   "includedKeywords": "Way Worse Than I Thought",
+   "is_short": false,
+   "exactToBroad": 0,
+   "publishedWithinDays": 30,
+   "searchPriority": "upload-date-desc",
+   "page": 0
+  },
+  "results": []
+ }
+}

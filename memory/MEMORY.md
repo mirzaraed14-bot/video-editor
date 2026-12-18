@@ -77,6 +77,7 @@
 - [Onyx reactions: lean + V3](feedback-onyx-reactions-v2-standard.md) — RETIRED 11-27 (see no-face-cam); was REACTIONS-LEAN.md, sound = V3
 - [No face-cam reactions](feedback-no-face-cam-reactions.md) — Onyx 11-27: code-built BEFORE/AFTER review replaces his reaction; email S7
 - [Onyx sample = the permitted Short, enhanced](feedback-onyx-sample-is-the-permitted-short.md) — re-edit the exact permitted Short; enhance from the episode
+- [AW Shorts: base style + creative layer](feedback-aw-shorts-base-plus-creative.md) — every full edit adds creative transitions/VFX on the base style; goal 1M subs by end of 2027 (18 Dec)
 - [AW subscribe CTA](feedback-aw-subscribe-cta.md) — 2 subtle mid SUBSCRIBE prompts, END SCREEN off; kit abundance-wisdom/cta/, README § 12
 - [Bolt Motivation look](feedback-bolt-motivation-look.md) — AW template = projects/mj-son-step-outside/ + stacked splits & cutaways (README § 13)
 - [AW transition zoom](feedback-aw-transition-zoom.md) — one push-in per SHOT CHANGE, speeds into the cut; no sine ease or flip-flops
@@ -99,6 +100,9 @@
 - [Scott IG: minimal format](feedback-scott-ig-minimal-format.md) — never invent a look; a code-built copy of a reel he picked is OK
 - [Reactions: fast, not perfect](feedback-reactions-fast-not-perfect.md) — one build, one review, one fix round, deliver
 - [Don't disturb his Premiere](feedback-dont-disturb-his-premiere.md) — never move his playhead; no parallel large-v3 ASR; no write once he is in our delivered sequence, idle or not (12-08)
+- [Velio: catch formats early](feedback-velio-catch-formats-early.md) — its job is formats BEFORE they go viral; the Trending tab is the early layer (empty for AW), Formats = title shapes only
+- [Velio trial](project-velio-trial.md) — bought 18 Dec to prove it improves ideation/packaging; every pitched idea logged V/V+/U; keep-or-cancel by 14 Jan
+- [vidIQ connector](reference-vidiq-connector.md) — on his account, free 170 credits/mo; outliers 5 credits; AW test 18 Dec: no winner/flop separation
 - [YouTube Data API keys](reference-youtube-data-api-key.md) — one key per job (GTA watcher, AW research); metadata only, no downloads
 - [News Shorts get GPU priority](feedback-news-shorts-gpu-priority.md) — time-sensitive Shorts outrank research on gpu.lock; never kill
 - [AffanWiz: borrowed faces, Skool members](feedback-affanwiz-borrowed-faces.md) — goal = Skool members; borrowed faces carry the point; stats-backed ideas
@@ -150,3 +154,5 @@
 - [Rules only from viral Shorts](feedback-rules-only-from-viral-shorts.md) — never turn his pitch notes into a rule; rules need 500K+ evidence, and he decides (12-11)
 - [Raw build = framing only](feedback-raw-build-no-head-tracking.md) — no head tracking/follow/pan keys on a raw cut; tracking starts on his full-edit go (15 Dec, his words)
 - [Reviews play in the hub](feedback-reviews-in-the-hub.md) — every gated Short is posted in the hub as a <30 MiB playable file; his notes forwarded verbatim (16 Dec)
+- [Flattering face stills](feedback-flattering-face-stills.md) — a freeze of his face: eyes open, mouth closed, picked by eye from the caption's span; never mid-word (17 Dec)
+- [Thumbnails: AI face edit, huge text](feedback-thumbnail-fresh-image-big-text.md) — crying/new expression = AI edit of Rockstar's own shot, never a warp or a stand-in; text like video 48 (17 Dec)

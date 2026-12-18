@@ -1,0 +1,49 @@
+{
+ "tool": "search_research_database",
+ "input": {
+  "includedKeywords": "small YouTube channel",
+  "publishedWithinDays": 45,
+  "searchPriority": "relevance",
+  "is_short": false
+ },
+ "result": {
+  "query": {
+   "includedKeywords": "small YouTube channel",
+   "is_short": false,
+   "exactToBroad": 50,
+   "publishedWithinDays": 45,
+   "searchPriority": "relevance",
+   "page": 0
+  },
+  "results": [
+   {
+    "id": "2uxM8ifXcrg",
+    "url": "https://www.youtube.com/watch?v=2uxM8ifXcrg",
+    "title": "Why Your Small YouTube Channel Isn't Growing",
+    "thumbnail_url": "https://i.ytimg.com/vi/2uxM8ifXcrg/hqdefault.jpg",
+    "channel_id": "UC6E0xBKFkfbtqjdbl603RAg",
+    "custom_url": "@clicktheory-j6w",
+    "channel_thumbnail_url": "https://yt3.ggpht.com/hUA4Ur6l2IscTFizVDhA3cRFaJW26lI4h7tsC3PNY-RiMU4XypJiVYAV6brHUPtYOrfmpjrVgQ=s800-c-k-c0x00ffffff-no-rj",
+    "published_at": "2026-11-05T12:42:05.000Z",
+    "channel_published_at": "2026-03-25T20:22:53.000Z",
+    "view_count": 9356,
+    "subscriber_count": 2180,
+    "subscribers_when_published": 1760,
+    "multiplier": 3.42084095063985,
+    "relative_outlier": 3.40767824497258,
+    "median_views": 2735,
+    "views_per_sub": 4.29174311926606,
+    "views_per_hour": 1,
+    "like_count": 191,
+    "comment_count": 160,
+    "engagement_rate": 3.75160324925182,
+    "engagement_rate_v2": 3.75160324925182,
+    "duration": 313,
+    "is_short": false,
+    "is_livestream": false,
+    "channel_view_count": 408839,
+    "channel_video_count": 134
+   }
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "tool": "search_research_database",
+ "input": {
+  "includedKeywords": "I am BEGGING You to STOP",
+  "publishedWithinDays": 14,
+  "searchPriority": "outlier-desc",
+  "is_short": false,
+  "exactToBroad": 0
+ },
+ "result": {
+  "query": {
+   "includedKeywords": "I am BEGGING You to STOP",
+   "is_short": false,
+   "exactToBroad": 0,
+   "publishedWithinDays": 14,
+   "searchPriority": "outlier-desc",
+   "page": 0
+  },
+  "results": []
+ }
+}

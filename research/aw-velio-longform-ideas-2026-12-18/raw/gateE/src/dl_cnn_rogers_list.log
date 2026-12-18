@@ -1,0 +1,48 @@
+[youtube] Extracting URL: https://www.youtube.com/watch?v=qw_JqyW0Dls
+[youtube] qw_JqyW0Dls: Downloading webpage
+[youtube] qw_JqyW0Dls: Downloading tv samsung player API JSON
+[youtube] qw_JqyW0Dls: Downloading visionos player API JSON
+[youtube] qw_JqyW0Dls: Downloading player 60e8e7c3-main
+[youtube] [jsc:deno] Solving JS challenges using deno
+WARNING: [youtube] [jsc] Error solving n challenge request using "deno" provider: Error running deno process (returncode: 1): [0m[1m[31merror[0m: Uncaught (in promise) TypeError: a.addOnDisposeCallback is not a function
+    at [0m[1m[3mObject.g.I[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m4435[0m:[0m[33m7[0m)
+    at new [0m[1m[3mqC[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m20861[0m:[0m[33m7[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m96087[0m:[0m[33m13[0m)
+    at [0m[1m[3meval[0m ([0m[36meval at <anonymous> (file:///X:/Claude%20Projects/video-editor-client/video-editor/$deno$stdin.js:58:6268)[0m, [0m[36m<anonymous>[0m:[0m[33m135165[0m:[0m[33m3[0m)
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6289[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/[0m[0m[36m$deno$stdin.js[0m:[0m[33m58[0m:[0m[33m6295[0m
+    at [0m[2m[38;5;245mfile:///X:/Claude%20Projects/video-editor-client/video-editor/[0m[0m[36m$deno$stdin.js[0m:[0m[33m59[0m:[0m[33m36[0m.
+         input = NChallengeInput(player_url='https://www.youtube.com/s/player/60e8e7c3/player_ias.vflset/en_US/base.js', challenges=['SJUguUHVZEUeu9ROv', 'g4s8v6BEgmLm4Tb6y'])
+         Please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+WARNING: [youtube] qw_JqyW0Dls: n challenge solving failed: Some formats may be missing. Ensure you have a supported JavaScript runtime and challenge solver script distribution installed. Review any warnings presented before this message. For more details, refer to  https://github.com/yt-dlp/yt-dlp/wiki/EJS
+[youtube] qw_JqyW0Dls: Downloading m3u8 information
+[info] Available formats for qw_JqyW0Dls:
+ID  EXT   RESOLUTION FPS CH |  FILESIZE  TBR PROTO | VCODEC         VBR ACODEC      ABR ASR MORE INFO
+-------------------------------------------------------------------------------------------------------------
+sb3 mhtml 48x27        0    |                mhtml | images                                 storyboard
+sb2 mhtml 80x45        0    |                mhtml | images                                 storyboard
+sb1 mhtml 160x90       0    |                mhtml | images                                 storyboard
+sb0 mhtml 320x180      0    |                mhtml | images                                 storyboard
+233 mp4   audio only        |                m3u8  | audio only         unknown             Default, low
+234 mp4   audio only        |                m3u8  | audio only         unknown             Default, high
+139 m4a   audio only      2 |   2.25MiB  49k https | audio only         mp4a.40.5   49k 22k low, m4a_dash
+249 webm  audio only      2 |   2.31MiB  50k https | audio only         opus        50k 48k low, webm_dash
+250 webm  audio only      2 |   2.95MiB  64k https | audio only         opus        64k 48k low, webm_dash
+140 m4a   audio only      2 |   5.96MiB 129k https | audio only         mp4a.40.2  129k 44k medium, m4a_dash
+251 webm  audio only      2 |   4.95MiB 107k https | audio only         opus       107k 48k medium, webm_dash
+602 mp4   256x144     15    | ~ 4.76MiB 103k m3u8  | vp09.00.10.08 103k video only
+269 mp4   256x144     30    | ~ 6.42MiB 140k m3u8  | avc1.4D400C   140k video only
+160 mp4   256x144     30    |   2.26MiB  49k https | avc1.4D400C    49k video only          144p, mp4_dash
+603 mp4   256x144     30    | ~ 9.64MiB 209k m3u8  | vp09.00.11.08 209k video only
+278 webm  256x144     30    |   2.67MiB  58k https | vp9            58k video only          144p, webm_dash
+394 mp4   256x144     30    |   1.46MiB  32k https | av01.0.00M.08  32k video only          144p, mp4_dash
+229 mp4   426x240     30    | ~10.57MiB 230k m3u8  | avc1.4D4015   230k video only
+133 mp4   426x240     30    |   4.44MiB  96k https | avc1.4D4015    96k video only          240p, mp4_dash
+604 mp4   426x240     30    | ~11.06MiB 240k m3u8  | vp09.00.20.08 240k video only
+242 webm  426x240     30    |   2.95MiB  64k https | vp9            64k video only          240p, webm_dash
+395 mp4   426x240     30    |   2.33MiB  51k https | av01.0.00M.08  51k video only          240p, mp4_dash
+230 mp4   640x360     30    | ~21.62MiB 470k m3u8  | avc1.4D401E   470k video only
+134 mp4   640x360     30    |   7.91MiB 172k https | avc1.4D401E   172k video only          360p, mp4_dash
+605 mp4   640x360     30    | ~21.66MiB 471k m3u8  | vp09.00.21.08 471k video only
+243 webm  640x360     30    |   5.09MiB 111k https | vp9           111k video only          360p, webm_dash
+396 mp4   640x360     30    |   4.13MiB  90k https | av01.0.01M.08  90k video only          360p, mp4_dash

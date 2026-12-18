@@ -1,0 +1,33 @@
+{
+ "tool": "resolve_youtube_video_link",
+ "input": {
+  "youtubeUrlOrVideoId": "FkMVXO5CYeM"
+ },
+ "result": {
+  "rows": [
+   {
+    "source": "database",
+    "url": "https://www.youtube.com/watch?v=FkMVXO5CYeM",
+    "video_id": "FkMVXO5CYeM",
+    "title": "Kai Cenat Accidentally Showed His TikTok Money (What It Means for You)",
+    "channel": "@affanwiz",
+    "view_count": "1203",
+    "published_at": "2026-11-07T20:53:55.000Z",
+    "views_per_hour": 1,
+    "multiplier": "4.87044534412955"
+   }
+  ],
+  "rowCount": 1,
+  "matchedDatabaseVideo": {
+   "id": "FkMVXO5CYeM",
+   "title": "Kai Cenat Accidentally Showed His TikTok Money (What It Means for You)",
+   "thumbnail_url": "https://i.ytimg.com/vi/FkMVXO5CYeM/hqdefault.jpg",
+   "view_count": "1203",
+   "views_per_hour": 1,
+   "published_at": "2026-11-07T20:53:55.000Z",
+   "multiplier": "4.87044534412955",
+   "custom_url": "@affanwiz",
+   "duration": "303"
+  }
+ }
+}

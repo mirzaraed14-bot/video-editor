@@ -1,0 +1,50 @@
+{
+ "tool": "search_research_database",
+ "input": {
+  "includedKeywords": "inauthentic",
+  "publishedWithinDays": 90,
+  "searchPriority": "upload-date-desc",
+  "is_short": false,
+  "exactToBroad": 0
+ },
+ "result": {
+  "query": {
+   "includedKeywords": "inauthentic",
+   "is_short": false,
+   "exactToBroad": 0,
+   "publishedWithinDays": 90,
+   "searchPriority": "upload-date-desc",
+   "page": 0
+  },
+  "results": [
+   {
+    "id": "RLuQMpFsXy0",
+    "url": "https://www.youtube.com/watch?v=RLuQMpFsXy0",
+    "title": "I studied 100 demonetized channels: This is what YouTube calls \"inauthentic content\"",
+    "thumbnail_url": "https://i.ytimg.com/vi/RLuQMpFsXy0/hqdefault.jpg",
+    "channel_id": "UCq-F4Lnj5SltEb1e4w7CvUg",
+    "custom_url": "@jimgorlichyt",
+    "channel_thumbnail_url": "https://yt3.ggpht.com/UN3Th17AtA4MySb7S2PQ0lXxggpcz6oUKlXFuJEEO-Zjcs6Bt4BVTz6RF72daldxHEUkm8ro6w=s800-c-k-c0x00ffffff-no-rj",
+    "published_at": "2026-11-29T13:54:08.000Z",
+    "channel_published_at": "2018-02-04T13:27:04.000Z",
+    "view_count": 17630,
+    "subscriber_count": 3370,
+    "subscribers_when_published": 3370,
+    "multiplier": 26.7933130699088,
+    "relative_outlier": 27.2139534883721,
+    "median_views": 658,
+    "views_per_sub": 5.23145400593472,
+    "views_per_hour": 4,
+    "like_count": 268,
+    "comment_count": 64,
+    "engagement_rate": 1.88315371525808,
+    "engagement_rate_v2": 1.88315371525808,
+    "duration": 983,
+    "is_short": false,
+    "is_livestream": false,
+    "channel_view_count": 135130,
+    "channel_video_count": 46
+   }
+  ]
+ }
+}

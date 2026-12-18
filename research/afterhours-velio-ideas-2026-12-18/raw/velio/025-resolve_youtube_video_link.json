@@ -1,0 +1,33 @@
+{
+ "tool": "resolve_youtube_video_link",
+ "input": {
+  "youtubeUrlOrVideoId": "SBwvcc1oz_s"
+ },
+ "result": {
+  "rows": [
+   {
+    "source": "database",
+    "url": "https://www.youtube.com/watch?v=SBwvcc1oz_s",
+    "video_id": "SBwvcc1oz_s",
+    "title": "GTA 6 - Rockstar Didn't Expect Someone Would Try This",
+    "channel": "@rockstarboy1997",
+    "view_count": "4675840",
+    "published_at": "2026-12-11T20:10:34.000Z",
+    "views_per_hour": 5822,
+    "multiplier": "205.739428873146"
+   }
+  ],
+  "rowCount": 1,
+  "matchedDatabaseVideo": {
+   "id": "SBwvcc1oz_s",
+   "title": "GTA 6 - Rockstar Didn't Expect Someone Would Try This",
+   "thumbnail_url": "https://i.ytimg.com/vi/SBwvcc1oz_s/hqdefault.jpg",
+   "view_count": "4675840",
+   "views_per_hour": 5822,
+   "published_at": "2026-12-11T20:10:34.000Z",
+   "multiplier": "205.739428873146",
+   "custom_url": "@rockstarboy1997",
+   "duration": "380"
+  }
+ }
+}

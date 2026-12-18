@@ -1,0 +1,10 @@
+{
+ "tool": "search_research_database",
+ "input": {
+  "includedKeywords": "IShowSpeed",
+  "publishedWithinDays": 30,
+  "searchPriority": "outlier",
+  "is_short": false
+ },
+ "result": "MCP error -32602: Input validation error: Invalid arguments for tool search_research_database: [\n  {\n    \"code\": \"invalid_value\",\n    \"values\": [\n      \"relevance\",\n      \"outlier-desc\",\n      \"outlier-asc\",\n      \"upload-date-desc\",\n      \"upload-date-asc\"\n    ],\n    \"path\": [\n      \"searchPriority\"\n    ],\n    \"message\": \"Invalid option: expected one of \\\"relevance\\\"|\\\"outlier-desc\\\"|\\\"outlier-asc\\\"|\\\"upload-date-desc\\\"|\\\"upload-date-asc\\\"\"\n  }\n]\n\nThis tool's input schema was not in your prompt when you called it. The input schema is: {\"type\":\"object\",\"properties\":{\"includedKeywords\":{\"type\":\"string\"},\"includedConcepts\":{\"type\":\"string\"},\"excludedKeywords\":{\"type\":\"string\"},\"is_short\":{\"default\":false,\"type\":\"boolean\"},\"exactToBroad\":{\"default\":50,\"type\":\"number\",\"minimum\":0,\"maximum\":100},\"publishedWithinDays\":{\"type\":\"integer\",\"minimum\":1,\"maximum\":3650},\"searchPriority\":{\"default\":\"relevance\",\"type\":\"string\",\"enum\":[\"relevance\",\"outlier-desc\",\"outlier-asc\",\"upload-date-desc\",\"upload-date-asc\"]},\"page\":{\"default\":0,\"type\":\"integer\",\"minimum\":0,\"maximum\":9007199254740991}},\"$schema\":\"http://json-schema.org/draft-07/schema#\"}\nIf your input does not match this schema, correct it and call the tool again. If it matches, the error above has another cause. If the corrected call fails the same way, call ToolSearch with query \"select:mcp__78f49ecd-f3ce-4ecd-a97f-9ea8b3a8bb8d__search_research_database\" to load the tool, then call it again."
+}

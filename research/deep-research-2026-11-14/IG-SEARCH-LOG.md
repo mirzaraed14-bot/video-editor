@@ -1845,3 +1845,6 @@ Source files: research/aw-theory-book-2026-12-05/notes/IG-LOG.md, redo/IG-SPEED-
 | 16 Dec ~19:29 PKT | aw-neverland16 | kw "chris tucker neverland" | 24 tiles | Tucker stand-up + a Tucker black-shirt interview (many re-posts); DfkGPoluMN7 "When Chris Tucker actually STOLE Michael Jackson's monkey"; a "LIVE VIA SATELLITE NEVERLAND VALLEY RANCH" tile; CKOqmQDj9kR opened |
 | 16 Dec ~19:30 PKT | aw-neverland16 | p/CKOqmQDj9kR (the_smoothcriminal, 19 Jan 2021) | 1 reel | "Chris Tucker talking about the time he went to Neverland", 34.6 s: 719 views / 90 likes / 5 / 3 (weak) |
 | 16 Dec ~19:31 PKT | aw-neverland16 | kw "prince jackson neverland" | 24 tiles | all toddler home video (birthday cake, Christmas 1998): minors, not usable, none opened. 12 IG loads this round, each after a bare `pace.sh instagram`; tab closed |
+| 18 Dec ~05:01 PKT | aw-velio18 | kw "michael jackson super bowl" | 24 tiles | 1993 halftime stand-still reels and stills; DeoO3j-CBzc opened |
+| 18 Dec ~05:01 PKT | aw-velio18 | p/DeoO3j-CBzc (the_world_of_michaell, 18 Oct 2026) | 1 reel | "The Greatest entrance for a SuperBowl performance ever", 85.3 s, likes hidden ("Liked by ... and others"), 5 comments (weak) |
+| 18 Dec ~05:01 PKT | aw-velio18 | kw "rupert grint ron broadway" | 0 | "No results". 3 IG loads this round, each after a bare `pace.sh instagram`; tab closed |

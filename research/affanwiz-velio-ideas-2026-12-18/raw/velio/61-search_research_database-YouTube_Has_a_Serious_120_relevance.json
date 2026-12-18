@@ -1,0 +1,21 @@
+{
+ "tool": "search_research_database",
+ "input": {
+  "includedKeywords": "YouTube Has a Serious",
+  "publishedWithinDays": 120,
+  "searchPriority": "relevance",
+  "is_short": false,
+  "exactToBroad": 0
+ },
+ "result": {
+  "query": {
+   "includedKeywords": "YouTube Has a Serious",
+   "is_short": false,
+   "exactToBroad": 0,
+   "publishedWithinDays": 120,
+   "searchPriority": "relevance",
+   "page": 0
+  },
+  "results": []
+ }
+}

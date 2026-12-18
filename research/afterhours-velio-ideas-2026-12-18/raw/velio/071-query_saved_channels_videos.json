@@ -1,0 +1,98 @@
+{
+ "tool": "query_saved_channels_videos",
+ "input": {
+  "listId": "c094308e-bf37-44c6-b195-9dc2c04224c6",
+  "publishedWithinDays": 14,
+  "titleContains": "Problem",
+  "orderBy": "multiplier",
+  "orderDirection": "desc",
+  "limit": 50,
+  "videoType": "long"
+ },
+ "result": {
+  "resolvedSource": {
+   "id": "c094308e-bf37-44c6-b195-9dc2c04224c6",
+   "name": "GTA News, Theories & Commentary",
+   "sourceType": "saved_channels",
+   "itemCount": 247,
+   "nicheDescription": "This channel of mine is based on GTA6 Solely GTA I cover news I cover theory I cover tin foil hatch theories around the game I cover pretty much anything that is GTA The reason I like the news format or like the justice sit down format really a lot is just because it's easy for me to make because I run a lot of channels and I can just get these out quick so that's why I try to stick to topics which are easy for me to do just sitting down and I don't even have to touch the game because right now I'm not that famous so people won't really watch me playing the game So that's why I cover news that's why I cover I think topics around the game topics in the game something that is trending maybe reacting to some funny moments",
+   "llmDescription": "This channel of mine is based on GTA6 Solely GTA I cover news I cover theory I cover tin foil hatch theories around the game I cover pretty much anything that is GTA The reason I like the news format or like the justice sit down format really a lot is just because it's easy for me to make because I run a lot of channels and I can just get these out quick so that's why I try to stick to topics which are easy for me to do just sitting down and I don't even have to touch the game because right now I'm not that famous so people won't really watch me playing the game So that's why I cover news that's why I cover I think topics around the game topics in the game something that is trending maybe reacting to some funny moments\n\nQuestion: Should channels mainly posting GTA gameplay, challenges or playthroughs belong too, or should channels regularly cover GTA news, theories or commentary to qualify?\nUser answer: Require regular GTA news, theories or commentary",
+   "isUserCreatedDatabase": true
+  },
+  "rows": [
+   {
+    "id": "8Wt_h-Hmi3M",
+    "title": "The Problem With GTA 6's Police Cars...",
+    "view_count": "72338",
+    "views_per_hour": 46,
+    "published_at": "2026-12-05T21:05:01.000Z",
+    "custom_url": "@ishotz",
+    "multiplier": "358.108910891089",
+    "views_per_sub": "8.84327628361858",
+    "duration": "844",
+    "thumbnail_url": "https://i.ytimg.com/vi/8Wt_h-Hmi3M/hqdefault.jpg"
+   },
+   {
+    "id": "IwyLiq-O7qA",
+    "title": "GTA 6 Solved a Problem GTA Had for YEARS",
+    "view_count": "984",
+    "views_per_hour": null,
+    "published_at": "2026-12-15T19:50:54.000Z",
+    "custom_url": "@regulardavemaneuvers",
+    "multiplier": "2.0672268907563",
+    "views_per_sub": "0.296385542168675",
+    "duration": "612",
+    "thumbnail_url": "https://i.ytimg.com/vi/IwyLiq-O7qA/hqdefault.jpg"
+   },
+   {
+    "id": "W_OzUco63E8",
+    "title": "GTA 6 Has a $2,000,000 PROBLEM",
+    "view_count": "1830",
+    "views_per_hour": 1,
+    "published_at": "2026-12-12T15:13:47.000Z",
+    "custom_url": "@ombrifiles",
+    "multiplier": "1.1317254174397",
+    "views_per_sub": "0.428571428571429",
+    "duration": "1098",
+    "thumbnail_url": "https://i.ytimg.com/vi/W_OzUco63E8/hqdefault.jpg"
+   },
+   {
+    "id": "YsWm3MT3LCU",
+    "title": "GTA 6 Online Leaks: Why This Is A Problem",
+    "view_count": "294",
+    "views_per_hour": 1,
+    "published_at": "2026-12-05T23:31:11.000Z",
+    "custom_url": "@isaacbeast",
+    "multiplier": "1.11787072243346",
+    "views_per_sub": "0.0187261146496815",
+    "duration": "433",
+    "thumbnail_url": "https://i.ytimg.com/vi/YsWm3MT3LCU/hqdefault.jpg"
+   },
+   {
+    "id": "QZJzou6k5hE",
+    "title": "Schedule 1 Xbox Launch Is Already Having Problems…",
+    "view_count": "2619",
+    "views_per_hour": 16,
+    "published_at": "2026-12-10T19:15:00.000Z",
+    "custom_url": "@nassahhq",
+    "multiplier": "0.397149139434377",
+    "views_per_sub": "0.62209026128266",
+    "duration": "117",
+    "thumbnail_url": "https://i.ytimg.com/vi/QZJzou6k5hE/sddefault.jpg"
+   },
+   {
+    "id": "_2KKMfTogaA",
+    "title": "GTA 6 Has a Problem Nobody Is Talking About",
+    "view_count": "267",
+    "views_per_hour": 1,
+    "published_at": "2026-12-05T16:30:11.000Z",
+    "custom_url": "@sixthstaryt",
+    "multiplier": "0.145901639344262",
+    "views_per_sub": "0.115086206896552",
+    "duration": "516",
+    "thumbnail_url": "https://i.ytimg.com/vi/_2KKMfTogaA/sddefault.jpg"
+   }
+  ],
+  "rowCount": 6
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "tool": "resolve_youtube_video_link",
+ "input": {
+  "youtubeUrlOrVideoId": "LQ0VNzukA2k"
+ },
+ "result": {
+  "rows": [
+   {
+    "source": "database",
+    "url": "https://www.youtube.com/watch?v=LQ0VNzukA2k",
+    "video_id": "LQ0VNzukA2k",
+    "title": "GTA 6 is DYING already? (Rockstar is Panicking)",
+    "channel": "@couldyousurvivehistorytv",
+    "view_count": "3028314",
+    "published_at": "2026-12-07T17:13:10.000Z",
+    "views_per_hour": 347,
+    "multiplier": "3.37006186337975"
+   }
+  ],
+  "rowCount": 1,
+  "matchedDatabaseVideo": {
+   "id": "LQ0VNzukA2k",
+   "title": "GTA 6 is DYING already? (Rockstar is Panicking)",
+   "thumbnail_url": "https://i.ytimg.com/vi/LQ0VNzukA2k/hqdefault.jpg",
+   "view_count": "3028314",
+   "views_per_hour": 347,
+   "published_at": "2026-12-07T17:13:10.000Z",
+   "multiplier": "3.37006186337975",
+   "custom_url": "@couldyousurvivehistorytv",
+   "duration": "719"
+  }
+ }
+}

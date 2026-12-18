@@ -3041,5 +3041,47 @@
   "still": "",
   "strip": "",
   "url": ""
+ },
+ {
+  "name": "Held-Face Quote",
+  "category": "Type & Quotes",
+  "code": "FX-82",
+  "channel": "Volksgeist, \"The Tragic True Story of Justin Bieber\" (studied 2026-12-17)",
+  "what": "A tight close-up stays completely still, warm and sharp under a fine dot texture. Only the words change: one clause at a time, small white bold, centred across the face. No quote marks, highlight or push-in. (19:35-19:43; how the text enters and leaves was not seen.)",
+  "job": "A confession in the person’s own words, with nothing else to look at.",
+  "build": "One still plus an HTML text layer; swap each clause on the voice timings; dot-pattern overlay.",
+  "fit": "Childhood loss, the prison of fame, in his own words.",
+  "beats": [],
+  "still": "shots/FX-82.png",
+  "strip": null,
+  "url": "https://www.youtube.com/watch?v=RvnnbzcAjOU"
+ },
+ {
+  "name": "Snapshot Street Pan",
+  "category": "Portraits & People",
+  "code": "FX-83",
+  "channel": "Volksgeist, \"The Tragic True Story of Justin Bieber\" (studied 2026-12-17)",
+  "what": "Tilted childhood prints sit over an old photo of the real street; the whole composite travels slowly left, about 5 % of the frame width a second, and new prints enter from the right. (2:38-2:42)",
+  "job": "Puts a childhood back in the place where it happened.",
+  "build": "An HTML layer about 1.3x frame width: a place photo with soft edges, 4-6 prints rotated a few degrees with shadows, a linear sideways move.",
+  "fit": "Childhood in Gary; prints over the ranch. Check the minors rule before any child other than the subject.",
+  "beats": [],
+  "still": "shots/FX-83.png",
+  "strip": null,
+  "url": "https://www.youtube.com/watch?v=RvnnbzcAjOU"
+ },
+ {
+  "name": "Rolling Photo Bands",
+  "category": "Transitions",
+  "code": "FX-84",
+  "channel": "Volksgeist, \"The Tragic True Story of Justin Bieber\" (studied 2026-12-17)",
+  "what": "Full-width photo bands with black gaps roll steadily upward, about 9 % of the frame height a second, while the narration names the people who moved on. (1:28-1:34)",
+  "job": "Time or people passing by, one band after another.",
+  "build": "Stacked 1920 px bands in HTML, moved vertically with a soft start.",
+  "fit": "The people around him; the Neverland years passing; the loss of the ranch.",
+  "beats": [],
+  "still": "shots/FX-84.png",
+  "strip": null,
+  "url": "https://www.youtube.com/watch?v=RvnnbzcAjOU"
  }
 ]

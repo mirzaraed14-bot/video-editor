@@ -1,0 +1,99 @@
+{
+ "tool": "query_saved_channels_videos",
+ "input": {
+  "listId": "c094308e-bf37-44c6-b195-9dc2c04224c6",
+  "sourceType": "saved_channels",
+  "videoType": "long",
+  "publishedWithinDays": 30,
+  "titleContains": "Banned",
+  "orderBy": "view_count",
+  "orderDirection": "desc",
+  "limit": 20
+ },
+ "result": {
+  "resolvedSource": {
+   "id": "c094308e-bf37-44c6-b195-9dc2c04224c6",
+   "name": "GTA News, Theories & Commentary",
+   "sourceType": "saved_channels",
+   "itemCount": 247,
+   "nicheDescription": "This channel of mine is based on GTA6 Solely GTA I cover news I cover theory I cover tin foil hatch theories around the game I cover pretty much anything that is GTA The reason I like the news format or like the justice sit down format really a lot is just because it's easy for me to make because I run a lot of channels and I can just get these out quick so that's why I try to stick to topics which are easy for me to do just sitting down and I don't even have to touch the game because right now I'm not that famous so people won't really watch me playing the game So that's why I cover news that's why I cover I think topics around the game topics in the game something that is trending maybe reacting to some funny moments",
+   "llmDescription": "This channel of mine is based on GTA6 Solely GTA I cover news I cover theory I cover tin foil hatch theories around the game I cover pretty much anything that is GTA The reason I like the news format or like the justice sit down format really a lot is just because it's easy for me to make because I run a lot of channels and I can just get these out quick so that's why I try to stick to topics which are easy for me to do just sitting down and I don't even have to touch the game because right now I'm not that famous so people won't really watch me playing the game So that's why I cover news that's why I cover I think topics around the game topics in the game something that is trending maybe reacting to some funny moments\n\nQuestion: Should channels mainly posting GTA gameplay, challenges or playthroughs belong too, or should channels regularly cover GTA news, theories or commentary to qualify?\nUser answer: Require regular GTA news, theories or commentary",
+   "isUserCreatedDatabase": true
+  },
+  "rows": [
+   {
+    "id": "z5deTnUcdA0",
+    "title": "GTA 6 Already BANNED? 😱, GTA 6 Online LATE, GTA 4 Remake, Game of The Year Won & More | GTA Recap 49",
+    "view_count": "239681",
+    "views_per_hour": 347,
+    "published_at": "2026-12-13T07:43:28.000Z",
+    "custom_url": "@the_gta_assassin",
+    "multiplier": "1.15591919016547",
+    "views_per_sub": "0.675157746478873",
+    "duration": "631",
+    "thumbnail_url": "https://i.ytimg.com/vi/z5deTnUcdA0/hqdefault.jpg"
+   },
+   {
+    "id": "d5B1v4oTXho",
+    "title": "I Almost BANNED Someone for Donating Me!",
+    "view_count": "156607",
+    "views_per_hour": 40,
+    "published_at": "2026-12-04T18:47:12.000Z",
+    "custom_url": "@darkviperau",
+    "multiplier": "0.895726329516467",
+    "views_per_sub": "0.0655259414225941",
+    "duration": "897",
+    "thumbnail_url": "https://i.ytimg.com/vi/d5B1v4oTXho/hqdefault.jpg"
+   },
+   {
+    "id": "EoY14IMk9jM",
+    "title": "GTA 6 Is Getting BANNED",
+    "view_count": "43559",
+    "views_per_hour": 1,
+    "published_at": "2026-11-22T20:00:19.000Z",
+    "custom_url": "@elninoen",
+    "multiplier": "1.60509249023509",
+    "views_per_sub": "2.47494318181818",
+    "duration": "808",
+    "thumbnail_url": "https://i.ytimg.com/vi/EoY14IMk9jM/hqdefault.jpg"
+   },
+   {
+    "id": "BYAWrPhnr54",
+    "title": "Xbox is now BANNING EVERYONE WHO PLAYED GTA 6?! New Ai Glitch banned gamers for THIS achievement?!",
+    "view_count": "1963",
+    "views_per_hour": 5,
+    "published_at": "2026-12-15T02:44:35.000Z",
+    "custom_url": "@scrubing",
+    "multiplier": "0.484213122841638",
+    "views_per_sub": "0.0255598958333333",
+    "duration": "728",
+    "thumbnail_url": "https://i.ytimg.com/vi/BYAWrPhnr54/hqdefault.jpg"
+   },
+   {
+    "id": "FdZs-RgHANw",
+    "title": "It Got GTA Banned and Stayed 25 Years. GTA 6 Cut It",
+    "view_count": "216",
+    "views_per_hour": 1,
+    "published_at": "2026-11-24T16:00:18.000Z",
+    "custom_url": "@fullheat",
+    "multiplier": "0.16425855513308",
+    "views_per_sub": "0.166153846153846",
+    "duration": "633",
+    "thumbnail_url": "https://i.ytimg.com/vi/FdZs-RgHANw/sddefault.jpg"
+   },
+   {
+    "id": "OmahTRHMfCc",
+    "title": "8 Things From GTA 5 That Are Banned In GTA 6",
+    "view_count": "72",
+    "views_per_hour": 1,
+    "published_at": "2026-11-18T16:37:55.000Z",
+    "custom_url": "@typer_gamer-k2k",
+    "multiplier": "0.149068322981366",
+    "views_per_sub": "0.0962566844919786",
+    "duration": "1206",
+    "thumbnail_url": "https://i.ytimg.com/vi/OmahTRHMfCc/sddefault.jpg"
+   }
+  ],
+  "rowCount": 6
+ }
+}

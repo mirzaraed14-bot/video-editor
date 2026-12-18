@@ -23,6 +23,7 @@ for a mechanism he doesn't know, and a stuck flag silently killed a whole day of
     video via pace.sh), and on a normal answer renames the flag to `.cleared-<date>` with the probe noted.
   - If the probe fails, wait and try again later.
   - If a safety check refuses the clear, say so once, plainly, as a permission question.
+  - **Ask it AT ONCE (17 Dec 2026):** the 17 Dec 00:23 flag sat ~17 h with the hub's probe refused and three builds piling up behind it. Affan: "it's been more than 12 hours and you're still giving me excuses ... I want the bits inside of Premiere Pro". His plain go ("do your job") let the probe run, and it passed first try. So: if the hub's probe is refused, put the permission question to him in the very next reply, never wait for a build to ask.
 - **A block never stops a run at zero.** Do every step that doesn't need the blocked platform.
   - The outreach `frames` check reads i.ytimg.com thumbnails, not the video player.
   - DONE 12-08 on his "yes make the change": `yt_api_screen.py frames` no longer stops on the yt-dlp flag, only on 3 refusals

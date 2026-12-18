@@ -1,11 +1,113 @@
 {
   "kind": "youtube#playlistItemListResponse",
-  "etag": "XHhmJsAj_as89fiAPgLFzT7HbE4",
-  "nextPageToken": "EAAaHlBUOkNBd2lFRVpGTXpreFJUZEdOVE5FUkVZelFUSQ",
+  "etag": "mFGl4Bvk4GFgOQdxCIfLQfbVMAg",
+  "nextPageToken": "EAAaHlBUOkNBd2lFRU5HTnpGR09FUTJORVJFTURCQlEwTQ",
   "items": [
     {
       "kind": "youtube#playlistItem",
-      "etag": "X1UMhp6LP_1DMBjw5O0NMCN_oQs",
+      "etag": "VcxpFxtZrkD1ysgWkNgRyXFpx1k",
+      "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LndQU1oyd1NWTU4w",
+      "snippet": {
+        "publishedAt": "2026-12-17T00:00:00Z",
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "title": "Is Michael Jackson's Monkey Still Alive? 🤔🐒",
+        "description": "Is Michael Jackson's Monkey Still Alive? 🤔🐒\n\n\nPrince Jackson says Michael Jackson's chimp Bubbles lives at a Great Ape sanctuary in Florida, and his father's estate still pays for his food. Michael's love of animals started with two pet rats, then grew as he made more money and music.\n\n\n\nAll rights to the original content belong to their respective owners. No ownership is claimed over third-party material. If any content owners have concerns, they are encouraged to reach out for prompt resolution.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/wPSZ2wSVMN0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/wPSZ2wSVMN0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/wPSZ2wSVMN0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/wPSZ2wSVMN0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/wPSZ2wSVMN0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Abundance Wisdom",
+        "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
+        "position": 0,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "wPSZ2wSVMN0"
+        },
+        "videoOwnerChannelTitle": "Abundance Wisdom",
+        "videoOwnerChannelId": "UCbLhNRQjyvNTqluyjKiJ8jw"
+      },
+      "contentDetails": {
+        "videoId": "wPSZ2wSVMN0",
+        "videoPublishedAt": "2026-12-17T00:00:00Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "GkxBTYrk7P5vSjPdYwtdQwIa39k",
+      "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LndTZFllaXR2cndZ",
+      "snippet": {
+        "publishedAt": "2026-12-16T18:00:19Z",
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "title": "Michael Jackson Had Giraffe Money 🦒🤣",
+        "description": "Michael Jackson Had Giraffe Money 🦒🤣\n\nPrince Jackson says he always heard his father had a giraffe at Hayvenhurst, thought it was a family tall tale, and then learned there is a photo of it. Eddie Murphy says Michael kept a real zoo at his house, and Steve Harvey wonders who you even call to buy a giraffe.\n\nAll rights to the original content belong to their respective owners. No ownership is claimed over third-party material. If any content owners have concerns, they are encouraged to reach out for prompt resolution.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/wSdYeitvrwY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/wSdYeitvrwY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/wSdYeitvrwY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/wSdYeitvrwY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/wSdYeitvrwY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Abundance Wisdom",
+        "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
+        "position": 1,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "wSdYeitvrwY"
+        },
+        "videoOwnerChannelTitle": "Abundance Wisdom",
+        "videoOwnerChannelId": "UCbLhNRQjyvNTqluyjKiJ8jw"
+      },
+      "contentDetails": {
+        "videoId": "wSdYeitvrwY",
+        "videoPublishedAt": "2026-12-16T18:00:19Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "bIblhgZW1VYtL4-BIETI37qNns8",
       "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LkZkUDBTZGt1bGc4",
       "snippet": {
         "publishedAt": "2026-12-16T11:00:36Z",
@@ -41,7 +143,7 @@
         },
         "channelTitle": "Abundance Wisdom",
         "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 0,
+        "position": 2,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "FdP0Sdkulg8"
@@ -56,7 +158,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "PBKel6ZGUepSZjc2K3yoQruVjw4",
+      "etag": "fpjTtAx1j7eF1YFMqTk7wPo1YxY",
       "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3Ll9UeVBhMW1xRDY4",
       "snippet": {
         "publishedAt": "2026-12-16T04:00:31Z",
@@ -92,7 +194,7 @@
         },
         "channelTitle": "Abundance Wisdom",
         "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 1,
+        "position": 3,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "_TyPa1mqD68"
@@ -107,7 +209,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "5EzIGd6b5ITJWBodTVTSvvR06pc",
+      "etag": "ue6jhzj0su7K8mO6yDx6pAfLslQ",
       "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LmEzRTVFMmpPdG0w",
       "snippet": {
         "publishedAt": "2026-12-15T20:02:46Z",
@@ -143,7 +245,7 @@
         },
         "channelTitle": "Abundance Wisdom",
         "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 2,
+        "position": 4,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "a3E5E2jOtm0"
@@ -158,7 +260,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "qWnfq9Byj50aflSpzXMbTTId0uw",
+      "etag": "55rmhimx1duEVTbNpQyWRE6UExw",
       "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LmNheVFxajRaYzVr",
       "snippet": {
         "publishedAt": "2026-12-14T05:00:04Z",
@@ -194,7 +296,7 @@
         },
         "channelTitle": "Abundance Wisdom",
         "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 3,
+        "position": 5,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "cayQqj4Zc5k"
@@ -209,7 +311,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "JIS_XBte7P1rGJ7HGYc3DR0KaLs",
+      "etag": "uH6VCeinQvb3D68U-YDHTlzq_MQ",
       "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LmM5cUJYai1wQ2Vr",
       "snippet": {
         "publishedAt": "2026-12-13T21:54:12Z",
@@ -245,7 +347,7 @@
         },
         "channelTitle": "Abundance Wisdom",
         "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 4,
+        "position": 6,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "c9qBXj-pCek"
@@ -260,7 +362,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "yFs5ouMfRqdyfQhBm532JXmWLo4",
+      "etag": "AwEQuZphS_sfe9SvP82qH-7yw74",
       "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LnRqNmN0T2FadXdJ",
       "snippet": {
         "publishedAt": "2026-12-12T22:51:02Z",
@@ -296,7 +398,7 @@
         },
         "channelTitle": "Abundance Wisdom",
         "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 5,
+        "position": 7,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "tj6ctOaZuwI"
@@ -311,7 +413,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "2VLXDv82ql6yR3HjPczGJ0DMXvc",
+      "etag": "yCwWqRd_huzjxJNwSisHmRbocNE",
       "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LkttdHpoNTVJaXBB",
       "snippet": {
         "publishedAt": "2026-12-11T11:00:30Z",
@@ -347,7 +449,7 @@
         },
         "channelTitle": "Abundance Wisdom",
         "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 6,
+        "position": 8,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "Kmtzh55IipA"
@@ -362,7 +464,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "nGKXTJ939eNdkPIdo5w6-gGCUzs",
+      "etag": "4qdOPl1h4poj5rIJCtT4g0k_tQ0",
       "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LnEtdjJjUGpZVHZN",
       "snippet": {
         "publishedAt": "2026-12-11T04:00:01Z",
@@ -398,7 +500,7 @@
         },
         "channelTitle": "Abundance Wisdom",
         "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 7,
+        "position": 9,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "q-v2cPjYTvM"
@@ -413,7 +515,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "zUpRX3QPqXjbObfjlTxLdPpxBJQ",
+      "etag": "vPM5qxqMY7sZLGSdruaj75EZNFs",
       "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LjdsVFNpMGQyWnNZ",
       "snippet": {
         "publishedAt": "2026-12-10T20:13:27Z",
@@ -449,7 +551,7 @@
         },
         "channelTitle": "Abundance Wisdom",
         "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 8,
+        "position": 10,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "7lTSi0d2ZsY"
@@ -464,7 +566,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "qm9bCY4OfuRxUwGDRa9CWJg9IJU",
+      "etag": "PL7PFo5Ny_2aVKmEG3b8vm63H5Y",
       "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LkNfb214WWxfOU4w",
       "snippet": {
         "publishedAt": "2026-12-08T12:34:20Z",
@@ -500,7 +602,7 @@
         },
         "channelTitle": "Abundance Wisdom",
         "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 9,
+        "position": 11,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "C_omxYl_9N0"
@@ -512,112 +614,10 @@
         "videoId": "C_omxYl_9N0",
         "videoPublishedAt": "2026-12-08T12:34:20Z"
       }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "3VHynGJhQqrOpjLVblAoBjuHGsY",
-      "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3Lks5bVdCYTZieGVz",
-      "snippet": {
-        "publishedAt": "2026-12-08T03:36:13Z",
-        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
-        "title": "Why Michael Jackson ACTUALLY Built Neverland 🥹",
-        "description": "Why Michael Jackson ACTUALLY Built Neverland 🥹\n\n\n\nThis content includes excerpts from publicly available audio-visual material that have been significantly transformed through editing, sequencing, and creative enhancement.\n\nThe original material has been restructured into a new narrative format by combining clips from multiple sources, applying visual effects, sound design, and original commentary to create added meaning, context, and entertainment value. This transformation results in a distinct work that differs in purpose and presentation from the source material.\n\nThis content is intended for commentary, storytelling, and educational purposes, and incorporates original creative input throughout, including analysis and personal perspective.\n\nAll rights to the original content belong to their respective owners. No ownership is claimed over third-party material. If any content owners have concerns, they are encouraged to reach out for prompt resolution.",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/K9mWBa6bxes/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/K9mWBa6bxes/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/K9mWBa6bxes/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/K9mWBa6bxes/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/K9mWBa6bxes/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Abundance Wisdom",
-        "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 10,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "K9mWBa6bxes"
-        },
-        "videoOwnerChannelTitle": "Abundance Wisdom",
-        "videoOwnerChannelId": "UCbLhNRQjyvNTqluyjKiJ8jw"
-      },
-      "contentDetails": {
-        "videoId": "K9mWBa6bxes",
-        "videoPublishedAt": "2026-12-08T03:36:13Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "6KClB1S6a7UoVDCoxOa1CqvMf9U",
-      "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LnFuOVNZa0ZoQ0pr",
-      "snippet": {
-        "publishedAt": "2026-12-07T12:47:44Z",
-        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
-        "title": "IShowSpeed & Michael Jackson Are The Same 🏆",
-        "description": "IShowSpeed & Michael Jackson Are The Same 🏆\n\n\n\nThis content includes excerpts from publicly available audio-visual material that have been significantly transformed through editing, sequencing, and creative enhancement.\n\nThe original material has been restructured into a new narrative format by combining clips from multiple sources, applying visual effects, sound design, and original commentary to create added meaning, context, and entertainment value. This transformation results in a distinct work that differs in purpose and presentation from the source material.\n\nThis content is intended for commentary, storytelling, and educational purposes, and incorporates original creative input throughout, including analysis and personal perspective.\n\nAll rights to the original content belong to their respective owners. No ownership is claimed over third-party material. If any content owners have concerns, they are encouraged to reach out for prompt resolution.",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/qn9SYkFhCJk/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/qn9SYkFhCJk/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/qn9SYkFhCJk/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/qn9SYkFhCJk/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/qn9SYkFhCJk/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Abundance Wisdom",
-        "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 11,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "qn9SYkFhCJk"
-        },
-        "videoOwnerChannelTitle": "Abundance Wisdom",
-        "videoOwnerChannelId": "UCbLhNRQjyvNTqluyjKiJ8jw"
-      },
-      "contentDetails": {
-        "videoId": "qn9SYkFhCJk",
-        "videoPublishedAt": "2026-12-07T12:47:44Z"
-      }
     }
   ],
   "pageInfo": {
-    "totalResults": 310,
+    "totalResults": 312,
     "resultsPerPage": 12
   }
 }

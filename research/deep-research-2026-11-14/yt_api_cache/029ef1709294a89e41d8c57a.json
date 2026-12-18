@@ -1,0 +1,4035 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "Gzz_AO3o_vWdErZ3FNrHRv7e0Sc",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "Is-ocXhVxu6Gc7IKabvCmVvPQp4",
+      "id": "O1RAUOLTzBc",
+      "snippet": {
+        "publishedAt": "2026-12-11T05:30:14Z",
+        "channelId": "UCP55DP1xXupgE8nm2mZG6MQ",
+        "title": "Vailiyaan de Sardaar (From \"Avengers: Doomsday\"/Hindi Single Version/Shashwat Sachdev)",
+        "description": "Music video of Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version) composed by Shashwat Sachdev Featuring performance of Jasmine Sandlas, Token, Ellisar .© 2026 Marvel Music, Inc.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/O1RAUOLTzBc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/O1RAUOLTzBc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/O1RAUOLTzBc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/O1RAUOLTzBc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/O1RAUOLTzBc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "MarvelMusicVEVO",
+        "tags": [
+          "Shashwat Sachdev",
+          "Jasmine Sandlas",
+          "Token",
+          "Ellisar",
+          "Hollywood Records",
+          "Soundtrack"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Vailiyaan de Sardaar (From \"Avengers: Doomsday\"/Hindi Single Version/Shashwat Sachdev)",
+          "description": "Music video of Vailiyaan de Sardaar (From \"Avengers: Doomsday”/Hindi Single Version) composed by Shashwat Sachdev Featuring performance of Jasmine Sandlas, Token, Ellisar .© 2026 Marvel Music, Inc."
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT2M18S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "regionRestriction": {
+          "allowed": [
+            "AD",
+            "AE",
+            "AF",
+            "AG",
+            "AI",
+            "AL",
+            "AM",
+            "AO",
+            "AQ",
+            "AR",
+            "AS",
+            "AT",
+            "AU",
+            "AW",
+            "AX",
+            "AZ",
+            "BA",
+            "BB",
+            "BD",
+            "BE",
+            "BF",
+            "BG",
+            "BH",
+            "BI",
+            "BJ",
+            "BL",
+            "BM",
+            "BN",
+            "BO",
+            "BQ",
+            "BR",
+            "BS",
+            "BT",
+            "BV",
+            "BW",
+            "BZ",
+            "CA",
+            "CC",
+            "CD",
+            "CF",
+            "CG",
+            "CH",
+            "CI",
+            "CK",
+            "CL",
+            "CM",
+            "CN",
+            "CO",
+            "CR",
+            "CU",
+            "CV",
+            "CW",
+            "CX",
+            "CY",
+            "CZ",
+            "DE",
+            "DJ",
+            "DK",
+            "DM",
+            "DO",
+            "DZ",
+            "EC",
+            "EE",
+            "EG",
+            "EH",
+            "ER",
+            "ES",
+            "ET",
+            "FI",
+            "FJ",
+            "FK",
+            "FM",
+            "FO",
+            "FR",
+            "GA",
+            "GB",
+            "GD",
+            "GE",
+            "GF",
+            "GG",
+            "GH",
+            "GI",
+            "GL",
+            "GM",
+            "GN",
+            "GP",
+            "GQ",
+            "GR",
+            "GS",
+            "GT",
+            "GU",
+            "GW",
+            "GY",
+            "HK",
+            "HM",
+            "HN",
+            "HR",
+            "HT",
+            "HU",
+            "ID",
+            "IE",
+            "IL",
+            "IM",
+            "IN",
+            "IQ",
+            "IR",
+            "IS",
+            "IT",
+            "JE",
+            "JM",
+            "JO",
+            "JP",
+            "KE",
+            "KG",
+            "KH",
+            "KI",
+            "KM",
+            "KN",
+            "KR",
+            "KW",
+            "KY",
+            "KZ",
+            "LA",
+            "LB",
+            "LC",
+            "LI",
+            "LK",
+            "LR",
+            "LS",
+            "LT",
+            "LU",
+            "LV",
+            "LY",
+            "MA",
+            "MC",
+            "MD",
+            "ME",
+            "MF",
+            "MG",
+            "MH",
+            "MK",
+            "ML",
+            "MM",
+            "MN",
+            "MO",
+            "MP",
+            "MQ",
+            "MR",
+            "MS",
+            "MT",
+            "MU",
+            "MV",
+            "MW",
+            "MX",
+            "MY",
+            "MZ",
+            "NA",
+            "NC",
+            "NE",
+            "NF",
+            "NG",
+            "NI",
+            "NL",
+            "NO",
+            "NP",
+            "NR",
+            "NU",
+            "NZ",
+            "OM",
+            "PA",
+            "PE",
+            "PF",
+            "PG",
+            "PH",
+            "PK",
+            "PL",
+            "PM",
+            "PN",
+            "PR",
+            "PS",
+            "PT",
+            "PW",
+            "PY",
+            "QA",
+            "RE",
+            "RO",
+            "RS",
+            "RW",
+            "SA",
+            "SB",
+            "SC",
+            "SD",
+            "SE",
+            "SG",
+            "SH",
+            "SI",
+            "SJ",
+            "SK",
+            "SL",
+            "SM",
+            "SN",
+            "SO",
+            "SR",
+            "ST",
+            "SV",
+            "SX",
+            "SY",
+            "SZ",
+            "TC",
+            "TD",
+            "TF",
+            "TG",
+            "TH",
+            "TJ",
+            "TK",
+            "TL",
+            "TM",
+            "TN",
+            "TO",
+            "TR",
+            "TT",
+            "TV",
+            "TW",
+            "TZ",
+            "UA",
+            "UG",
+            "UM",
+            "US",
+            "UY",
+            "UZ",
+            "VA",
+            "VC",
+            "VE",
+            "VG",
+            "VI",
+            "VN",
+            "VU",
+            "WF",
+            "WS",
+            "YE",
+            "YT",
+            "ZA",
+            "ZM",
+            "ZW"
+          ]
+        },
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "35899712",
+        "likeCount": "172705",
+        "favoriteCount": "0",
+        "commentCount": "8255"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "LPVNsuHqXY9KV2kJWdjfEmN5xcg",
+      "id": "Nrpj17MjlMQ",
+      "snippet": {
+        "publishedAt": "2026-12-10T06:48:53Z",
+        "channelId": "UC_MY4n95Q-2cQm4NmCoX5Yw",
+        "title": "Avengers: Doomsday Spiderman i lost my",
+        "description": "Avengers Doomsday\n\n\n\n\n#meme #memes #gelnox #funnymemes #avengersdoomsday \n\n\n\n\n\n\n\n\n\n\n\nmeme\nmemes\nfunny memes\ngelnox\ngelnox memes\nAvengers Doomsday it all makes sense now\navengers\navengers doomsday\navengers secret wars\navengers infinity war\navengers endgame\ndr strange\nspider man\ntobey spider man\ntobey maguire\ndr doom\ndoomsday\nspider-man\nspiderman\npeter parker\nmarvel\nmarvel studios\nmcu \nthor\nhulk\nx men \nx-men\nxmen\nwolverine\nthanos\nloki \ncaptain america \n\nAvengers: Doomsday Spiderman i lost my",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Nrpj17MjlMQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Nrpj17MjlMQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Nrpj17MjlMQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Nrpj17MjlMQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Nrpj17MjlMQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "GelNox",
+        "tags": [
+          "funny memes",
+          "gelnox",
+          "gelnox memes",
+          "meme",
+          "memes"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Avengers: Doomsday Spiderman i lost my",
+          "description": "Avengers Doomsday\n\n\n\n\n#meme #memes #gelnox #funnymemes #avengersdoomsday \n\n\n\n\n\n\n\n\n\n\n\nmeme\nmemes\nfunny memes\ngelnox\ngelnox memes\nAvengers Doomsday it all makes sense now\navengers\navengers doomsday\navengers secret wars\navengers infinity war\navengers endgame\ndr strange\nspider man\ntobey spider man\ntobey maguire\ndr doom\ndoomsday\nspider-man\nspiderman\npeter parker\nmarvel\nmarvel studios\nmcu \nthor\nhulk\nx men \nx-men\nxmen\nwolverine\nthanos\nloki \ncaptain america \n\nAvengers: Doomsday Spiderman i lost my"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT11S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "9420631",
+        "likeCount": "176393",
+        "favoriteCount": "0",
+        "commentCount": "3137"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "0pbwkSe7mqm97JGJ1D3BXjnuh-0",
+      "id": "zqFEx-KkCtU",
+      "snippet": {
+        "publishedAt": "2026-12-13T10:15:03Z",
+        "channelId": "UCT0vMR2SGHIsB0Uscj2DOXQ",
+        "title": "How to prepare for Avengers: Doomsday 😭",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/zqFEx-KkCtU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/zqFEx-KkCtU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/zqFEx-KkCtU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/zqFEx-KkCtU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/zqFEx-KkCtU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Yahya Alhihi",
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "How to prepare for Avengers: Doomsday 😭",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT12S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "7601111",
+        "likeCount": "166535",
+        "favoriteCount": "0",
+        "commentCount": "1472"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "qmgZrh_NCRP6H7X7QFqw0vDH-yY",
+      "id": "peU23nKPHG0",
+      "snippet": {
+        "publishedAt": "2026-12-11T13:50:13Z",
+        "channelId": "UCSfoU2V_ECZEqnuNjSZwkTw",
+        "title": "Avengers: Doomsday – Sentry vs Doom Fight Scene",
+        "description": "This is a fan-made AI concept created by me, inspired by Avengers: Doomsday. It is a fictional interpretation and not an official trailer, scene, or clip.\n\nIf you use any part of this video in your edits, please credit my channel. Reuploads of this video without permission are not allowed.\n\n👉 Steve and Thor vs Doom: https://youtu.be/V-r3dF9LlhU \n👉 Spider-Man vs. X-Men: https://youtu.be/ONuloZmyChY\n👉 Doom vs The Council of Kangs: https://youtu.be/xjrsvzKKYSg  \n\nOne by one, they fall.\n\nThor, Cyclops, Magneto...\n\nEach stands against Doctor Doom. Each believes they can stop him.\n\nNone of them can.\n\nBut beneath the destruction lies something far more personal. A broken friendship. A betrayal that Reed Richards struggles to comprehend.\n\nThe man standing before him was once his closest friend. Now, he barely recognizes him.\n\nDoom has made his choice, and nothing seems capable of standing in his way.\n\nAnd then… Someone arrives.\n\nSentry.\n\nEvery attack, every spell, every display of power brings Doom closer to discovering what truly stands before him.\n\nSomething darker. Something far more terrifying.\n\nThe Void.\n\nUntil now, Doom has been the one everyone feared.\n\nBut this battle is far from over.\n\n#AvengersDoomsday #DrDoom #Avengers #Sentry #XMen #Magneto #DoomsdayTrailer #Marvel",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/peU23nKPHG0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/peU23nKPHG0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/peU23nKPHG0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/peU23nKPHG0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/peU23nKPHG0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "uhd": {
+            "url": "https://i.ytimg.com/vi/peU23nKPHG0/uhddefault.jpg",
+            "width": 3840,
+            "height": 2160
+          }
+        },
+        "channelTitle": "timeory",
+        "tags": [
+          "avengers doomsday",
+          "avengers",
+          "marvel cinematic universe",
+          "doomsday trailer",
+          "secret wars",
+          "loki",
+          "loki doomsday",
+          "tom hiddleston loki",
+          "doctor doom",
+          "dr doom",
+          "victor von doom",
+          "doom endgame",
+          "doom vs avengers",
+          "thor",
+          "thor doomsday",
+          "god of thunder",
+          "multiverse",
+          "marvel",
+          "mcu",
+          "marvel studios",
+          "x-men",
+          "professor x",
+          "magneto",
+          "robert downey jr",
+          "loki trailer",
+          "doomsday trailer leak",
+          "sentry",
+          "doctor doom vs sentry",
+          "doom vs void",
+          "sentry doomsday",
+          "sentry fight",
+          "cyclops",
+          "reed richards",
+          "doom vs x-men"
+        ],
+        "categoryId": "1",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Avengers: Doomsday – Sentry vs Doom Fight Scene",
+          "description": "This is a fan-made AI concept created by me, inspired by Avengers: Doomsday. It is a fictional interpretation and not an official trailer, scene, or clip.\n\nIf you use any part of this video in your edits, please credit my channel. Reuploads of this video without permission are not allowed.\n\n👉 Steve and Thor vs Doom: https://youtu.be/V-r3dF9LlhU \n👉 Spider-Man vs. X-Men: https://youtu.be/ONuloZmyChY\n👉 Doom vs The Council of Kangs: https://youtu.be/xjrsvzKKYSg  \n\nOne by one, they fall.\n\nThor, Cyclops, Magneto...\n\nEach stands against Doctor Doom. Each believes they can stop him.\n\nNone of them can.\n\nBut beneath the destruction lies something far more personal. A broken friendship. A betrayal that Reed Richards struggles to comprehend.\n\nThe man standing before him was once his closest friend. Now, he barely recognizes him.\n\nDoom has made his choice, and nothing seems capable of standing in his way.\n\nAnd then… Someone arrives.\n\nSentry.\n\nEvery attack, every spell, every display of power brings Doom closer to discovering what truly stands before him.\n\nSomething darker. Something far more terrifying.\n\nThe Void.\n\nUntil now, Doom has been the one everyone feared.\n\nBut this battle is far from over.\n\n#AvengersDoomsday #DrDoom #Avengers #Sentry #XMen #Magneto #DoomsdayTrailer #Marvel"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT2M24S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "true",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "6333175",
+        "likeCount": "59156",
+        "favoriteCount": "0",
+        "commentCount": "2819"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "mnYqB8HP82EKpCG8k5lY2AV0vys",
+      "id": "KKAfpvq4nB8",
+      "snippet": {
+        "publishedAt": "2026-12-15T07:01:10Z",
+        "channelId": "UCStWkpx4iSIZFMion1TodLQ",
+        "title": "Tony Stark Is A Princess | Avengers Doomsday Meme #shorts",
+        "description": "#tonystark #avengersdoomsday #marvel #memes \n\n\n#shorts #shortsfeed #ytshorts",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/KKAfpvq4nB8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/KKAfpvq4nB8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/KKAfpvq4nB8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/KKAfpvq4nB8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/KKAfpvq4nB8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Itachi's Crow",
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Tony Stark Is A Princess | Avengers Doomsday Meme #shorts",
+          "description": "#tonystark #avengersdoomsday #marvel #memes \n\n\n#shorts #shortsfeed #ytshorts"
+        },
+        "defaultAudioLanguage": "en-IN"
+      },
+      "contentDetails": {
+        "duration": "PT39S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "regionRestriction": {
+          "blocked": [
+            "RU"
+          ]
+        },
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "6114786",
+        "likeCount": "238610",
+        "favoriteCount": "0",
+        "commentCount": "1140"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "dnCn1ODfq_eO9W5mApaMtOfrlA4",
+      "id": "PAC5RxmJUmc",
+      "snippet": {
+        "publishedAt": "2026-12-12T14:16:44Z",
+        "channelId": "UCAlutG1L8qdU8sfeW7N6A3w",
+        "title": "The official Avengers Doomsday Xbox Series X console!",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/PAC5RxmJUmc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/PAC5RxmJUmc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/PAC5RxmJUmc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/PAC5RxmJUmc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/PAC5RxmJUmc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Jake Myers ",
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "The official Avengers Doomsday Xbox Series X console!",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT46S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "4630337",
+        "likeCount": "132564",
+        "favoriteCount": "0",
+        "commentCount": "1530"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "htN5SMq0CUcu7oRvwGSUkApmfXM",
+      "id": "V-r3dF9LlhU",
+      "snippet": {
+        "publishedAt": "2026-12-14T20:18:25Z",
+        "channelId": "UCSfoU2V_ECZEqnuNjSZwkTw",
+        "title": "Thor and Steve vs Doom Fight Scene – Avengers: Doomsday",
+        "description": "This is a fan-made AI concept created by me, inspired by Avengers: Doomsday. It is a fictional interpretation and not an official trailer, scene, or clip.\n\nIf you use any part of this video in your edits, please credit my channel. Reuploads of this video without permission are not allowed.\n\n👉 Sentry vs Doom: https://youtu.be/xjrsvzKKYSg  \n👉 Spider-Man vs. X-Men: https://youtu.be/ONuloZmyChY\n👉 Doom vs The Council of Kangs: https://youtu.be/xjrsvzKKYSg \n\nSteve Rogers and Thor enter Doctor Doom’s castle.\n\nBoth have lost someone they love.\n\nBoth want revenge.\n\nBut Doom has a story of his own.\n\nYears ago, Steve made a choice. He went back in time to live the life he had always wanted.\n\nOne more dance. A second chance.\n\nBut that choice came at a cost he never imagined.\n\nWhile Steve was building a family, Victor was desperately trying to save his own.\n\nAnd he failed.\n\nNow, standing before the man he holds responsible, Doom wants Steve to understand exactly what that loss feels like.\n\nBut Thor has his own reasons for being here.\n\nHis brother. Loki.\n\nAs the battle begins, Reed Richards picks up a mysterious signal beneath a memorial on the eastern side of the castle.\n\nSteve leaves Thor to hold Doom back and follows the signal.\n\nWhat he discovers beneath the memorial changes everything.\n\nA heart.\n\nStill beating.\n\n#AvengersDoomsday #DrDoom #Avengers #SteveRogers #CaptainAmerica #Thor #DoomsdayTrailer #Marvel",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/V-r3dF9LlhU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/V-r3dF9LlhU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/V-r3dF9LlhU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/V-r3dF9LlhU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/V-r3dF9LlhU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "uhd": {
+            "url": "https://i.ytimg.com/vi/V-r3dF9LlhU/uhddefault.jpg",
+            "width": 3840,
+            "height": 2160
+          }
+        },
+        "channelTitle": "timeory",
+        "tags": [
+          "avengers doomsday",
+          "avengers",
+          "marvel cinematic universe",
+          "doomsday trailer",
+          "secret wars",
+          "loki",
+          "loki doomsday",
+          "doctor doom",
+          "dr doom",
+          "victor von doom",
+          "doom endgame",
+          "doom vs avengers",
+          "thor",
+          "thor doomsday",
+          "god of thunder",
+          "multiverse",
+          "marvel",
+          "mcu",
+          "marvel studios",
+          "robert downey jr",
+          "loki trailer",
+          "doomsday trailer leak",
+          "sentry",
+          "doctor doom vs sentry",
+          "doom vs void",
+          "sentry doomsday",
+          "sentry fight",
+          "reed richards",
+          "steve rogers",
+          "captain america vs doom",
+          "thor steve doom fight scene"
+        ],
+        "categoryId": "1",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Thor and Steve vs Doom Fight Scene – Avengers: Doomsday",
+          "description": "This is a fan-made AI concept created by me, inspired by Avengers: Doomsday. It is a fictional interpretation and not an official trailer, scene, or clip.\n\nIf you use any part of this video in your edits, please credit my channel. Reuploads of this video without permission are not allowed.\n\n👉 Sentry vs Doom: https://youtu.be/xjrsvzKKYSg  \n👉 Spider-Man vs. X-Men: https://youtu.be/ONuloZmyChY\n👉 Doom vs The Council of Kangs: https://youtu.be/xjrsvzKKYSg \n\nSteve Rogers and Thor enter Doctor Doom’s castle.\n\nBoth have lost someone they love.\n\nBoth want revenge.\n\nBut Doom has a story of his own.\n\nYears ago, Steve made a choice. He went back in time to live the life he had always wanted.\n\nOne more dance. A second chance.\n\nBut that choice came at a cost he never imagined.\n\nWhile Steve was building a family, Victor was desperately trying to save his own.\n\nAnd he failed.\n\nNow, standing before the man he holds responsible, Doom wants Steve to understand exactly what that loss feels like.\n\nBut Thor has his own reasons for being here.\n\nHis brother. Loki.\n\nAs the battle begins, Reed Richards picks up a mysterious signal beneath a memorial on the eastern side of the castle.\n\nSteve leaves Thor to hold Doom back and follows the signal.\n\nWhat he discovers beneath the memorial changes everything.\n\nA heart.\n\nStill beating.\n\n#AvengersDoomsday #DrDoom #Avengers #SteveRogers #CaptainAmerica #Thor #DoomsdayTrailer #Marvel"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT2M42S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "true",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "5415889",
+        "likeCount": "48511",
+        "favoriteCount": "0",
+        "commentCount": "1915"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "44-6KumwYBtH7kE94QPG0HeKMI4",
+      "id": "hVrf2BO6hWg",
+      "snippet": {
+        "publishedAt": "2026-12-11T01:27:38Z",
+        "channelId": "UCWI2X2x3KASrvEZXdBVNxkA",
+        "title": "Avengers Doomsday : Todo lo que Debes Saber",
+        "description": "Directos de Lunes a Viernes 8:00 pm (MX) en mi canal de Twitch: https://www.twitch.tv/elfedelobo \n\nTe dejo mis demás canales: \n\nFedelobo: https://www.youtube.com/user/elfedelobo\nLa Pensión: https://www.youtube.com/@LaPensionCF\nCanal de videojuegos: https://www.youtube.com/c/Pixelteca \n\n\n\nMis redes sociales:\n\nTwitter: https://twitter.com/SoyFedelobo\nFacebook: https://www.facebook.com/soyfedelobo/\nInstagram: https://www.instagram.com/soyfedelobo\nTik Tok: https://www.tiktok.com/@soyfedelobo",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/hVrf2BO6hWg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/hVrf2BO6hWg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/hVrf2BO6hWg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/hVrf2BO6hWg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "El FedeWolf",
+        "tags": [
+          "series",
+          "peliculas",
+          "comedia",
+          "resumen",
+          "la historia en 1 video",
+          "la saga en 1 video",
+          "fedelobo",
+          "fedewolf",
+          "resumen fedelobo",
+          "resumen fedewolf",
+          "historia fedelobo",
+          "historia fedewolf",
+          "fede lobo",
+          "fede wolf"
+        ],
+        "categoryId": "1",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "es",
+        "localized": {
+          "title": "Avengers Doomsday : Todo lo que Debes Saber",
+          "description": "Directos de Lunes a Viernes 8:00 pm (MX) en mi canal de Twitch: https://www.twitch.tv/elfedelobo \n\nTe dejo mis demás canales: \n\nFedelobo: https://www.youtube.com/user/elfedelobo\nLa Pensión: https://www.youtube.com/@LaPensionCF\nCanal de videojuegos: https://www.youtube.com/c/Pixelteca \n\n\n\nMis redes sociales:\n\nTwitter: https://twitter.com/SoyFedelobo\nFacebook: https://www.facebook.com/soyfedelobo/\nInstagram: https://www.instagram.com/soyfedelobo\nTik Tok: https://www.tiktok.com/@soyfedelobo"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT1H16M22S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "5105592",
+        "likeCount": "132810",
+        "favoriteCount": "0",
+        "commentCount": "2915"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "KWKM0VohLvi7w1vZHBKuZoLs5R0",
+      "id": "xWcPdjf1NvE",
+      "snippet": {
+        "publishedAt": "2026-12-14T10:50:00Z",
+        "channelId": "UC_MY4n95Q-2cQm4NmCoX5Yw",
+        "title": "Dr Doom RDJ Avengers: Doomsday Kai Cenat Robert Downey jr",
+        "description": "Join GelNox Today https://www.youtube.com/gelnox/join \n\n\n\n#meme #memes #gelnox #funnymemes\n\n\n\n\n\n\n\n\n\n\n\nmeme\nmemes\nfunny memes\ngelnox\ngelnox memes\nDr Doom RDJ Avengers: Doomsday Kai Cenat Robert Downey jr",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/xWcPdjf1NvE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/xWcPdjf1NvE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/xWcPdjf1NvE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/xWcPdjf1NvE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/xWcPdjf1NvE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "GelNox",
+        "tags": [
+          "funny memes",
+          "gelnox",
+          "gelnox memes",
+          "meme",
+          "memes"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Dr Doom RDJ Avengers: Doomsday Kai Cenat Robert Downey jr",
+          "description": "Join GelNox Today https://www.youtube.com/gelnox/join \n\n\n\n#meme #memes #gelnox #funnymemes\n\n\n\n\n\n\n\n\n\n\n\nmeme\nmemes\nfunny memes\ngelnox\ngelnox memes\nDr Doom RDJ Avengers: Doomsday Kai Cenat Robert Downey jr"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT9S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "6195863",
+        "likeCount": "71007",
+        "favoriteCount": "0",
+        "commentCount": "1515"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "X1nsmrRR-gMC3IYmvff3uoFIynQ",
+      "id": "yD9s-piD-0U",
+      "snippet": {
+        "publishedAt": "2026-12-13T15:00:20Z",
+        "channelId": "UC1BDC4hCtVkkBtl23tezmuA",
+        "title": "A Man STOLE My Seat at AVENGERS DOOMSDAY, But Watch What Happened 😳",
+        "description": "Music: Montagem Sethron",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/yD9s-piD-0U/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/yD9s-piD-0U/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/yD9s-piD-0U/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/yD9s-piD-0U/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/yD9s-piD-0U/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Trolly",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "A Man STOLE My Seat at AVENGERS DOOMSDAY, But Watch What Happened 😳",
+          "description": "Music: Montagem Sethron"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT1M29S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "4564739",
+        "likeCount": "58106",
+        "favoriteCount": "0",
+        "commentCount": "649"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "AEtUU0hAMaCaA_0dTkmbPoz6Oj8",
+      "id": "ELr8qyrGxHY",
+      "snippet": {
+        "publishedAt": "2026-12-13T07:34:45Z",
+        "channelId": "UC7eHZXheF8nVOfwB2PEslMw",
+        "title": "Avengers Doomsday with Ashish Chanchlani Ft. Chris Evans & Kevin Feige | Marvel Studios",
+        "description": "Hello everyone your fav marvel ka 14 is back again with another Interview AFTER 5 YEARS!!\nAnd is baar toh bhai marvel studios ke direct boss ko le aaya hu main\nKEVIN THE GOAT FEIGE\nSaath mein hai mere favourite avenger KAPTAAAAN AMRIKAAA CHRIS EVANSSS!\n\nPura ka pura vlog dekhna kyunki isme ek se ek cheeze hai aur bahut badiya extra footage bhi hai jo muje interview se mila\n\nMaine ek aur cheez kar di hai maine sab Indian fans ke lie full request kar diya hai Kevin seth ko\nAb wohi dhani hai jo inko India laa sakte hai\n\nAur haan wo chris hemsworth chota mota avenger hai na toofan ka devta chootiya master\nWo bhi hai vlog mein aur usne humari taraf dekha (maa kasam)\n\nAur haan copyright ki wajah se ye sasta waala avenger ka music lagaya maarna mat\nBaaki pura vlog end tak dekhna apna sabse favourite part of interview neeche comment zaroor karna\nBaaki i love you 3000!\n\n\nSpecial Thank you : Marvel India\nEdited by : Zameer Minne\nEdit Orchestrated by : Soham Mishra\nAdditional Edit : Grishim Nawani\n\n#AshishChanchlani #AvengersDoomsday #ChrisEvans #KevinFeige #MarvelStudios #Doomsday",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ELr8qyrGxHY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ELr8qyrGxHY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ELr8qyrGxHY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ELr8qyrGxHY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ELr8qyrGxHY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "uhd": {
+            "url": "https://i.ytimg.com/vi/ELr8qyrGxHY/uhddefault.jpg",
+            "width": 3840,
+            "height": 2160
+          }
+        },
+        "channelTitle": "ashish chanchlani vines",
+        "tags": [
+          "ashish chanchlani new",
+          "ashish chanchlani new video",
+          "Ashish Chanchlani marvel",
+          "ashish chanchlani avengers doomsday",
+          "avengers ashish",
+          "ashish marvel",
+          "ashish captain america interview",
+          "ashish marvel interview",
+          "ashish kevin feige interview",
+          "ashish doomsday INTERVIEW",
+          "ashish chanchlani chris evans",
+          "ashish chanchlani kevin feige",
+          "chris evans interview",
+          "kevin feige interview",
+          "kevin feige ss rajmouli",
+          "kevin feige rrr",
+          "doomsday rajmouli"
+        ],
+        "categoryId": "23",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Avengers Doomsday with Ashish Chanchlani Ft. Chris Evans & Kevin Feige | Marvel Studios",
+          "description": "Hello everyone your fav marvel ka 14 is back again with another Interview AFTER 5 YEARS!!\nAnd is baar toh bhai marvel studios ke direct boss ko le aaya hu main\nKEVIN THE GOAT FEIGE\nSaath mein hai mere favourite avenger KAPTAAAAN AMRIKAAA CHRIS EVANSSS!\n\nPura ka pura vlog dekhna kyunki isme ek se ek cheeze hai aur bahut badiya extra footage bhi hai jo muje interview se mila\n\nMaine ek aur cheez kar di hai maine sab Indian fans ke lie full request kar diya hai Kevin seth ko\nAb wohi dhani hai jo inko India laa sakte hai\n\nAur haan wo chris hemsworth chota mota avenger hai na toofan ka devta chootiya master\nWo bhi hai vlog mein aur usne humari taraf dekha (maa kasam)\n\nAur haan copyright ki wajah se ye sasta waala avenger ka music lagaya maarna mat\nBaaki pura vlog end tak dekhna apna sabse favourite part of interview neeche comment zaroor karna\nBaaki i love you 3000!\n\n\nSpecial Thank you : Marvel India\nEdited by : Zameer Minne\nEdit Orchestrated by : Soham Mishra\nAdditional Edit : Grishim Nawani\n\n#AshishChanchlani #AvengersDoomsday #ChrisEvans #KevinFeige #MarvelStudios #Doomsday"
+        },
+        "defaultAudioLanguage": "hi"
+      },
+      "contentDetails": {
+        "duration": "PT15M25S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "4785321",
+        "likeCount": "145206",
+        "favoriteCount": "0",
+        "commentCount": "4851"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "HBY_nDy34CIbPn907XyjftlRX3w",
+      "id": "kUm8Q4k6QcE",
+      "snippet": {
+        "publishedAt": "2026-12-14T15:50:11Z",
+        "channelId": "UCKy1dAqELo0zrOtPkf0eTMw",
+        "title": "Avengers: Doomsday - Official 'You Messed With The Wrong Earth' Clip (2026) James Marsden",
+        "description": "It's Cyclops vs. Captain America and Gambit vs. Shang-Chi in this clip from Avengers: Doomsday. The upcoming movie stars Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Hayley Atwell, Tom Hiddleston, James Marsden, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey Grammer, Kathryn Newton, Danny Ramirez, Winston Duke, Alan Cumming, Hannah John-Kamen, Rebecca Romijn, Hailee Steinfeld, Tenoch Huerta Mejia, Mabel Cadena, Alex Livinalli, with Ian McKellen and Patrick Stewart.\n\nIn Marvel Studios’ Avengers: Doomsday, beloved heroes from three distinct universes will be set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered. \n\nThe film, which is directed by Anthony and Joe Russo and written by Stephen McFeely and Michael Waldron, is produced by Kevin Feige, Louis D’Esposito, Jonathan Schwartz, and Lauren Shuler Donner.\n\nAvengers: Doomsday opens in US theaters on December 18, 2026,",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/kUm8Q4k6QcE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/kUm8Q4k6QcE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/kUm8Q4k6QcE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/kUm8Q4k6QcE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/kUm8Q4k6QcE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/kUm8Q4k6QcE/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "IGN",
+        "tags": [
+          "Avengers",
+          "Avengers: Doomsday",
+          "MCU - Marvel Connected Universe",
+          "Marvel",
+          "Marvel Studios",
+          "Superhero",
+          "Theater",
+          "Walt Disney Studios Motion Pictures"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Avengers: Doomsday - Official 'You Messed With The Wrong Earth' Clip (2026) James Marsden",
+          "description": "It's Cyclops vs. Captain America and Gambit vs. Shang-Chi in this clip from Avengers: Doomsday. The upcoming movie stars Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Hayley Atwell, Tom Hiddleston, James Marsden, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey Grammer, Kathryn Newton, Danny Ramirez, Winston Duke, Alan Cumming, Hannah John-Kamen, Rebecca Romijn, Hailee Steinfeld, Tenoch Huerta Mejia, Mabel Cadena, Alex Livinalli, with Ian McKellen and Patrick Stewart.\n\nIn Marvel Studios’ Avengers: Doomsday, beloved heroes from three distinct universes will be set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered. \n\nThe film, which is directed by Anthony and Joe Russo and written by Stephen McFeely and Michael Waldron, is produced by Kevin Feige, Louis D’Esposito, Jonathan Schwartz, and Lauren Shuler Donner.\n\nAvengers: Doomsday opens in US theaters on December 18, 2026,"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT45S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "regionRestriction": {
+          "blocked": [
+            "BY",
+            "RU"
+          ]
+        },
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "4953395",
+        "likeCount": "30300",
+        "favoriteCount": "0",
+        "commentCount": "2452"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "tn9bX11PLZ1CmuvJXYZXhU0k9tM",
+      "id": "_MW3s2tfmb4",
+      "snippet": {
+        "publishedAt": "2026-12-10T10:23:14Z",
+        "channelId": "UCobWMUOq6i1_ETDoLtvNbLw",
+        "title": "Chris Hemsworth Had To Beg His Daughter For Avengers:Doomsday#rdj #marvel #chrishemsworth #avengers",
+        "description": "Hilarious behind-the-scenes stories from Marvel dads Chris Hemsworth and Robert Downey Jr!\nChris struggled to convince his daughter India Rose to return as Love in Avengers: Doomsday — she refused because she thought she got NO paycheck from Thor: Love and Thunder.\nPlus the iconic story: he stuffed Snickers bars in her shoes to pass the height check for the drop tower ride, and it almost went wrong!\nWe also have the cute moment when RDJ interviewed her, and the funny clip of RDJ hosting Downey’s Dream Cars while his car-obsessed son stole the spotlight.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/_MW3s2tfmb4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/_MW3s2tfmb4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/_MW3s2tfmb4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/_MW3s2tfmb4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/_MW3s2tfmb4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "PebblePop moviecm002",
+        "categoryId": "1",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Chris Hemsworth Had To Beg His Daughter For Avengers:Doomsday#rdj #marvel #chrishemsworth #avengers",
+          "description": "Hilarious behind-the-scenes stories from Marvel dads Chris Hemsworth and Robert Downey Jr!\nChris struggled to convince his daughter India Rose to return as Love in Avengers: Doomsday — she refused because she thought she got NO paycheck from Thor: Love and Thunder.\nPlus the iconic story: he stuffed Snickers bars in her shoes to pass the height check for the drop tower ride, and it almost went wrong!\nWe also have the cute moment when RDJ interviewed her, and the funny clip of RDJ hosting Downey’s Dream Cars while his car-obsessed son stole the spotlight."
+        },
+        "defaultAudioLanguage": "zxx"
+      },
+      "contentDetails": {
+        "duration": "PT1M19S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "3241651",
+        "likeCount": "75431",
+        "favoriteCount": "0",
+        "commentCount": "216"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "liM8nPSkvoFWkoZjacn5xBo2Uw0",
+      "id": "2ZsmCW3YmmI",
+      "snippet": {
+        "publishedAt": "2026-12-12T05:43:19Z",
+        "channelId": "UC7MzojzQzH8X6ZfOvj_EplA",
+        "title": "How to draw Dr Doom 😱🥶 from Avengers Doomsday #art #doctordoom #pencildrawing",
+        "description": "Drawing Doctor Doom from Avengers Doomsday using a triangle in an easy way. \n\n#drdoom #avengersdoomsday #doomsday #drawing #doom",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/2ZsmCW3YmmI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/2ZsmCW3YmmI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/2ZsmCW3YmmI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/2ZsmCW3YmmI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/2ZsmCW3YmmI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Spidey Artist",
+        "tags": [
+          "dr doom",
+          "dr doom drawing",
+          "dr doom art",
+          "Doctor Doom",
+          "Doctor Doom art",
+          "Doomsday art",
+          "Avengers Doomsday art",
+          "Avengers Doomsday drawing",
+          "Doctor Doom drawing",
+          "drawing",
+          "art"
+        ],
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "How to draw Dr Doom 😱🥶 from Avengers Doomsday #art #doctordoom #pencildrawing",
+          "description": "Drawing Doctor Doom from Avengers Doomsday using a triangle in an easy way. \n\n#drdoom #avengersdoomsday #doomsday #drawing #doom"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT32S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "3188388",
+        "likeCount": "33213",
+        "favoriteCount": "0",
+        "commentCount": "183"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "EbWiaQgZxVb4kXBX-W3juIbWJ_4",
+      "id": "cCMrK91FNfk",
+      "snippet": {
+        "publishedAt": "2026-12-14T21:50:48Z",
+        "channelId": "UC7V4D3x4E3qoeiKzjdDm_bQ",
+        "title": "AVENGERS: DOOMSDAY - God Emperor Doom vs Thanos 💥😱🔥 #avengers #doomsday",
+        "description": "#avengers #avengersdoomsday #avengersendgame",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/cCMrK91FNfk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/cCMrK91FNfk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/cCMrK91FNfk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/cCMrK91FNfk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/cCMrK91FNfk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Roman Marwell Recut",
+        "tags": [
+          "spider man post credit",
+          "avengers doomsday trailer",
+          "avengers doomsday official trailer",
+          "avengers doomsday",
+          "doctor doom movie",
+          "avengers doomsday marvel trailer",
+          "avengers doomsday teaser",
+          "marvel",
+          "doomsday trailer",
+          "avengers doomsday trailer official",
+          "avengers endgame",
+          "endgame encore",
+          "avengers endgame encore",
+          "tony stark",
+          "stark doom",
+          "tony stark doom",
+          "doomsday",
+          "doomsday teaser",
+          "doomsday stark",
+          "stark avengers",
+          "doomsday avengers",
+          "victor doom",
+          "victor doom stark",
+          "endgame trailer"
+        ],
+        "categoryId": "1",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "AVENGERS: DOOMSDAY - God Emperor Doom vs Thanos 💥😱🔥 #avengers #doomsday",
+          "description": "#avengers #avengersdoomsday #avengersendgame"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT51S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "2932359",
+        "likeCount": "44075",
+        "favoriteCount": "0",
+        "commentCount": "521"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "rdJ2HOuiItunj5OZZOmMGiuwYZU",
+      "id": "-cx1RcwW-a8",
+      "snippet": {
+        "publishedAt": "2026-12-13T13:19:48Z",
+        "channelId": "UCe_b9kE7nqRdLGWyl6clByQ",
+        "title": "Kai Cenat Told The Avengers Doomsday Cast To Shut Up! 😭🥀",
+        "description": "#shorts #kaicenat #ray #dukedennis #fanum #amp \n\nKai Cenat Told The Avengers Doomsday Cast To Shut Up! 😭🥀\n\n• KAI CENAT LIVE! ➔ twitch.tv/kaicenat\n• TIKTOK ➔ @amparchive\n• INSTAGRAM ➔ @amparchive\n\n• SUBSCRIBE FOR MORE!\n\nShorts Kai Cenat Ray Duke Dennis AMP",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-cx1RcwW-a8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-cx1RcwW-a8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-cx1RcwW-a8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-cx1RcwW-a8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-cx1RcwW-a8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "AMPArchive",
+        "tags": [
+          "kai cenat",
+          "kaicenat",
+          "kai cenat live",
+          "duke dennis",
+          "duke dennis live",
+          "ray",
+          "rayasianboy",
+          "ray live",
+          "kai cenat marvel movie",
+          "kai cenat marvel avengers",
+          "avengers doomsday",
+          "kai cenat avengers doomsday",
+          "kai cenat told the avengers doomsday cast to shut up",
+          "amp",
+          "amparchive"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Kai Cenat Told The Avengers Doomsday Cast To Shut Up! 😭🥀",
+          "description": "#shorts #kaicenat #ray #dukedennis #fanum #amp \n\nKai Cenat Told The Avengers Doomsday Cast To Shut Up! 😭🥀\n\n• KAI CENAT LIVE! ➔ twitch.tv/kaicenat\n• TIKTOK ➔ @amparchive\n• INSTAGRAM ➔ @amparchive\n\n• SUBSCRIBE FOR MORE!\n\nShorts Kai Cenat Ray Duke Dennis AMP"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT16S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "3455655",
+        "likeCount": "83941",
+        "favoriteCount": "0",
+        "commentCount": "946"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "UwbbtFiKLCLl6K8347WkVyC1WY8",
+      "id": "GBwDsvrm_Pk",
+      "snippet": {
+        "publishedAt": "2026-12-13T13:00:22Z",
+        "channelId": "UCYYly9Ct2Uy1UznppIi0_oQ",
+        "title": "They Can't Keep A Secret! #avengers #doomsday #shorts",
+        "description": "Get the latest Avengers Doomsday updates including actor appearances and potential plot reveals. See what to expect from the film.\n\nWe are breaking down the recent talk show appearances from Hugh Jackman and Mark Ruffalo to see what they have to say about the upcoming movie. This look at Avengers Doomsday covers everything from character returns to rumors about screen time adjustments for our favorite heroes.\n\nWhether you are curious about the potential plot points or just want to stay updated on the latest MCU news, these clips highlight all the important details without spoiling the surprise. We are keeping an eye on every new interview to help you track what is actually happening behind the scenes of this massive production.\n\ni transformatively edit internet's BEST vids!\npls subscribe if you like these kinds of shorts/vids💙",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/GBwDsvrm_Pk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/GBwDsvrm_Pk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/GBwDsvrm_Pk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/GBwDsvrm_Pk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/GBwDsvrm_Pk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "randomly 2.0",
+        "tags": [
+          "Avengers Doomsday",
+          "MCU news",
+          "Hugh Jackman",
+          "Mark Ruffalo",
+          "movie rumors"
+        ],
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "They Can't Keep A Secret! #avengers #doomsday #shorts",
+          "description": "Get the latest Avengers Doomsday updates including actor appearances and potential plot reveals. See what to expect from the film.\n\nWe are breaking down the recent talk show appearances from Hugh Jackman and Mark Ruffalo to see what they have to say about the upcoming movie. This look at Avengers Doomsday covers everything from character returns to rumors about screen time adjustments for our favorite heroes.\n\nWhether you are curious about the potential plot points or just want to stay updated on the latest MCU news, these clips highlight all the important details without spoiling the surprise. We are keeping an eye on every new interview to help you track what is actually happening behind the scenes of this massive production.\n\ni transformatively edit internet's BEST vids!\npls subscribe if you like these kinds of shorts/vids💙"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT2M4S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "2318880",
+        "likeCount": "67244",
+        "favoriteCount": "0",
+        "commentCount": "262"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "OSlZZqNes8QTugiBRkqPctlamzw",
+      "id": "aqFT9DH1R3o",
+      "snippet": {
+        "publishedAt": "2026-12-14T07:39:31Z",
+        "channelId": "UCaAaylmi3Sy3cNKz83KFX1w",
+        "title": "Can You Survive On THOR’S Diet? #avengers #avengersdoomsday #doomsday",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/aqFT9DH1R3o/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/aqFT9DH1R3o/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/aqFT9DH1R3o/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/aqFT9DH1R3o/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/aqFT9DH1R3o/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Brendan Delaney",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Can You Survive On THOR’S Diet? #avengers #avengersdoomsday #doomsday",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "duration": "PT1M1S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "2461209",
+        "likeCount": "71865",
+        "favoriteCount": "0",
+        "commentCount": "462"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "JNMosmyqhS1xKDTZG6p8c0r4-z8",
+      "id": "0hqwjGoFE_U",
+      "snippet": {
+        "publishedAt": "2026-12-14T19:35:17Z",
+        "channelId": "UCfwt4-lqenY_h6VcaqwNpjw",
+        "title": "Todo lo que necesitas saber antes de ver Avengers Doomsday!",
+        "description": "#losvengadores #avengersdoomsday #avengers #doomsday #mfdoom\n#thor #loki\n\n📺 YouTube: https://www.youtube.com/@Cronovistas\n🎵 TikTok: https://www.tiktok.com/@cronovista\n📸 Instagram: https://www.instagram.com/cronovista_/",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/0hqwjGoFE_U/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/0hqwjGoFE_U/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/0hqwjGoFE_U/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/0hqwjGoFE_U/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/0hqwjGoFE_U/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Cronovista",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "es",
+        "localized": {
+          "title": "Todo lo que necesitas saber antes de ver Avengers Doomsday!",
+          "description": "#losvengadores #avengersdoomsday #avengers #doomsday #mfdoom\n#thor #loki\n\n📺 YouTube: https://www.youtube.com/@Cronovistas\n🎵 TikTok: https://www.tiktok.com/@cronovista\n📸 Instagram: https://www.instagram.com/cronovista_/"
+        },
+        "defaultAudioLanguage": "es"
+      },
+      "contentDetails": {
+        "duration": "PT1M59S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "2347776",
+        "likeCount": "104019",
+        "favoriteCount": "0",
+        "commentCount": "647"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "BNV9MzYzj_Oha4hD9yBhY7CFHSk",
+      "id": "RSpLMz1M0to",
+      "snippet": {
+        "publishedAt": "2026-12-12T11:04:11Z",
+        "channelId": "UCvQnRUJxmhWRFAEnjrptiYQ",
+        "title": "Sentry shocked Dr. Doom💀🔥#shorts #avengersdoomsday",
+        "description": "Sentry shocked Dr. Doom💀🔥#shorts #avengersdoomsday \n\nTags:\n#shorts #edit #4k #viralvideo #shortvideo #movie #action #fighting  #trending #trend #viral #marvel #avengersdoomsday #thor #drdoom #captainamerica #steverogers #thoredit #shangchi #xmen #fantasticfour #thorvsdrdoom #avengers #doctordoom #victorvondoom #magneto #cyclops #gambit #yelena #sentry \n© Copyright\n\nAll the videos, songs, images, and graphics used in the video belong to their respective owners and I or this channel don't claim any rights over them.\n\nCopyright Disclaimer Under Section 107 of the Copyright Act 1976, allowance is made for fair use for purposes such as news reporting, teaching, scholarship, and research. Fair use is a use permitted by copyright statutes that might otherwise be infringing. Non-profit, educational, or personal use tips the balance in favor of fair use.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/RSpLMz1M0to/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/RSpLMz1M0to/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/RSpLMz1M0to/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/RSpLMz1M0to/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/RSpLMz1M0to/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "W Strikes",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Sentry shocked Dr. Doom💀🔥#shorts #avengersdoomsday",
+          "description": "Sentry shocked Dr. Doom💀🔥#shorts #avengersdoomsday \n\nTags:\n#shorts #edit #4k #viralvideo #shortvideo #movie #action #fighting  #trending #trend #viral #marvel #avengersdoomsday #thor #drdoom #captainamerica #steverogers #thoredit #shangchi #xmen #fantasticfour #thorvsdrdoom #avengers #doctordoom #victorvondoom #magneto #cyclops #gambit #yelena #sentry \n© Copyright\n\nAll the videos, songs, images, and graphics used in the video belong to their respective owners and I or this channel don't claim any rights over them.\n\nCopyright Disclaimer Under Section 107 of the Copyright Act 1976, allowance is made for fair use for purposes such as news reporting, teaching, scholarship, and research. Fair use is a use permitted by copyright statutes that might otherwise be infringing. Non-profit, educational, or personal use tips the balance in favor of fair use."
+        }
+      },
+      "contentDetails": {
+        "duration": "PT34S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "2696688",
+        "likeCount": "56070",
+        "favoriteCount": "0",
+        "commentCount": "1054"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "C3hhzf0muiPC7dxikDS0Us02ZE0",
+      "id": "fPdAW3FOJE8",
+      "snippet": {
+        "publishedAt": "2026-12-15T23:00:27Z",
+        "channelId": "UC7yRILFFJ2QZCykymr8LPwA",
+        "title": "AVENGERS DOOMSDAY REVIEW (No Spoilers)",
+        "description": "Here’s our official spoiler-free review of Avengers Doomsday from New Rockstars’ Erik Voss! Head to http://drinkag1.com/newrockstars to save $20 and get your first month of AG1 Next Gen for $59 when you first subscribe, for a limited time. And if AG1 asks who sent you, be sure to mention my channel. Thanks to AG1 for sponsoring today’s video!\n\nIs it true what the critics are saying about Avengers Doomsday? Erik Voss reviews the film, with no plot spoilers, including what worked, what didn’t work, and a numerical score.\n\nNEW ROCKSTARS NETWORK\nyoutube.com/@WitchingHourNR\nyoutube.com/@BreakroomNR\nyoutube.com/@DeepDiveNR\nyoutube.com/@HighlightsNR\n\nJoin the NR Underground for exclusive audio shows: https://nrunderground.supercast.com\n\nCheck out our merch! http://www.NerdRiot.shop\n\nFollow us on Spotify to get updates when we release new music: https://open.spotify.com/artist/00FXqz5AkEpUTJ1aAPj0TA\n\nCHAPTERS\n00:00 Intro\n01:05 Initial Reaction\n02:25 Overall Impressions\n06:25 Plot & Homework\n08:45 What Worked\n10:44 What Didn't Work\n13:54 Final Thoughts\n\nEXECUTIVE PRODUCERS\nXCubeZero\nKatie Rae\nBilly Mathis\nBilly Matthews\nEditor Dave\nAngeredFlame\nNeuroSpicyGamer\nKevin Feige’s Hat\nMatthew Montelongo\nKrookedHand\nJohnny Hernandez\nJ.T. Tice\nNicolas Ivanissevich\nGerald McCoy\nEthan Chesters\nPatrick Dailey\nRicardo Martinez\nPaulo Bianca\nMichael Horwitz\nDante\nJustin Schoenrock\nBro...\nRick Denmon\nJeremy Dunham\nFrederick Price\n\nThis video was edited using the Adobe Creative Suite. To subscribe and help our channel, use our link: https://adobe.prf.hn/click/camref:1011l3NRam/creativeref:1011l134937\n\n\nFollow New Rockstars\u200b:\nTikTok: https://www.tiktok.com/@newrockstars_official\nInstagram: \u200bhttps://instagram.com/newrockstars\nFacebook: \u200bhttps://facebook.com/newmediarockstars\nTwitter: \u200bhttps://twitter.com/newrockstars\n\nWritten by: Erik Voss\nHead of Content & Executive Producer: Erik Voss\nSenior Producer: Jessica Clemons\nProducers: Gina Ippolito, Alex Berg, Patti Chambers\nHead of Sales: Zach Huddleston\nPodcast Producer: Brian M Kim\nProduction & Post Supervisor: Joshua Steven Hurd\nStaff Editors: Abby Freel, Robert Butler III\n\nFor business inquiries please contact business@nrdigitalstudios.com",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/fPdAW3FOJE8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/fPdAW3FOJE8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/fPdAW3FOJE8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/fPdAW3FOJE8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/fPdAW3FOJE8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "New Rockstars",
+        "tags": [
+          "new rockstars",
+          "new rockstars youtube",
+          "youtube new rockstars",
+          "avengers doomsday review",
+          "avengers doomsday",
+          "avengers doomsday new rockstars"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "AVENGERS DOOMSDAY REVIEW (No Spoilers)",
+          "description": "Here’s our official spoiler-free review of Avengers Doomsday from New Rockstars’ Erik Voss! Head to http://drinkag1.com/newrockstars to save $20 and get your first month of AG1 Next Gen for $59 when you first subscribe, for a limited time. And if AG1 asks who sent you, be sure to mention my channel. Thanks to AG1 for sponsoring today’s video!\n\nIs it true what the critics are saying about Avengers Doomsday? Erik Voss reviews the film, with no plot spoilers, including what worked, what didn’t work, and a numerical score.\n\nNEW ROCKSTARS NETWORK\nyoutube.com/@WitchingHourNR\nyoutube.com/@BreakroomNR\nyoutube.com/@DeepDiveNR\nyoutube.com/@HighlightsNR\n\nJoin the NR Underground for exclusive audio shows: https://nrunderground.supercast.com\n\nCheck out our merch! http://www.NerdRiot.shop\n\nFollow us on Spotify to get updates when we release new music: https://open.spotify.com/artist/00FXqz5AkEpUTJ1aAPj0TA\n\nCHAPTERS\n00:00 Intro\n01:05 Initial Reaction\n02:25 Overall Impressions\n06:25 Plot & Homework\n08:45 What Worked\n10:44 What Didn't Work\n13:54 Final Thoughts\n\nEXECUTIVE PRODUCERS\nXCubeZero\nKatie Rae\nBilly Mathis\nBilly Matthews\nEditor Dave\nAngeredFlame\nNeuroSpicyGamer\nKevin Feige’s Hat\nMatthew Montelongo\nKrookedHand\nJohnny Hernandez\nJ.T. Tice\nNicolas Ivanissevich\nGerald McCoy\nEthan Chesters\nPatrick Dailey\nRicardo Martinez\nPaulo Bianca\nMichael Horwitz\nDante\nJustin Schoenrock\nBro...\nRick Denmon\nJeremy Dunham\nFrederick Price\n\nThis video was edited using the Adobe Creative Suite. To subscribe and help our channel, use our link: https://adobe.prf.hn/click/camref:1011l3NRam/creativeref:1011l134937\n\n\nFollow New Rockstars\u200b:\nTikTok: https://www.tiktok.com/@newrockstars_official\nInstagram: \u200bhttps://instagram.com/newrockstars\nFacebook: \u200bhttps://facebook.com/newmediarockstars\nTwitter: \u200bhttps://twitter.com/newrockstars\n\nWritten by: Erik Voss\nHead of Content & Executive Producer: Erik Voss\nSenior Producer: Jessica Clemons\nProducers: Gina Ippolito, Alex Berg, Patti Chambers\nHead of Sales: Zach Huddleston\nPodcast Producer: Brian M Kim\nProduction & Post Supervisor: Joshua Steven Hurd\nStaff Editors: Abby Freel, Robert Butler III\n\nFor business inquiries please contact business@nrdigitalstudios.com"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT15M40S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "2508835",
+        "likeCount": "46246",
+        "favoriteCount": "0",
+        "commentCount": "3048"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "C4QlPVHqaJ9PldKdQ7EueU_dJyE",
+      "id": "Z_1ECcGfW7M",
+      "snippet": {
+        "publishedAt": "2026-12-14T21:00:29Z",
+        "channelId": "UCg0aloZk589SKIXxKBn_Edg",
+        "title": "POV: Reacting To Different People Dying In Avengers Doomsday...",
+        "description": "POV: Reacting To Different People Dying In Avengers Doomsday...\n\nWelcome to Unknown Smug — home of basketball skits, NBA comedy, gaming skits, and relatable comedy videos.\n\nFrom funny NBA moments and basketball stereotypes to gaming jokes, viral comedy sketches, and everyday situations taken way too far, Unknown Smug makes short-form comedy for anyone who loves sports, games, and random chaotic humor.\n\nIf you like basketball content, NBA skits, gaming comedy, relatable shorts, funny YouTube Shorts, sports comedy, and sketch comedy, subscribe for more videos.\n\nNew skits, basketball videos, gaming jokes, and comedy shorts posted regularly.\n\nSocials: \n▶All in 1 Socials: https://solo.to/unknownsmug \n▶Instagram: https://www.instagram.com/unknownsmug/ \n▶Twitter: https://twitter.com/unknownsmug \n▶Twitch: https://www.twitch.tv/unknownsmug \n▶Tik Tok: https://www.tiktok.com/@unknownsmugg \n▶Snapchat: https://www.snapchat.com/add/unknownsmug",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Z_1ECcGfW7M/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Z_1ECcGfW7M/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Z_1ECcGfW7M/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Z_1ECcGfW7M/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Z_1ECcGfW7M/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Unknown Smug",
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "POV: Reacting To Different People Dying In Avengers Doomsday...",
+          "description": "POV: Reacting To Different People Dying In Avengers Doomsday...\n\nWelcome to Unknown Smug — home of basketball skits, NBA comedy, gaming skits, and relatable comedy videos.\n\nFrom funny NBA moments and basketball stereotypes to gaming jokes, viral comedy sketches, and everyday situations taken way too far, Unknown Smug makes short-form comedy for anyone who loves sports, games, and random chaotic humor.\n\nIf you like basketball content, NBA skits, gaming comedy, relatable shorts, funny YouTube Shorts, sports comedy, and sketch comedy, subscribe for more videos.\n\nNew skits, basketball videos, gaming jokes, and comedy shorts posted regularly.\n\nSocials: \n▶All in 1 Socials: https://solo.to/unknownsmug \n▶Instagram: https://www.instagram.com/unknownsmug/ \n▶Twitter: https://twitter.com/unknownsmug \n▶Twitch: https://www.twitch.tv/unknownsmug \n▶Tik Tok: https://www.tiktok.com/@unknownsmugg \n▶Snapchat: https://www.snapchat.com/add/unknownsmug"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT32S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "2630652",
+        "likeCount": "56305",
+        "favoriteCount": "0",
+        "commentCount": "2216"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "dNxSFWllR2ri5_ffCcd6tHLqSII",
+      "id": "xNeGN5W1rTY",
+      "snippet": {
+        "publishedAt": "2026-12-11T23:00:18Z",
+        "channelId": "UCwJyitdNV_fjXrKp0ZuWHiA",
+        "title": "¿Cuánto dura Avengers: Doomsday? antes de comprar tu entrada  #avengersdoomsday #marvel #doctordoom",
+        "description": "Avengers: Doomsday dura 151 minutos según la clasificación británica (BBFC): más que Infinity War, menos que Endgame. Y según un filtrador, sin créditos son 2 h 17… ¿qué hay en esos 14 minutos? ¿Aguantas sin ir al baño? Vota 1 o 2.\nCanal de fans, no afiliado a Marvel Studios ni a Disney. Personajes y marcas pertenecen a sus dueños. Animación propia hecha con ayuda de IA.\n#AvengersDoomsday #Marvel #Cine #Shorts",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/xNeGN5W1rTY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/xNeGN5W1rTY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/xNeGN5W1rTY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/xNeGN5W1rTY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/xNeGN5W1rTY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/xNeGN5W1rTY/sardefault.jpg",
+            "width": 1080,
+            "height": 1920
+          }
+        },
+        "channelTitle": "GEEK VENGER",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "es",
+        "localized": {
+          "title": "¿Cuánto dura Avengers: Doomsday? antes de comprar tu entrada  #avengersdoomsday #marvel #doctordoom",
+          "description": "Avengers: Doomsday dura 151 minutos según la clasificación británica (BBFC): más que Infinity War, menos que Endgame. Y según un filtrador, sin créditos son 2 h 17… ¿qué hay en esos 14 minutos? ¿Aguantas sin ir al baño? Vota 1 o 2.\nCanal de fans, no afiliado a Marvel Studios ni a Disney. Personajes y marcas pertenecen a sus dueños. Animación propia hecha con ayuda de IA.\n#AvengersDoomsday #Marvel #Cine #Shorts"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT34S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "2609393",
+        "likeCount": "49634",
+        "favoriteCount": "0",
+        "commentCount": "432"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "fTNY0NHGZgUm27JstUnM2WnF4xA",
+      "id": "Br59AVGE8Tk",
+      "snippet": {
+        "publishedAt": "2026-12-11T07:16:32Z",
+        "channelId": "UC-OyfpD0i9Kj1ZdyY-0Uv1g",
+        "title": "Cyclops Be Moving Different in Avengers Doomsday!",
+        "description": "Cyclops is one the few original X-Men who made a return in Avengers: Doomsday. Marvel fans often remember him for his optic blast but this time he will remind fans that he can do more than just standing still and shooting blast.\n\n#shorts #marvel #mcu #avengersdoomsday",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Br59AVGE8Tk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Br59AVGE8Tk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Br59AVGE8Tk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Br59AVGE8Tk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Br59AVGE8Tk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "IamDennyz",
+        "tags": [
+          "cyclop",
+          "cyclops doomsday",
+          "avengers doomsday",
+          "marvel",
+          "mcu",
+          "marvel studios",
+          "doomsday teaser",
+          "cyclops attack doomsday"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Cyclops Be Moving Different in Avengers Doomsday!",
+          "description": "Cyclops is one the few original X-Men who made a return in Avengers: Doomsday. Marvel fans often remember him for his optic blast but this time he will remind fans that he can do more than just standing still and shooting blast.\n\n#shorts #marvel #mcu #avengersdoomsday"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT10S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "2947157",
+        "likeCount": "50084",
+        "favoriteCount": "0",
+        "commentCount": "1114"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "zpPasWBwrhY_maPKjflZnZaDLTg",
+      "id": "WrCshg2H3Y8",
+      "snippet": {
+        "publishedAt": "2026-12-15T07:00:33Z",
+        "channelId": "UCa6vGFO9ty8v5KZJXQxdhaw",
+        "title": "Chris Evans & Chris Hemsworth on Avengers: Doomsday & They Surprise a Family with a Holiday Photo!",
+        "description": "Chris Evans and Chris Hemsworth talk about turning into a promo duo for their new film Avengers: Doomsday, Evans rewatching Infinity War and Endgame, testing out a real flying hammer, having a huge cast with a lot of new faces, the benefits of having been in the original cast, if Robert Downey Jr is actually Dr. Doom, Hemsworth getting to work with his real daughter in the movie, and they surprise a family on Hollywood Blvd with a holiday photoshoot!\n\nSUBSCRIBE to get the latest #Kimmel: http://bit.ly/JKLSubscribe\n \nFollow Jimmy Kimmel on Instagram: https://bit.ly/KimmelInstagram \nFollow Jimmy Kimmel Live on Instagram: http://bit.ly/JKLInstagram\nFollow Jimmy Kimmel Live on TikTok: https://bit.ly/JKLTikTok \nLike Jimmy Kimmel on Facebook: http://bit.ly/KimmelFB  \nLike Jimmy Kimmel Live on Facebook: http://bit.ly/JKLFacebook  \nVisit the Jimmy Kimmel Live Website : http://bit.ly/JKLWebsite \n \nAbout Jimmy Kimmel Live: \n \nJimmy Kimmel serves as host and executive producer of Emmy® nominated “Jimmy Kimmel Live,” ABC’s late-night talk show. “Jimmy Kimmel Live” is well known for its viral video successes, with over 18 billion views and more than 22 million subscribers on the show’s YouTube channel. Some of Kimmel’s most popular comedy bits include Celebrities Read Mean Tweets, Lie Witness News, Halloween Candy YouTube Challenge, Jimmy and Cousin Sal pranking Aunt Chippy and music stars like Rihanna and Dua Lipa surprising Jimmy in the middle of the night.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/WrCshg2H3Y8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/WrCshg2H3Y8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/WrCshg2H3Y8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/WrCshg2H3Y8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/WrCshg2H3Y8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Jimmy Kimmel Live",
+        "tags": [
+          "jimmy",
+          "jimmy kimmel",
+          "jimmy kimmel live",
+          "late night",
+          "talk show",
+          "funny",
+          "comedic",
+          "comedy",
+          "clip",
+          "comedian",
+          "mean tweets"
+        ],
+        "categoryId": "23",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Chris Evans & Chris Hemsworth on Avengers: Doomsday & They Surprise a Family with a Holiday Photo!",
+          "description": "Chris Evans and Chris Hemsworth talk about turning into a promo duo for their new film Avengers: Doomsday, Evans rewatching Infinity War and Endgame, testing out a real flying hammer, having a huge cast with a lot of new faces, the benefits of having been in the original cast, if Robert Downey Jr is actually Dr. Doom, Hemsworth getting to work with his real daughter in the movie, and they surprise a family on Hollywood Blvd with a holiday photoshoot!\n\nSUBSCRIBE to get the latest #Kimmel: http://bit.ly/JKLSubscribe\n \nFollow Jimmy Kimmel on Instagram: https://bit.ly/KimmelInstagram \nFollow Jimmy Kimmel Live on Instagram: http://bit.ly/JKLInstagram\nFollow Jimmy Kimmel Live on TikTok: https://bit.ly/JKLTikTok \nLike Jimmy Kimmel on Facebook: http://bit.ly/KimmelFB  \nLike Jimmy Kimmel Live on Facebook: http://bit.ly/JKLFacebook  \nVisit the Jimmy Kimmel Live Website : http://bit.ly/JKLWebsite \n \nAbout Jimmy Kimmel Live: \n \nJimmy Kimmel serves as host and executive producer of Emmy® nominated “Jimmy Kimmel Live,” ABC’s late-night talk show. “Jimmy Kimmel Live” is well known for its viral video successes, with over 18 billion views and more than 22 million subscribers on the show’s YouTube channel. Some of Kimmel’s most popular comedy bits include Celebrities Read Mean Tweets, Lie Witness News, Halloween Candy YouTube Challenge, Jimmy and Cousin Sal pranking Aunt Chippy and music stars like Rihanna and Dua Lipa surprising Jimmy in the middle of the night."
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT16M57S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "2730679",
+        "likeCount": "32926",
+        "favoriteCount": "0",
+        "commentCount": "1019"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "bFl7c8tKDK1zABRKZbW1LUg3LfM",
+      "id": "YyLh5ZgWqCE",
+      "snippet": {
+        "publishedAt": "2026-12-11T13:55:22Z",
+        "channelId": "UCSfoU2V_ECZEqnuNjSZwkTw",
+        "title": "Sentry vs Doctor Doom in Avengers: Doomsday 🔥",
+        "description": "This is a fan-made AI concept created by me, inspired by Avengers: Doomsday. It is a fictional interpretation and not an official trailer, scene, or clip.\n\nIf you use any part of this video in your edits, please credit my channel. Reuploads of this video without permission are not allowed.\n\nDoom has made his choice, and nothing seems capable of standing in his way.\n\nAnd then… Someone arrives.\n\nSentry.\n\nEvery attack, every spell, every display of power brings Doom closer to discovering what truly stands before him.\n\nSomething darker. Something far more terrifying.\n\nThe Void.\n\nUntil now, Doom has been the one everyone feared.\n\nBut this battle is far from over.\n\n#AvengersDoomsday #DrDoom #Sentry #DoomsdayTrailer #Marvel",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/YyLh5ZgWqCE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/YyLh5ZgWqCE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/YyLh5ZgWqCE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/YyLh5ZgWqCE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/YyLh5ZgWqCE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "timeory",
+        "categoryId": "1",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Sentry vs Doctor Doom in Avengers: Doomsday 🔥",
+          "description": "This is a fan-made AI concept created by me, inspired by Avengers: Doomsday. It is a fictional interpretation and not an official trailer, scene, or clip.\n\nIf you use any part of this video in your edits, please credit my channel. Reuploads of this video without permission are not allowed.\n\nDoom has made his choice, and nothing seems capable of standing in his way.\n\nAnd then… Someone arrives.\n\nSentry.\n\nEvery attack, every spell, every display of power brings Doom closer to discovering what truly stands before him.\n\nSomething darker. Something far more terrifying.\n\nThe Void.\n\nUntil now, Doom has been the one everyone feared.\n\nBut this battle is far from over.\n\n#AvengersDoomsday #DrDoom #Sentry #DoomsdayTrailer #Marvel"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT47S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "2438505",
+        "likeCount": "31557",
+        "favoriteCount": "0",
+        "commentCount": "381"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "U1Nfnnpo5_5uCb-pt40xPQsOfHc",
+      "id": "6KeDTNXXzas",
+      "snippet": {
+        "publishedAt": "2026-12-15T19:25:04Z",
+        "channelId": "UCUMrT0XoWogcwYC79ZE-T8g",
+        "title": "Doctor Doom DEMANDS Your Silence! 🤫 | Avengers: Doomsday",
+        "description": "What secrets are the Avengers hiding from us? 👀\n\nDoctor Doom demands your silence! The cast of Avengers: Doomsday delivers a special warning to Marvel fans using a miniature Doctor Doom microphone.\n\nCaptain America (Sam Wilson), Black Panther (Shuri), Ghost, Winter Soldier, Shang-Chi and Invisible Woman all have one important message: NO SPOILERS!\n\nKeep the mystery alive. Respect the fans. Doom is watching. 💀\n\nAre you ready for Avengers: Doomsday?\n\n#AvengersDoomsday #DoctorDoom #Marvel #MCU #Avengers #MarvelStudios #NoSpoilers #Shorts",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/6KeDTNXXzas/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/6KeDTNXXzas/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/6KeDTNXXzas/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/6KeDTNXXzas/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/6KeDTNXXzas/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "mycastleclub",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Doctor Doom DEMANDS Your Silence! 🤫 | Avengers: Doomsday",
+          "description": "What secrets are the Avengers hiding from us? 👀\n\nDoctor Doom demands your silence! The cast of Avengers: Doomsday delivers a special warning to Marvel fans using a miniature Doctor Doom microphone.\n\nCaptain America (Sam Wilson), Black Panther (Shuri), Ghost, Winter Soldier, Shang-Chi and Invisible Woman all have one important message: NO SPOILERS!\n\nKeep the mystery alive. Respect the fans. Doom is watching. 💀\n\nAre you ready for Avengers: Doomsday?\n\n#AvengersDoomsday #DoctorDoom #Marvel #MCU #Avengers #MarvelStudios #NoSpoilers #Shorts"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT20S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "2269123",
+        "likeCount": "58801",
+        "favoriteCount": "0",
+        "commentCount": "3283"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "GPKGKa4kuZ3TwwYrDSUeA6KH-Os",
+      "id": "jHyTubJN8zQ",
+      "snippet": {
+        "publishedAt": "2026-12-14T16:01:29Z",
+        "channelId": "UCMlrQWTGKeoIa6LuTynvixQ",
+        "title": "That Kai Cenat Avengers Doomsday Stream Was Wild #comedy",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/jHyTubJN8zQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/jHyTubJN8zQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/jHyTubJN8zQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/jHyTubJN8zQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/jHyTubJN8zQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Biggy Bailey",
+        "categoryId": "17",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "That Kai Cenat Avengers Doomsday Stream Was Wild #comedy",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "duration": "PT45S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1867694",
+        "likeCount": "80999",
+        "favoriteCount": "0",
+        "commentCount": "831"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "Asy4bxJrlaFJzS7WLcFr56bFzDY",
+      "id": "tTbLAlkcwPI",
+      "snippet": {
+        "publishedAt": "2026-12-11T05:02:07Z",
+        "channelId": "UCP55DP1xXupgE8nm2mZG6MQ",
+        "title": "Alan Silvestri - Avengers: Doomsday End Credits (From \"Avengers: Doomsday\"/Audio Only)",
+        "description": "Music video by Alan Silvestri performing Avengers: Doomsday End Credits (From \"Avengers: Doomsday\"/Audio Only).© 2026 Marvel Music, Inc.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/tTbLAlkcwPI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/tTbLAlkcwPI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/tTbLAlkcwPI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/tTbLAlkcwPI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/tTbLAlkcwPI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "MarvelMusicVEVO",
+        "tags": [
+          "Alan Silvestri",
+          "Hollywood Records",
+          "Soundtrack"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Alan Silvestri - Avengers: Doomsday End Credits (From \"Avengers: Doomsday\"/Audio Only)",
+          "description": "Music video by Alan Silvestri performing Avengers: Doomsday End Credits (From \"Avengers: Doomsday\"/Audio Only).© 2026 Marvel Music, Inc."
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT3M47S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "regionRestriction": {
+          "allowed": [
+            "AD",
+            "AE",
+            "AF",
+            "AG",
+            "AI",
+            "AL",
+            "AM",
+            "AO",
+            "AQ",
+            "AR",
+            "AS",
+            "AT",
+            "AU",
+            "AW",
+            "AX",
+            "AZ",
+            "BA",
+            "BB",
+            "BD",
+            "BE",
+            "BF",
+            "BG",
+            "BH",
+            "BI",
+            "BJ",
+            "BL",
+            "BM",
+            "BN",
+            "BO",
+            "BQ",
+            "BR",
+            "BS",
+            "BT",
+            "BV",
+            "BW",
+            "BZ",
+            "CA",
+            "CC",
+            "CD",
+            "CF",
+            "CG",
+            "CH",
+            "CI",
+            "CK",
+            "CL",
+            "CM",
+            "CN",
+            "CO",
+            "CR",
+            "CU",
+            "CV",
+            "CW",
+            "CX",
+            "CY",
+            "CZ",
+            "DE",
+            "DJ",
+            "DK",
+            "DM",
+            "DO",
+            "DZ",
+            "EC",
+            "EE",
+            "EG",
+            "EH",
+            "ER",
+            "ES",
+            "ET",
+            "FI",
+            "FJ",
+            "FK",
+            "FM",
+            "FO",
+            "FR",
+            "GA",
+            "GB",
+            "GD",
+            "GE",
+            "GF",
+            "GG",
+            "GH",
+            "GI",
+            "GL",
+            "GM",
+            "GN",
+            "GP",
+            "GQ",
+            "GR",
+            "GS",
+            "GT",
+            "GU",
+            "GW",
+            "GY",
+            "HK",
+            "HM",
+            "HN",
+            "HR",
+            "HT",
+            "HU",
+            "ID",
+            "IE",
+            "IL",
+            "IM",
+            "IN",
+            "IQ",
+            "IR",
+            "IS",
+            "IT",
+            "JE",
+            "JM",
+            "JO",
+            "JP",
+            "KE",
+            "KG",
+            "KH",
+            "KI",
+            "KM",
+            "KN",
+            "KR",
+            "KW",
+            "KY",
+            "KZ",
+            "LA",
+            "LB",
+            "LC",
+            "LI",
+            "LK",
+            "LR",
+            "LS",
+            "LT",
+            "LU",
+            "LV",
+            "LY",
+            "MA",
+            "MC",
+            "MD",
+            "ME",
+            "MF",
+            "MG",
+            "MH",
+            "MK",
+            "ML",
+            "MM",
+            "MN",
+            "MO",
+            "MP",
+            "MQ",
+            "MR",
+            "MS",
+            "MT",
+            "MU",
+            "MV",
+            "MW",
+            "MX",
+            "MY",
+            "MZ",
+            "NA",
+            "NC",
+            "NE",
+            "NF",
+            "NG",
+            "NI",
+            "NL",
+            "NO",
+            "NP",
+            "NR",
+            "NU",
+            "NZ",
+            "OM",
+            "PA",
+            "PE",
+            "PF",
+            "PG",
+            "PH",
+            "PK",
+            "PL",
+            "PM",
+            "PN",
+            "PR",
+            "PS",
+            "PT",
+            "PW",
+            "PY",
+            "QA",
+            "RE",
+            "RO",
+            "RS",
+            "RW",
+            "SA",
+            "SB",
+            "SC",
+            "SD",
+            "SE",
+            "SG",
+            "SH",
+            "SI",
+            "SJ",
+            "SK",
+            "SL",
+            "SM",
+            "SN",
+            "SO",
+            "SR",
+            "ST",
+            "SV",
+            "SX",
+            "SY",
+            "SZ",
+            "TC",
+            "TD",
+            "TF",
+            "TG",
+            "TH",
+            "TJ",
+            "TK",
+            "TL",
+            "TM",
+            "TN",
+            "TO",
+            "TR",
+            "TT",
+            "TV",
+            "TW",
+            "TZ",
+            "UA",
+            "UG",
+            "UM",
+            "US",
+            "UY",
+            "UZ",
+            "VA",
+            "VC",
+            "VE",
+            "VG",
+            "VI",
+            "VN",
+            "VU",
+            "WF",
+            "WS",
+            "YE",
+            "YT",
+            "ZA",
+            "ZM",
+            "ZW"
+          ]
+        },
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "2263550",
+        "likeCount": "41391",
+        "favoriteCount": "0",
+        "commentCount": "4164"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "U2KJF8BB5N4OCeC0J7CTUd_P85E",
+      "id": "pVjO1YuclF8",
+      "snippet": {
+        "publishedAt": "2026-12-15T20:00:12Z",
+        "channelId": "UCcHyBwiNM2s23kwuIWvgeYw",
+        "title": "¿Cuál es el DOCTOR DOOM más DÉBIL? (Avengers Doomsday) 💀",
+        "description": "¿Cuál es el DOCTOR DOOM más DÉBIL? (Avengers Doomsday) 💀\n¿Todos los Doctor Doom son igual de poderosos? Desde conquistar una isla en Fortnite hasta detener el mismísimo Stormbreaker con dos dedos en Avengers Doomsday, Victor Von Doom ha tenido versiones bastante diferentes a lo largo de los años. En este short analizo y comparo varias versiones de Doctor Doom: el conquistador de Fortnite que absorbió el poder de la Caja de Pandora, la nueva versión de Avengers: Doomsday, el Doom de Fantastic Four de 2015, el de 2005 y hasta el de la película de 1994 que nunca llegó a estrenarse oficialmente. Algunas versiones son auténticas amenazas capaces de destruir mundos, mientras que otras terminaron derrotadas de las formas más absurdas posibles. Y, por supuesto, ninguna está preparada para el verdadero poder de Coco Vom Doom. ¿Cuál de estas versiones te parece la más débil? ¿Y cuál es tu Doctor Doom favorito?\n\n⚠️ Aviso de Copyright / Fair Use: Este contenido se realiza con fines de crítica, análisis, comentario y entretenimiento. Los personajes, imágenes y materiales pertenecen a sus respectivos propietarios, Marvel, Disney y Epic Games. Su utilización busca aportar contexto, humor y análisis, sin reclamar propiedad sobre las obras originales.\n#doctordoom  #marvel  #avengersdoomsday  #fortnite  #fantasticfour  #mcu  #marvelshorts  \n#robertdowneyjr",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/pVjO1YuclF8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/pVjO1YuclF8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/pVjO1YuclF8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/pVjO1YuclF8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/pVjO1YuclF8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Drowy",
+        "tags": [
+          "Doctor Doom",
+          "Dr Doom",
+          "versiones de Doctor Doom",
+          "Doctor Doom más débil",
+          "Doctor Doom más poderoso",
+          "ranking Doctor Doom",
+          "Doctor Doom Fortnite",
+          "Absolute Doom",
+          "Avengers Doomsday",
+          "Doctor Doom Stormbreaker",
+          "Thor vs Doctor Doom",
+          "Doctor Doom 2015",
+          "Fantastic Four 2005",
+          "Fantastic Four 1994",
+          "película Fantastic Four 1994",
+          "La Mole",
+          "The Thing",
+          "Marvel",
+          "Marvel Comics",
+          "Marvel Studios",
+          "villanos Marvel",
+          "personajes Marvel",
+          "curiosidades Marvel",
+          "Marvel Shorts"
+        ],
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "es",
+        "localized": {
+          "title": "¿Cuál es el DOCTOR DOOM más DÉBIL? (Avengers Doomsday) 💀",
+          "description": "¿Cuál es el DOCTOR DOOM más DÉBIL? (Avengers Doomsday) 💀\n¿Todos los Doctor Doom son igual de poderosos? Desde conquistar una isla en Fortnite hasta detener el mismísimo Stormbreaker con dos dedos en Avengers Doomsday, Victor Von Doom ha tenido versiones bastante diferentes a lo largo de los años. En este short analizo y comparo varias versiones de Doctor Doom: el conquistador de Fortnite que absorbió el poder de la Caja de Pandora, la nueva versión de Avengers: Doomsday, el Doom de Fantastic Four de 2015, el de 2005 y hasta el de la película de 1994 que nunca llegó a estrenarse oficialmente. Algunas versiones son auténticas amenazas capaces de destruir mundos, mientras que otras terminaron derrotadas de las formas más absurdas posibles. Y, por supuesto, ninguna está preparada para el verdadero poder de Coco Vom Doom. ¿Cuál de estas versiones te parece la más débil? ¿Y cuál es tu Doctor Doom favorito?\n\n⚠️ Aviso de Copyright / Fair Use: Este contenido se realiza con fines de crítica, análisis, comentario y entretenimiento. Los personajes, imágenes y materiales pertenecen a sus respectivos propietarios, Marvel, Disney y Epic Games. Su utilización busca aportar contexto, humor y análisis, sin reclamar propiedad sobre las obras originales.\n#doctordoom  #marvel  #avengersdoomsday  #fortnite  #fantasticfour  #mcu  #marvelshorts  \n#robertdowneyjr"
+        },
+        "defaultAudioLanguage": "es"
+      },
+      "contentDetails": {
+        "duration": "PT1M13S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1666321",
+        "likeCount": "53046",
+        "favoriteCount": "0",
+        "commentCount": "188"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "X_nqkxL5eRGBNhDp8owR6W3O3e8",
+      "id": "yaKOSk7-oIA",
+      "snippet": {
+        "publishedAt": "2026-12-17T00:53:04Z",
+        "channelId": "UCIihexFQucy1Sm7V7yvL_mA",
+        "title": "Avengers Doomsday Review | Yogi Bolta Hai",
+        "description": "Avengers Doomsday Review by Yogi Bolta Hai\nAvengers Doomsday Review\nAvengers Doomsday Movie Review\nAvengers Doomsday Review in Hindi\nAvengers Doomsday Spoiler Free Review\nRobert Downey Jr as Doctor Doom\nAvengers Doomsday Hindi 3D Review\nAvengers Doomsday First Day First Show\nAvengers Doomsday Movie\nAvengers Doomsday\nAvengers 5 Review\nMarvel New Movie\nYogi Bolta Hai  \n\n#AvengersDoomsday #AvengersDoomsdayReview #DoomsdayReview #AvengersDoomsdayMovieReview #AvengersDoomsdayHindiReview #Avengers #Doomsday #DoctorDoom #RobertDowneyJr #RDJ #ChrisHemsworth #Thor #CaptainAmerica #Loki #XMen #FantasticFour #Marvel #MarvelStudios #MCU #RussoBrothers #SpoilerFreeReview #YogiBoltaHai\n\nAvengers Doomsday, Avengers Doomsday Review, Avengers Doomsday Movie Review, Avengers Doomsday Review in Hindi, Avengers Doomsday Hindi Review, Avengers Doomsday Spoiler Free Review, Doomsday Review, Avengers 5, Avengers 5 Review, Avengers Doomsday Hindi Dubbed, Avengers Doomsday Reaction, Doctor Doom, Robert Downey Jr, RDJ, Thor, Loki, Captain America, X Men, Fantastic Four, Marvel Studios, MCU, Russo Brothers, Avengers Secret Wars, Marvel Movie, Movie Review, Yogi Bolta Hai\n\nFollow Yogi on \nInstagram - https://www.instagram.com/yogirokde \nWhatsApp - https://whatsapp.com/channel/0029Va96lzCEquiOrsmlXX2y  \nTweeter - https://twitter.com/yogirokde\n\nCreated with Max Studios: maxstudios.help@gmail.com\n\nNote: - All Images, Pictures, Music used in the video belongs to the respected owners.\n\nDisclaimer: - This channel DOES NOT promote or encourage any illegal activities. All content provided by this channel is meant for EDUCATIONAL and INFORMATIONAL PURPOSE only. \n\nCopyright Disclaimer: - Under section 107 of the copyright Act 1976, allowance is made for FAIR USE for purpose such as criticism, comment, news reporting, teaching, scholarship and research. Fair use is a use permitted by copyright statues that might otherwise be infringing. Non- Profit, educational or personal use tips the balance in favor of FAIR USE.\n\nChannel Disclaimer – Yogi Bolta Hai is the FILM REVIEW channel dedicated to Review Films, Web Series, Songs, and Trailers. Yogi Bolta Hai channel sometimes use Film Clips, TV series Clips, Web Series Clips, Animation Series Clips to explain about the Film, Web Series, Trailers and Songs, but all under section 107 of the copyright Act 1976, allowance is made for FAIR USE for purpose such as criticism, comment, news reporting, teaching, scholarship and research.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/yaKOSk7-oIA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/yaKOSk7-oIA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/yaKOSk7-oIA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/yaKOSk7-oIA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/yaKOSk7-oIA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/yaKOSk7-oIA/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "YOGI BOLTA HAI",
+        "tags": [
+          "Avengers Doomsday",
+          "Avengers Doomsday Review",
+          "Avengers Doomsday Movie Review",
+          "Avengers Doomsday Review in Hindi",
+          "Avengers Doomsday Hindi Review",
+          "Avengers Doomsday Spoiler Free Review",
+          "Doomsday Review",
+          "Avengers 5",
+          "Avengers 5 Review",
+          "Avengers Doomsday Hindi Dubbed",
+          "Avengers Doomsday Reaction",
+          "Doctor Doom",
+          "Robert Downey Jr",
+          "RDJ",
+          "Thor",
+          "Loki",
+          "Captain America",
+          "X Men",
+          "Fantastic Four",
+          "Marvel Studios",
+          "MCU",
+          "Russo Brothers",
+          "Avengers Secret Wars",
+          "Marvel Movie",
+          "Movie Review",
+          "Yogi Bolta Hai"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Avengers Doomsday Review | Yogi Bolta Hai",
+          "description": "Avengers Doomsday Review by Yogi Bolta Hai\nAvengers Doomsday Review\nAvengers Doomsday Movie Review\nAvengers Doomsday Review in Hindi\nAvengers Doomsday Spoiler Free Review\nRobert Downey Jr as Doctor Doom\nAvengers Doomsday Hindi 3D Review\nAvengers Doomsday First Day First Show\nAvengers Doomsday Movie\nAvengers Doomsday\nAvengers 5 Review\nMarvel New Movie\nYogi Bolta Hai  \n\n#AvengersDoomsday #AvengersDoomsdayReview #DoomsdayReview #AvengersDoomsdayMovieReview #AvengersDoomsdayHindiReview #Avengers #Doomsday #DoctorDoom #RobertDowneyJr #RDJ #ChrisHemsworth #Thor #CaptainAmerica #Loki #XMen #FantasticFour #Marvel #MarvelStudios #MCU #RussoBrothers #SpoilerFreeReview #YogiBoltaHai\n\nAvengers Doomsday, Avengers Doomsday Review, Avengers Doomsday Movie Review, Avengers Doomsday Review in Hindi, Avengers Doomsday Hindi Review, Avengers Doomsday Spoiler Free Review, Doomsday Review, Avengers 5, Avengers 5 Review, Avengers Doomsday Hindi Dubbed, Avengers Doomsday Reaction, Doctor Doom, Robert Downey Jr, RDJ, Thor, Loki, Captain America, X Men, Fantastic Four, Marvel Studios, MCU, Russo Brothers, Avengers Secret Wars, Marvel Movie, Movie Review, Yogi Bolta Hai\n\nFollow Yogi on \nInstagram - https://www.instagram.com/yogirokde \nWhatsApp - https://whatsapp.com/channel/0029Va96lzCEquiOrsmlXX2y  \nTweeter - https://twitter.com/yogirokde\n\nCreated with Max Studios: maxstudios.help@gmail.com\n\nNote: - All Images, Pictures, Music used in the video belongs to the respected owners.\n\nDisclaimer: - This channel DOES NOT promote or encourage any illegal activities. All content provided by this channel is meant for EDUCATIONAL and INFORMATIONAL PURPOSE only. \n\nCopyright Disclaimer: - Under section 107 of the copyright Act 1976, allowance is made for FAIR USE for purpose such as criticism, comment, news reporting, teaching, scholarship and research. Fair use is a use permitted by copyright statues that might otherwise be infringing. Non- Profit, educational or personal use tips the balance in favor of FAIR USE.\n\nChannel Disclaimer – Yogi Bolta Hai is the FILM REVIEW channel dedicated to Review Films, Web Series, Songs, and Trailers. Yogi Bolta Hai channel sometimes use Film Clips, TV series Clips, Web Series Clips, Animation Series Clips to explain about the Film, Web Series, Trailers and Songs, but all under section 107 of the copyright Act 1976, allowance is made for FAIR USE for purpose such as criticism, comment, news reporting, teaching, scholarship and research."
+        },
+        "defaultAudioLanguage": "hi"
+      },
+      "contentDetails": {
+        "duration": "PT5M4S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1720702",
+        "likeCount": "37580",
+        "favoriteCount": "0",
+        "commentCount": "2006"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "hZQiCLWpmF1yZrwoAb_f-NLmEsM",
+      "id": "k0BEFhqjs1A",
+      "snippet": {
+        "publishedAt": "2026-12-14T00:00:31Z",
+        "channelId": "UCRg5lVeCcfBoNZ37FiaSL4A",
+        "title": "Are you Satiated...Mutant? - Magneto vs Dr. Doom...!💀🔥| Avengers Doomsday",
+        "description": "🎬 Edit Title : Are you Satiated...Mutant? - Magneto vs Dr. Doom...!💀🔥\n🎬 Movie Name : Avengers Doomsday\n🎧 Music Name : MONTAGEM GLORIA - Slowed\n🖥️ Editing Software : After Effects 2025\n\nCopyright ©\nAll videos, music, images, and graphics used in this video are the property of their respective copyright owners. This channel does not claim any ownership over them. The content is used only for educational, commentary, review, and transformative purposes.\n•\nCopyright Disclaimer under Section 107 of the Copyright Act 1976 allows fair use for purposes such as criticism, comment, news reporting, teaching, scholarship, and research. Fair use is a use permitted by copyright law that might otherwise be infringing.\n\nHashtag...!\n#shorts #marvel #avengersdoomsday #avengers #marvelstudios #xmen #shangchi #4k #edit #viralvideo #shortvideo #viral #action  #fighting #trending #trend #captainamerica #thorvsdrdoom #doctordoom #victorvondoom #steverogers #thoredit #fantasticfour #thor #drdoom #chrishemsworth #robertdowneyjr #gambit #yelenabelova #cyclops #magneto #sentry",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/k0BEFhqjs1A/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/k0BEFhqjs1A/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/k0BEFhqjs1A/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/k0BEFhqjs1A/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/k0BEFhqjs1A/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Mostly-Editz",
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "Are you Satiated...Mutant? - Magneto vs Dr. Doom...!💀🔥| Avengers Doomsday",
+          "description": "🎬 Edit Title : Are you Satiated...Mutant? - Magneto vs Dr. Doom...!💀🔥\n🎬 Movie Name : Avengers Doomsday\n🎧 Music Name : MONTAGEM GLORIA - Slowed\n🖥️ Editing Software : After Effects 2025\n\nCopyright ©\nAll videos, music, images, and graphics used in this video are the property of their respective copyright owners. This channel does not claim any ownership over them. The content is used only for educational, commentary, review, and transformative purposes.\n•\nCopyright Disclaimer under Section 107 of the Copyright Act 1976 allows fair use for purposes such as criticism, comment, news reporting, teaching, scholarship, and research. Fair use is a use permitted by copyright law that might otherwise be infringing.\n\nHashtag...!\n#shorts #marvel #avengersdoomsday #avengers #marvelstudios #xmen #shangchi #4k #edit #viralvideo #shortvideo #viral #action  #fighting #trending #trend #captainamerica #thorvsdrdoom #doctordoom #victorvondoom #steverogers #thoredit #fantasticfour #thor #drdoom #chrishemsworth #robertdowneyjr #gambit #yelenabelova #cyclops #magneto #sentry"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT25S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1920591",
+        "favoriteCount": "0",
+        "commentCount": "580"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "CBg4933twuWMz9KaeVDm6-xsPNc",
+      "id": "FXaHSwG4dKk",
+      "snippet": {
+        "publishedAt": "2026-12-13T21:09:02Z",
+        "channelId": "UCiNiGgpU4DUvLY1WheQsrEw",
+        "title": "Avengers Doomsday ♥️ #avengers #doomsday",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/FXaHSwG4dKk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/FXaHSwG4dKk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/FXaHSwG4dKk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/FXaHSwG4dKk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/FXaHSwG4dKk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "العوالم الخفية",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "ar",
+        "localized": {
+          "title": "Avengers Doomsday ♥️ #avengers #doomsday",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "duration": "PT2M21S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1745012",
+        "likeCount": "43824",
+        "favoriteCount": "0",
+        "commentCount": "760"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "1OeG8Q6vCS9GomOB5F014D14V-k",
+      "id": "VyZrHM94qTw",
+      "snippet": {
+        "publishedAt": "2026-12-13T19:40:21Z",
+        "channelId": "UCwH7RVVK8HRrOc3GdPIRlEA",
+        "title": "Don't Leave Your Seat in Avengers: Doomsday",
+        "description": "The Russo Brothers just warned fans never to leave their seats during Avengers: Doomsday because Marvel hid multiple surprise scenes throughout the rolling credits, not just at the very end. Share this with anyone you are watching Doomsday with ahead of tomorrow's world premiere and this week's theatrical release.\n#AvengersDoomsday #DoctorDoom #Marvel",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/VyZrHM94qTw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/VyZrHM94qTw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/VyZrHM94qTw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/VyZrHM94qTw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/VyZrHM94qTw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Fame Files",
+        "tags": [
+          "avengers doomsday",
+          "avengers doomsday credits scenes",
+          "russo brothers avengers doomsday",
+          "avengers doomsday credits scene\navengers doomsday world premiere",
+          "avengers doomsday world premiere",
+          "avengers dooms day",
+          "avengers doomsday spoilers",
+          "dr doom"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Don't Leave Your Seat in Avengers: Doomsday",
+          "description": "The Russo Brothers just warned fans never to leave their seats during Avengers: Doomsday because Marvel hid multiple surprise scenes throughout the rolling credits, not just at the very end. Share this with anyone you are watching Doomsday with ahead of tomorrow's world premiere and this week's theatrical release.\n#AvengersDoomsday #DoctorDoom #Marvel"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT35S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1578126",
+        "likeCount": "46944",
+        "favoriteCount": "0",
+        "commentCount": "278"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "7-yf5mGEU-MS-rlQujNMt8QDCCU",
+      "id": "ckBP_Wx-R-4",
+      "snippet": {
+        "publishedAt": "2026-12-16T07:00:16Z",
+        "channelId": "UCa6vGFO9ty8v5KZJXQxdhaw",
+        "title": "Robert Downey Jr. on Avengers: Doomsday Premiere, Dr. Doom’s Accent & Message for Timothée Chalamet",
+        "description": "Robert makes an epic entrance, and talks about getting his star on the Hollywood Walk of Fame, his son Indio having a movie coming out, the Avengers: Doomsday premiere at the Intuit Dome, the shock announcement at Comic-Con that he would be playing Doctor Doom, meeting a man from Latvia who inspired the accent for the character, and with Dune and Doomsday coming out on the same day he sends a message to Timothée Chalamet.\n\nSUBSCRIBE to get the latest #Kimmel: http://bit.ly/JKLSubscribe\n \nFollow Jimmy Kimmel on Instagram: https://bit.ly/KimmelInstagram \nFollow Jimmy Kimmel Live on Instagram: http://bit.ly/JKLInstagram\nFollow Jimmy Kimmel Live on TikTok: https://bit.ly/JKLTikTok \nLike Jimmy Kimmel on Facebook: http://bit.ly/KimmelFB  \nLike Jimmy Kimmel Live on Facebook: http://bit.ly/JKLFacebook  \nVisit the Jimmy Kimmel Live Website : http://bit.ly/JKLWebsite \n \nAbout Jimmy Kimmel Live: \n \nJimmy Kimmel serves as host and executive producer of Emmy® nominated “Jimmy Kimmel Live,” ABC’s late-night talk show. “Jimmy Kimmel Live” is well known for its viral video successes, with over 18 billion views and more than 22 million subscribers on the show’s YouTube channel. Some of Kimmel’s most popular comedy bits include Celebrities Read Mean Tweets, Lie Witness News, Halloween Candy YouTube Challenge, Jimmy and Cousin Sal pranking Aunt Chippy and music stars like Rihanna and Dua Lipa surprising Jimmy in the middle of the night.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ckBP_Wx-R-4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ckBP_Wx-R-4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ckBP_Wx-R-4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ckBP_Wx-R-4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ckBP_Wx-R-4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Jimmy Kimmel Live",
+        "tags": [
+          "jimmy",
+          "jimmy kimmel",
+          "jimmy kimmel live",
+          "late night",
+          "talk show",
+          "funny",
+          "comedic",
+          "comedy",
+          "clip",
+          "comedian",
+          "mean tweets"
+        ],
+        "categoryId": "23",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Robert Downey Jr. on Avengers: Doomsday Premiere, Dr. Doom’s Accent & Message for Timothée Chalamet",
+          "description": "Robert makes an epic entrance, and talks about getting his star on the Hollywood Walk of Fame, his son Indio having a movie coming out, the Avengers: Doomsday premiere at the Intuit Dome, the shock announcement at Comic-Con that he would be playing Doctor Doom, meeting a man from Latvia who inspired the accent for the character, and with Dune and Doomsday coming out on the same day he sends a message to Timothée Chalamet.\n\nSUBSCRIBE to get the latest #Kimmel: http://bit.ly/JKLSubscribe\n \nFollow Jimmy Kimmel on Instagram: https://bit.ly/KimmelInstagram \nFollow Jimmy Kimmel Live on Instagram: http://bit.ly/JKLInstagram\nFollow Jimmy Kimmel Live on TikTok: https://bit.ly/JKLTikTok \nLike Jimmy Kimmel on Facebook: http://bit.ly/KimmelFB  \nLike Jimmy Kimmel Live on Facebook: http://bit.ly/JKLFacebook  \nVisit the Jimmy Kimmel Live Website : http://bit.ly/JKLWebsite \n \nAbout Jimmy Kimmel Live: \n \nJimmy Kimmel serves as host and executive producer of Emmy® nominated “Jimmy Kimmel Live,” ABC’s late-night talk show. “Jimmy Kimmel Live” is well known for its viral video successes, with over 18 billion views and more than 22 million subscribers on the show’s YouTube channel. Some of Kimmel’s most popular comedy bits include Celebrities Read Mean Tweets, Lie Witness News, Halloween Candy YouTube Challenge, Jimmy and Cousin Sal pranking Aunt Chippy and music stars like Rihanna and Dua Lipa surprising Jimmy in the middle of the night."
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT14M54S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "2348475",
+        "likeCount": "29350",
+        "favoriteCount": "0",
+        "commentCount": "1257"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "pvTPYCpXJ8sZUfPkEmFzi7s5CHI",
+      "id": "M15vMleAfDM",
+      "snippet": {
+        "publishedAt": "2026-12-15T10:19:47Z",
+        "channelId": "UCKiuMPQnwUMTFkQR6t-SGtQ",
+        "title": "Everything You Missed Before Avengers Doomsday (90 Sec Recap)",
+        "description": "The entire MCU post-Endgame. Every movie. Every show. Every major moment. All in 90 seconds.\n\nThis is your full catch-up before Avengers: Doomsday (December 17).\n\nWhat's Covered\n\nEvery Phase 4, Phase 5, and Phase 6 project. The complete Multiverse Saga so far.\n\nPhase 4\n\nWandaVision. The Falcon and the Winter Soldier. Loki. Black Widow. What If...? Shang-Chi and the Legend of the Ten Rings. Eternals. Hawkeye. Spider-Man No Way Home. Moon Knight. Doctor Strange in the Multiverse of Madness. Ms. Marvel. Thor Love and Thunder. She-Hulk. Werewolf By Night. Black Panther Wakanda Forever. Guardians of the Galaxy Holiday Special.\n\nPhase 5\n\nAnt-Man and the Wasp Quantumania. Guardians of the Galaxy Vol 3. Secret Invasion. Loki Season 2. The Marvels. Echo. Deadpool & Wolverine. Agatha All Along. Captain America Brave New World. Daredevil Born Again. Thunderbolts. Ironheart. Eyes of Wakanda.\n\nPhase 6\n\nFantastic Four First Steps. Wonder Man. VisionQuest. Spider-Man Brand New Day. Avengers: Doomsday.\n\nWhy This Matters\n\nDoomsday is the biggest Marvel movie since Endgame. It's the culmination of 6 years, 30+ projects, and the entire Multiverse Saga. If you haven't kept up, this is the fastest way in.\n\nThe Countdown\n\n2 days to Avengers: Doomsday (December 17 in India, December 18 global).\n\nDoctor Doom's debut. 6 teams on screen. Multiverse incursion. Robert Downey Jr. back in Marvel. This is the one.\n\nComment the project you forgot existed. Subscribe for daily Doomsday coverage until release.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/M15vMleAfDM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/M15vMleAfDM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/M15vMleAfDM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/M15vMleAfDM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/M15vMleAfDM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "adityaPNG",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Everything You Missed Before Avengers Doomsday (90 Sec Recap)",
+          "description": "The entire MCU post-Endgame. Every movie. Every show. Every major moment. All in 90 seconds.\n\nThis is your full catch-up before Avengers: Doomsday (December 17).\n\nWhat's Covered\n\nEvery Phase 4, Phase 5, and Phase 6 project. The complete Multiverse Saga so far.\n\nPhase 4\n\nWandaVision. The Falcon and the Winter Soldier. Loki. Black Widow. What If...? Shang-Chi and the Legend of the Ten Rings. Eternals. Hawkeye. Spider-Man No Way Home. Moon Knight. Doctor Strange in the Multiverse of Madness. Ms. Marvel. Thor Love and Thunder. She-Hulk. Werewolf By Night. Black Panther Wakanda Forever. Guardians of the Galaxy Holiday Special.\n\nPhase 5\n\nAnt-Man and the Wasp Quantumania. Guardians of the Galaxy Vol 3. Secret Invasion. Loki Season 2. The Marvels. Echo. Deadpool & Wolverine. Agatha All Along. Captain America Brave New World. Daredevil Born Again. Thunderbolts. Ironheart. Eyes of Wakanda.\n\nPhase 6\n\nFantastic Four First Steps. Wonder Man. VisionQuest. Spider-Man Brand New Day. Avengers: Doomsday.\n\nWhy This Matters\n\nDoomsday is the biggest Marvel movie since Endgame. It's the culmination of 6 years, 30+ projects, and the entire Multiverse Saga. If you haven't kept up, this is the fastest way in.\n\nThe Countdown\n\n2 days to Avengers: Doomsday (December 17 in India, December 18 global).\n\nDoctor Doom's debut. 6 teams on screen. Multiverse incursion. Robert Downey Jr. back in Marvel. This is the one.\n\nComment the project you forgot existed. Subscribe for daily Doomsday coverage until release."
+        },
+        "defaultAudioLanguage": "hi"
+      },
+      "contentDetails": {
+        "duration": "PT2M6S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1518877",
+        "likeCount": "66879",
+        "favoriteCount": "0",
+        "commentCount": "373"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "EriZntxx7iFT-Lb8HGVpu-hgifQ",
+      "id": "LM-nqc6x2AQ",
+      "snippet": {
+        "publishedAt": "2026-12-13T13:00:22Z",
+        "channelId": "UCTvjf-5m6l4hQUggqZ_We1w",
+        "title": "Loki getting ready to fight Dr Doom in avengers Doomsday",
+        "description": "#loki #lokiseries #lokiedit #lokiwebseries #lokideath #lokilaufeyson #lokilaufeysonedit\n#thor #thorloveandthunder #thorragnarok #droom #droomedit #doctordoom #doctordoomedit #marvel #marvelrivals #marvelstudios #marvelcomics\n#marveluniverse #mcu #mcushorts #mcuedit #mcutimeline #avengers #avengersendgame #avengersdoomsday #rdj #robertdowneyjr #ironman #movie #movies",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/LM-nqc6x2AQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/LM-nqc6x2AQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/LM-nqc6x2AQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/LM-nqc6x2AQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/LM-nqc6x2AQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Beltagi",
+        "categoryId": "23",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Loki getting ready to fight Dr Doom in avengers Doomsday",
+          "description": "#loki #lokiseries #lokiedit #lokiwebseries #lokideath #lokilaufeyson #lokilaufeysonedit\n#thor #thorloveandthunder #thorragnarok #droom #droomedit #doctordoom #doctordoomedit #marvel #marvelrivals #marvelstudios #marvelcomics\n#marveluniverse #mcu #mcushorts #mcuedit #mcutimeline #avengers #avengersendgame #avengersdoomsday #rdj #robertdowneyjr #ironman #movie #movies"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT13S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1808474",
+        "likeCount": "37942",
+        "favoriteCount": "0",
+        "commentCount": "1576"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "5GhVAHEdV4LWdnYNXKwg6vyKd4M",
+      "id": "g_hUj7YSwjA",
+      "snippet": {
+        "publishedAt": "2026-12-12T15:00:26Z",
+        "channelId": "UCrGDhgrJH1G9CVHY1krv5lQ",
+        "title": "I Built Avenger's Doomsday Weapons",
+        "description": "Shoutout to .store Domains for celebrating crazy creators! https://go.store/crazycelebrated\n\nDownload the first 4 chapters of the Socksus Comic book FREE!  https://jakecarlini.store\n\nMerch: https://jakecarlini.store\n\nFollow me on Instagram: https://www.instagram.com/jakecarlini/\n\nMUSIC: https://www.youtube.com/channel/UCjhzSeYzkNQE6SA6YE-ZW4g\n\nThat's All I Got!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/g_hUj7YSwjA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/g_hUj7YSwjA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/g_hUj7YSwjA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/g_hUj7YSwjA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/g_hUj7YSwjA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/g_hUj7YSwjA/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Jake Carlini",
+        "tags": [
+          "Jake Carlini",
+          "Socksus",
+          "Purple Dude",
+          "The Cosmic Roommates",
+          "Boxing Glove Guy"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "I Built Avenger's Doomsday Weapons",
+          "description": "Shoutout to .store Domains for celebrating crazy creators! https://go.store/crazycelebrated\n\nDownload the first 4 chapters of the Socksus Comic book FREE!  https://jakecarlini.store\n\nMerch: https://jakecarlini.store\n\nFollow me on Instagram: https://www.instagram.com/jakecarlini/\n\nMUSIC: https://www.youtube.com/channel/UCjhzSeYzkNQE6SA6YE-ZW4g\n\nThat's All I Got!"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT20M26S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1383074",
+        "likeCount": "11948",
+        "favoriteCount": "0",
+        "commentCount": "881"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "em4b6Gi15889DbRSEYM--VqYqUs",
+      "id": "xytt3aosGGI",
+      "snippet": {
+        "publishedAt": "2026-12-17T03:29:41Z",
+        "channelId": "UCWkHlUiYLeRSIMP8yM7rxxg",
+        "title": "Avengers Doomsday Movie Review (Spoiler Free)",
+        "description": "My spoiler-free review of Avengers: Doomsday is here! With the Russo Brothers and Robert Downey Jr. as Doctor Doom, I cover pacing, action, and whether it's worth seeing in theaters.\n\n\nDownload Moctale - Now on iOS & Android\niOS : https://apps.apple.com/in/app/moctale/id6782066491\nAndroid : https://play.google.com/store/apps/details?id=moctale.android.app\n\nInstagram : https://www.instagram.com/pjexplained/\nFacebook : https://www.facebook.com/pjexplained/\nthePJ : https://www.youtube.com/@thepjoffical\n\nTwitter : https://twitter.com/pjexplained/\nWhatsApp : https://shorturl.at/vQxpU\nThreads: https://www.threads.com/@pjexplained \nSnapChat : https://www.snapchat.com/add/pjexplained\n\nMy Glasses/Frames I Wear : https://link.amazon/B01bGglwD\nIEM Earphones I Use : https://link.amazon/B07D2Ov5Y\nRecently Bought T-Shirt : https://link.amazon/B0abVgOG7\nMy Recent ISRO T-Shirt : https://link.amazon/B03ZBqFlI\nDoctor Doom T-Shirt : https://link.amazon/B0eDbxKmA\n\nThe Teleprompter I Use After Script 🗿 : https://link.amazon/B09o3hBWL\nRode Microphone I Use : https://link.amazon/B06a839Ma\nWireless MIC I Use, When I Travel : https://link.amazon/B006jzqTR\nStudio Speakers I Use : https://link.amazon/B05n1PhF6\nMy MacBook Pro M5 Pro (Mehnga Kar-Diya😭) : https://link.amazon/B02Ggkqa7\n\nGTA 6 Digital : https://link.amazon/B0iMKQLUR\nBlack Myth : https://link.amazon/B01L5AIb1\nBought This Just for Thrill : https://link.amazon/B09YXz1fc\n\nThe Best Short Book I’ve Ever Read : https://link.amazon/B013XvQ5G\nMCU Official Timeline : https://link.amazon/B0b2NPAfK\nAvengers Secret Wars : https://link.amazon/B07Bijb0g\nBooks of Doom : https://link.amazon/B00L7sqAh\nSuperman Man of Tomorrow : https://link.amazon/B01S7EHDP\n\nThe Best Short Book I’ve Ever Read : https://link.amazon/B013XvQ5G\nMCU Official Timeline : https://link.amazon/B0b2NPAfK\nAvengers Secret Wars : https://link.amazon/B07Bijb0g\nBooks of Doom : https://link.amazon/B00L7sqAh\nSuperman Man of Tomorrow : https://link.amazon/B01S7EHDP\n\nThe PJ Explained is a web channel intended to promote cinema through films review, interviews, discussions, video essays and analytical compilations. It is intended primarily for the purpose of encouraging informed discussions, criticism and review of cinema and towards such purpose the programs use short extracts of cinematograph films, sounds recording and photographic works. These clips and extracts are of a minimal nature and the use is not intended to interfere in any manner with their commercial exploitation of the compete work by the owners of the copyright. The use of works are in compliance with the fair dealing exception provided under Sec. 52 of the Copyright Act, and we asset our use of the works under the exception provided for criticism and review.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/xytt3aosGGI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/xytt3aosGGI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/xytt3aosGGI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/xytt3aosGGI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/xytt3aosGGI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "qhd": {
+            "url": "https://i.ytimg.com/vi/xytt3aosGGI/qhddefault.jpg",
+            "width": 2560,
+            "height": 1440
+          }
+        },
+        "channelTitle": "PJ Explained",
+        "categoryId": "1",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "hi",
+        "localized": {
+          "title": "Avengers Doomsday Movie Review (Spoiler Free)",
+          "description": "My spoiler-free review of Avengers: Doomsday is here! With the Russo Brothers and Robert Downey Jr. as Doctor Doom, I cover pacing, action, and whether it's worth seeing in theaters.\n\n\nDownload Moctale - Now on iOS & Android\niOS : https://apps.apple.com/in/app/moctale/id6782066491\nAndroid : https://play.google.com/store/apps/details?id=moctale.android.app\n\nInstagram : https://www.instagram.com/pjexplained/\nFacebook : https://www.facebook.com/pjexplained/\nthePJ : https://www.youtube.com/@thepjoffical\n\nTwitter : https://twitter.com/pjexplained/\nWhatsApp : https://shorturl.at/vQxpU\nThreads: https://www.threads.com/@pjexplained \nSnapChat : https://www.snapchat.com/add/pjexplained\n\nMy Glasses/Frames I Wear : https://link.amazon/B01bGglwD\nIEM Earphones I Use : https://link.amazon/B07D2Ov5Y\nRecently Bought T-Shirt : https://link.amazon/B0abVgOG7\nMy Recent ISRO T-Shirt : https://link.amazon/B03ZBqFlI\nDoctor Doom T-Shirt : https://link.amazon/B0eDbxKmA\n\nThe Teleprompter I Use After Script 🗿 : https://link.amazon/B09o3hBWL\nRode Microphone I Use : https://link.amazon/B06a839Ma\nWireless MIC I Use, When I Travel : https://link.amazon/B006jzqTR\nStudio Speakers I Use : https://link.amazon/B05n1PhF6\nMy MacBook Pro M5 Pro (Mehnga Kar-Diya😭) : https://link.amazon/B02Ggkqa7\n\nGTA 6 Digital : https://link.amazon/B0iMKQLUR\nBlack Myth : https://link.amazon/B01L5AIb1\nBought This Just for Thrill : https://link.amazon/B09YXz1fc\n\nThe Best Short Book I’ve Ever Read : https://link.amazon/B013XvQ5G\nMCU Official Timeline : https://link.amazon/B0b2NPAfK\nAvengers Secret Wars : https://link.amazon/B07Bijb0g\nBooks of Doom : https://link.amazon/B00L7sqAh\nSuperman Man of Tomorrow : https://link.amazon/B01S7EHDP\n\nThe Best Short Book I’ve Ever Read : https://link.amazon/B013XvQ5G\nMCU Official Timeline : https://link.amazon/B0b2NPAfK\nAvengers Secret Wars : https://link.amazon/B07Bijb0g\nBooks of Doom : https://link.amazon/B00L7sqAh\nSuperman Man of Tomorrow : https://link.amazon/B01S7EHDP\n\nThe PJ Explained is a web channel intended to promote cinema through films review, interviews, discussions, video essays and analytical compilations. It is intended primarily for the purpose of encouraging informed discussions, criticism and review of cinema and towards such purpose the programs use short extracts of cinematograph films, sounds recording and photographic works. These clips and extracts are of a minimal nature and the use is not intended to interfere in any manner with their commercial exploitation of the compete work by the owners of the copyright. The use of works are in compliance with the fair dealing exception provided under Sec. 52 of the Copyright Act, and we asset our use of the works under the exception provided for criticism and review."
+        },
+        "defaultAudioLanguage": "hi"
+      },
+      "contentDetails": {
+        "duration": "PT12M4S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1824281",
+        "likeCount": "42852",
+        "favoriteCount": "0",
+        "commentCount": "3511"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "cOgC6Xg33ddpMTUAlNvkfzDR9TE",
+      "id": "r54HGpc0v2c",
+      "snippet": {
+        "publishedAt": "2026-12-13T18:03:31Z",
+        "channelId": "UCzI5CJbXOVfncGlfYIOLeaA",
+        "title": "I just realized this 🫪😭 #ironman #spiderman #blackwidow #avengers #doomsday",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/r54HGpc0v2c/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/r54HGpc0v2c/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/r54HGpc0v2c/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/r54HGpc0v2c/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/r54HGpc0v2c/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Abraham Calderon",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "I just realized this 🫪😭 #ironman #spiderman #blackwidow #avengers #doomsday",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "duration": "PT23S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1613510",
+        "likeCount": "72613",
+        "favoriteCount": "0",
+        "commentCount": "1712"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "65Vo-dxwShT09PE4ZELED0MvuDM",
+      "id": "Dj0l04Qd2Qc",
+      "snippet": {
+        "publishedAt": "2026-12-15T05:39:29Z",
+        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
+        "title": "AVENGERS: DOOMSDAY WORLD PREMIERE RED CARPET",
+        "description": "► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Dj0l04Qd2Qc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Dj0l04Qd2Qc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Dj0l04Qd2Qc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Dj0l04Qd2Qc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Dj0l04Qd2Qc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "uhd": {
+            "url": "https://i.ytimg.com/vi/Dj0l04Qd2Qc/uhddefault.jpg",
+            "width": 3840,
+            "height": 2160
+          }
+        },
+        "channelTitle": "Marvel Entertainment",
+        "tags": [
+          "marvel",
+          "comics"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "AVENGERS: DOOMSDAY WORLD PREMIERE RED CARPET",
+          "description": "► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT1H21M28S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1967345",
+        "likeCount": "20071",
+        "favoriteCount": "0",
+        "commentCount": "865"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "-E-lVyWIrU_qPzH2VRRB0gYas14",
+      "id": "Ne3WtUKAVfk",
+      "snippet": {
+        "publishedAt": "2026-12-13T22:48:01Z",
+        "channelId": "UC8-n_9llMe2S5YzQG8HPEFA",
+        "title": "MAKING SURE MY WIFE IS PREPARED FOR AVENGERS DOOMSDAY",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Ne3WtUKAVfk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Ne3WtUKAVfk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Ne3WtUKAVfk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Ne3WtUKAVfk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Ne3WtUKAVfk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Big Screen Berkan",
+        "categoryId": "1",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "MAKING SURE MY WIFE IS PREPARED FOR AVENGERS DOOMSDAY",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "duration": "PT1M55S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1417882",
+        "likeCount": "61343",
+        "favoriteCount": "0",
+        "commentCount": "731"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "S9XoBUUSbDfUj48dJvHipoOZhiE",
+      "id": "8no9Pbgp7nY",
+      "snippet": {
+        "publishedAt": "2026-12-11T16:00:00Z",
+        "channelId": "UCuEYPJdWAt18Dr6PXANo9UA",
+        "title": "#avengersdoomsday #doomsday #antman #avengers #fyp",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/8no9Pbgp7nY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/8no9Pbgp7nY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/8no9Pbgp7nY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/8no9Pbgp7nY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/8no9Pbgp7nY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Hulks Homie",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "#avengersdoomsday #doomsday #antman #avengers #fyp",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "duration": "PT6S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "2032687",
+        "likeCount": "24124",
+        "favoriteCount": "0",
+        "commentCount": "404"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "BnKZJ_C1LZWAlK4Gzgf0g0oBq8g",
+      "id": "eb5godUQlDc",
+      "snippet": {
+        "publishedAt": "2026-12-10T00:15:11Z",
+        "channelId": "UC9Wd4oLFQyIZVPRalzgVJXw",
+        "title": "PELICULAS y SERIES QUE DEBES VER ANTES de Avengers Doomsday 💚",
+        "description": "PELÍCULAS Y SERIES QUE DEBES VER ANTES DE AVENGERS: DOOMSDAY\n\nSi quieres entender todas las conexiones de Avengers: Doomsday, estas son las películas y series que necesitas tener en tu maratón.\n\nPrimero, X-Men 1 y 2, para conocer a los mutantes. Después, Capitán América: El primer vengador, para recordar la historia de Steve y Peggy.\n\nContinúa con The Avengers, Infinity War y Endgame, y no te saltes Loki, porque explica cómo funciona el multiverso y sus líneas temporales. También agrega Shang-Chi, Spider-Man: No Way Home y Wakanda Forever.\n\nLuego vienen Capitán América: Brave New World, Deadpool y Wolverine y Doctor Strange en el multiverso de la locura, donde conocemos más sobre las incursiones.\n\nY para terminar, mira Thunderbolts y Los Cuatro Fantásticos: Primeros pasos, porque sus personajes podrían tener un papel importante en esta nueva aventura.\n\n¿Cuántas de estas ya viste? ¡TE LEO EN LOS COMENTARIOS!\n\n#Marvel #AvengersDoomsday #MCU #doctordoom",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/eb5godUQlDc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/eb5godUQlDc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/eb5godUQlDc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/eb5godUQlDc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/eb5godUQlDc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/eb5godUQlDc/sardefault.jpg",
+            "width": 1080,
+            "height": 1920
+          }
+        },
+        "channelTitle": "Oscar Kiing",
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "es-419",
+        "localized": {
+          "title": "PELICULAS y SERIES QUE DEBES VER ANTES de Avengers Doomsday 💚",
+          "description": "PELÍCULAS Y SERIES QUE DEBES VER ANTES DE AVENGERS: DOOMSDAY\n\nSi quieres entender todas las conexiones de Avengers: Doomsday, estas son las películas y series que necesitas tener en tu maratón.\n\nPrimero, X-Men 1 y 2, para conocer a los mutantes. Después, Capitán América: El primer vengador, para recordar la historia de Steve y Peggy.\n\nContinúa con The Avengers, Infinity War y Endgame, y no te saltes Loki, porque explica cómo funciona el multiverso y sus líneas temporales. También agrega Shang-Chi, Spider-Man: No Way Home y Wakanda Forever.\n\nLuego vienen Capitán América: Brave New World, Deadpool y Wolverine y Doctor Strange en el multiverso de la locura, donde conocemos más sobre las incursiones.\n\nY para terminar, mira Thunderbolts y Los Cuatro Fantásticos: Primeros pasos, porque sus personajes podrían tener un papel importante en esta nueva aventura.\n\n¿Cuántas de estas ya viste? ¡TE LEO EN LOS COMENTARIOS!\n\n#Marvel #AvengersDoomsday #MCU #doctordoom"
+        },
+        "defaultAudioLanguage": "es-419"
+      },
+      "contentDetails": {
+        "duration": "PT1M9S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1448803",
+        "likeCount": "45147",
+        "favoriteCount": "0",
+        "commentCount": "484"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "j0TuYr67Fhnq1Ov9z2nYZCktQNE",
+      "id": "F79Z1UfIzy0",
+      "snippet": {
+        "publishedAt": "2026-12-13T21:26:22Z",
+        "channelId": "UCv9aX6uaRwvEmcn8wTyGvFg",
+        "title": "Eles não se GOSTAM? #curiosidades #avangers #doomsday #robertdowneyjr",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/F79Z1UfIzy0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/F79Z1UfIzy0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/F79Z1UfIzy0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/F79Z1UfIzy0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/F79Z1UfIzy0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Luiz Stubbe",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "pt-PT",
+        "localized": {
+          "title": "Eles não se GOSTAM? #curiosidades #avangers #doomsday #robertdowneyjr",
+          "description": ""
+        },
+        "defaultAudioLanguage": "pt-BR"
+      },
+      "contentDetails": {
+        "duration": "PT24S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1503344",
+        "likeCount": "49864",
+        "favoriteCount": "0",
+        "commentCount": "252"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "pMtO-FYBDkH_2kkNAbbc4VKC_BQ",
+      "id": "qG7icemq_tc",
+      "snippet": {
+        "publishedAt": "2026-12-10T23:00:25Z",
+        "channelId": "UCTnGFJZ0V0QJ8-UCGfeqtJA",
+        "title": "Avengers Doomsday Marketing is Getting CRAZY",
+        "description": "shorts\nAvengers Doomsday\nAvengers Doomsday Marketing\nAvengers Doomsday Promotion\nAvengers Doomsday Trailer\nAvengers Doomsday TV Spot\nAvengers Doomsday New Footage\nAvengers Doomsday Final Trailer\nMarvel Studios\nMarvel Cinematic Universe\nMCU Avengers Doomsday\nusa\n\n#shorts #AvengersDoomsday #Marvel #MCU #MarvelStudios #Avengers #DoomsdayTrailer #AvengersDoomsdayTrailer #DoomsdayTVSpot #MarvelNews #MCUUpdates #RobertDowneyJr #DoctorDoom #usa",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/qG7icemq_tc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/qG7icemq_tc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/qG7icemq_tc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/qG7icemq_tc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/qG7icemq_tc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Mr American Explain",
+        "tags": [
+          "shorts",
+          "avengers doomsday",
+          "avengers doomsday trailer",
+          "avengers doomsday tv spot",
+          "avengers doomsday marketing",
+          "avengers doomsday promotion",
+          "avengers doomsday new footage",
+          "avengers doomsday final trailer",
+          "marvel studios",
+          "marvel cinematic universe",
+          "usa"
+        ],
+        "categoryId": "1",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "Avengers Doomsday Marketing is Getting CRAZY",
+          "description": "shorts\nAvengers Doomsday\nAvengers Doomsday Marketing\nAvengers Doomsday Promotion\nAvengers Doomsday Trailer\nAvengers Doomsday TV Spot\nAvengers Doomsday New Footage\nAvengers Doomsday Final Trailer\nMarvel Studios\nMarvel Cinematic Universe\nMCU Avengers Doomsday\nusa\n\n#shorts #AvengersDoomsday #Marvel #MCU #MarvelStudios #Avengers #DoomsdayTrailer #AvengersDoomsdayTrailer #DoomsdayTVSpot #MarvelNews #MCUUpdates #RobertDowneyJr #DoctorDoom #usa"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT44S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1512492",
+        "likeCount": "29374",
+        "favoriteCount": "0",
+        "commentCount": "516"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "v-Y2PS7fnHHDq0_jw-SJjEptIik",
+      "id": "ed6-l2Ai5-8",
+      "snippet": {
+        "publishedAt": "2026-12-14T21:18:38Z",
+        "channelId": "UChdn9LX2uqPi_DOtPDDMyHQ",
+        "title": "Son is Doing this On Purpose Now (Avengers: Doomsday)",
+        "description": "Check out my other stuff\n2nd Channel -  @dietmacman  \nIG - @Real_MacMan\nTT - macmantiktok\n\n\n#MacMan #Marvel #avengersdoomsday",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/ed6-l2Ai5-8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/ed6-l2Ai5-8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/ed6-l2Ai5-8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/ed6-l2Ai5-8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/ed6-l2Ai5-8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "MacMan",
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Son is Doing this On Purpose Now (Avengers: Doomsday)",
+          "description": "Check out my other stuff\n2nd Channel -  @dietmacman  \nIG - @Real_MacMan\nTT - macmantiktok\n\n\n#MacMan #Marvel #avengersdoomsday"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT17S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1511996",
+        "likeCount": "49086",
+        "favoriteCount": "0",
+        "commentCount": "839"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "5QRgJ7AEgpEWafhDhyoSD2LqShA",
+      "id": "lA-b4bF13Po",
+      "snippet": {
+        "publishedAt": "2026-12-10T13:37:12Z",
+        "channelId": "UCKBzr20577Xcn0LJoRVES_A",
+        "title": "둠스데이 보기전 마지막 총정리 ≪어벤져스: 둠스데이≫ 15분 초압축 설명회 + 모든 캐릭터 & 스토리 총정리",
+        "description": "#어벤져스둠스데이 #어벤져스 #둠스데이\n🎬 둠스데이 보기전 진짜 마지막 총정리.. ≪어벤져스: 둠스데이≫ 15분 초압축 설명회 + 모든 캐릭터 & 스토리 총정리\n\n💥시공사 코믹스 X 무비띵크 구독자 댓글 이벤트 💥\n\n[어벤져스: 둠스데이]의 개봉을 맞이하여 시공사 코믹스와 무비띵크가\n무비띵크 구독자 분들만을 위한 이벤트를 마련했습니다 🔥\n\n💬 무비띵크의 영상을 보고, [어벤져스: 둠스데이]의 기대감을 댓글로 작성해주세요.\n추첨을 통해 총 50분께 시공사 코믹스의 마블 원작 코믹스를 드립니다!\n\n✅ 참여 링크\nhttps://naver.me/F3EqfGbN\n\n🚩이벤트 경품:\n닥터 둠: 북 오브 둠 + 판타스틱4 이슈: 10명\n시크릿 워즈 + 판타스틱4 이슈: 10명\n어벤져스vs엑스맨 + 판타스틱4 이슈: 10명\n스파이더맨 포스터 세트 + 판타스틱4 이슈: 20명\n\n🚩당첨 인원: 총 50명\n🚩이벤트 일정: 12/10(목) ~ 12/31(목)\n🚩당첨자 발표 : 1/4(월) 개별 발표\n\n00:00 여러분들을 위해 준비했습니다.\n02:11 기본 개념 정리\n03:01 스티브 로저스\n03:22 페기 카터\n03:29 캡틴 아메리카\n04:03 팔콘\n04:14 토르\n04:43 러브\n05:00 앤트맨\n05:18 캐시 랭\n05:29 케이트 비숍\n05:41 샹치\n05:55 리드 리처즈\n06:23 수 스톰\n06:31 조니 스톰\n06:42 벤 그림\n06:51 프랭클린 리처즈\n07:16 옐레나 벨로바\n07:56 알렉세이 쇼스타코프 (레드 가디언)\n08:09 제임스 반즈 (윈터 솔져)\n08:34 존 워커 (U.S. 에이전트)\n08:47 에이바 스타 (고스트)\n08:59 밥 레이놀즈(센트리)\n09:38 발렌티나 알레그라 드 폰테인\n10:32 슈리 (블랙팬서)\n10:45 음바쿠\n10:56 네이머\n11:14 찰스 자비에 (프로페서 X)\n12:06 에릭 렌셔 (매그니토)\n12:28 스콧 서머스 (사이클롭스)\n12:58 행크 맥코이 (비스트)\n13:06 커트 바그너 (나이트크롤러)\n13:39 레이븐 다크홈 (미스틱)\n13:47 레미 르보 (갬빗)\n14:01 센티넬\n14:12 로키\n14:51 닥터 둠\n16:41 닥터 둠의 마녀 군단\n16:56 완다 막시모프 (스칼렛 위치)\n17:14 브루스 배너(헐크)\n17:30 닥터 스트레인지\n18:03 모니카 램보\n18:16 스파이더맨(피터 파커)\n18:56 시공사코믹스 X 무비띵크 이벤트\n19:46 둠스띵크 코밍쑨\n20:12 아웃트로\n\n✅ 비즈니스 문의\nhongzuna@naver.com",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/lA-b4bF13Po/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/lA-b4bF13Po/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/lA-b4bF13Po/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/lA-b4bF13Po/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/lA-b4bF13Po/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "무비띵크_Movie Think",
+        "tags": [
+          "무비띵크",
+          "마블",
+          "마블영화",
+          "마블유튜브",
+          "마블유튜버",
+          "마블띵크",
+          "MCU",
+          "디즈니 마블",
+          "어벤져스 둠스데이",
+          "어벤져스5 둠스데이",
+          "어벤져스5",
+          "어벤져스 시크릿 워즈",
+          "어벤져스 둠스데이 닥터둠",
+          "어벤져스 둠스데이 스포",
+          "둠스데이 캐스팅 라인업",
+          "어벤져스 둠스데이 루머",
+          "어벤져스 둠스데이 예고편",
+          "어벤져스 둠스데이 티저예고편",
+          "어벤져스 둠스데이 메인예고편",
+          "둠스데이 메인예고편",
+          "닥터둠 둠스데이",
+          "어벤져스 둠스데이 후기",
+          "어벤져스 둠스데이 공식 예고편",
+          "어벤져스 둠스데이 스토리",
+          "어벤져스 둠스데이 유출",
+          "어벤져스 둠스데이 전체 스토리",
+          "어벤져스 둠스데이 공식예고편",
+          "어벤져스 티저",
+          "둠스데이 티저",
+          "둠스데이 공식예고편",
+          "어벤져스 둠스데이 보기전",
+          "둠스데이 보기전",
+          "둠스데이 총정리",
+          "둠스데이 보기전 총정리",
+          "어벤져스 둠스데이 보기전총정리",
+          "어벤져스 둠스데이 총정리",
+          "엔드게임 이후 총정리",
+          "둠스데이 보기전 15분",
+          "둠스데이 보기전 압축"
+        ],
+        "categoryId": "1",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "ko",
+        "localized": {
+          "title": "둠스데이 보기전 마지막 총정리 ≪어벤져스: 둠스데이≫ 15분 초압축 설명회 + 모든 캐릭터 & 스토리 총정리",
+          "description": "#어벤져스둠스데이 #어벤져스 #둠스데이\n🎬 둠스데이 보기전 진짜 마지막 총정리.. ≪어벤져스: 둠스데이≫ 15분 초압축 설명회 + 모든 캐릭터 & 스토리 총정리\n\n💥시공사 코믹스 X 무비띵크 구독자 댓글 이벤트 💥\n\n[어벤져스: 둠스데이]의 개봉을 맞이하여 시공사 코믹스와 무비띵크가\n무비띵크 구독자 분들만을 위한 이벤트를 마련했습니다 🔥\n\n💬 무비띵크의 영상을 보고, [어벤져스: 둠스데이]의 기대감을 댓글로 작성해주세요.\n추첨을 통해 총 50분께 시공사 코믹스의 마블 원작 코믹스를 드립니다!\n\n✅ 참여 링크\nhttps://naver.me/F3EqfGbN\n\n🚩이벤트 경품:\n닥터 둠: 북 오브 둠 + 판타스틱4 이슈: 10명\n시크릿 워즈 + 판타스틱4 이슈: 10명\n어벤져스vs엑스맨 + 판타스틱4 이슈: 10명\n스파이더맨 포스터 세트 + 판타스틱4 이슈: 20명\n\n🚩당첨 인원: 총 50명\n🚩이벤트 일정: 12/10(목) ~ 12/31(목)\n🚩당첨자 발표 : 1/4(월) 개별 발표\n\n00:00 여러분들을 위해 준비했습니다.\n02:11 기본 개념 정리\n03:01 스티브 로저스\n03:22 페기 카터\n03:29 캡틴 아메리카\n04:03 팔콘\n04:14 토르\n04:43 러브\n05:00 앤트맨\n05:18 캐시 랭\n05:29 케이트 비숍\n05:41 샹치\n05:55 리드 리처즈\n06:23 수 스톰\n06:31 조니 스톰\n06:42 벤 그림\n06:51 프랭클린 리처즈\n07:16 옐레나 벨로바\n07:56 알렉세이 쇼스타코프 (레드 가디언)\n08:09 제임스 반즈 (윈터 솔져)\n08:34 존 워커 (U.S. 에이전트)\n08:47 에이바 스타 (고스트)\n08:59 밥 레이놀즈(센트리)\n09:38 발렌티나 알레그라 드 폰테인\n10:32 슈리 (블랙팬서)\n10:45 음바쿠\n10:56 네이머\n11:14 찰스 자비에 (프로페서 X)\n12:06 에릭 렌셔 (매그니토)\n12:28 스콧 서머스 (사이클롭스)\n12:58 행크 맥코이 (비스트)\n13:06 커트 바그너 (나이트크롤러)\n13:39 레이븐 다크홈 (미스틱)\n13:47 레미 르보 (갬빗)\n14:01 센티넬\n14:12 로키\n14:51 닥터 둠\n16:41 닥터 둠의 마녀 군단\n16:56 완다 막시모프 (스칼렛 위치)\n17:14 브루스 배너(헐크)\n17:30 닥터 스트레인지\n18:03 모니카 램보\n18:16 스파이더맨(피터 파커)\n18:56 시공사코믹스 X 무비띵크 이벤트\n19:46 둠스띵크 코밍쑨\n20:12 아웃트로\n\n✅ 비즈니스 문의\nhongzuna@naver.com"
+        },
+        "defaultAudioLanguage": "ko"
+      },
+      "contentDetails": {
+        "duration": "PT20M41S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1960042",
+        "likeCount": "10263",
+        "favoriteCount": "0",
+        "commentCount": "2295"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "1UDLhdQdYn8VgbwCs7_ttozcC10",
+      "id": "poMWPQkf-zA",
+      "snippet": {
+        "publishedAt": "2026-12-12T20:24:18Z",
+        "channelId": "UCXjDgNFshvjyyDsd_jSwJHQ",
+        "title": "Robert Downey Jr. ENDED/CRASHED Kai Cenat Avengers Doomsday Livestream Clip Cast Turned off Keyboard",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/poMWPQkf-zA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/poMWPQkf-zA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/poMWPQkf-zA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/poMWPQkf-zA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/poMWPQkf-zA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Yanni's Nerdverse",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Robert Downey Jr. ENDED/CRASHED Kai Cenat Avengers Doomsday Livestream Clip Cast Turned off Keyboard",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "duration": "PT20S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1699059",
+        "favoriteCount": "0",
+        "commentCount": "1069"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "Lzi0Ye6mP08pc_g5WsmC-E3xH5A",
+      "id": "CYf8cEJpcig",
+      "snippet": {
+        "publishedAt": "2026-12-13T19:52:31Z",
+        "channelId": "UC5T0tXJN5CrMZUEJuz4oovw",
+        "title": "Avengers Doomsday - Marvel's Admission of FAILURE",
+        "description": "Avengers Doomsday is the most expensive act of desperation in Cinema history. It's too big to fail, but will it suck?\n#Hollywood #Marvel\nEdited by @QTRBlackGarrett",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/CYf8cEJpcig/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/CYf8cEJpcig/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/CYf8cEJpcig/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/CYf8cEJpcig/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/CYf8cEJpcig/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Nerdrotic",
+        "tags": [
+          "Nerdrotic",
+          "Gary Buechler",
+          "Pop-culture",
+          "TV",
+          "Movies",
+          "Comic Books",
+          "Nerd",
+          "Culture",
+          "Commentary",
+          "Opinion",
+          "Discussion",
+          "Podcast"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Avengers Doomsday - Marvel's Admission of FAILURE",
+          "description": "Avengers Doomsday is the most expensive act of desperation in Cinema history. It's too big to fail, but will it suck?\n#Hollywood #Marvel\nEdited by @QTRBlackGarrett"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT35M36S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1580203",
+        "likeCount": "33691",
+        "favoriteCount": "0",
+        "commentCount": "4930"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 50,
+    "resultsPerPage": 50
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "tool": "search_research_database",
+ "input": {
+  "includedKeywords": "faceless",
+  "publishedWithinDays": 7,
+  "searchPriority": "outlier-desc",
+  "is_short": false,
+  "exactToBroad": 0
+ },
+ "result": {
+  "query": {
+   "includedKeywords": "faceless",
+   "is_short": false,
+   "exactToBroad": 0,
+   "publishedWithinDays": 7,
+   "searchPriority": "outlier-desc",
+   "page": 0
+  },
+  "results": []
+ }
+}

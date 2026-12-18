@@ -1,0 +1,14 @@
+{
+ "tool": "query_saved_channels_videos",
+ "input": {
+  "listId": "a8ea7e48-c13f-4b3c-9e12-bc1501ac2f18",
+  "videoType": "long",
+  "publishedWithinDays": 30,
+  "orderBy": "multiplier",
+  "orderDirection": "desc",
+  "minViewCount": 20000,
+  "limit": 30
+ },
+ "result": "{\"resolvedSource\":{\"id\":\"a8ea7e48-c13f-4b3c-9e12-bc1501ac2f18\",\"name\":\"Celebrity Stories & Behind the Scenes\",\"sourceType\":\"saved_channels\",\"itemCount\":28,\"nicheDescription\":\"Celebrity stories and anecdotes about personal lives, family relationships, and behind-the-scenes moments, with a strong focus on Michael Jackson and Harry Potter actors.\",\"llmDescription\":\"Celebrity stories and anecdotes about personal lives, family relationships, and behind-the-scenes moments, with a strong focus on Michael Jackson and Harry Potter actors.\\n\\nQuestion: Should channels that regularly share celebrity personal stories alongside unrelated topics belong, or should celebrity storytelling be their main focus?\\nUser answer: Include mixed-topic channels with regular celebrity stories\",\"isUserCreatedDatabase\":true},\"rows\":[{\"id\":\"42cTUBIX2U4\",\"title\":\"\\\"You're Trying to Hurt Me...\\\" | Bob Jenkis on Michael Jackson's Reaction to BRACE YOURSELF\",\"view_count\":\"20079\",\"views_per_hour\":null,\"published_at\":\"2026-11-22T19:30:08.000Z\",\"custom_url\":\"@mjfangirltv\",\"multiplier\":\"1.97336609336609\",\"views_per_sub\":\"0.339746192893401\",\"duration\":\"4703\",\"thumbnail_url\":\"https://i.ytimg.com/vi/42cTUBIX2U4/hqdefault.jpg\"},{\"id\":\"vVwPVgfwS0s\",\"title\":\"Rare Footage Shows What Michael Jackson Was REALLY Like Backstage\",\"view_count\":\"86999\",\"views_per_hour\":390,\"published_at\":\"2026-12-08T16:02:14.000Z\",\"custom_url\":\"@popflixent\",\"multiplier\":\"1.16427118462609\",\"views_per_sub\":\"2.74444794952681\",\"duration\":\"1312\",\"thumbnail_url\":\"https://i.ytimg.com/vi/vVwPVgfwS0s/sddefault.jpg\"},{\"id\":\"Vmz99DaYh7Q\",\"title\":\"At 72, The Tragedy Of Oprah Winfrey Is Beyond Heartbreaking\",\"view_count\":\"23546\",\"views_per_hour\":38,\"published_at\":\"2026-11-21T17:00:05.000Z\",\"custom_url\":\"@popflixent\",\"multiplier\":\"0.0743862486849878\",\"views_per_sub\":\"0.742776025236593\",\"duration\":\"1474\",\"thumbnail_url\":\"https://i.ytimg.com/vi/Vmz99DaYh7Q/sddefault.jpg\"},{\"id\":\"4wt6U_8F-KQ\",\"title\":\"This Might Make Some Michael Jackson Fans MAD...\",\"view_count\":\"23014\",\"views_per_hour\":null,\"published_at\":\"2026-12-01T05:48:47.000Z\",\"custom_url\":\"@mjfangirltv\",\"multiplier\":\"0\",\"views_per_sub\":\"0.389407783417936\",\"duration\":\"0\",\"thumbnail_url\":\"https://i.ytimg.com/vi/4wt6U_8F-KQ/hqdefault.jpg\"}],\"rowCount\":4}",
+ "note": "pass 2, saved verbatim from the session transcript, 18 Dec 2026"
+}

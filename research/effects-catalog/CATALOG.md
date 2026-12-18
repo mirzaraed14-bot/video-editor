@@ -149,3 +149,24 @@ from the first 10 minutes of one video per channel; never used in an edit.
 Built graphics animate at ~20 fps on the 60 fps timeline (each frame held 3x), a film-like step on drifts, pushes and
 letter assemblies; real footage stays smooth. Build: `render.sh STEP_FPS=20` (never with MBLUR; grain after the hold).
 First used on the SAME NIGHT cold open v2 (g01, g05, g06, g07, the FX-12 title). No reference still yet.
+
+## FX-82 · Held-Face Quote (added 2026-12-17, visual study for the Neverland long-form)
+A tight close-up stays completely still, warm and sharp under a fine dot texture. Only the words change: one clause at a time, small white bold, centred across the face. No quote marks, highlight or push-in. (19:35-19:43; how the text enters and leaves was not seen.)
+Job: A confession in the person’s own words, with nothing else to look at.
+Build: One still plus an HTML text layer; swap each clause on the voice timings; dot-pattern overlay.
+Fit: Childhood loss, the prison of fame, in his own words.
+Still: `shots/FX-82.png` · Source: Volksgeist, "The Tragic True Story of Justin Bieber" (studied 2026-12-17), https://www.youtube.com/watch?v=RvnnbzcAjOU
+
+## FX-83 · Snapshot Street Pan (added 2026-12-17, visual study for the Neverland long-form)
+Tilted childhood prints sit over an old photo of the real street; the whole composite travels slowly left, about 5 % of the frame width a second, and new prints enter from the right. (2:38-2:42)
+Job: Puts a childhood back in the place where it happened.
+Build: An HTML layer about 1.3x frame width: a place photo with soft edges, 4-6 prints rotated a few degrees with shadows, a linear sideways move.
+Fit: Childhood in Gary; prints over the ranch. Check the minors rule before any child other than the subject.
+Still: `shots/FX-83.png` · Source: Volksgeist, "The Tragic True Story of Justin Bieber" (studied 2026-12-17), https://www.youtube.com/watch?v=RvnnbzcAjOU
+
+## FX-84 · Rolling Photo Bands (added 2026-12-17, visual study for the Neverland long-form)
+Full-width photo bands with black gaps roll steadily upward, about 9 % of the frame height a second, while the narration names the people who moved on. (1:28-1:34)
+Job: Time or people passing by, one band after another.
+Build: Stacked 1920 px bands in HTML, moved vertically with a soft start.
+Fit: The people around him; the Neverland years passing; the loss of the ranch.
+Still: `shots/FX-84.png` · Source: Volksgeist, "The Tragic True Story of Justin Bieber" (studied 2026-12-17), https://www.youtube.com/watch?v=RvnnbzcAjOU

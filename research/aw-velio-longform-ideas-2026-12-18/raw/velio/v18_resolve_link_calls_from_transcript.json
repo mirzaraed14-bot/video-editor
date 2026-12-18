@@ -1,0 +1,34 @@
+[
+ {
+  "n": 13,
+  "tool": "resolve_youtube_video_link",
+  "input": {
+   "youtubeUrlOrVideoId": "C4C2AV55MJE"
+  },
+  "result": "{\"rows\":[{\"source\":\"database\",\"url\":\"https://www.youtube.com/watch?v=C4C2AV55MJE\",\"video_id\":\"C4C2AV55MJE\",\"title\":\"when you have to recast the perfect actor for the role\",\"channel\":\"@dns.cinema\",\"view_count\":\"1519342\",\"published_at\":\"2026-07-07T19:59:39.000Z\",\"views_per_hour\":359,\"multiplier\":\"1695.69419642857\"}],\"rowCount\":1,\"matchedDatabaseVideo\":{\"id\":\"C4C2AV55MJE\",\"title\":\"when you have to recast the perfect actor for the role\",\"thumbnail_url\":\"https://i.ytimg.com/vi/C4C2AV55MJE/hqdefault.jpg\",\"view_count\":\"1519342\",\"views_per_hour\":359,\"published_at\":\"2026-07-07T19:59:39.000Z\",\"multiplier\":\"1695.69419642857\",\"custom_url\":\"@dns.cinema\",\"duration\":\"969\"}}"
+ },
+ {
+  "n": 14,
+  "tool": "resolve_youtube_video_link",
+  "input": {
+   "youtubeUrlOrVideoId": "PUke6dOKaRs"
+  },
+  "result": "{\"rows\":[{\"source\":\"database\",\"url\":\"https://www.youtube.com/watch?v=PUke6dOKaRs\",\"video_id\":\"PUke6dOKaRs\",\"title\":\"Michael Jackson’s Final Jacksons Reunion at MSG | The Night Before the World Changed\",\"channel\":\"@ravinmurph\",\"view_count\":\"1062217\",\"published_at\":\"2026-09-15T00:06:09.000Z\",\"views_per_hour\":8,\"multiplier\":\"5337.77386934673\"}],\"rowCount\":1,\"matchedDatabaseVideo\":{\"id\":\"PUke6dOKaRs\",\"title\":\"Michael Jackson’s Final Jacksons Reunion at MSG | The Night Before the World Changed\",\"thumbnail_url\":\"https://i.ytimg.com/vi/PUke6dOKaRs/hqdefault.jpg\",\"view_count\":\"1062217\",\"views_per_hour\":8,\"published_at\":\"2026-09-15T00:06:09.000Z\",\"multiplier\":\"5337.77386934673\",\"custom_url\":\"@ravinmurph\",\"duration\":\"616\"}}"
+ },
+ {
+  "n": 20,
+  "tool": "resolve_youtube_video_link",
+  "input": {
+   "youtubeUrlOrVideoId": "wSoQ5UgkD4I"
+  },
+  "result": "{\"rows\":[{\"source\":\"youtube_api\",\"url\":\"https://www.youtube.com/watch?v=wSoQ5UgkD4I\",\"video_id\":\"wSoQ5UgkD4I\",\"title\":\"How This Homeless Kid Became The Biggest Streamer On Earth\",\"channel\":\"Upstream\",\"channel_id\":\"UCcMn1Fko32lpV-WeJPI0rNQ\",\"published_at\":\"2026-08-08T22:23:00Z\",\"thumbnail_url\":\"https://i.ytimg.com/vi/wSoQ5UgkD4I/hqdefault.jpg\",\"view_count\":799946,\"duration_seconds\":988,\"description\":\"Freecash SignUp💰: https://pnl.link/5fX5s2X\\n\\nFrom getting kicked out at just 15 years old... to performing live at The World Cup.... this is the story of IShowSpeed.\\n\\n#ishowspeed #streamer #ronaldo\"}],\"rowCount\":1,\"matchedDatabaseVideo\":null}"
+ },
+ {
+  "n": 21,
+  "tool": "resolve_youtube_video_link",
+  "input": {
+   "youtubeUrlOrVideoId": "kq0Sm4kAp4Y"
+  },
+  "result": "{\"rows\":[{\"source\":\"database\",\"url\":\"https://www.youtube.com/watch?v=kq0Sm4kAp4Y\",\"video_id\":\"kq0Sm4kAp4Y\",\"title\":\"Ronnie Coleman: Mr. 8x Olympia to 13 Spine Sugeries. Here's what happened...\",\"channel\":\"@antoniowebbmd\",\"view_count\":\"2367561\",\"published_at\":\"2023-04-09T18:00:09.000Z\",\"views_per_hour\":29,\"multiplier\":\"241.587857142857\"}],\"rowCount\":1,\"matchedDatabaseVideo\":{\"id\":\"kq0Sm4kAp4Y\",\"title\":\"Ronnie Coleman: Mr. 8x Olympia to 13 Spine Sugeries. Here's what happened...\",\"thumbnail_url\":\"https://i.ytimg.com/vi/kq0Sm4kAp4Y/hqdefault.jpg\",\"view_count\":\"2367561\",\"views_per_hour\":29,\"published_at\":\"2023-04-09T18:00:09.000Z\",\"multiplier\":\"241.587857142857\",\"custom_url\":\"@antoniowebbmd\",\"duration\":\"1089\"}}"
+ }
+]

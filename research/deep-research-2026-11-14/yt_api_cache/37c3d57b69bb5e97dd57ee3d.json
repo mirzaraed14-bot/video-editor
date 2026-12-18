@@ -1,11 +1,734 @@
 {
   "kind": "youtube#playlistItemListResponse",
-  "etag": "Nx0BwmqSIzPj5_xefUef0m_kYCM",
-  "nextPageToken": "EAAaHlBUOkNESWlFRFpETXpFM05qQTJSRFF6UWpneVF6WQ",
+  "etag": "TN8M8094ee13Cwjg1pVfFe6gEO8",
+  "nextPageToken": "EAAaHlBUOkNESWlFREk0UkVSRVJEVXlPRU5HT1RFMVFqUQ",
   "items": [
     {
       "kind": "youtube#playlistItem",
-      "etag": "gzY1F9zTR1uYVXZNObDKYiiF9y4",
+      "etag": "aSuDUYKH0SAKjoFiU4OzJ6Wbukw",
+      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnNNNDNkNUs0R1Yw",
+      "snippet": {
+        "publishedAt": "2026-12-17T01:00:27Z",
+        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
+        "title": "an Epik High x CORTIS collab would be SO GOOD!!!",
+        "description": "Watch Epik High play with the CUTEST puppies now live on BuzzFeed Celeb on YouTube! #EpikHigh #HighSkool",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/sM43d5K4GV0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/sM43d5K4GV0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/sM43d5K4GV0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/sM43d5K4GV0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/sM43d5K4GV0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "uhd": {
+            "url": "https://i.ytimg.com/vi/sM43d5K4GV0/uhddefault.jpg",
+            "width": 3840,
+            "height": 2160
+          }
+        },
+        "channelTitle": "BuzzFeed Celeb",
+        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
+        "position": 0,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "sM43d5K4GV0"
+        },
+        "videoOwnerChannelTitle": "BuzzFeed Celeb",
+        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
+      },
+      "contentDetails": {
+        "videoId": "sM43d5K4GV0",
+        "videoPublishedAt": "2026-12-17T01:00:27Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "F6M9V9CzaLKBKwH_263KMtKsHtY",
+      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LlVGSTdmR3NtTWRF",
+      "snippet": {
+        "publishedAt": "2026-12-16T23:30:10Z",
+        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
+        "title": "Epik High: The Puppy Interview",
+        "description": "Epik High Is Here! The legendary trio stopped by BuzzFeed to answer your questions and play with the most adorable puppies. So, who does the best impression of each other? Who’d last longest in a zombie apocalypse? And how do Mithra and Tukutz REALLY feel about the Hey Tablo podcast? Watch all the chaos unfold now! #EPIKHIGH #HighSkool \n\n🐶: Bark n' Bitches\nhttps://www.barknbitches.com/\n\nWatch more celebs play with puppies here ➡️ https://www.youtube.com/playlist?list=PLlyKGB2y5v3ac_UCmQYpk17QwJOwAhglZ\n\n00:00 Intro\n01:44 Bring in the puppies! \n03:34 Freestyle rap about these puppies\n03:50 If Epik High were animals\n04:15 Naming the puppies\n04:39 Tukutz as Epik High's temporary leader\n05:02 Behind the scenes of EPIKASE\n05:57 Epik High Group Chat\n06:52 \"Mithra is a warm person\"\n08:05 Accurate recreation of famous drama posters\n08:31 Impressions of each other\n09:47 Hot takes\n10:16 Future collaborations\n11:03 What was Epik High like in high school?\n11:38 Epik High's unique lightstick\n11:58 Tablo's new podcast\n12:56 Action figure accessories\n13:32 Craziest fan experience\n14:31 Superstitions \n14:58 Zombie apocalypse survivors \n15:33 Goals to be accomplished\n17:19 Final puppy names\n17:54 Thank you Epik High for joining us!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/UFI7fGsmMdE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/UFI7fGsmMdE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/UFI7fGsmMdE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/UFI7fGsmMdE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/UFI7fGsmMdE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/UFI7fGsmMdE/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "BuzzFeed Celeb",
+        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
+        "position": 1,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "UFI7fGsmMdE"
+        },
+        "videoOwnerChannelTitle": "BuzzFeed Celeb",
+        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
+      },
+      "contentDetails": {
+        "videoId": "UFI7fGsmMdE",
+        "videoPublishedAt": "2026-12-16T23:30:10Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "1vQ2fz_Va0becsRkAFOARuU0Qlg",
+      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnZ5cmRxYS1Ra0lr",
+      "snippet": {
+        "publishedAt": "2026-12-16T23:07:37Z",
+        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
+        "title": "Calling all High Skool!!! 🐶 Epik High stopped by to play with the most adorable puppies!",
+        "description": "So, who does the best impression of each other? Who’d last longest in a zombie apocalypse? And how do Mithra and Tukutz REALLY feel about the Hey Tablo podcast? \n\nThe Epik High puppy interview premieres on BuzzFeed Celeb on YouTube at 3:30pm PT/6:30pm ET! \n\n#EPIKHIGH #HighSkool",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/vyrdqa-QkIk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/vyrdqa-QkIk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/vyrdqa-QkIk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/vyrdqa-QkIk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/vyrdqa-QkIk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/vyrdqa-QkIk/sardefault.jpg",
+            "width": 1778,
+            "height": 3160
+          }
+        },
+        "channelTitle": "BuzzFeed Celeb",
+        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
+        "position": 2,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "vyrdqa-QkIk"
+        },
+        "videoOwnerChannelTitle": "BuzzFeed Celeb",
+        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
+      },
+      "contentDetails": {
+        "videoId": "vyrdqa-QkIk",
+        "videoPublishedAt": "2026-12-16T23:07:37Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "qpd35-NmG8GcWvbGzGS5eYQw7e4",
+      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LlBDVW1CWFd4YVdn",
+      "snippet": {
+        "publishedAt": "2026-12-16T20:00:21Z",
+        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
+        "title": "Robert Pattinson is about to take your rapper career too 😆",
+        "description": "Robert Pattinson is about to take your rapper career too 😆\n\nTimothée Chalamet, Zendaya, Robert Pattinson, Jason Momoa, Florence Pugh, Anya Taylor-Joy, Ida Brooke, and Nakoa-Wolf Momoa go head-to-head to find out who knows their #DunePartThree castmates best! Watch now on BuzzFeed Celeb on YouTube! #Dune3 #DuneMovie",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/PCUmBXWxaWg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/PCUmBXWxaWg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/PCUmBXWxaWg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/PCUmBXWxaWg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/PCUmBXWxaWg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/PCUmBXWxaWg/sardefault.jpg",
+            "width": 1778,
+            "height": 3160
+          }
+        },
+        "channelTitle": "BuzzFeed Celeb",
+        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
+        "position": 3,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "PCUmBXWxaWg"
+        },
+        "videoOwnerChannelTitle": "BuzzFeed Celeb",
+        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
+      },
+      "contentDetails": {
+        "videoId": "PCUmBXWxaWg",
+        "videoPublishedAt": "2026-12-16T20:00:21Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "mHAVIOy3KySKpekxTN3VDsvnfD4",
+      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LkJzcV9pSXo3c2JV",
+      "snippet": {
+        "publishedAt": "2026-12-16T18:30:31Z",
+        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
+        "title": "🎶 YEA-AYY, WANNA PUT THIS SONG ON REPLAYY 🎶",
+        "description": "Timothée Chalamet, Zendaya, Robert Pattinson, Jason Momoa, Florence Pugh, Anya Taylor-Joy, Ida Brooke, and Nakoa-Wolf Momoa go head-to-head to find out who knows their #DunePartThree castmates best! Watch now on BuzzFeed Celeb on YouTube! #Dune3 #DuneMovie",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Bsq_iIz7sbU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Bsq_iIz7sbU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Bsq_iIz7sbU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Bsq_iIz7sbU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Bsq_iIz7sbU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/Bsq_iIz7sbU/sardefault.jpg",
+            "width": 1778,
+            "height": 3160
+          }
+        },
+        "channelTitle": "BuzzFeed Celeb",
+        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
+        "position": 4,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Bsq_iIz7sbU"
+        },
+        "videoOwnerChannelTitle": "BuzzFeed Celeb",
+        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
+      },
+      "contentDetails": {
+        "videoId": "Bsq_iIz7sbU",
+        "videoPublishedAt": "2026-12-16T18:30:31Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "7gTie8oZjDRfSPScenbgXJXRViI",
+      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LkJTT09CQmJVeTRN",
+      "snippet": {
+        "publishedAt": "2026-12-15T23:30:41Z",
+        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
+        "title": "After Amy and Laurie get married, they go to Arrakis and also get married 😆",
+        "description": "Timothée Chalamet, Zendaya, Robert Pattinson, Jason Momoa, Florence Pugh, Anya Taylor-Joy, Ida Brooke, and Nakoa-Wolf Momoa go head-to-head to find out who knows their #DunePartThree castmates best! Watch now on BuzzFeed Celeb on YouTube! #Dune3 #DuneMovie",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/BSOOBBbUy4M/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/BSOOBBbUy4M/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/BSOOBBbUy4M/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/BSOOBBbUy4M/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/BSOOBBbUy4M/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/BSOOBBbUy4M/sardefault.jpg",
+            "width": 1778,
+            "height": 3160
+          }
+        },
+        "channelTitle": "BuzzFeed Celeb",
+        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
+        "position": 5,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "BSOOBBbUy4M"
+        },
+        "videoOwnerChannelTitle": "BuzzFeed Celeb",
+        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
+      },
+      "contentDetails": {
+        "videoId": "BSOOBBbUy4M",
+        "videoPublishedAt": "2026-12-15T23:30:41Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "0R5beWtDmQhdDzW6mqTAUb9nm-E",
+      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LmRKQVVpb2xBa2hj",
+      "snippet": {
+        "publishedAt": "2026-12-15T21:30:39Z",
+        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
+        "title": "imagine if timothee guest starred on shake it up with his performance of roman’s revenge LMAO",
+        "description": "Timothée Chalamet, Zendaya, Robert Pattinson, Jason Momoa, Florence Pugh, Anya Taylor-Joy, Ida Brooke, and Nakoa-Wolf Momoa go head-to-head to find out who knows their \"Dune: Part Three\" castmates best! Watch now on BuzzFeed Celeb on YouTube!\n\n#Dune3 #DuneThree #DuneMovie",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/dJAUiolAkhc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/dJAUiolAkhc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/dJAUiolAkhc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/dJAUiolAkhc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/dJAUiolAkhc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/dJAUiolAkhc/sardefault.jpg",
+            "width": 1778,
+            "height": 3160
+          }
+        },
+        "channelTitle": "BuzzFeed Celeb",
+        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
+        "position": 6,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "dJAUiolAkhc"
+        },
+        "videoOwnerChannelTitle": "BuzzFeed Celeb",
+        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
+      },
+      "contentDetails": {
+        "videoId": "dJAUiolAkhc",
+        "videoPublishedAt": "2026-12-15T21:30:39Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "heNcYtLP3ZM5ZaBIGEMjo7LlC7s",
+      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LldKQXp6ZWZzSnV3",
+      "snippet": {
+        "publishedAt": "2026-12-15T18:03:55Z",
+        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
+        "title": "ROLL UP (YEET) DROP THAT (YEET) SKRRT THAT (YEET) POP THAT (YEET)",
+        "description": "To celebrate \"Dune: Part Three\", Timothée Chalamet, Zendaya, Robert Pattinson, Jason Momoa, Florence Pugh, Anya Taylor-Joy, Ida Brooke, and Nakoa-Wolf Momoa go head-to-head to find out who knows their castmates best! Watch now on BuzzFeed Celeb on YouTube! \n\n#Dune3 #DunePartThree #DuneMovie",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/WJAzzefsJuw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/WJAzzefsJuw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/WJAzzefsJuw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/WJAzzefsJuw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/WJAzzefsJuw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/WJAzzefsJuw/sardefault.jpg",
+            "width": 1778,
+            "height": 3160
+          }
+        },
+        "channelTitle": "BuzzFeed Celeb",
+        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
+        "position": 7,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "WJAzzefsJuw"
+        },
+        "videoOwnerChannelTitle": "BuzzFeed Celeb",
+        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
+      },
+      "contentDetails": {
+        "videoId": "WJAzzefsJuw",
+        "videoPublishedAt": "2026-12-15T18:03:55Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "3jL1Prr4OFvxWp6oIanpBiiLdWU",
+      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Lm54YWcxV29DYVZ3",
+      "snippet": {
+        "publishedAt": "2026-12-15T18:00:06Z",
+        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
+        "title": "\"Dune: Part Three\" Cast Wars | Who Knows The Most About Each Other?",
+        "description": "To celebrate \"Dune: Part Three\", Timothée Chalamet, Zendaya, Robert Pattinson, Jason Momoa, Florence Pugh, Anya Taylor-Joy, Ida Brooke, and Nakoa-Wolf Momoa go head-to-head to find out who knows their castmates best! How did Anya get discovered as a model, how many yeets and skrrts are in Timmy's viral SNL sketch, who can handle the trash talk, and who will rise above the rest to claim victory? Watch to find out! #Dune3 #DunePartThree #DuneMovie \n\nWatch more celebs play Cast Wars here ➡️ https://www.youtube.com/playlist?list=PLlyKGB2y5v3blWq5lTNoqIpjV479z_6IZ\n\n00:00 Intro \n00:33 Team Names\n01:05 Zendaya's \"Replay\" lyrics \n01:51 Florence Pugh in Little Women \n02:43 Robert Pattinson's childhood rapper name \n03:51 Timothée Chalamet's \"Yeet Skrrt\" SNL song \n05:17 How Anya Taylor-Joy was scouted as a model \n06:42 Florence Pugh in Black Widow \n07:06 Zendaya's first Disney Channel show \n08:14 Timothée Chalamet's YouTube channel \n08:40 Anya Taylor-Joy's first big audition \n09:48 Jason Momoa's six Aquaman appearances \n11:09 Robert Pattinson's most popular meme \n11:40 And the winner is...\n\nCREDITS\nExecutive Producer: Lindsay Webster\nSenior Video Producer: Alish Erman\nSenior Video Producer: Joyce Louis-Jean\nEdit Lead: Nora Dominick\nEditor: Alish Erman\nTalent Relations & Bookings Manager: Anthony Allred and Nora Dominick\nPost Production Supervisor: Jill Chipley\nAssistant Editor: Ryan Reyes\nPost Production Coordinator: Chanin Russo",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/nxag1WoCaVw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/nxag1WoCaVw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/nxag1WoCaVw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/nxag1WoCaVw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/nxag1WoCaVw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/nxag1WoCaVw/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "BuzzFeed Celeb",
+        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
+        "position": 8,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "nxag1WoCaVw"
+        },
+        "videoOwnerChannelTitle": "BuzzFeed Celeb",
+        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
+      },
+      "contentDetails": {
+        "videoId": "nxag1WoCaVw",
+        "videoPublishedAt": "2026-12-15T18:00:06Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "PM5wr7ZzB2dc8polaRxBYHT-2vQ",
+      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Ll9UQnphdHpDVWw4",
+      "snippet": {
+        "publishedAt": "2026-12-12T19:00:23Z",
+        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
+        "title": "And we're about to see a lot more of her in Dune 3 🤩",
+        "description": "#DunePartTwo #Zendaya #PuppyInterview",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/_TBzatzCUl8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/_TBzatzCUl8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/_TBzatzCUl8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/_TBzatzCUl8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/_TBzatzCUl8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "BuzzFeed Celeb",
+        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
+        "position": 9,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "_TBzatzCUl8"
+        },
+        "videoOwnerChannelTitle": "BuzzFeed Celeb",
+        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
+      },
+      "contentDetails": {
+        "videoId": "_TBzatzCUl8",
+        "videoPublishedAt": "2026-12-12T19:00:23Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "SLm7C_cUTf1I3NM_4ES3_u7XLik",
+      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LmNPTm1sTGllWjVN",
+      "snippet": {
+        "publishedAt": "2026-12-11T22:30:34Z",
+        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
+        "title": "it's finally me and you, and you and me, just us, and your friend ✨ROBERT✨",
+        "description": "Watch Zendaya and Tom Holland play with the cutest most adorable puppies out now on BuzzFeed Celeb on YouTube! #puppyinterview #odyssey #dune #robertpattinson",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/cONmlLieZ5M/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/cONmlLieZ5M/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/cONmlLieZ5M/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/cONmlLieZ5M/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/cONmlLieZ5M/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/cONmlLieZ5M/sardefault.jpg",
+            "width": 1778,
+            "height": 3160
+          }
+        },
+        "channelTitle": "BuzzFeed Celeb",
+        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
+        "position": 10,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "cONmlLieZ5M"
+        },
+        "videoOwnerChannelTitle": "BuzzFeed Celeb",
+        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
+      },
+      "contentDetails": {
+        "videoId": "cONmlLieZ5M",
+        "videoPublishedAt": "2026-12-11T22:30:34Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "bk84b9rzuiDBmtD_WjNBlzhKjy8",
+      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Lm9nZ2ZVOG05Umg4",
+      "snippet": {
+        "publishedAt": "2026-12-11T19:00:12Z",
+        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
+        "title": "‼️ OKAYYYYY ‼️",
+        "description": "Watch P1Harmony play with the cutest puppies now live on BuzzFeed Celeb on YouTube! #P1Harmony #P1ece #P1H #피원하모니",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/oggfU8m9Rh8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/oggfU8m9Rh8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/oggfU8m9Rh8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/oggfU8m9Rh8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/oggfU8m9Rh8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/oggfU8m9Rh8/sardefault.jpg",
+            "width": 1778,
+            "height": 3160
+          }
+        },
+        "channelTitle": "BuzzFeed Celeb",
+        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
+        "position": 11,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "oggfU8m9Rh8"
+        },
+        "videoOwnerChannelTitle": "BuzzFeed Celeb",
+        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
+      },
+      "contentDetails": {
+        "videoId": "oggfU8m9Rh8",
+        "videoPublishedAt": "2026-12-11T19:00:12Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "q9dolNGOhkMNGZ7MD5LR4xxyLFc",
+      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Lk5TdXROVE5DRnVB",
+      "snippet": {
+        "publishedAt": "2026-12-10T20:00:24Z",
+        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
+        "title": "Jiung's answer 🥹 To be loved is to be know and seen 💕",
+        "description": "Watch P1Harmony play with the cutest puppies now live on BuzzFeed Celeb on YouTube! #P1Harmony #P1ece #P1H #피원하모니",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/NSutNTNCFuA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/NSutNTNCFuA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/NSutNTNCFuA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/NSutNTNCFuA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/NSutNTNCFuA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/NSutNTNCFuA/sardefault.jpg",
+            "width": 1778,
+            "height": 3160
+          }
+        },
+        "channelTitle": "BuzzFeed Celeb",
+        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
+        "position": 12,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "NSutNTNCFuA"
+        },
+        "videoOwnerChannelTitle": "BuzzFeed Celeb",
+        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
+      },
+      "contentDetails": {
+        "videoId": "NSutNTNCFuA",
+        "videoPublishedAt": "2026-12-10T20:00:24Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "-tYDbEA8HHY-2kfX9pbfivQnms4",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnpucXRyNVFSRk1J",
       "snippet": {
         "publishedAt": "2026-12-10T02:01:04Z",
@@ -46,7 +769,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 0,
+        "position": 13,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "znqtr5QRFMI"
@@ -61,7 +784,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "ol9Mf8BXyTBAwPsGErRba_oFkOo",
+      "etag": "ez1c5DNMAxg4UEUh998O8SFpOLg",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LjdFQVp1bnc5YTFz",
       "snippet": {
         "publishedAt": "2026-12-10T01:15:09Z",
@@ -102,7 +825,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 1,
+        "position": 14,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "7EAZunw9a1s"
@@ -117,7 +840,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "vR1wBG_bTFLwkS6ci1hYpCdv1GA",
+      "etag": "7OLWVA1Gxyp9lrxJf0FKblMuQIA",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LmZhaWxMQVRrVnNB",
       "snippet": {
         "publishedAt": "2026-12-10T00:22:23Z",
@@ -158,7 +881,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 2,
+        "position": 15,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "failLATkVsA"
@@ -173,7 +896,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "fID7dfu5wWtVlmO2d_gw0vUinjg",
+      "etag": "la6-yPePimO6jBhIo_YD5JmxTGU",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LjJZTzZXZFJvNzY4",
       "snippet": {
         "publishedAt": "2026-12-05T19:00:44Z",
@@ -214,7 +937,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 3,
+        "position": 16,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "2YO6WdRo768"
@@ -229,7 +952,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "gh49KkW2ukrD7DbnQ5lFD8mbvyg",
+      "etag": "OPVHeJ1N6i-yc-UBHWtqFkYZyJI",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Lk14dWprRnlVSzg0",
       "snippet": {
         "publishedAt": "2026-12-05T00:00:29Z",
@@ -270,7 +993,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 4,
+        "position": 17,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "MxujkFyUK84"
@@ -285,7 +1008,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "aQYkd0DnSTgy3p6-FTs9EoLVpGk",
+      "etag": "fWDA0VhydZxBnsHvDxDGVhl9qbg",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LktRSGRZN3ROS29B",
       "snippet": {
         "publishedAt": "2026-12-04T22:20:31Z",
@@ -326,7 +1049,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 5,
+        "position": 18,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "KQHdY7tNKoA"
@@ -341,7 +1064,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "DrXmQ6tnVbjUY493L3Qurws7pIM",
+      "etag": "UObmnSGhX6HH6d7k3rrI7QNcQiw",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LmU4QVI3cDVkbTZV",
       "snippet": {
         "publishedAt": "2026-12-04T21:05:59Z",
@@ -382,7 +1105,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 6,
+        "position": 19,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "e8AR7p5dm6U"
@@ -397,7 +1120,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "d6NZIsONHuokzNoi2UIX3Ax0ASk",
+      "etag": "jwdXdu3KEF5yh5nLfxXCg3SOrVg",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LkRWRnFKblRFaGZJ",
       "snippet": {
         "publishedAt": "2026-12-04T21:00:37Z",
@@ -438,7 +1161,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 7,
+        "position": 20,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "DVFqJnTEhfI"
@@ -453,7 +1176,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "C8OQwnUvmtJaWPdcrkezfdhFqMQ",
+      "etag": "yiS-NRTo8AsNKxaB-hAiqtITPik",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LndNakxHMFM0dVhv",
       "snippet": {
         "publishedAt": "2026-12-02T00:45:29Z",
@@ -494,7 +1217,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 8,
+        "position": 21,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "wMjLG0S4uXo"
@@ -509,7 +1232,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "5hN4JklV5M9M4wCbKxQDvEQpGuA",
+      "etag": "F3Gjoik5r8HcFxmBnqf9eFxK_6g",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LkJaRDJWNTIzdjJZ",
       "snippet": {
         "publishedAt": "2026-12-01T22:00:31Z",
@@ -550,7 +1273,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 9,
+        "position": 22,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "BZD2V523v2Y"
@@ -565,7 +1288,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "LE7prDPyHsl9ouzAFffzBTKg0BQ",
+      "etag": "UVBtePVuwwHjWZGM-RouwPlFXHI",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LlA4VWR4TGNGeUNj",
       "snippet": {
         "publishedAt": "2026-12-01T20:01:32Z",
@@ -606,7 +1329,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 10,
+        "position": 23,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "P8UdxLcFyCc"
@@ -621,7 +1344,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "4n_vHR3gW8P55Okt516rDCRA5Tw",
+      "etag": "krCnAe7iX6-8YtY3dqcEwrK7Wbk",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LllhZmFseTluUXJr",
       "snippet": {
         "publishedAt": "2026-12-01T20:00:02Z",
@@ -662,7 +1385,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 11,
+        "position": 24,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "Yafaly9nQrk"
@@ -677,7 +1400,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "JHFYSSXnvyiS9crRAIGYTJY8nMs",
+      "etag": "aOzg-E_lfCekUbOPmXsPdn5TiGg",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LjAtTVc3clg1RlFv",
       "snippet": {
         "publishedAt": "2026-11-26T20:00:38Z",
@@ -718,7 +1441,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 12,
+        "position": 25,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "0-MW7rX5FQo"
@@ -733,7 +1456,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "1VM7VoWaMMkY14oPi4BznEosFt0",
+      "etag": "ROghIftQpqGVyBvL6MDaLXWRRKw",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Lk5VOFRBTk5ub1Ew",
       "snippet": {
         "publishedAt": "2026-11-26T03:55:18Z",
@@ -769,7 +1492,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 13,
+        "position": 26,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "NU8TANNnoQ0"
@@ -784,7 +1507,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "k56xg3lucfn-jz4KankjTB-QpGM",
+      "etag": "1TxyuHtDrnxz2xDEZKLKf3RZoyc",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LjJfYWxqQnRtYlJN",
       "snippet": {
         "publishedAt": "2026-11-26T02:10:53Z",
@@ -820,7 +1543,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 14,
+        "position": 27,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "2_aljBtmbRM"
@@ -835,7 +1558,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "4ctlIDBdN65CEg5VNOPy9OcFO-g",
+      "etag": "cJLRMmp0RVgkHymNTfgkD26qpg8",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnVjVzJxZUNXaFlz",
       "snippet": {
         "publishedAt": "2026-11-25T23:29:11Z",
@@ -876,7 +1599,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 15,
+        "position": 28,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "ucW2qeCWhYs"
@@ -891,7 +1614,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Dtnx1eXJoOngoyJ8lQRsjBJ4nWA",
+      "etag": "tdx2j5FbmdnNP2xvtwnN2b_Tbig",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnZvT1dKbElmM3Rj",
       "snippet": {
         "publishedAt": "2026-11-25T22:15:24Z",
@@ -932,7 +1655,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 16,
+        "position": 29,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "voOWJlIf3tc"
@@ -947,7 +1670,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "QHyv0PS-2rXw-dIwK8oXTsGpm8Y",
+      "etag": "TmmLOSx5fpHCXZ-14F87_sURMZo",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Lk1iX1Q0aHQyZnZj",
       "snippet": {
         "publishedAt": "2026-11-25T19:41:51Z",
@@ -988,7 +1711,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 17,
+        "position": 30,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "Mb_T4ht2fvc"
@@ -1003,7 +1726,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "6EClI3cfpgk7Qfxs_YWWJjFkZnc",
+      "etag": "2nq0JAk8Hwp0NUdTMmXVOVwiA2E",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Lkw1aTJUNW1hQmVv",
       "snippet": {
         "publishedAt": "2026-11-24T23:45:02Z",
@@ -1044,7 +1767,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 18,
+        "position": 31,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "L5i2T5maBeo"
@@ -1059,7 +1782,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "2dnVIvDnqoR_zXsxG4cc-sBLmw0",
+      "etag": "8fnw979VbJrGKVROEZE8XUsIsT0",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnNkeV9TMVY1S1Bv",
       "snippet": {
         "publishedAt": "2026-11-24T23:06:39Z",
@@ -1100,7 +1823,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 19,
+        "position": 32,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "sdy_S1V5KPo"
@@ -1115,7 +1838,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "s_96G5i5cK-KBGpUzcQX11gIuN4",
+      "etag": "whEmhsXRGJiJ2z3DfvFZeiltgFU",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnV0RXJsQXl1b1RB",
       "snippet": {
         "publishedAt": "2026-11-24T20:30:08Z",
@@ -1156,7 +1879,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 20,
+        "position": 33,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "utErlAyuoTA"
@@ -1171,7 +1894,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "CHKRTBd5UwLZdJ16QGWW6F0YM7M",
+      "etag": "vuJrtK74tS9TA-goa4f9RKAtil0",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnhmR0pzYmVlVzQ4",
       "snippet": {
         "publishedAt": "2026-11-24T20:00:29Z",
@@ -1212,7 +1935,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 21,
+        "position": 34,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "xfGJsbeeW48"
@@ -1227,7 +1950,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Prvl6RoONmCNYbCO6HZj2ooXwoQ",
+      "etag": "_ptOEGdWAWHza0QVPjiyQw5QS6w",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Ll9PaGVqczRlVkxv",
       "snippet": {
         "publishedAt": "2026-11-24T18:00:33Z",
@@ -1268,7 +1991,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 22,
+        "position": 35,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "_Ohejs4eVLo"
@@ -1283,7 +2006,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "wdetRl_vW6uuLk28whos6lalcXw",
+      "etag": "7pOXjQraXu6PhvnjBggq91ebx3Q",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnQyQ0JxMFhCbjZ3",
       "snippet": {
         "publishedAt": "2026-11-23T23:11:33Z",
@@ -1324,7 +2047,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 23,
+        "position": 36,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "t2CBq0XBn6w"
@@ -1339,7 +2062,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "9rPaxm2O5CEqzBxzdJJl9ZQMkYU",
+      "etag": "ofP_82JaLXV7n2oA4XmEMlxRFXA",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LjJlSUlZbGZ4dEdF",
       "snippet": {
         "publishedAt": "2026-11-21T01:00:07Z",
@@ -1380,7 +2103,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 24,
+        "position": 37,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "2eIIYlfxtGE"
@@ -1395,7 +2118,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "n2xnurn6e5b4mcZTLBKL8_vTo90",
+      "etag": "8u1PnJjgBFeiSHUed_tlgvzEq2s",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Lm4wVUpRNVRxVUc0",
       "snippet": {
         "publishedAt": "2026-11-21T00:17:08Z",
@@ -1436,7 +2159,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 25,
+        "position": 38,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "n0UJQ5TqUG4"
@@ -1451,7 +2174,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "o8PqdghsDVzLnGVFFCW6XtsrA1g",
+      "etag": "i-e_y5Plw6np-o_UDqy3YYb6iRs",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LjY2aWdfRGFUM3lF",
       "snippet": {
         "publishedAt": "2026-11-20T18:00:33Z",
@@ -1492,7 +2215,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 26,
+        "position": 39,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "66ig_DaT3yE"
@@ -1507,7 +2230,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "uwDIqqBx4E79kKhI-rERSwi28jQ",
+      "etag": "sO0zC29f8ggZNoF7snXAV9ArMdU",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnFUamlqNWxvSVRZ",
       "snippet": {
         "publishedAt": "2026-11-20T00:00:17Z",
@@ -1548,7 +2271,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 27,
+        "position": 40,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "qTjij5loITY"
@@ -1563,7 +2286,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "5UUCKtrs2KasxqKtnbprg4jGnQg",
+      "etag": "ENC3kMbRG4Mzm4Wyq1WQ7_pgFu0",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LmVZbklRZncxT0Fj",
       "snippet": {
         "publishedAt": "2026-11-19T23:03:26Z",
@@ -1604,7 +2327,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 28,
+        "position": 41,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "eYnIQfw1OAc"
@@ -1619,7 +2342,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "_6yRAHzoQxShxlFe9bEfIsr0sdE",
+      "etag": "1BpWcCoUnqCo1DEVgrc97VV3Q6g",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LmlSQ2FaRmFoS09z",
       "snippet": {
         "publishedAt": "2026-11-19T23:00:39Z",
@@ -1660,7 +2383,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 29,
+        "position": 42,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "iRCaZFahKOs"
@@ -1675,7 +2398,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "xdOK9j0KBEcELZgiS7b2dHWN4tU",
+      "etag": "owXSpO6JClMjSb_Q0Kw57R1a22A",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LllYNjNkdnhRa2g0",
       "snippet": {
         "publishedAt": "2026-11-19T20:40:38Z",
@@ -1716,7 +2439,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 30,
+        "position": 43,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "YX63dvxQkh4"
@@ -1731,7 +2454,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "0t4CwTbeEO7EXruu8nUKbX5PP7s",
+      "etag": "ueIWBdFoMssn-p6iSiRxOeqgEuc",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LmxvOFIzeS10RWs4",
       "snippet": {
         "publishedAt": "2026-11-19T00:56:05Z",
@@ -1772,7 +2495,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 31,
+        "position": 44,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "lo8R3y-tEk8"
@@ -1787,7 +2510,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "j72hX0LpYbztWhoe31o2M71PWvE",
+      "etag": "32n-b7Fy8PN4oSD3TWm26uCZlNc",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LkNMMEJsQ19rek5n",
       "snippet": {
         "publishedAt": "2026-11-18T23:00:08Z",
@@ -1828,7 +2551,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 32,
+        "position": 45,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "CL0BlC_kzNg"
@@ -1843,7 +2566,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "ETNE0y9gzXzor6OCkAiz_shl9vM",
+      "etag": "lCpECTJGJwmMHhCcQVEwcie51Pk",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Lk8yQmN3ZUlxOFZV",
       "snippet": {
         "publishedAt": "2026-11-18T22:00:13Z",
@@ -1884,7 +2607,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 33,
+        "position": 46,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "O2BcweIq8VU"
@@ -1899,7 +2622,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "hjRJAAzGknmpjv7tNoCKRfyPbiU",
+      "etag": "npRWVGVzyy5Tl6me-5A_vDyocyo",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnE5OUVEbjhxLWxR",
       "snippet": {
         "publishedAt": "2026-11-18T00:31:08Z",
@@ -1940,7 +2663,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 34,
+        "position": 47,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "q99EDn8q-lQ"
@@ -1955,7 +2678,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "xw5ATp2rFltY2d4zBa4jmiubPvI",
+      "etag": "2e9wJkENuM3X8tSSC5B0oiE9PQM",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LmZpUmJlVGZLRXE0",
       "snippet": {
         "publishedAt": "2026-11-17T20:31:28Z",
@@ -1996,7 +2719,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 35,
+        "position": 48,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "fiRbeTfKEq4"
@@ -2011,7 +2734,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "aiAwzspg3xp7NGfNysObNhip8Gg",
+      "etag": "lfYCBLOIZUexZF3_DR5gx5sx_xs",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LmZ5WmJjYlRiR0dR",
       "snippet": {
         "publishedAt": "2026-11-17T00:24:59Z",
@@ -2052,7 +2775,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 36,
+        "position": 49,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "fyZbcbTbGGQ"
@@ -2064,738 +2787,10 @@
         "videoId": "fyZbcbTbGGQ",
         "videoPublishedAt": "2026-11-17T00:24:59Z"
       }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "d2myvVxYsCbYVTsWRMTW5Y3aquU",
-      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LkFLcWlGWm5RSzNV",
-      "snippet": {
-        "publishedAt": "2026-11-16T22:00:09Z",
-        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
-        "title": "WAYF BOYS Find Out How Much Rizz They Have | Rizz Quizz",
-        "description": "WAYF BOYS stopped by the BuzzFeed Celeb studio to test the limits of their own cha[rizz]ma! And trust me, it’s as cringey as it sounds. From showing us what they'd put on a romantic mixtape to flaunting their rizziest dance moves... who has the most rizz in the group? #WAYFBOYS #A4M \n\nWatch more celebs find out how much rizz they have here ➡️ https://www.youtube.com/playlist?list=PLlyKGB2y5v3YtYMGlm0Ha0GG7p86IP0SZ\n\n00:00 - Intro\n01:10 - Rating Their Own Rizz \n02:05 - Best Fan Pickup Lines\n02:44 - The Rizzy Selfie\n02:59 - 3-Song Mixtape for a Fan\n03:54 - Ideal First Date Locations\n04:38 - Flirting & Complimenting a Bandmate\n05:02 - Hype Up a Broken Heart\n05:34 - Fan Call Icebreaker\n06:12 - Rizz-Filled \"Happy Birthday\" Serenade\n06:41 - Thirst-Trap Poses\n08:15 - Charmed by an Object\n08:57 - Reciting \"A4M\" Lyrics with Rizz\n09:25 - Approaching Someone at the Club\n10:02 - Hottest Dance Move Battle\n11:03 - Winning Back a Soulmate\n11:55 - K-Drama Meet-Cute Scene\n12:19 - Sour Candy Ending Fairy\n13:15 - Ranking Who Smells the Best\n13:39 - Banana Suit Rizz\n14:20 - Final Rizz Scores\n\nCREDITS\nExecutive Producer: Lindsay Webster\nTalent Relations & Bookings Manager: Mariam Balogun\nSenior Talent Booker &Producer: Nora Dominick\nDirector/Producer: Alish Erman\nEditor: Walter Martinez, Erik Fashingbauer and Marquavia Smith\nLine Producer: Darren Portilla\nProduction Coordinator Cydni Jerkins\nDirector of Photography: Yuki Soga\nSound Operator: Benjamin Julia\nCam Operator: Peter Ramos\nPost Production Supervisor: Jill Chipley\nTranslation: Hanajun Chung\nAssistant Editor: Ryan Reyes\nPost Production Coordinator: Krystle Zaragoza",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/AKqiFZnQK3U/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/AKqiFZnQK3U/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/AKqiFZnQK3U/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/AKqiFZnQK3U/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/AKqiFZnQK3U/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "qhd": {
-            "url": "https://i.ytimg.com/vi/AKqiFZnQK3U/qhddefault.jpg",
-            "width": 2560,
-            "height": 1440
-          }
-        },
-        "channelTitle": "BuzzFeed Celeb",
-        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 37,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "AKqiFZnQK3U"
-        },
-        "videoOwnerChannelTitle": "BuzzFeed Celeb",
-        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
-      },
-      "contentDetails": {
-        "videoId": "AKqiFZnQK3U",
-        "videoPublishedAt": "2026-11-16T22:00:09Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "mSr4wN2LvwvZo-WejaA9ScPLRw0",
-      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LkdKQWZOTnpsZU1j",
-      "snippet": {
-        "publishedAt": "2026-11-16T21:36:28Z",
-        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
-        "title": "WAYF BOYS stopped by the BuzzFeed Celeb studio to test the limits of their own cha[rizz]ma!",
-        "description": "WAYF BOYS stopped by the BuzzFeed Celeb studio to test the limits of their own cha[rizz]ma! And trust me, it’s as cringey as it sounds. From showing us what they'd put on a romantic mixtape to flaunting their rizziest dance moves... who has the most rizz in the group? #WAYFBOYS #A4M",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/GJAfNNzleMc/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/GJAfNNzleMc/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/GJAfNNzleMc/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/GJAfNNzleMc/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/GJAfNNzleMc/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "shortsAspectRatio": {
-            "url": "https://i.ytimg.com/vi/GJAfNNzleMc/sardefault.jpg",
-            "width": 1778,
-            "height": 3160
-          }
-        },
-        "channelTitle": "BuzzFeed Celeb",
-        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 38,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "GJAfNNzleMc"
-        },
-        "videoOwnerChannelTitle": "BuzzFeed Celeb",
-        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
-      },
-      "contentDetails": {
-        "videoId": "GJAfNNzleMc",
-        "videoPublishedAt": "2026-11-16T21:36:28Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "cmi6ZE9VZTaOleqV-w6cXlFQd28",
-      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LmxULU9Kd0l3cHVJ",
-      "snippet": {
-        "publishedAt": "2026-11-12T22:40:23Z",
-        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
-        "title": "‼️GET NERFED‼️",
-        "description": "To celebrate The Hunger Games: Sunrise on the Reaping, we pitted Joseph Zada, Mckenna Grace, Whitney Peak, Ben Wang, and Iris Apatow against each other in an epic team-vs-team trivia showdown! Watch is now on BuzzFeed Celeb on YouTube! #thehungergames #sunriseonthereaping",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/lT-OJwIwpuI/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/lT-OJwIwpuI/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/lT-OJwIwpuI/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/lT-OJwIwpuI/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/lT-OJwIwpuI/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "shortsAspectRatio": {
-            "url": "https://i.ytimg.com/vi/lT-OJwIwpuI/sardefault.jpg",
-            "width": 1778,
-            "height": 3160
-          }
-        },
-        "channelTitle": "BuzzFeed Celeb",
-        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 39,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "lT-OJwIwpuI"
-        },
-        "videoOwnerChannelTitle": "BuzzFeed Celeb",
-        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
-      },
-      "contentDetails": {
-        "videoId": "lT-OJwIwpuI",
-        "videoPublishedAt": "2026-11-12T22:40:23Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "BJHBXAzNKh8u5isQFY6op66ocM0",
-      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Lm45UG5Wa3BjLXJn",
-      "snippet": {
-        "publishedAt": "2026-11-12T20:05:20Z",
-        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
-        "title": "Can you put these iconic Hunger Games moments in order? 🤔",
-        "description": "To celebrate The Hunger Games: Sunrise on the Reaping, we pitted the cast against each other in an epic team-vs-team trivia showdown! Watch now to find out who knows Hunger Games the best, now live on BuzzFeed Celeb on YouTube! #sunriseonthereaping #thehungergames",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/n9PnVkpc-rg/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/n9PnVkpc-rg/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/n9PnVkpc-rg/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/n9PnVkpc-rg/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/n9PnVkpc-rg/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "shortsAspectRatio": {
-            "url": "https://i.ytimg.com/vi/n9PnVkpc-rg/sardefault.jpg",
-            "width": 1778,
-            "height": 3160
-          }
-        },
-        "channelTitle": "BuzzFeed Celeb",
-        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 40,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "n9PnVkpc-rg"
-        },
-        "videoOwnerChannelTitle": "BuzzFeed Celeb",
-        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
-      },
-      "contentDetails": {
-        "videoId": "n9PnVkpc-rg",
-        "videoPublishedAt": "2026-11-12T20:05:20Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "aR7ejw--P8xIY-10zwnlvCSRLPg",
-      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LjNmLWJ5a19UcTl3",
-      "snippet": {
-        "publishedAt": "2026-11-12T20:00:26Z",
-        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
-        "title": "\"Hunger Games: Sunrise On The Reaping\" Cast Wars | Who Knows The Most About Each Other?",
-        "description": "To celebrate The Hunger Games: Sunrise on the Reaping, we pitted Joseph Zada, Mckenna Grace, Whitney Peak, Ben Wang, and Iris Apatow against each other in an epic team-vs-team trivia showdown! What started as a friendly competition quickly spiraled into chaos. Who knows their castmates best, who can survive the trash talk, and who will emerge victorious? Watch now to find out! #SunriseOnTheReaping #TheHungerGames \n\nWatch more celebs play Cast Wars here ➡️ https://www.youtube.com/playlist?list=PLlyKGB2y5v3blWq5lTNoqIpjV479z_6IZ\n\n00:00 - Intro\n00:55 - Mckenna's Birth Name & First Commercial\n01:55 - Ordering Iconic Hunger Games Moments\n02:46 - Catching Fire Moments In Order\n03:13 - Whitney's First Big Acting Role\n04:15 - How Ben Learned English\n05:06 - Catching Fire Arena Clock Threats\n06:09 - Gale's Reaping Entries Trivia\n07:02 - Iris's Childhood Celebrity Crushes\n08:02 - Mckenna's Younger Version Roles\n08:36 - Naming The Hunger Games Berries\n09:13 - Ben's Character In The Long Walk\n09:45 - Ordering Tribute Deaths\n10:53 - Results\n\nCREDITS\nExecutive Producer: Lindsay Webster\nLead Producer: Hannah So\nSenior Video Producer: Joyce Louis-Jean\nDirector: Mariam Balogun\nProduction Assistant: Brittney Trinh\nTalent Relations & Bookings Manager: Mariam Balogun\nEditor: Alish Erman\nPost Production Supervisor: Jill Chipley\nAssistant Editor: Sean McOmber\nPost Production Coordinator: Chanin Russo",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/3f-byk_Tq9w/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/3f-byk_Tq9w/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/3f-byk_Tq9w/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/3f-byk_Tq9w/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/3f-byk_Tq9w/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "fhd": {
-            "url": "https://i.ytimg.com/vi/3f-byk_Tq9w/fhddefault.jpg",
-            "width": 1920,
-            "height": 1080
-          }
-        },
-        "channelTitle": "BuzzFeed Celeb",
-        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 41,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "3f-byk_Tq9w"
-        },
-        "videoOwnerChannelTitle": "BuzzFeed Celeb",
-        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
-      },
-      "contentDetails": {
-        "videoId": "3f-byk_Tq9w",
-        "videoPublishedAt": "2026-11-12T20:00:26Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "l4FnUCB2CFo0Qrrkq8Pyqwo2QNQ",
-      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LjdLMEVhV1lZRjV3",
-      "snippet": {
-        "publishedAt": "2026-11-11T19:30:03Z",
-        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
-        "title": "Banjjak Step by Trisha Paytas-unni is available for streaming on Spotify and Apple Music!",
-        "description": "Banjjak Step by Trisha Paytas-unni is available for streaming on Spotify and Apple Music! #trishapaytas #buzzbites #banjjakstep",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/7K0EaWYYF5w/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/7K0EaWYYF5w/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/7K0EaWYYF5w/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/7K0EaWYYF5w/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/7K0EaWYYF5w/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "shortsAspectRatio": {
-            "url": "https://i.ytimg.com/vi/7K0EaWYYF5w/sardefault.jpg",
-            "width": 1778,
-            "height": 3160
-          }
-        },
-        "channelTitle": "BuzzFeed Celeb",
-        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 42,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "7K0EaWYYF5w"
-        },
-        "videoOwnerChannelTitle": "BuzzFeed Celeb",
-        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
-      },
-      "contentDetails": {
-        "videoId": "7K0EaWYYF5w",
-        "videoPublishedAt": "2026-11-11T19:30:03Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "KeY3OtS6thiImWhwqFsS2_FRuws",
-      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LkRpc0xxd2FqdUQ0",
-      "snippet": {
-        "publishedAt": "2026-11-10T22:05:37Z",
-        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
-        "title": "Nothing like cozying up in bed to watch some fresh internet tea 🍵",
-        "description": "Nothing like cozying up in bed to watch some fresh internet tea 🍵  Watch Trisha Paytas try Korean foods for the first time now live on BuzzFeed Celeb on YouTube! #trishapaytas #buzzbites #cryingonthekitchenfloor",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/DisLqwajuD4/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/DisLqwajuD4/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/DisLqwajuD4/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/DisLqwajuD4/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/DisLqwajuD4/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "shortsAspectRatio": {
-            "url": "https://i.ytimg.com/vi/DisLqwajuD4/sardefault.jpg",
-            "width": 1778,
-            "height": 3160
-          }
-        },
-        "channelTitle": "BuzzFeed Celeb",
-        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 43,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "DisLqwajuD4"
-        },
-        "videoOwnerChannelTitle": "BuzzFeed Celeb",
-        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
-      },
-      "contentDetails": {
-        "videoId": "DisLqwajuD4",
-        "videoPublishedAt": "2026-11-10T22:05:37Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "AAZrrp2qwNVmC3YrpPZe5Gxa4eo",
-      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LkZFd2lFb29abDBr",
-      "snippet": {
-        "publishedAt": "2026-11-10T20:10:09Z",
-        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
-        "title": "Trisha Paytas's Hottest NCT127 and BTS Take",
-        "description": "TRISHA PAYTAS takes on the ultimate Korean food taste test! 😋🍴 From iconic Korean classics to some seriously wild bites, see what makes the mukbang queen’s cut — and what leaves her completely surprised. Watch the full video now!",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/FEwiEooZl0k/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/FEwiEooZl0k/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/FEwiEooZl0k/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/FEwiEooZl0k/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/FEwiEooZl0k/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "shortsAspectRatio": {
-            "url": "https://i.ytimg.com/vi/FEwiEooZl0k/sardefault.jpg",
-            "width": 1778,
-            "height": 3160
-          }
-        },
-        "channelTitle": "BuzzFeed Celeb",
-        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 44,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "FEwiEooZl0k"
-        },
-        "videoOwnerChannelTitle": "BuzzFeed Celeb",
-        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
-      },
-      "contentDetails": {
-        "videoId": "FEwiEooZl0k",
-        "videoPublishedAt": "2026-11-10T20:10:09Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "WzymmfZqACb13KKov7HEDvm2kTc",
-      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LkZVM29VUU5uMFM0",
-      "snippet": {
-        "publishedAt": "2026-11-10T20:00:17Z",
-        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
-        "title": "Trisha Paytas Tries Korean Foods For The First Time | Buzz Bites",
-        "description": "Trisha Paytas takes on the ultimate Korean food taste test! 😋🍴 From iconic Korean classics to some seriously wild bites, see what makes the mukbang queen’s cut — and what leaves her completely surprised. Watch the full video now! \n\nWatch more celebs try American Foods ➡️ https://www.youtube.com/playlist?list=PLlyKGB2y5v3ZM_uCs0iG_ykIkMEK2-0HQ\n\n00:00 - Intro\n01:03 - Tteokbokki with Fried Mandu\n04:11 - Korean Barbecue \n06:57 - Marinated raw crab\n07:20 - Corn latte \n09:00 - Buldak Carbonara Ramen \n10:55 - Bingsu (Korean shaved ice)\n11:34 - Learning Korean & getting into K-pop\n13:28 - Food Rankings\n\nCREDITS\nExecutive Producer: Lindsay Webster\nLead Producer: Hannah So\nSenior Video Producer: Joyce Louis-Jean\nTalent Relations & Bookings Manager: Mariam Balogun\nEditor: Oliver Rogue and Lauren Longoria\nManaging Producer: Daraius Jaikaria\nLine Producer:  Darren Portilla\nProduction Coordinator Dylan Quintero\nSound Operator: Kevin Brazell\nCam Op Karim Dakkon\nFood Stylist: Jaime Anderson\nPost Production Supervisor: Jill Chipley\nAssistant Editor: Ryan Reyes\nPost Production Coordinator: Chanin Russo",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/FU3oUQNn0S4/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/FU3oUQNn0S4/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/FU3oUQNn0S4/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/FU3oUQNn0S4/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/FU3oUQNn0S4/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "fhd": {
-            "url": "https://i.ytimg.com/vi/FU3oUQNn0S4/fhddefault.jpg",
-            "width": 1920,
-            "height": 1080
-          }
-        },
-        "channelTitle": "BuzzFeed Celeb",
-        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 45,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "FU3oUQNn0S4"
-        },
-        "videoOwnerChannelTitle": "BuzzFeed Celeb",
-        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
-      },
-      "contentDetails": {
-        "videoId": "FU3oUQNn0S4",
-        "videoPublishedAt": "2026-11-10T20:00:17Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "WK4Xf5pouWsQJor9e3sVDKFsWaU",
-      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LmtjZ1J0OVF1cU9r",
-      "snippet": {
-        "publishedAt": "2026-11-06T19:00:20Z",
-        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
-        "title": "🫵 You've had your beauty sleep 🫵 ⏰ TIME TO SERVE ⏰",
-        "description": "@xikers_official #xikers #싸이커스 #DIENAMITE",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/kcgRt9QuqOk/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/kcgRt9QuqOk/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/kcgRt9QuqOk/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/kcgRt9QuqOk/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/kcgRt9QuqOk/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "shortsAspectRatio": {
-            "url": "https://i.ytimg.com/vi/kcgRt9QuqOk/sardefault.jpg",
-            "width": 1778,
-            "height": 3160
-          }
-        },
-        "channelTitle": "BuzzFeed Celeb",
-        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 46,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "kcgRt9QuqOk"
-        },
-        "videoOwnerChannelTitle": "BuzzFeed Celeb",
-        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
-      },
-      "contentDetails": {
-        "videoId": "kcgRt9QuqOk",
-        "videoPublishedAt": "2026-11-06T19:00:20Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "mSJNR93NE-joICpK3HWalQO8h3E",
-      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LlhjTHc4V1hTUjNF",
-      "snippet": {
-        "publishedAt": "2026-10-28T18:00:15Z",
-        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
-        "title": "they're about to borrow a bunch of Lindsay's clothes after this video 😆",
-        "description": "Watch XLOV style Lindsay for a week out now on BuzzFeed Celeb on YouTube! #XLOV #엑스러브 #투스젬치와와 #i_equals_i #akpopgroupstyledme",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/XcLw8WXSR3E/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/XcLw8WXSR3E/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/XcLw8WXSR3E/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/XcLw8WXSR3E/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/XcLw8WXSR3E/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "shortsAspectRatio": {
-            "url": "https://i.ytimg.com/vi/XcLw8WXSR3E/sardefault.jpg",
-            "width": 1778,
-            "height": 3160
-          }
-        },
-        "channelTitle": "BuzzFeed Celeb",
-        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 47,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "XcLw8WXSR3E"
-        },
-        "videoOwnerChannelTitle": "BuzzFeed Celeb",
-        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
-      },
-      "contentDetails": {
-        "videoId": "XcLw8WXSR3E",
-        "videoPublishedAt": "2026-10-28T18:00:15Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "Rfn13QyQGiy7pGiiGzvJIeBvKP4",
-      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnNzSXM3ZTJQUllr",
-      "snippet": {
-        "publishedAt": "2026-10-28T00:00:39Z",
-        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
-        "title": "i saw you on 8th avenue drinking a smoothie and you paid me no mind",
-        "description": "Watch Connor Wood and Rylee Arnold take the BFF Test now live on BuzzFeed Celeb on YouTube! #dwts #dancingwiththestars #jenniferlawrence #connorwood #ryleearnold",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/ssIs7e2PRYk/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/ssIs7e2PRYk/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/ssIs7e2PRYk/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/ssIs7e2PRYk/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/ssIs7e2PRYk/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "shortsAspectRatio": {
-            "url": "https://i.ytimg.com/vi/ssIs7e2PRYk/sardefault.jpg",
-            "width": 1778,
-            "height": 3160
-          }
-        },
-        "channelTitle": "BuzzFeed Celeb",
-        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 48,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "ssIs7e2PRYk"
-        },
-        "videoOwnerChannelTitle": "BuzzFeed Celeb",
-        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
-      },
-      "contentDetails": {
-        "videoId": "ssIs7e2PRYk",
-        "videoPublishedAt": "2026-10-28T00:00:39Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "MEwxQ5MDo0dCDrhfuCOrobwDipI",
-      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Lm1tTkZ2WnZCWkRJ",
-      "snippet": {
-        "publishedAt": "2026-10-27T21:28:25Z",
-        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
-        "title": "🎵 I wanna go, where the mermaids are 🎶",
-        "description": "Watch XLOV style Lindsay now live on BuzzFeed Celeb on YouTube! #XLOV #엑스러브 #투스젬치와와 #i_equals_i #akpopgroupstyledme",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/mmNFvZvBZDI/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/mmNFvZvBZDI/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/mmNFvZvBZDI/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/mmNFvZvBZDI/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/mmNFvZvBZDI/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "shortsAspectRatio": {
-            "url": "https://i.ytimg.com/vi/mmNFvZvBZDI/sardefault.jpg",
-            "width": 1778,
-            "height": 3160
-          }
-        },
-        "channelTitle": "BuzzFeed Celeb",
-        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 49,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "mmNFvZvBZDI"
-        },
-        "videoOwnerChannelTitle": "BuzzFeed Celeb",
-        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
-      },
-      "contentDetails": {
-        "videoId": "mmNFvZvBZDI",
-        "videoPublishedAt": "2026-10-27T21:28:25Z"
-      }
     }
   ],
   "pageInfo": {
-    "totalResults": 2942,
+    "totalResults": 2955,
     "resultsPerPage": 50
   }
 }

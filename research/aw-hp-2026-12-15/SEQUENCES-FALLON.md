@@ -102,6 +102,53 @@ The cold read ranks them B, A, C, D. The first cold read (15 Dec) had scored B's
 - **D:** not recommended.
 - **E:** bench only.
 
+---
+
+## A-FINAL: APPROVED, "Yes, build it" (Affan, 2026-12-17T12:25:30Z). Raw build: hp-trio-raw-build (`local_28593d25-e617-4f38-b16e-95dfb81c1062`, Sonnet xhigh), brief `projects/hp-literally-the-trio/BUILD-BRIEF.md`, holding for the YouTube block.
+
+### (17 Dec, Affan: "add a bit or 2 of dominic talking about how he got selected like arabella ... then give me the final text")
+"They're Literally Harry, Ron, Hermione 🥹", Fallon + Hugo Gloss, ~60 s. Words verbatim from the transcript panel and CC (`yt/TRANSCRIPTS.md` § D, D3, G1); ear check after download.
+
+1. **DOMINIC** (Fallon, close-up), ~0:18.5 → ~0:20.8, cut before "and--": "I went to the Harry Potter tour in London" *(as in the version he approved; "And then" stays cut)* · ~0:32.3 → ~0:44.0: "And I remember the day that we filmed the Quidditch scene where I caught the snitch, my mum sent me the picture of the, uh -- the green screen picture of me catching the snitch at Harry Potter when I was like five."
+2. **FALLON** (wide), ~1:11.4: "Now you are Harry Potter. That's got to feel cool." **DOMINIC** (close-up), → ~1:15.6: "Yeah. It's weird, man."
+3. **NEW · HUGO GLOSS** (Brazilian TV host, close-up), ~1:52.8 → ~1:54.3, [cut] after his "So, how's the day that you got the news? You're like,": "Who told you you're going to be Harry Potter?" **DOMINIC** (wide three-shot, on camera to ~2:00.5), ~1:54.5 → ~2:01.8: "I was with my dad and and the casting directors, Lucy and Emily, they came to our hotel and and they told us and I I was just a bit I was a bit shocked." [cut] before "I didn't really know what to do..."
+4. **FALLON** (over Arabella's close-up), ~1:46.0: "Where were you when you found out?" **ARABELLA** (close-up), ~1:47.0 → ~2:02.6: "Well, my mum and I were put up in a hotel, and we thought we had an audition the next day and the casting directors came over and they sort of sat us down and I was like, oh, can we hurry up? I really want to get a good night's sleep before the audition tomorrow. And little did I know that they were going to tell me that I actually got the part."
+5. **ALASTAIR** (wide), ~3:26.6 → ~3:30.0: "I started reading the books when I got cast." *(the leading "And then, um," dropped)* **FALLON**: "You started?" **ALASTAIR**: "Yeah." **FALLON**: "Did you -- Did you finish?" **ALASTAIR** (wide): "I'm not great at finishing books, you see. I got to about --" **FALLON** (wide, pointing): "You're Ron! You're in the books!" **ALASTAIR** (close-up), → ~3:42.8: "No, I got halfway through book three."
+
+- **RISK FIRST (picture, SOP 3):** this is the only on-camera telling of his casting story we found. Four more junkets were checked: ET, IGN, Zoom and Playtech, and none has it.
+  - Dominic is on camera only in a WIDE three-shot, from ~1:54.5 to ~2:00.5.
+  - Hugo Gloss's video has Portuguese subtitles burned into its bottom band and its logo top-left for the whole run. We crop above the subtitles: the usable picture is about 850 px high.
+  - Full-screen 9:16 needs about a 2.3x upscale, which will look soft. In a half-frame split it is about 1.1x.
+  - The last ~1.3 s ("I was a bit shocked") sits on Hugo's cutaway to HBO show footage, cropped clean of the bug and the subtitles.
+  - Measure all of this on a full-size frame after the download.
+- **What changed:** row 3 is new. Dominic tells how he found out: the casting directors came to his hotel, the same move they pulled on Arabella.
+  - Fallon's "Now you are Harry Potter" runs straight into "Who told you you're going to be Harry Potter?".
+  - Fallon's "Where were you when you found out?" now points back to something.
+  - The Short leans toward "how the trio found out". A compilation on exactly that, `71T_be1GKBU`, has 187K views in 7 days (search page).
+- **Longer out, if you want it (+~7 s, mostly cutaway):** "...I didn't really know what to do and I just I was just so blown away and and I just had to go on a little walk with my dad." That needs clean cutaways of Dominic as Harry from HBO's official final trailer `5wUzpKCAD6k`, which I have not checked.
+- **SOP 1:** two source videos now (Fallon + Hugo Gloss), so A no longer needs the Fallon-only exception.
+- **Labels (low, after 3 s):**
+  - "DOMINIC McLAUGHLIN, HBO'S NEW HARRY" on row 1;
+  - "ARABELLA STANTON, HBO'S NEW HERMIONE" on row 4;
+  - "ALASTAIR STOUT, HBO'S NEW RON" on row 5.
+  - Hugo is not labelled: his question carries it.
+- **Ear checks:**
+  - Row 3 opens on "I was with my dad": the panel has "I was", but the CC starts at "with my dad".
+  - Hugo's in after "You're like,".
+  - The out after "shocked." (the CC ends the sentence there).
+- **Minors:** all three are child cast at talk shows or press interviews, OK since 16 Dec. The snitch photo and home video stay out.
+- **Length:** ~60 s (A was ~47).
+- **Cold read (Sonnet, 17 Dec, on the ~56 s version):**
+  - Row 4's "found out" now has a referent.
+  - Hugo can be placed, with a small stumble.
+  - Hook 5/10, ending 6/10.
+  - Row 4 sags because it repeats row 3's hotel beat. That repeat is the parallel you asked for, so it is left as is.
+  - Objective defect: row 5's "Did you finish?" had no "books" before it. Fixed by restoring "I started reading the books when I got cast. / You started? / Yeah." (+~4 s).
+  - Row 1's "And I remember..." after the tour line follows the real order in Fallon, so it is left.
+- **Optional second bit, not in the final (+~11.5 s, ~67 s total):** the official @harrypotter Short `uBfTtKDFEs4` (1M views). CASTING DIRECTOR: "Dominic came in and his piece was a poem about his weekend that he'd written himself and it was rhyming and we thought he's so interesting." DOMINIC (his real audition tape): "Started off Saturday morning. I had a football game to play and I can tell you it went my way." It would sit between rows 2 and 3. **Your call:** your 16 Dec ruling covers talk shows and press interviews, and an audition tape is neither, even though the official channel released it.
+- **Chance:** about 15 % for 500K+, centre about 130K. Unchanged: the referent fix helps, the extra 16 s costs.
+- **Downloads (blocked):** `AncTVl1Rsd8` 0:16-0:46, 1:09-1:17, 1:44-2:04, 3:29-3:44 · `PhqNVkUU6Ow` 1:50-2:05 · (longer out only: `5wUzpKCAD6k`, Harry shots) · optional `uBfTtKDFEs4` 0:21-0:33.
+
 ## Downloads needed (YouTube block; nothing is on disk)
 - **A, B, D, E:** `AncTVl1Rsd8` 0:30-1:17, 1:44-2:10, 3:00-3:47.
 - **C:** the above, plus `omAPwd7RnoA` 0:20-0:50 and HD *Azkaban*-era trio footage.

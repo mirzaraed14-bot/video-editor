@@ -1,0 +1,21 @@
+{
+ "tool": "search_research_database",
+ "input": {
+  "includedKeywords": "Shorts Has a Serious",
+  "publishedWithinDays": 180,
+  "searchPriority": "relevance",
+  "is_short": false,
+  "exactToBroad": 0
+ },
+ "result": {
+  "query": {
+   "includedKeywords": "Shorts Has a Serious",
+   "is_short": false,
+   "exactToBroad": 0,
+   "publishedWithinDays": 180,
+   "searchPriority": "relevance",
+   "page": 0
+  },
+  "results": []
+ }
+}

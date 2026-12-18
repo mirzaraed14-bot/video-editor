@@ -1,0 +1,22 @@
+{
+ "tool": "query_saved_channels_videos",
+ "input": {
+  "listId": "a8ea7e48-c13f-4b3c-9e12-bc1501ac2f18",
+  "videoType": "long",
+  "publishedWithinDays": 7,
+  "orderBy": "multiplier",
+  "orderDirection": "desc",
+  "minViewCount": 30000,
+  "limit": 25,
+  "selectedColumns": [
+   "title",
+   "channel",
+   "view_count",
+   "multiplier",
+   "published_at",
+   "duration_seconds"
+  ]
+ },
+ "result": "{\"resolvedSource\":{\"id\":\"a8ea7e48-c13f-4b3c-9e12-bc1501ac2f18\",\"name\":\"Celebrity Stories & Behind the Scenes\",\"sourceType\":\"saved_channels\",\"itemCount\":28,\"nicheDescription\":\"Celebrity stories and anecdotes about personal lives, family relationships, and behind-the-scenes moments, with a strong focus on Michael Jackson and Harry Potter actors.\",\"llmDescription\":\"Celebrity stories and anecdotes about personal lives, family relationships, and behind-the-scenes moments, with a strong focus on Michael Jackson and Harry Potter actors.\\n\\nQuestion: Should channels that regularly share celebrity personal stories alongside unrelated topics belong, or should celebrity storytelling be their main focus?\\nUser answer: Include mixed-topic channels with regular celebrity stories\",\"isUserCreatedDatabase\":true},\"rows\":[],\"rowCount\":0}",
+ "note": "saved verbatim from the session transcript, 18 Dec 2026"
+}

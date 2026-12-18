@@ -2,39 +2,92 @@
 
 Brief: `BUILD-BRIEF.md` (6 locked rows, approved 16 Dec: "Yes, build it"). Shared rules: `research/aw-mj-2026-12-14/BUILD-COMMON.md`.
 
-## ▶ STATUS: resume here (16 Dec 2026, ~18:35 PKT)
-**HOLDING for the hub's "flag cleared". No YouTube call made, nothing placed in Premiere, project untouched.**
-- Flag: `projects/_onyx-batch2-2026-10/.locks/youtube.BLOCKED`, created 15 Dec 18:35, last written 19:31 ("Flag STAYS").
-- Hub (16 Dec): it cannot probe itself; it asked Affan to run the test in his PowerShell and will tell this session when
-  the flag is cleared. **No YouTube call until the hub says so.**
-- **Hub rule: report to the hub only** (`local_3ae3a4cf`), never to Affan in this chat; the hub posts to him.
-- Rows 1-5 are not on this PC (checked `E:\Bullshit Folder`, `projects/`, `research/` by ID and name; the ID hits are
-  search-result caches).
-- Row 6 is done: words, edges, clip file, fixed framing (below).
-- Written: `SEQUENCE-PLAN.md` (rows, markers) and `captions/captions-draft.txt` (full edit only, check against audio).
+## ▶ STATUS: resume here (18 Dec ~07:20 PKT) — FULL EDIT DELIVERED, waiting for the hub gate / Affan's review
+- Final: `outputs/nobody-compares-to-michael.mov` (sha256 8e340ca7...b989a1), master copy
+  `X:\\Claude Projects\\Exports\\nobody-compares-to-michael.mov`, phone copy `outputs/nobody-compares-to-michael.phone.mp4`.
+  Gate table and open points: `REPORT.md`. `outputs/*.v1/v2/v3.mov` are superseded.
+- Last pass (chain3e): four smeared frames at the Weeknd camera cut fixed; the "green" flash washing Bieber's and Usher's
+  faces lowered (peak 30 -> 8, `transitions[].peak` in make_timeline).
+- A note changes only what it names: re-render just those shots (`full/build/chain3a-e.sh` show how).
+- Engine in `full/` (code-built AW engine). Done: sources (`build/prep_src.py`), timeline 2272 frames = 37.87 s
+  (`build/make_timeline.py`), head lock (`build/track.json`), captions (`captions/captions.txt`), MJ photo plate
+  (`build/make_mj_plate.py`), mix + stems (`build/mix.py`, `renders/stems/`).
+- **Affan, 18 Dec ~03:20, verbatim: "The **** do you mean place the premiere sequence You're editing this here not on premiere
+  This is the final render". NO Premiere sequence. The code-built render IS the final.**
+- First export done 04:32 (QA PASS, -14.1 LUFS). Eye check found: Kendrick label running onto Jimmy Fallon; the Weeknd
+  name card left in (only "Act..." visible) + a yellow ghost of the subtitles; Bieber teal/peach split from the prep
+  curves. Fixes: label 21.22-22.88, `src/r3_v3.mov`, `build/jb_lut.json`.
+- Also found: one frame of Chris Brown flashing at 3.53 s (S05 `floor_src`); Bieber now gets the grade at half strength
+  (`grade_mix` in make_timeline). `src/r3_v3.mov`: name card gone, subtitle lines filled from above/below.
+- First export kept as `outputs/nobody-compares-to-michael.v1.mov` (compare PSNR/audio md5 against the new one).
+- Fix pass 1 DONE (chain3a): S05 frame flash gone, Bieber test frame passes, stageT 2272.
+- Fix pass 2 DONE (chain3c): Weeknd front shot clean, name card and subtitles gone, qa/gate_sync/motion_qa re-run,
+  audio md5 = v1 (sound untouched). Bieber sound measured: bass 6.7 dB down against the voice, quiet floor 11 dB lower.
+- Fix pass 3 DONE (chain3d): "is better than" came up late (aligner put "is" at 5.43, voice starts 5.28; words.json
+  corrected). qa/gate_sync pass, master and phone copies made.
+- Lip sync: every shot's picture and sound come from the same source time (0 frames, 25 shots); the mouth-motion
+  proxy's -2..-4 frame lead is the same before Topaz.
+- qa.py's one flag (caption "the one that") is a false positive: the energy rise at 16.80 s is inside "definitely".
+  The other "measures differ" captions are the same thing: the level rise belongs to the word before them.
+- Report must say: Fandom refused the script download (403), the picture was then opened in his Chrome and saved from
+  there; STARWATCH logo removed from the Bieber shot; other channel logos and the CBS banner kept; "And" before "Off the
+  Wall" is clipped in his cut, not captioned; shrines line bleeped on "sh*t"; uv shared cache is broken on this PC.
 
-**When the flag is gone:**
-1. Pull rows 1-5 into `src/`, one at a time, `-F` first, best HD, no subtitles:
-   `bash projects/_onyx-batch2-2026-10/pace.sh youtube yt-dlp -F <url>`, then the same with `-f ... --download-sections`
-   | Row | ID | Section |
-   |---|---|---|
-   | 1 | `IFqiYjXP-84` | `*12:40-13:25` |
-   | 2 | `qj6sTnOpiBg` | `*1:20-1:50` |
-   | 3 | `C_08T9l8xes` | whole |
-   | 4 | `9pypMiMf9C0` (official only, never `bFtDSPWueNw`) | whole |
-   | 5 | `mxljuKYRSGM` | `*1:55-2:25` |
-2. Word pass per row: `bash projects/_onyx-batch2-2026-10/lock.sh gpu <whisperx python> -I analysis/asr_read.py <wav> <base>`;
-   edges with `analysis/env.py` (and `analysis/tail.py` for a tight end).
-3. Anchor test for all six rows (row 3 is a note only; row 5 not a stop), contact sheets, child check.
-4. Mezzanines + cut list + placement: copy `analysis/make_mezz.sh`, `make_cutjson.py`, `plan_cut.py`, `faces.py`,
-   `premiere/build_place.py` from `projects/speed-teacher-worst-student/`.
-5. Premiere (lock), one new sequence "Nobody Compares To MICHAEL - raw cut" in a new bin, markers per the brief.
-6. Read back, `source_share.py`, re-transcribe, flash check, LUFS; restore his playhead and active sequence; no save.
+## Earlier status (raw cut, 17 Dec)
+**RAW CUT PLACED AND CHECKED. Waiting for Affan's creative direction for the full edit. Do not write to the sequence.**
+- **Hub ruling (17 Dec, after its gate PASS): NO more writes to the sequence, not even small fixes, unless the hub says
+  so (he works in delivered sequences). Any fix goes to the hub as a note.** Stand by; the hub passes on his direction.
+- Full edit: The Weeknd's printed subtitles must be covered or cropped (hub), choice after his direction.
+- Open with Affan: keep or cut Kendrick's "I wouldn't want to go past that, though. No. No."
+- ABW12: sequence + bin "Nobody Compares To MICHAEL - raw cut", 16 pieces, 25 markers, 49.6 s. NOT saved.
+- Placed 18:18 PKT under premiere.lock; his active sequence ("Dorka last Pup Cup - raw cut") and playhead restored;
+  Sequence 02 untouched.
+- 18:38: one write after placing, his sequence not active: row 3 piece 3a Position x 1.1617 -> 1.0556 (cx 372 -> 415,
+  his face was at the right edge) and the ROW 3 marker got its EAR CHECK. Read back again: mismatches none, flashes 0
+  (`premiere/fix_r3.jsx`).
+- Also still there: "Nobody Compares To MICHAEL - raw cut (Gordy only)" from the first partial pass. Not the one to open.
+- Checks: read-back mismatches none; placed audio re-transcribed = the lines; flashes 0; every row -17.0 LUFS.
+- Proof: `premiere/READBACK.md`, `proof/placed_sheet.jpg`, `proof/LOUDNESS.md`, `asr/placed.txt`, `proof/anchor.jpg`.
+
+## Run order (from this folder; uv = `uv run -q --no-project`)
+1. `bash analysis/pull.sh r1` (rows are always named; `pull.sh r2 r3 r4 r5` only after the hub's go). One pace.sh call per
+   row, HLS only, stops and flags on a bot page / 429 / 403, never retries.
+2. `bash analysis/make_mezz.sh r1` -> `src/r1_m.mov` (60 fps, source size, PCM); then
+   `uv --with numpy python -I analysis/av_check.py r1`.
+3. `bash analysis/asr_rows.sh r1` (background; gpu lock) -> `asr/r1.txt`, `.words.json`. Edges with `analysis/env.py
+   src/r1_m.mov t0:t1` (`analysis/tail.py` for a tight end).
+4. `uv --with opencv-python-headless --with numpy --with pillow python -I analysis/frame_pick.py src/r1_m.mov a-b` -> one
+   static cx per piece; a shot change inside a piece = split it (`"cont": true`).
+   Section pulls (r1, r2, r4, r5): `... analysis/lipsync.py r1 x_lo:x_hi:a-b` (trust a lag only with a decent correlation
+   that agrees across spans; fix with `DELAY_r1=N bash analysis/make_mezz.sh r1` before anything is imported).
+5. Quality gate: `analysis/anchor.py proof/anchor.jpg "r1@x|src/r1_m.mov|t"`, `analysis/sheet.py`, child check.
+6. Add the row to `analysis/edges.json` (in/out in mezzanine seconds, `cx` in source px, ids like 1a, 1b) ->
+   `python -I analysis/make_cutjson.py` -> `uv --with numpy --with scipy --with pyloudnorm python -I analysis/level.py`
+   -> `python -I analysis/plan_cut.py` -> `python -I analysis/flash_check.py`.
+7. `IDLE_MIN=5 python -I premiere/run_window.py --check`, then `--run` (builds `place.jsx` itself, takes `premiere.lock`,
+   restores his sequence and playhead, never saves).
+8. `python -I analysis/verify.py`; `uv --with numpy --with pillow python -I analysis/placed_proof.py`; re-transcribe
+   `asr/placed.wav` (gpu lock); `python -I ../../presets/youtube-shorts/abundance-wisdom/source_share.py
+   premiere/readback.tsv`; LUFS in `proof/LOUDNESS.md`.
+
+| Row | ID | Section | off (s) |
+|---|---|---|---|
+| 1 | `IFqiYjXP-84` | `*12:40-13:25` | 760 |
+| 2 | `qj6sTnOpiBg` | `*1:20-1:50` | 80 |
+| 3 | `C_08T9l8xes` | whole | 0 |
+| 4 | `9pypMiMf9C0` (official only, never `bFtDSPWueNw`) | `*0:00-2:00` | 0 |
+| 5 | `mxljuKYRSGM` | `*1:55-2:25` | 115 |
 
 **Framing:** one static Position per piece. No tracked or pan keys on a raw cut (Affan 15 Dec; this overrides the
 "Position keyed on the tracked face" line in BUILD-COMMON).
 
-## Row 6, Berry Gordy (measured)
+## Block history (17 Dec)
+- 00:18:59 cleared by the hub; 00:22 the first row 1 pull hit "Sign in to confirm you're not a bot"
+  (`logs/pull_r1_blocked_0022.log`); this session wrote the flag 00:23:24.
+- 17:35:58 cleared by the hub on Affan's go after its own probe (`logs/hub_probe_2026-12-17.log`): "ONE pull first
+  (mj-nobody-compares r1), the rest only if it lands".
+
+## Row 6, Berry Gordy (measured, in `analysis/edges.json`)
 Source: `E:\Bullshit Folder\Henry\Michael Jackson Memorial Service 1958-2009 (4K).mp4` (1920x1080, 60 fps, AAC 44.1 kHz).
 
 | Piece | In | Out | Words |
@@ -45,16 +98,40 @@ Source: `E:\Bullshit Folder\Henry\Michael Jackson Memorial Service 1958-2009 (4K
 - Length 9.07 s (brief planned ~14 s), so the whole Short should land near 57 s, not 62.
 - JUMP CUT 6a→6b: removes the first "I think he is simply" (restart) and its pause; about 0.38 s pause left. EAR CHECK.
 - EAR CHECK end: the final "d" releases at 3626.56-3626.62; clapping starts about 3626.74. The out point sits between.
-- Picture (16 frames, `proof/r6_sheet.jpg`): only Gordy; no child, no casket. CBS News lower third crosses the bottom of
-  the frame (about y 1455-1770 at delivery) and stays; the "LIVE" badge and cbsnews.com sit outside the window.
-- Framing (measured, `analysis/faces_r6.json`, face on every frame): head centre x 934-1001, face box 833-1100 of 1920, so
-  one centred crop, window x 656-1264 (Scale 177.78, Position 540,960), no keys. Preview: `proof/r6_crop.jpg`.
-- Clip file: `src/r6_gordy_m.mov` = disk 3609.00-3630.00, so 6a = 2.70-6.50 and 6b = 12.40-17.6667 in the clip.
-  A single ffmpeg trim command left it with no audio; the audio was decoded separately from t=0 and muxed.
+- Picture (`proof/r6_sheet.jpg`): only Gordy; no child, no casket. CBS News lower third crosses the bottom of the frame
+  (about y 1455-1770 at delivery) and stays; the "LIVE" badge and cbsnews.com sit outside the window.
+- Framing: one centred crop (Scale 177.78, Position 540,960), no keys. Preview: `proof/r6_crop.jpg`.
+- Clip file: `src/r6_gordy_m.mov` = disk 3609.00-3630.00. Checked against the disk file 17 Dec: audio 0.0 ms, picture
+  0 frames off. The mouth-vs-voice lip-sync proxy was inconclusive on him (weak correlation).
 - Words file: `asr/r6_3590.words.json` (file time = 3590 + WAV time).
 
-## Differences from the brief (so far)
-- Row 6 is 9.07 s, not ~14 s (the restart cut and its pause).
+## Differences from the brief
+- **Row 4, attribution (the one that matters):** the approved text gives "Want to go past that, though?" to Fallon. In
+  the official clip it is KENDRICK (mouth frames 35.4-40.5 s), and the line is "I wouldn't want to go past that, though."
+  Kept whole, so it is not turned into a question. His "No. No." follows. Removed: "The legend." and "But what if you had
+  13? No. I take back. I can't,". Fallon's line says "had ... for Thriller" (brief: "have ... with Thriller").
+- Row 4: an "uh" is still inside "I can't, uh, fathom" (about 0.8 s pause).
+- Row 5: the "And" before "As long as" is cut (EAR CHECK marker).
+- Length 49.6 s (brief ~62 s): row 6 is 9.07 s, and dead air is out of the other rows.
+- Row 1 end: the last 9 frames are a replay of the wide shot (150 ms loop, not a freeze): the show cuts to the close-up
+  before "Jackson." has finished.
+- Row 1 piece 1cc: Chris leans to the left edge of the static window around timeline 9.4 s (laughing). Full edit tracks.
+- Row 3 start: "And Off the Wall" is one breath; the "And" is cut (EAR CHECK marker).
+- Row 3: the printed subtitles stay, cut off at the right edge of the 9:16 window. Dark picture, no grade yet.
+- Row 6: CBS News bar stays in frame. Row 2: one letter of the StarWatch logo shows bottom left; the source is pale.
+- Row 4 pull is `*0:00-2:00` of the 2:07 clip.
+
+## Checks, extra
+- Anchor test (row 5 Usher): a little soft and dim, softer than the Prince ABC panels, clearly above the floor. The
+  Prince reference file is no longer on E:, so compared by eye with `whitney-bobbi-last-day/proof/anchor_compare.jpg`.
+- LUFS: -17.0 per row (`proof/LOUDNESS.md`).
+- Anchor test ran after placing, by eye, without the Prince reference file.
+- Lip frames: rows 1-2 are inconclusive (listener on camera, profile, mic); the files match the downloads.
+- Lip sync: mezzanines match the downloads (0.0 ms, av_check). The mouth proxy reads +50-80 ms on row 4 (sound after
+  picture) in three windows; lip-closure frames are mixed (0 to 5 frames). Official upload pulled from 0:00, so nothing
+  was shifted. Watch Kendrick's lips once. The proxy is unusable on rows 2 and 5 (mic over the mouth).
+- Source share: r1 26.1 %, r4 23.4 %, r6 18.3 %, r3 12.3 %, r2 10.0 %, r5 9.9 %.
+- Children seen: none.
 
 ## Cost
-Quoted: about 2 % of the week for the whole raw cut. Used so far: orientation and row 6 only.
+Quoted: about 2 % of the week for the whole raw cut.

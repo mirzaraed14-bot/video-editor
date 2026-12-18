@@ -1,0 +1,55 @@
+{
+  "kind": "youtube#channelListResponse",
+  "etag": "VBuN2_RPZpEPfUH68TnX0gHnxzc",
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 5
+  },
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "etag": "lo2-Huj1wGKNg3kiuYHj8mfTGoA",
+      "id": "UCWWCHrEqzME9N6JTuL6YUaw",
+      "snippet": {
+        "title": "Dexerto",
+        "description": "Dexerto is the go-to destination for content surrounding influencers, streaming, gaming, and internet culture. Our channel offers exclusive behind-the-scenes coverage of the biggest creators, trends, and events shaping the digital world.",
+        "customUrl": "@dexerto",
+        "publishedAt": "2021-01-05T20:36:14.39933Z",
+        "thumbnails": {
+          "default": {
+            "url": "https://yt3.ggpht.com/WGsJgw6dBKtFe8Z4HI0ekqki535pO915pmTt8xf2wxGj9IIAEqRapj03nwiuT0YNJLd2dIDq=s88-c-k-c0x00ffffff-no-rj",
+            "width": 88,
+            "height": 88
+          },
+          "medium": {
+            "url": "https://yt3.ggpht.com/WGsJgw6dBKtFe8Z4HI0ekqki535pO915pmTt8xf2wxGj9IIAEqRapj03nwiuT0YNJLd2dIDq=s240-c-k-c0x00ffffff-no-rj",
+            "width": 240,
+            "height": 240
+          },
+          "high": {
+            "url": "https://yt3.ggpht.com/WGsJgw6dBKtFe8Z4HI0ekqki535pO915pmTt8xf2wxGj9IIAEqRapj03nwiuT0YNJLd2dIDq=s800-c-k-c0x00ffffff-no-rj",
+            "width": 800,
+            "height": 800
+          }
+        },
+        "localized": {
+          "title": "Dexerto",
+          "description": "Dexerto is the go-to destination for content surrounding influencers, streaming, gaming, and internet culture. Our channel offers exclusive behind-the-scenes coverage of the biggest creators, trends, and events shaping the digital world."
+        },
+        "country": "US"
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "likes": "",
+          "uploads": "UUWWCHrEqzME9N6JTuL6YUaw"
+        }
+      },
+      "statistics": {
+        "viewCount": "1515696772",
+        "subscriberCount": "884000",
+        "hiddenSubscriberCount": false,
+        "videoCount": "4468"
+      }
+    }
+  ]
+}

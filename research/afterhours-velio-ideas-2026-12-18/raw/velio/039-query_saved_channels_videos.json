@@ -1,0 +1,135 @@
+{
+ "tool": "query_saved_channels_videos",
+ "input": {
+  "listId": "c094308e-bf37-44c6-b195-9dc2c04224c6",
+  "sourceType": "saved_channels",
+  "videoType": "long",
+  "publishedWithinDays": 30,
+  "titleContains": "Gliding",
+  "orderBy": "published_at",
+  "orderDirection": "desc",
+  "limit": 30
+ },
+ "result": {
+  "resolvedSource": {
+   "id": "c094308e-bf37-44c6-b195-9dc2c04224c6",
+   "name": "GTA News, Theories & Commentary",
+   "sourceType": "saved_channels",
+   "itemCount": 247,
+   "nicheDescription": "This channel of mine is based on GTA6 Solely GTA I cover news I cover theory I cover tin foil hatch theories around the game I cover pretty much anything that is GTA The reason I like the news format or like the justice sit down format really a lot is just because it's easy for me to make because I run a lot of channels and I can just get these out quick so that's why I try to stick to topics which are easy for me to do just sitting down and I don't even have to touch the game because right now I'm not that famous so people won't really watch me playing the game So that's why I cover news that's why I cover I think topics around the game topics in the game something that is trending maybe reacting to some funny moments",
+   "llmDescription": "This channel of mine is based on GTA6 Solely GTA I cover news I cover theory I cover tin foil hatch theories around the game I cover pretty much anything that is GTA The reason I like the news format or like the justice sit down format really a lot is just because it's easy for me to make because I run a lot of channels and I can just get these out quick so that's why I try to stick to topics which are easy for me to do just sitting down and I don't even have to touch the game because right now I'm not that famous so people won't really watch me playing the game So that's why I cover news that's why I cover I think topics around the game topics in the game something that is trending maybe reacting to some funny moments\n\nQuestion: Should channels mainly posting GTA gameplay, challenges or playthroughs belong too, or should channels regularly cover GTA news, theories or commentary to qualify?\nUser answer: Require regular GTA news, theories or commentary",
+   "isUserCreatedDatabase": true
+  },
+  "rows": [
+   {
+    "id": "q_TPtx7o3yA",
+    "title": "GTA 6's Radio Mystery Connects The Four Horsemen & Gliding Man",
+    "view_count": "34",
+    "views_per_hour": 34,
+    "published_at": "2026-12-17T22:53:19.000Z",
+    "custom_url": "@gtavicesnapped",
+    "multiplier": "0.00824942375348781",
+    "views_per_sub": "0.0458839406207827",
+    "duration": "1020",
+    "thumbnail_url": "https://i.ytimg.com/vi/q_TPtx7o3yA/sddefault.jpg"
+   },
+   {
+    "id": "9OSLQSaNWdE",
+    "title": "GTA 6's Secret Cult Tried To Summon The Gliding Man",
+    "view_count": "17800",
+    "views_per_hour": 3453,
+    "published_at": "2026-12-17T18:44:25.000Z",
+    "custom_url": "@wantedgator",
+    "multiplier": "6.0896339377352",
+    "views_per_sub": "6.4963503649635",
+    "duration": "959",
+    "thumbnail_url": "https://i.ytimg.com/vi/9OSLQSaNWdE/sddefault.jpg"
+   },
+   {
+    "id": "9_aNWJeWiqA",
+    "title": "GTA 6's Gliding Man Mystery Just Got Way Weirder",
+    "view_count": "60481",
+    "views_per_hour": 1208,
+    "published_at": "2026-12-15T21:48:58.000Z",
+    "custom_url": "@wantedgator",
+    "multiplier": "22.5045581395349",
+    "views_per_sub": "22.0733576642336",
+    "duration": "1193",
+    "thumbnail_url": "https://i.ytimg.com/vi/9_aNWJeWiqA/sddefault.jpg"
+   },
+   {
+    "id": "8CP7Q_moF_A",
+    "title": "GTA 6's Gliding Man Has ANOTHER New Lead",
+    "view_count": "56896",
+    "views_per_hour": 777,
+    "published_at": "2026-12-14T22:39:24.000Z",
+    "custom_url": "@wantedgator",
+    "multiplier": "19.6226935678565",
+    "views_per_sub": "20.7649635036496",
+    "duration": "890",
+    "thumbnail_url": "https://i.ytimg.com/vi/8CP7Q_moF_A/sddefault.jpg"
+   },
+   {
+    "id": "EM3R3zn6oZM",
+    "title": "GTA 6's Creepiest Secret: Who Is the Gliding Man?",
+    "view_count": "5284",
+    "views_per_hour": 44,
+    "published_at": "2026-12-12T23:00:20.000Z",
+    "custom_url": "@codenamereddragon",
+    "multiplier": "10.1129186602871",
+    "views_per_sub": "0.173815789473684",
+    "duration": "442",
+    "thumbnail_url": "https://i.ytimg.com/vi/EM3R3zn6oZM/sddefault.jpg"
+   },
+   {
+    "id": "8T1c2_wAVMs",
+    "title": "GTA 6's Gliding Man Mystery Just Got a NEW Lead",
+    "view_count": "11785",
+    "views_per_hour": 81,
+    "published_at": "2026-12-11T21:57:58.000Z",
+    "custom_url": "@wantedgator",
+    "multiplier": "4.06449387825487",
+    "views_per_sub": "4.30109489051095",
+    "duration": "546",
+    "thumbnail_url": "https://i.ytimg.com/vi/8T1c2_wAVMs/sddefault.jpg"
+   },
+   {
+    "id": "DqCxdgnBuYo",
+    "title": "GTA 6 Gliding Man Mystery EXPLAINED! - All Clues, Hidden Discoveries & NEW Secrets",
+    "view_count": "8959",
+    "views_per_hour": 25,
+    "published_at": "2026-12-03T00:08:37.000Z",
+    "custom_url": "@gtavicesnapped",
+    "multiplier": "10.5898345153664",
+    "views_per_sub": "12.0904183535762",
+    "duration": "782",
+    "thumbnail_url": "https://i.ytimg.com/vi/DqCxdgnBuYo/sddefault.jpg"
+   },
+   {
+    "id": "8KEDkjGP8vo",
+    "title": "The Gliding Man - Investigating GTA6's Biggest Mystery",
+    "view_count": "357455",
+    "views_per_hour": 222,
+    "published_at": "2026-11-29T14:00:02.000Z",
+    "custom_url": "@jetroyt",
+    "multiplier": "2.36095057561607",
+    "views_per_sub": "3.59974823766365",
+    "duration": "1072",
+    "thumbnail_url": "https://i.ytimg.com/vi/8KEDkjGP8vo/hqdefault.jpg"
+   },
+   {
+    "id": "1GxOey_r-Rc",
+    "title": "Something CREEPY Is Happening At The Top Of Mount Kalaga In GTA 6 (The Gliding Man Mystery SOLVED)",
+    "view_count": "56302",
+    "views_per_hour": 12,
+    "published_at": "2026-11-25T21:04:15.000Z",
+    "custom_url": "@mrbossftw",
+    "multiplier": "0.800563075873052",
+    "views_per_sub": "0.0176495297805643",
+    "duration": "949",
+    "thumbnail_url": "https://i.ytimg.com/vi/1GxOey_r-Rc/hqdefault.jpg"
+   }
+  ],
+  "rowCount": 9
+ }
+}

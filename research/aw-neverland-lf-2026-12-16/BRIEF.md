@@ -2,6 +2,8 @@
 
 ## ▶ STATUS: resume here (16 Dec 2026, ~20:25 PC clock, session aw-neverland16)
 
+- **17 Dec: recorded.** Affan recorded this script (`X:\Recordings\Abundance Wisdom\C1562.MP4`). The edit belongs to the session nvlf-edit (`local_41bc21ce-c8dd-42f3-97e8-23e45824d101`), whose transcript shows which narration options he used. This research session answers its questions about rows, sources and facts, and does no building or downloads. YouTube is still blocked.
+
 - **Done:**
   - premise check
   - on-disk inventory (`work/SOURCES.md`, `work/TIMED.txt`)

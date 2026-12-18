@@ -1,6 +1,15 @@
 # RUN: dorka-last-pup-cup (AW Short, "Bomb Dog's Last Pup Cup 💔", out-of-niche TEST)
 
-## ▶ STATUS: FINAL (v4 in Final Renders). No more renders; stand down.
+## ▶ STATUS (17 Dec): v6 in Exports = v4's picture with CLEAN SOUND (his typed ask: no background music, no echo, only the speaker + SFX). v4 is still what sits in Final Renders; v6 goes there only on his word.
+- **Deliverable:** `X:\Claude Projects\Exports\Bomb Dogs Last Pup Cup - review v6.mov`, sha256 5662694ff23626c2c3a7e544a799a8ad08e167e8e018cfb3499b8aadde10947b. Video copied from v4 (2663/2663 frame hashes identical); audio -14.1 LUFS, -1.6 dBTP, lag 0 vs v4. The v5 file beside it is superseded (stray noise at 43.3 s, hollow "Oh"); never reported.
+- **How:** `workflows/vocal-stem.py` (htdemucs) on `renders/dialogue.wav`, voice stem used for The Dodo pieces c6-c10 only (the one music bed) -> `proof/v5audio/composite.py` -> `workflows/speech-clean.py` (DeepFilterNet3) -> `proof/v5audio/relevel.py`
+  (per-piece level back; "okay" +4.8 / "Oh" +4.4 dB; part of the pre-clean sound blended into "Oh" 60 % and "Dorka" 40 %; speech track silent after 42.23 s) -> `renders/dialogue_clean.wav` -> `python build/mix.py renders/mix_clean_v6.wav renders/dialogue_clean.wav`
+  (new optional 2nd argument; original script in `proof/v5audio/mix.py.orig`; the default path still gives v4's audio md5 a1871605...; same SFX cue list) -> ffmpeg mux.
+- **Checks (all saved in `proof/v5audio/checks_v6.txt`):** music stem in the Dodo pieces -23..-24 -> -49..-52 dBFS; echo tail 100-300 ms after a word (relative to the word) car pieces -11.9 -> -24.8 and -9.2 -> -27.7 dB (Dodo has too few pauses to measure); no sound between words lost (`nonword.py`);
+  `get@26.27` reads -19 dB because no word is there (the stamp sits on noise, ASR hears "get" at 25.9 s in both). ASR (medium.en CPU): "Dorka" misheard in both ("norka"/"norca"), the soft "Oh" at 40.7 s is not picked up (weak in v4 too, p 0.29), "look at" now reads right.
+- **What he will notice:** gaps between lines are fully dry, and 42.2 s to the end is silent (it was only car noise under the wordless close-up). Nobody has listened yet.
+
+## (previous status) FINAL (v4 in Final Renders). No more renders; stand down.
 - Affan approved v4 ("put pup cup v4 in final renders", relayed by the hub); the hub copied it to Final Renders. I did not see that folder from this session, so the copy was not checked here: the file to match is sha256 d73996b3c9b69e68733e1119c575155fba1a34b40b842d7e4da65e84dfe05d57.
 - Superseded: the review v3 file in Exports (v3b content, still has the opening jitter) and v2. Nothing is queued on the GPU.
 

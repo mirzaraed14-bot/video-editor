@@ -1,0 +1,10 @@
+{"calls":[
+{"_call":{"tool":"search_research_database","args":{"includedKeywords":"Paris Jackson","is_short":false,"publishedWithinDays":90,"searchPriority":"relevance","page":0},"run":"2026-12-18"},"results":[]},
+{"_call":{"tool":"search_research_database","args":{"includedKeywords":"Prince Jackson","is_short":false,"publishedWithinDays":120,"searchPriority":"relevance","page":0},"run":"2026-12-18","note":"trimmed on save; none is an interview with Prince Jackson"},
+ "_columns":["id","title","channel","published","views","subs","median_views","multiplier","likes","comments","duration_s"],
+ "results":[
+ ["vHGfb018mdQ","Prince Feisal Talks With Jackson Bentley | Lawrence of Arabia (1962)","@filmongerclassics","2026-12-05",41523,14100,1309,31.72,153,27,616],
+ ["nuqH1LbRL8o","Michael Jackson vs Prince: It Was Never Close","@recallicon","2026-08-23",148669,1080,841,176.78,2415,1093,1056],
+ ["q12L2EkMLkI","Michael Jackson’s Son Prince Makes Rare Appearance to Honor Dad Birthday","@naijahotstarstv","2026-08-30",52011,82900,2395,21.72,81,61,100]
+ ]}
+],"_finding":"Velio's research database has no long-form Paris Jackson video in 90 days and no Prince Jackson interview in 120 days: it cannot find new first-party family interviews. Use the YouTube API for that."}

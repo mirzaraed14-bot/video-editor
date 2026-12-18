@@ -1,0 +1,61 @@
+{
+ "tool": "query_saved_channels_videos",
+ "input": {
+  "listId": "c094308e-bf37-44c6-b195-9dc2c04224c6",
+  "publishedWithinDays": 30,
+  "titleContains": "Kat",
+  "orderBy": "view_count",
+  "orderDirection": "desc",
+  "limit": 20
+ },
+ "result": {
+  "resolvedSource": {
+   "id": "c094308e-bf37-44c6-b195-9dc2c04224c6",
+   "name": "GTA News, Theories & Commentary",
+   "sourceType": "saved_channels",
+   "itemCount": 247,
+   "nicheDescription": "This channel of mine is based on GTA6 Solely GTA I cover news I cover theory I cover tin foil hatch theories around the game I cover pretty much anything that is GTA The reason I like the news format or like the justice sit down format really a lot is just because it's easy for me to make because I run a lot of channels and I can just get these out quick so that's why I try to stick to topics which are easy for me to do just sitting down and I don't even have to touch the game because right now I'm not that famous so people won't really watch me playing the game So that's why I cover news that's why I cover I think topics around the game topics in the game something that is trending maybe reacting to some funny moments",
+   "llmDescription": "This channel of mine is based on GTA6 Solely GTA I cover news I cover theory I cover tin foil hatch theories around the game I cover pretty much anything that is GTA The reason I like the news format or like the justice sit down format really a lot is just because it's easy for me to make because I run a lot of channels and I can just get these out quick so that's why I try to stick to topics which are easy for me to do just sitting down and I don't even have to touch the game because right now I'm not that famous so people won't really watch me playing the game So that's why I cover news that's why I cover I think topics around the game topics in the game something that is trending maybe reacting to some funny moments\n\nQuestion: Should channels mainly posting GTA gameplay, challenges or playthroughs belong too, or should channels regularly cover GTA news, theories or commentary to qualify?\nUser answer: Require regular GTA news, theories or commentary",
+   "isUserCreatedDatabase": true
+  },
+  "rows": [
+   {
+    "id": "YLA7UgR3glw",
+    "title": "GTA 6 Jason Feels Kat's Baby Kick While Dancing With Lucia - GTA VI Story Highlight",
+    "view_count": "104",
+    "views_per_hour": 1,
+    "published_at": "2026-11-24T11:40:34.000Z",
+    "custom_url": "@lancentraltv",
+    "multiplier": "0.604651162790698",
+    "views_per_sub": "0.00597701149425287",
+    "duration": "148",
+    "thumbnail_url": "https://i.ytimg.com/vi/YLA7UgR3glw/hqdefault.jpg"
+   },
+   {
+    "id": "nwvveUMd9m8",
+    "title": "GTA 6 Meeting Kat And Her Boyfriend Mattia For The First Time - Rusty Anchor GTA 6 Clips",
+    "view_count": "45",
+    "views_per_hour": 0,
+    "published_at": "2026-11-23T16:07:52.000Z",
+    "custom_url": "@lancentraltv",
+    "multiplier": "0.15",
+    "views_per_sub": "0.00260115606936416",
+    "duration": "107",
+    "thumbnail_url": "https://i.ytimg.com/vi/nwvveUMd9m8/hqdefault.jpg"
+   },
+   {
+    "id": "wrQEUo9MPzc",
+    "title": "GTA 6 Kat Calls, Jason And Lucia Get Ready For Mattia's Job - Preparing For Pickup Clip GTA VI",
+    "view_count": "23",
+    "views_per_hour": 0,
+    "published_at": "2026-11-25T16:17:49.000Z",
+    "custom_url": "@lancentraltv",
+    "multiplier": "0.0586734693877551",
+    "views_per_sub": "0.00132183908045977",
+    "duration": "181",
+    "thumbnail_url": "https://i.ytimg.com/vi/wrQEUo9MPzc/hqdefault.jpg"
+   }
+  ],
+  "rowCount": 3
+ }
+}

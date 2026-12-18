@@ -1,0 +1,2146 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "qwf39QgUqlEHjf9sRb0iD1kPtt4",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "XIC86KLgyEod0fRURc2riPG-xjE",
+      "id": "LPG3pBOcrMs",
+      "snippet": {
+        "publishedAt": "2011-11-15T15:29:35Z",
+        "channelId": "UCQznUf1SjfDqx65hX3zRDiA",
+        "title": "Drake - VEVO News Interview",
+        "description": "VEVO News sits down with Drake to talk TAKE CARE, in stores now: http://vevo.ly/tJHfDh  © 2011 Cash Money Records/Young Money Ent./Universal Rec.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/LPG3pBOcrMs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/LPG3pBOcrMs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/LPG3pBOcrMs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/LPG3pBOcrMs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/LPG3pBOcrMs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "DrakeVEVO",
+        "tags": [
+          "drake",
+          "drizzy",
+          "lil",
+          "wayne",
+          "weezy",
+          "stevie",
+          "wonder",
+          "old",
+          "school",
+          "new",
+          "take",
+          "care",
+          "headlines",
+          "nicki",
+          "minaj",
+          "rihanna"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Drake - VEVO News Interview",
+          "description": "VEVO News sits down with Drake to talk TAKE CARE, in stores now: http://vevo.ly/tJHfDh  © 2011 Cash Money Records/Young Money Ent./Universal Rec."
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT2M48S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "regionRestriction": {
+          "allowed": [
+            "AD",
+            "AE",
+            "AF",
+            "AG",
+            "AI",
+            "AL",
+            "AM",
+            "AO",
+            "AQ",
+            "AR",
+            "AS",
+            "AT",
+            "AU",
+            "AW",
+            "AX",
+            "AZ",
+            "BA",
+            "BB",
+            "BD",
+            "BE",
+            "BF",
+            "BG",
+            "BH",
+            "BI",
+            "BJ",
+            "BL",
+            "BM",
+            "BN",
+            "BO",
+            "BQ",
+            "BR",
+            "BS",
+            "BT",
+            "BV",
+            "BW",
+            "BY",
+            "BZ",
+            "CA",
+            "CC",
+            "CD",
+            "CF",
+            "CG",
+            "CH",
+            "CI",
+            "CK",
+            "CL",
+            "CM",
+            "CN",
+            "CO",
+            "CR",
+            "CU",
+            "CV",
+            "CW",
+            "CX",
+            "CY",
+            "CZ",
+            "DE",
+            "DJ",
+            "DK",
+            "DM",
+            "DO",
+            "DZ",
+            "EC",
+            "EE",
+            "EG",
+            "EH",
+            "ER",
+            "ES",
+            "ET",
+            "FI",
+            "FJ",
+            "FK",
+            "FM",
+            "FO",
+            "FR",
+            "GA",
+            "GB",
+            "GD",
+            "GE",
+            "GF",
+            "GG",
+            "GH",
+            "GI",
+            "GL",
+            "GM",
+            "GN",
+            "GP",
+            "GQ",
+            "GR",
+            "GS",
+            "GT",
+            "GU",
+            "GW",
+            "GY",
+            "HK",
+            "HM",
+            "HN",
+            "HR",
+            "HT",
+            "HU",
+            "ID",
+            "IE",
+            "IL",
+            "IM",
+            "IN",
+            "IO",
+            "IQ",
+            "IR",
+            "IS",
+            "IT",
+            "JE",
+            "JM",
+            "JO",
+            "JP",
+            "KE",
+            "KG",
+            "KH",
+            "KI",
+            "KM",
+            "KN",
+            "KP",
+            "KR",
+            "KW",
+            "KY",
+            "KZ",
+            "LA",
+            "LB",
+            "LC",
+            "LI",
+            "LK",
+            "LR",
+            "LS",
+            "LT",
+            "LU",
+            "LV",
+            "LY",
+            "MA",
+            "MC",
+            "MD",
+            "ME",
+            "MF",
+            "MG",
+            "MH",
+            "MK",
+            "ML",
+            "MM",
+            "MN",
+            "MO",
+            "MP",
+            "MQ",
+            "MR",
+            "MS",
+            "MT",
+            "MU",
+            "MV",
+            "MW",
+            "MX",
+            "MY",
+            "MZ",
+            "NA",
+            "NC",
+            "NE",
+            "NF",
+            "NG",
+            "NI",
+            "NL",
+            "NO",
+            "NP",
+            "NR",
+            "NU",
+            "NZ",
+            "OM",
+            "PA",
+            "PE",
+            "PF",
+            "PG",
+            "PH",
+            "PK",
+            "PL",
+            "PM",
+            "PN",
+            "PR",
+            "PS",
+            "PT",
+            "PW",
+            "PY",
+            "QA",
+            "RE",
+            "RO",
+            "RS",
+            "RU",
+            "RW",
+            "SA",
+            "SB",
+            "SC",
+            "SD",
+            "SE",
+            "SG",
+            "SH",
+            "SI",
+            "SJ",
+            "SK",
+            "SL",
+            "SM",
+            "SN",
+            "SO",
+            "SR",
+            "SS",
+            "ST",
+            "SV",
+            "SX",
+            "SY",
+            "SZ",
+            "TC",
+            "TD",
+            "TF",
+            "TG",
+            "TH",
+            "TJ",
+            "TK",
+            "TL",
+            "TM",
+            "TN",
+            "TO",
+            "TR",
+            "TT",
+            "TV",
+            "TW",
+            "TZ",
+            "UA",
+            "UG",
+            "UM",
+            "US",
+            "UY",
+            "UZ",
+            "VA",
+            "VC",
+            "VE",
+            "VG",
+            "VI",
+            "VN",
+            "VU",
+            "WF",
+            "WS",
+            "YE",
+            "YT",
+            "ZA",
+            "ZM",
+            "ZW"
+          ]
+        },
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "2257368",
+        "likeCount": "13520",
+        "favoriteCount": "0",
+        "commentCount": "2005"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "1AjZSaX6xgEmafOdcdanSN3IQLw",
+      "id": "lJlAYOeGaV4",
+      "snippet": {
+        "publishedAt": "2011-11-09T17:25:04Z",
+        "channelId": "UCQznUf1SjfDqx65hX3zRDiA",
+        "title": "Drake - VEVO News Interview: Favorite Weezy Verse",
+        "description": "VEVO News sits down with Drake to talk about the release of his new album, Take Care.  © 2011 VEVO",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/lJlAYOeGaV4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/lJlAYOeGaV4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/lJlAYOeGaV4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/lJlAYOeGaV4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/lJlAYOeGaV4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "DrakeVEVO",
+        "tags": [
+          "Drake",
+          "VEVO",
+          "News",
+          "Interview:",
+          "Favorite",
+          "Weezy",
+          "Verse",
+          "Rap/Hip-Hop"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Drake - VEVO News Interview: Favorite Weezy Verse",
+          "description": "VEVO News sits down with Drake to talk about the release of his new album, Take Care.  © 2011 VEVO"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT1M32S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1459524",
+        "likeCount": "15648",
+        "favoriteCount": "0",
+        "commentCount": "1098"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "cXIseKuxZX9_sDRbFSdgWyS7fZM",
+      "id": "Vn_MGZq_MME",
+      "snippet": {
+        "publishedAt": "2011-11-08T20:21:05Z",
+        "channelId": "UCQznUf1SjfDqx65hX3zRDiA",
+        "title": "Drake - VEVO News Interview: Old School vs. New School",
+        "description": "VEVO News sits down with Drake to talk about the release of his new album, Take Care.  © 2011 VEVO",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Vn_MGZq_MME/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Vn_MGZq_MME/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Vn_MGZq_MME/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Vn_MGZq_MME/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Vn_MGZq_MME/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "DrakeVEVO",
+        "tags": [
+          "Drake",
+          "VEVO",
+          "News",
+          "Interview:",
+          "Old",
+          "School",
+          "vs.",
+          "New",
+          "Rap/Hip-Hop"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Drake - VEVO News Interview: Old School vs. New School",
+          "description": "VEVO News sits down with Drake to talk about the release of his new album, Take Care.  © 2011 VEVO"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT35S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "960835",
+        "likeCount": "4183",
+        "favoriteCount": "0",
+        "commentCount": "1252"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "bP8ftMxpJnt7sJbIV5BbaBhFRns",
+      "id": "oRltJAffP8g",
+      "snippet": {
+        "publishedAt": "2011-11-08T20:26:47Z",
+        "channelId": "UCQznUf1SjfDqx65hX3zRDiA",
+        "title": "Drake - VEVO News Interview: Working with Stevie Wonder",
+        "description": "VEVO News sits down with Drake to talk about the release of his new album, Take Care.  © 2011 VEVO",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/oRltJAffP8g/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/oRltJAffP8g/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/oRltJAffP8g/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/oRltJAffP8g/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/oRltJAffP8g/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "DrakeVEVO",
+        "tags": [
+          "Drake",
+          "VEVO",
+          "News",
+          "Interview:",
+          "Working",
+          "with",
+          "Stevie",
+          "Wonder",
+          "Rap/Hip-Hop"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Drake - VEVO News Interview: Working with Stevie Wonder",
+          "description": "VEVO News sits down with Drake to talk about the release of his new album, Take Care.  © 2011 VEVO"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT34S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "913183",
+        "likeCount": "2929",
+        "favoriteCount": "0",
+        "commentCount": "489"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "AHGyFReYaxyQg07FuZbyGBHG3PY",
+      "id": "G4kZWgVNdWo",
+      "snippet": {
+        "publishedAt": "2011-06-04T02:07:16Z",
+        "channelId": "UCPb_B6p0h8WM3tMdeuswEHA",
+        "title": "Drake Talks His First Kiss, First Check and Getting Jumped",
+        "description": "Drake had the privilege of being interviewed by Manchester United and England Football Star Rio Ferdinand for the latest issue of #5 magazine. After the interview, he took part in a fun Q & A, in which he revealed what his first kiss was like, his first check and what it was like to get his butt whopped the first time he was involved in a fight",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/G4kZWgVNdWo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/G4kZWgVNdWo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/G4kZWgVNdWo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/G4kZWgVNdWo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/G4kZWgVNdWo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Danjafeetz",
+        "tags": [
+          "drake",
+          "rio",
+          "ferdinand",
+          "fight",
+          "jumped",
+          "first",
+          "kiss",
+          "drizzy",
+          "take",
+          "care",
+          "the",
+          "weeknd",
+          "ovoxo"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Drake Talks His First Kiss, First Check and Getting Jumped",
+          "description": "Drake had the privilege of being interviewed by Manchester United and England Football Star Rio Ferdinand for the latest issue of #5 magazine. After the interview, he took part in a fun Q & A, in which he revealed what his first kiss was like, his first check and what it was like to get his butt whopped the first time he was involved in a fight"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT2M17S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "379505",
+        "likeCount": "2109",
+        "favoriteCount": "0",
+        "commentCount": "208"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "WmMyR9xvHN2_NFWyPo3KIVqASbY",
+      "id": "x5MiG-AjUzs",
+      "snippet": {
+        "publishedAt": "2011-06-23T16:13:31Z",
+        "channelId": "UCRCOCvfOkoqneyQCbNOUPwg",
+        "title": "Drake - Interview (Episode 5)",
+        "description": "Drake talks about recording Take Care on the street in Brooklyn.\n\nSubscribe now for more The FADER  http://bit.ly/XPZVfG\n \nThe FADER Interviews sat down with all our favorite artists before they blew up including Drake, Nicki Minaj, Kendrick Lamar, A$AP Rocky, Dr. Dre, 2 Chainz, Rick Ross, Air, Chief Keef, Riff Raff, 2NE1,The Walkmen, Ty Dolla $ign, The War on Drugs, Young Chop, Matt & Kim and many more.\nhttps://www.youtube.com/playlist?list=PL5EDBD92B2D5CD238\n \nRead the FADER: http://www.thefader.com\nFollow the FADER on Twitter: https://twitter.com/thefader\nLike the FADER on Facebook: http://on.fb.me/11JaNSJ\nFollow the FADER on Tumblr: http://bit.ly/xerObW\n \nThe FADER is the definitive voice of emerging music and the lifestyle that surrounds it. Check out interviews, outings, music videos, advice and performances with musicians, artists and designers.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/x5MiG-AjUzs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/x5MiG-AjUzs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/x5MiG-AjUzs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/x5MiG-AjUzs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/x5MiG-AjUzs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "The FADER",
+        "tags": [
+          "drake",
+          "elevator fight",
+          "fader",
+          "interview",
+          "2011",
+          "rapper",
+          "talks",
+          "talk",
+          "Talking",
+          "conversation",
+          "take care",
+          "brooklyn"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Drake - Interview (Episode 5)",
+          "description": "Drake talks about recording Take Care on the street in Brooklyn.\n\nSubscribe now for more The FADER  http://bit.ly/XPZVfG\n \nThe FADER Interviews sat down with all our favorite artists before they blew up including Drake, Nicki Minaj, Kendrick Lamar, A$AP Rocky, Dr. Dre, 2 Chainz, Rick Ross, Air, Chief Keef, Riff Raff, 2NE1,The Walkmen, Ty Dolla $ign, The War on Drugs, Young Chop, Matt & Kim and many more.\nhttps://www.youtube.com/playlist?list=PL5EDBD92B2D5CD238\n \nRead the FADER: http://www.thefader.com\nFollow the FADER on Twitter: https://twitter.com/thefader\nLike the FADER on Facebook: http://on.fb.me/11JaNSJ\nFollow the FADER on Tumblr: http://bit.ly/xerObW\n \nThe FADER is the definitive voice of emerging music and the lifestyle that surrounds it. Check out interviews, outings, music videos, advice and performances with musicians, artists and designers."
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT2M29S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "true",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "294827",
+        "likeCount": "1262",
+        "favoriteCount": "0",
+        "commentCount": "215"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "NUqF5CqOuiaIQEdN3h4XbFyh9xw",
+      "id": "cZjmtGjdo5s",
+      "snippet": {
+        "publishedAt": "2011-11-26T23:16:42Z",
+        "channelId": "UCRG995aecKuNn4jYST0I2Ng",
+        "title": "Magnifier: Drake",
+        "description": "Google talks to Drake before his performance at Google Music's launch event in Los Angeles. Hear him share his thoughts on the strength of the Nicki Minaj/Lil Wayne/Drake trifecta, remember wise words from Kendrick Lamar and sing praise for his collaborators Jamie XX and Rihanna.\n\nGet Drake's new album on Google Music http://goo.gl/QZ41h",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/cZjmtGjdo5s/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/cZjmtGjdo5s/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/cZjmtGjdo5s/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/cZjmtGjdo5s/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/cZjmtGjdo5s/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "googlemusic",
+        "tags": [
+          "ymcmb",
+          "drake",
+          "interview",
+          "rihanna",
+          "nicki minaj",
+          "kendrick lamar",
+          "hip hop r&B"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Magnifier: Drake",
+          "description": "Google talks to Drake before his performance at Google Music's launch event in Los Angeles. Hear him share his thoughts on the strength of the Nicki Minaj/Lil Wayne/Drake trifecta, remember wise words from Kendrick Lamar and sing praise for his collaborators Jamie XX and Rihanna.\n\nGet Drake's new album on Google Music http://goo.gl/QZ41h"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT5M43S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "282578",
+        "likeCount": "1739",
+        "favoriteCount": "0",
+        "commentCount": "234"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "gjbeiatBLu5fisPGIfdYy7iF-yM",
+      "id": "i2VTIeTaKQc",
+      "snippet": {
+        "publishedAt": "2011-07-18T05:51:27Z",
+        "channelId": "UCyB-KEEwfq9bgVKDF6vMOSg",
+        "title": "Drake Talks Take Care, Lebron James, Acting Career & More",
+        "description": "Headkrack grabbed a quick interview with Drake, in which he talks about what motivates him to work, his intention to re-ignite his acting career after Take Care, the sound of his new album and his close relationship with Lebron James.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/i2VTIeTaKQc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/i2VTIeTaKQc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/i2VTIeTaKQc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/i2VTIeTaKQc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "DrakeInterviews",
+        "tags": [
+          "drake",
+          "lebron james",
+          "drake take care",
+          "drake interview",
+          "Aubrey Graham"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Drake Talks Take Care, Lebron James, Acting Career & More",
+          "description": "Headkrack grabbed a quick interview with Drake, in which he talks about what motivates him to work, his intention to re-ignite his acting career after Take Care, the sound of his new album and his close relationship with Lebron James."
+        }
+      },
+      "contentDetails": {
+        "duration": "PT6M16S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "184969",
+        "likeCount": "1106",
+        "favoriteCount": "0",
+        "commentCount": "149"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "pDg6XXfIBjhDCX7ixyAWbdUF4TA",
+      "id": "cysvalHNU9w",
+      "snippet": {
+        "publishedAt": "2011-08-12T21:16:17Z",
+        "channelId": "UCtMjD5_7YFcbHH9EiWLip5A",
+        "title": "Drake Interview about The Weeknd x OVO FEST x New Take Care Album",
+        "description": "Drake Interview about The Weeknd x OVO FEST x New Take Care Album",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/cysvalHNU9w/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/cysvalHNU9w/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/cysvalHNU9w/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/cysvalHNU9w/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "addicted2retail2012",
+        "tags": [
+          "Drake",
+          "Interview",
+          "about",
+          "The",
+          "Weeknd",
+          "OVO",
+          "FEST",
+          "New",
+          "Take",
+          "Care",
+          "Album"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Drake Interview about The Weeknd x OVO FEST x New Take Care Album",
+          "description": "Drake Interview about The Weeknd x OVO FEST x New Take Care Album"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT1M22S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "132266",
+        "likeCount": "479",
+        "favoriteCount": "0",
+        "commentCount": "58"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "G9OdzjUT-S985m57rGRpPMe2I-E",
+      "id": "-r-oF5ghs8c",
+      "snippet": {
+        "publishedAt": "2011-09-05T19:00:00Z",
+        "channelId": "UCsYYw9jAfCydwtscCFpkGlA",
+        "title": "Drake on \"Take Care\" - \"I'm Most Confident Than I'ver Been\" - HipHollywood",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-r-oF5ghs8c/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-r-oF5ghs8c/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-r-oF5ghs8c/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-r-oF5ghs8c/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-r-oF5ghs8c/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "HipHollywood",
+        "tags": [
+          "drake",
+          "take care",
+          "hiphollywood",
+          "kevin frazier",
+          "yasmine richard"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Drake on \"Take Care\" - \"I'm Most Confident Than I'ver Been\" - HipHollywood",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "duration": "PT1M5S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "59286",
+        "likeCount": "216",
+        "favoriteCount": "0",
+        "commentCount": "31"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "igdM-ikJGf8s1lBIkmHhwbLdQ8Q",
+      "id": "7w0PJ84KxLQ",
+      "snippet": {
+        "publishedAt": "2011-11-17T09:44:24Z",
+        "channelId": "UC7eEJq15XraY-FPeDdYI4aw",
+        "title": "Drake's Father Discusses Son Success! (Pushed Him To Be Different)",
+        "description": "Dennis Graham intervied on the eve of Take Care release 2011.\n\nOVO.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/7w0PJ84KxLQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/7w0PJ84KxLQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/7w0PJ84KxLQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/7w0PJ84KxLQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Nabeel Imran",
+        "tags": [
+          "Drake",
+          "ymcm",
+          "ymcmb",
+          "lil",
+          "wayne",
+          "Drake's",
+          "dad",
+          "Father",
+          "Discusses",
+          "Son",
+          "Success!",
+          "(Pushed",
+          "Him",
+          "To",
+          "Be",
+          "Different)",
+          "HIM (Finnish Band)",
+          "God The Father",
+          "Things",
+          "Gets",
+          "Musical Ensemble",
+          "School Band",
+          "Sad",
+          "ovoXO"
+        ],
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Drake's Father Discusses Son Success! (Pushed Him To Be Different)",
+          "description": "Dennis Graham intervied on the eve of Take Care release 2011.\n\nOVO."
+        }
+      },
+      "contentDetails": {
+        "duration": "PT2M35S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "58638",
+        "likeCount": "206",
+        "favoriteCount": "0",
+        "commentCount": "33"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "hoKDnJY97IQFyEAD3xdV0JQnRl8",
+      "id": "7-xZBSbgZ5Q",
+      "snippet": {
+        "publishedAt": "2011-08-06T04:22:57Z",
+        "channelId": "UCyB-KEEwfq9bgVKDF6vMOSg",
+        "title": "RapCity's T-RexXx interviews Drake from OVO Fest",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/7-xZBSbgZ5Q/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/7-xZBSbgZ5Q/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/7-xZBSbgZ5Q/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/7-xZBSbgZ5Q/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "DrakeInterviews",
+        "tags": [
+          "T-rexxx interviews drake",
+          "drake ovo fest",
+          "drake interview",
+          "t-rexxx",
+          "much music",
+          "drake rap city",
+          "ovo fest"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "RapCity's T-RexXx interviews Drake from OVO Fest",
+          "description": ""
+        }
+      },
+      "contentDetails": {
+        "duration": "PT7M53S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "52127",
+        "likeCount": "480",
+        "favoriteCount": "0",
+        "commentCount": "49"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "5fXGAGB-imrtuHf7TQdRhD56Avo",
+      "id": "944Enf7CVPk",
+      "snippet": {
+        "publishedAt": "2011-03-16T20:18:19Z",
+        "channelId": "UCsYYw9jAfCydwtscCFpkGlA",
+        "title": "Drake On \"Take Care\" & Shelving R & B Mixtape - HipHollywood.com",
+        "description": "Drizzy talks about shelving his r&b mixtape and moving forward with \"Take Care\".",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/944Enf7CVPk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/944Enf7CVPk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/944Enf7CVPk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/944Enf7CVPk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/944Enf7CVPk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "HipHollywood",
+        "tags": [
+          "Drake",
+          "new album",
+          "hiphollywood",
+          "yasmine richard",
+          "kevin fraziers",
+          "Take care"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Drake On \"Take Care\" & Shelving R & B Mixtape - HipHollywood.com",
+          "description": "Drizzy talks about shelving his r&b mixtape and moving forward with \"Take Care\"."
+        }
+      },
+      "contentDetails": {
+        "duration": "PT1M20S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "51846",
+        "likeCount": "166",
+        "favoriteCount": "0",
+        "commentCount": "31"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "cOJeXNx-T7T6vHJtXRk3EvXHqPw",
+      "id": "KtyG3Iu-dXE",
+      "snippet": {
+        "publishedAt": "2011-08-07T06:05:45Z",
+        "channelId": "UCPb_B6p0h8WM3tMdeuswEHA",
+        "title": "Drake Interviewed By RapCity After OVO Fest",
+        "description": " ",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/KtyG3Iu-dXE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/KtyG3Iu-dXE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/KtyG3Iu-dXE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/KtyG3Iu-dXE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Danjafeetz",
+        "tags": [
+          "drake",
+          "ovofest",
+          "interview",
+          "t-rexxx",
+          "rapcity",
+          "take",
+          "care",
+          "thank",
+          "me",
+          "later",
+          "the",
+          "weeknd",
+          "rick",
+          "ross",
+          "lil",
+          "wayne",
+          "stevie",
+          "wonder"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Drake Interviewed By RapCity After OVO Fest",
+          "description": " "
+        }
+      },
+      "contentDetails": {
+        "duration": "PT7M53S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "44844",
+        "likeCount": "245",
+        "favoriteCount": "0",
+        "commentCount": "42"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "42HpRDKcdlmeh5UAlVG7wus15Ps",
+      "id": "hdYqLV6eyzo",
+      "snippet": {
+        "publishedAt": "2011-09-04T20:31:45Z",
+        "channelId": "UCXnlfWROIRrTySDGRaDujMg",
+        "title": "DRAKE NEW ALBUM \"TAKE CARE\" UPDATE",
+        "description": "Drake says he's almost done with his new album \"Take Care\", but find out how strongly Drizzy believes in it and how his time at home affected the album.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/hdYqLV6eyzo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/hdYqLV6eyzo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/hdYqLV6eyzo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/hdYqLV6eyzo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/hdYqLV6eyzo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "ArtisanNewsService",
+        "tags": [
+          "Best I Ever Had",
+          "Thank Me Later",
+          "So Far Gone",
+          "Fancy",
+          "Miss Me",
+          "Lil' Wayne",
+          "Cash Money Records",
+          "Young Money"
+        ],
+        "categoryId": "25",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "DRAKE NEW ALBUM \"TAKE CARE\" UPDATE",
+          "description": "Drake says he's almost done with his new album \"Take Care\", but find out how strongly Drizzy believes in it and how his time at home affected the album."
+        }
+      },
+      "contentDetails": {
+        "duration": "PT1M31S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "14912",
+        "likeCount": "29",
+        "favoriteCount": "0",
+        "commentCount": "10"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "R4zXzUUAbTlwQvFkyWjJwsxBm3Q",
+      "id": "eFknJV2r_ew",
+      "snippet": {
+        "publishedAt": "2011-11-22T04:00:00Z",
+        "channelId": "UCXnlfWROIRrTySDGRaDujMg",
+        "title": "DRAKE LOOKS TO SELL 700,000+ COPIES OF \"TAKE CARE\"",
+        "description": "Drake looks like he'll sell north of 700,000 copies of his just-released album Take Care.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/eFknJV2r_ew/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/eFknJV2r_ew/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/eFknJV2r_ew/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/eFknJV2r_ew/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/eFknJV2r_ew/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "ArtisanNewsService",
+        "tags": [
+          "Cash Money",
+          "Young Money",
+          "Marvin's Room",
+          "Fancy",
+          "Thank Me Later",
+          "Lady Gaga",
+          "Lil' Wayne"
+        ],
+        "categoryId": "25",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "DRAKE LOOKS TO SELL 700,000+ COPIES OF \"TAKE CARE\"",
+          "description": "Drake looks like he'll sell north of 700,000 copies of his just-released album Take Care."
+        }
+      },
+      "contentDetails": {
+        "duration": "PT1M29S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "328",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "1"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "ETW7pwdY2pAiH81ve1IO2P2X33Q",
+      "id": "yxYHAn5Bipw",
+      "snippet": {
+        "publishedAt": "2026-05-22T08:12:17Z",
+        "channelId": "UCGPV2tVuhXYGmL5dc_oKyyw",
+        "title": "Drake Cuts Off Closest Friend For Selling OVO Chain 😔",
+        "description": "Subscribe to watch more of your favorite streamers! ❤️\n\n🔴 Follow My Socials\nTwitter / X - x.com/hotspotloop\nInstagram - instagram.com/hotspotloop",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/yxYHAn5Bipw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/yxYHAn5Bipw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/yxYHAn5Bipw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/yxYHAn5Bipw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/yxYHAn5Bipw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Hotspot",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Drake Cuts Off Closest Friend For Selling OVO Chain 😔",
+          "description": "Subscribe to watch more of your favorite streamers! ❤️\n\n🔴 Follow My Socials\nTwitter / X - x.com/hotspotloop\nInstagram - instagram.com/hotspotloop"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT30S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "regionRestriction": {
+          "blocked": [
+            "BY",
+            "RU"
+          ]
+        },
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1577241",
+        "likeCount": "47408",
+        "favoriteCount": "0",
+        "commentCount": "854"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "8lwkLCnn2iBEFDlybVTAieYZSiE",
+      "id": "7TzJWAM7q2s",
+      "snippet": {
+        "publishedAt": "2026-12-17T03:30:50Z",
+        "channelId": "UChf-hmI-PaVZX-97by2bj3A",
+        "title": "Drake Gets the Mold for His Owl Chain Back 🦉",
+        "description": "Drake asks for a close-up and explains what getting the mold back means to him. #Drake #OVO",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/7TzJWAM7q2s/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/7TzJWAM7q2s/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/7TzJWAM7q2s/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/7TzJWAM7q2s/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/7TzJWAM7q2s/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Shot By Booty",
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "Drake Gets the Mold for His Owl Chain Back 🦉",
+          "description": "Drake asks for a close-up and explains what getting the mold back means to him. #Drake #OVO"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT12S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "711",
+        "likeCount": "4",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "-7_cCb64em9X9QTlIl9PcF5-Euo",
+      "id": "mmsasEoupO4",
+      "snippet": {
+        "publishedAt": "2019-12-25T23:00:13Z",
+        "channelId": "UCByOQJjav0CUDwxCk-jVNRQ",
+        "title": "Rap Radar: Drake",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/mmsasEoupO4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/mmsasEoupO4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/mmsasEoupO4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/mmsasEoupO4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/mmsasEoupO4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Drake",
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Rap Radar: Drake",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT2H20M59S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "20225970",
+        "likeCount": "374800",
+        "favoriteCount": "0",
+        "commentCount": "35401"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "Rk_tXX0b6ovRfddc-1YiEkiNiUI",
+      "id": "fjXK6KkdDS4",
+      "snippet": {
+        "publishedAt": "2013-02-11T02:20:06Z",
+        "channelId": "UCi_XQVMRd0hrj6Ka0yCnR3A",
+        "title": "Drake Talks Winning Best Rap Album For Take Care",
+        "description": "Drake talked about his reaction to winning \"Best Rap Album\" while talking to Fuse on the red carpet of the 55th Annual Grammy Awards.\n\nSubscribe to the Fuse YouTube channel: http://bit.ly/fuseSub\n\nCheck out more of FuseTV here:\nhttps://www.fuse.tv\nhttps://www.instagram.com/fusetv\nhttps://twitter.com/fusetv\nhttps://www.facebook.com/Fuse\n\n-----\nFuse is empowering entertainment for young, diverse cultural adventurists. We celebrate artists, activists, and creators who break boundaries and challenge the status quo. Watch exclusive short-form originals like: ‘Mind Massage,’ ‘Lie Detector,’ and ‘Wreckreation’—all featuring the hottest new artists in music. Plus, exclusive clips of ‘The Read with Kid Fury and Crissle,' ‘T-Pain’s School Of Business,’ ‘Big Boy’s Neighborhood,’ and ‘Sugar And Toys.’",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/fjXK6KkdDS4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/fjXK6KkdDS4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/fjXK6KkdDS4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/fjXK6KkdDS4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/fjXK6KkdDS4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Fuse",
+        "tags": [
+          "Grammy Awards 2013",
+          "Grammys",
+          "Grammy Red Carpet",
+          "Grammy Awards",
+          "Grammys 2013",
+          "55th Annual Grammy Awards",
+          "Drake",
+          "Drake mixtapes",
+          "Drake interview",
+          "Drake rapper",
+          "Drake So Far Gone",
+          "So Far Gone mixtape",
+          "Drake songs",
+          "Drake lyrics",
+          "Drake albums",
+          "Drake tour",
+          "Drake live",
+          "Drake music videos",
+          "Drake Meek Mill beef",
+          "Drake new album",
+          "Esteban Serrano",
+          "Drake More Life",
+          "Drake One Dance",
+          "Drake Fake Love",
+          "Drake Controlla",
+          "Drake Both"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Drake Talks Winning Best Rap Album For Take Care",
+          "description": "Drake talked about his reaction to winning \"Best Rap Album\" while talking to Fuse on the red carpet of the 55th Annual Grammy Awards.\n\nSubscribe to the Fuse YouTube channel: http://bit.ly/fuseSub\n\nCheck out more of FuseTV here:\nhttps://www.fuse.tv\nhttps://www.instagram.com/fusetv\nhttps://twitter.com/fusetv\nhttps://www.facebook.com/Fuse\n\n-----\nFuse is empowering entertainment for young, diverse cultural adventurists. We celebrate artists, activists, and creators who break boundaries and challenge the status quo. Watch exclusive short-form originals like: ‘Mind Massage,’ ‘Lie Detector,’ and ‘Wreckreation’—all featuring the hottest new artists in music. Plus, exclusive clips of ‘The Read with Kid Fury and Crissle,' ‘T-Pain’s School Of Business,’ ‘Big Boy’s Neighborhood,’ and ‘Sugar And Toys.’"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT3M27S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1126860",
+        "likeCount": "8564",
+        "favoriteCount": "0",
+        "commentCount": "1833"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "Ta4VEFV6Mn5VhD4a84cfgKsbUQo",
+      "id": "tbprrUaxWuY",
+      "snippet": {
+        "publishedAt": "2011-02-12T16:28:33Z",
+        "channelId": "UCIALUrA4_j2p8tfZbZ_SSlA",
+        "title": "Drake Grammy`s 2011 interview",
+        "description": "Drake sat on Billboard to talk about the 2011 Grammy`s in what he`s nominated 4 times.check out!must see, enjoy:)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/tbprrUaxWuY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/tbprrUaxWuY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/tbprrUaxWuY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/tbprrUaxWuY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Daniella Juric",
+        "tags": [
+          "Drake",
+          "drake grammy`s",
+          "drake interview",
+          "drake interview 2011",
+          "grammy 2011",
+          "music",
+          "hip hop",
+          "nomination",
+          "grammy awards 2011",
+          "billboard",
+          "billboard interview",
+          "drake 2011 grammy interview",
+          "drake nominations",
+          "drake 2011 brand new",
+          "new interview drake",
+          "drake grammy`s 2011 february",
+          "upcoming grammy`s",
+          "drake upcoming",
+          "drake grammy nomination",
+          "drake nominations interview",
+          "Q&A",
+          "drake Q&A"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Drake Grammy`s 2011 interview",
+          "description": "Drake sat on Billboard to talk about the 2011 Grammy`s in what he`s nominated 4 times.check out!must see, enjoy:)"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT8M14S",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "331895",
+        "likeCount": "1188",
+        "favoriteCount": "0",
+        "commentCount": "390"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "0bAiAiT2nyhXMMPw5IgUY1pyMDA",
+      "id": "BjoeZ48pRac",
+      "snippet": {
+        "publishedAt": "2023-11-27T15:08:20Z",
+        "channelId": "UCnAZgGeaVi2hI4yCr-_BFVw",
+        "title": "Why Drake named his album \"Take Care\" 👀",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/BjoeZ48pRac/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/BjoeZ48pRac/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/BjoeZ48pRac/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/BjoeZ48pRac/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/BjoeZ48pRac/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Lil Papi Ke",
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Why Drake named his album \"Take Care\" 👀",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT41S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "98886",
+        "likeCount": "5828",
+        "favoriteCount": "0",
+        "commentCount": "177"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "dwehvrtXDV121DSWyEobz2iwkPI",
+      "id": "9WupF4W1BIk",
+      "snippet": {
+        "publishedAt": "2026-11-10T23:08:25Z",
+        "channelId": "UCMFQKqURqF1GlYM6CcCoC2Q",
+        "title": "How Drake Recorded Take Care",
+        "description": "How did Drake turn time at home in Toronto into Take Care?\n\nThis WAXD documentary follows the making of Take Care through studio footage, contemporary interviews and later accounts from Drake, Noah “40” Shebib, Boi-1da, Chantal Kreviazuk, The Weeknd, T-Minus and Just Blaze.\n\nDrake explains why he wanted more time for his second album. Boi-1da discusses “Headlines,” Chantal Kreviazuk recalls writing “Over My Dead Body,” and recording footage takes us inside their collaboration. From there, Drake and The Weeknd discuss “Crew Love,” T-Minus breaks down “The Motto,” and Just Blaze reveals the production behind “Lord Knows.”\n\nTogether, their accounts show how time, trust and individual collaborations shaped Take Care.\n\nCHAPTERS\n0:00 Inside Take Care\n0:37 Taking His Time\n1:49 Headlines\n2:27 Over My Dead Body\n4:06 Crew Love\n4:54 The Motto\n6:37 Lord Knows\n8:33 Release\n\nSubscribe to WAXD for the stories behind the records.\n\nSources\nA$AP Rocky, Drake and their connection, GoodFellaMedia (2011): https://www.youtube.com/watch?v=Z3SmWDGrTf0\nKendrick Lamar, linking up with Drake, GoodFellaMedia (2011): https://www.youtube.com/watch?v=1L7CW-p4-MI\nT-Minus, making “The Motto,” Genius Deconstructed (2017): https://www.youtube.com/watch?v=92AcXcNu0sk\nDrake, taking time for his second album, iLLmixtapes: https://www.youtube.com/watch?v=6wrVnonQNJM\nDrake, Take Care and shelving an R&B mixtape, HipHollywood: https://www.youtube.com/watch?v=944Enf7CVPk\nDrake, Toronto and his confidence in Take Care, HipHollywood: https://www.youtube.com/watch?v=-r-oF5ghs8c\nBoi-1da, Drake’s evolution and Take Care, Rap-Up: https://www.youtube.com/watch?v=5Yf32Tdd328\nBoi-1da, working with Drake and making “Headlines,” Money Buys Happiness: https://www.youtube.com/watch?v=jy4W_3XTARo\nChantal Kreviazuk, writing with Drake, CBC q / Q with Tom Power (2016): https://www.youtube.com/watch?v=BrnrxXtiZno\nDrake and Chantal Kreviazuk, “Over My Dead Body” recording footage from 100 GIGS, Culture Link Recovered: https://www.youtube.com/watch?v=xzhUoKmLF-Y\nNoah “40” Shebib, Drake’s listening process, Pensado’s Place excerpt via Muso AI: https://www.youtube.com/watch?v=43uNcZsf1wA\nDrake, The Weeknd and “Crew Love,” Choice FM interview via Drizzy Drake: https://www.youtube.com/watch?v=lGAeF0gt1RQ\nThe Weeknd, working with Drake, Beats 1 interview excerpt via OVO LIFESTYLE (2016): https://www.youtube.com/watch?v=IgBDy3mU_qc\nTyga, collaborations with Drake, VladTV / djvlad (2011): https://www.youtube.com/watch?v=ZVIyhHdGjmA\nJust Blaze, “Lord Knows” production breakdown, FlowProne (2015): https://www.youtube.com/watch?v=m_J1d72blFo\nNoah “40” Shebib, studio and production footage, Native Instruments: https://www.youtube.com/watch?v=cl23qnQQ3J0\n“The Motto” music-video shoot footage, Fran Zenatra (2011): https://www.youtube.com/watch?v=QucZGXhFKHU\n\nDates refer to publication or upload, unless otherwise noted. Reupload dates do not establish when the original footage was filmed.\n\nA WAXD Behind the Record episode.\nAlso on TikTok and Instagram as WAXD TV.\n\n#Drake #MusicProduction #WAXD",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/9WupF4W1BIk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/9WupF4W1BIk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/9WupF4W1BIk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/9WupF4W1BIk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/9WupF4W1BIk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/9WupF4W1BIk/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "WAXD TV",
+        "tags": [
+          "Drake",
+          "Take Care",
+          "How Drake Recorded Take Care",
+          "Drake documentary",
+          "Take Care documentary",
+          "making of Take Care",
+          "Drake studio session",
+          "Noah 40 Shebib",
+          "40",
+          "Boi-1da",
+          "T-Minus",
+          "Just Blaze",
+          "Chantal Kreviazuk",
+          "The Weeknd",
+          "Headlines",
+          "Over My Dead Body",
+          "Crew Love",
+          "The Motto",
+          "Lord Knows",
+          "Drake production",
+          "Take Care production",
+          "Toronto",
+          "OVO",
+          "music production",
+          "hip hop documentary",
+          "Behind the Record",
+          "WAXD",
+          "WAXD TV",
+          "WAXD MUSIC"
+        ],
+        "categoryId": "10",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "How Drake Recorded Take Care",
+          "description": "How did Drake turn time at home in Toronto into Take Care?\n\nThis WAXD documentary follows the making of Take Care through studio footage, contemporary interviews and later accounts from Drake, Noah “40” Shebib, Boi-1da, Chantal Kreviazuk, The Weeknd, T-Minus and Just Blaze.\n\nDrake explains why he wanted more time for his second album. Boi-1da discusses “Headlines,” Chantal Kreviazuk recalls writing “Over My Dead Body,” and recording footage takes us inside their collaboration. From there, Drake and The Weeknd discuss “Crew Love,” T-Minus breaks down “The Motto,” and Just Blaze reveals the production behind “Lord Knows.”\n\nTogether, their accounts show how time, trust and individual collaborations shaped Take Care.\n\nCHAPTERS\n0:00 Inside Take Care\n0:37 Taking His Time\n1:49 Headlines\n2:27 Over My Dead Body\n4:06 Crew Love\n4:54 The Motto\n6:37 Lord Knows\n8:33 Release\n\nSubscribe to WAXD for the stories behind the records.\n\nSources\nA$AP Rocky, Drake and their connection, GoodFellaMedia (2011): https://www.youtube.com/watch?v=Z3SmWDGrTf0\nKendrick Lamar, linking up with Drake, GoodFellaMedia (2011): https://www.youtube.com/watch?v=1L7CW-p4-MI\nT-Minus, making “The Motto,” Genius Deconstructed (2017): https://www.youtube.com/watch?v=92AcXcNu0sk\nDrake, taking time for his second album, iLLmixtapes: https://www.youtube.com/watch?v=6wrVnonQNJM\nDrake, Take Care and shelving an R&B mixtape, HipHollywood: https://www.youtube.com/watch?v=944Enf7CVPk\nDrake, Toronto and his confidence in Take Care, HipHollywood: https://www.youtube.com/watch?v=-r-oF5ghs8c\nBoi-1da, Drake’s evolution and Take Care, Rap-Up: https://www.youtube.com/watch?v=5Yf32Tdd328\nBoi-1da, working with Drake and making “Headlines,” Money Buys Happiness: https://www.youtube.com/watch?v=jy4W_3XTARo\nChantal Kreviazuk, writing with Drake, CBC q / Q with Tom Power (2016): https://www.youtube.com/watch?v=BrnrxXtiZno\nDrake and Chantal Kreviazuk, “Over My Dead Body” recording footage from 100 GIGS, Culture Link Recovered: https://www.youtube.com/watch?v=xzhUoKmLF-Y\nNoah “40” Shebib, Drake’s listening process, Pensado’s Place excerpt via Muso AI: https://www.youtube.com/watch?v=43uNcZsf1wA\nDrake, The Weeknd and “Crew Love,” Choice FM interview via Drizzy Drake: https://www.youtube.com/watch?v=lGAeF0gt1RQ\nThe Weeknd, working with Drake, Beats 1 interview excerpt via OVO LIFESTYLE (2016): https://www.youtube.com/watch?v=IgBDy3mU_qc\nTyga, collaborations with Drake, VladTV / djvlad (2011): https://www.youtube.com/watch?v=ZVIyhHdGjmA\nJust Blaze, “Lord Knows” production breakdown, FlowProne (2015): https://www.youtube.com/watch?v=m_J1d72blFo\nNoah “40” Shebib, studio and production footage, Native Instruments: https://www.youtube.com/watch?v=cl23qnQQ3J0\n“The Motto” music-video shoot footage, Fran Zenatra (2011): https://www.youtube.com/watch?v=QucZGXhFKHU\n\nDates refer to publication or upload, unless otherwise noted. Reupload dates do not establish when the original footage was filmed.\n\nA WAXD Behind the Record episode.\nAlso on TikTok and Instagram as WAXD TV.\n\n#Drake #MusicProduction #WAXD"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT9M5S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "16576",
+        "likeCount": "254",
+        "favoriteCount": "0",
+        "commentCount": "33"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "0vF_RO7FI6OtcgPd6k3rVxUIt1o",
+      "id": "YProsTvPoI8",
+      "snippet": {
+        "publishedAt": "2026-11-18T02:30:24Z",
+        "channelId": "UC9TSJO340Vu4oQL7Ngg5Liw",
+        "title": "How Drake Made Take Care",
+        "description": "How Drake and Noah \"40\" Shebib made Take Care in Toronto in 2011, song by song: the samples, the guests and the producers, from Over My Dead Body to The Motto, and how it won Drake his first Grammy.\n\nReleased November 15, 2011. Fifteen years later it is diamond and still on the Billboard 200.\n\nChapters:\n0:00 Take Care at fifteen\n1:05 Rushed\n3:52 Home\n6:46 Over My Dead Body\n9:17 Crew Love\n10:51 Take Care\n12:35 Marvins Room\n16:09 Lord Knows\n18:03 Doing It Wrong\n20:03 Look What You've Done\n23:11 November Fifteenth\n25:08 Fifteen Years\n\nSources:\nBillboard, the first week: https://www.billboard.com/articles/news/464995/drakes-take-care-blasts-onto-billboard-200\nBillboard Q&A, Nov 2011: https://www.billboard.com/articles/news/465181/drake-the-billboard-qa\nDigital Spy, 'rushed' (archived): http://web.archive.org/web/20110123064729/http://www.digitalspy.com:80/music/news/a298915/drake-admits-last-album-was-rushed.html\nComplex, the title: https://www.complex.com/music/2011/11/drake-talks-take-care-title-andre-3000-and-being-called-emotional\nComplex, 40 on Take Care: https://www.complex.com/music/2011/11/interview-noah-40-shebib-talks-take-care-drake\nThe FADER, 40 in 2011: https://www.thefader.com/2011/10/13/noah-40-shebib-best-he-ever-had\nSound On Sound, Headlines: https://www.soundonsound.com/techniques/noah-40-shebib-recording-drakes-headlines\nMix, the recording: https://www.mixonline.com/recording/drake-take-care-366321\nRolling Stone, the studio: https://www.rollingstone.com/music/music-news/weed-top-chefs-and-rick-ross-drake-ranges-wide-on-new-album-238568/\nStereogum Q&A: https://stereogum.com/871972/stereogum-qa-drake/interviews\nComplex, Chantal Kreviazuk: https://www.complex.com/music/drake-over-my-dead-body-chantal-kreviazuk-backstory\nComplex, Brian Alexander Morgan: https://www.complex.com/music/a/brendan-frederick/brian-alexander-morgan-swv-interview\nThe FADER, Boi-1da: https://www.thefader.com/2013/08/28/beat-construction-boi-1da\nFACT, Illangelo: https://factmag.com/2013/08/27/the-weeknd-producer-illangelo-opens-up-about-debut-album-premieres-video-for-crash-landing\nRolling Stone, 40 (2020): https://www.rollingstone.com/music/music-features/noah-40-shebib-profile-1011388/\nNPR, the song's history: https://www.npr.org/sections/therecord/2011/11/07/142105010/follow-the-sample-drakes-take-care-comes-from-the-blues\nPitchfork, the review: https://pitchfork.com/reviews/albums/16039-take-care/\nRed Bull Music Academy, Gonzales: https://daily.redbullmusicacademy.com/2016/11/key-tracks-chilly-gonzales-drake-marvins-room\nSpin, the Marvins Room suit: https://www.spin.com/2013/02/drake-settles-marvins-room-lawsuit-nothing-was-the-same-new-album/\nXXL, Kendrick: https://www.xxlmag.com/train-of-thought-kendrick-lamar-speaks-on-his-take-care-feature-meeting-drake/\nVice, Just Blaze: https://www.vice.com/en/article/just-blaze-interviewed-on-roc-a-fella-the-cutting-room-producing-for-kanye-dre-kendrick-drake\nVillage Voice Q&A: https://www.villagevoice.com/2011/11/09/qa-drake-on-battle-rappers-aap-rocky-and-his-five-figure-bet-with-nelly/\nBillboard, T-Minus (2021): https://www.billboard.com/music/rb-hip-hop/black-music-month-drake-take-care-t-minus-9582340/\nDJ Booth, Chase N. Cashe: https://djbooth.net/features/2017-05-11-chase-n-cashe-interview-beat-break\nDrake's blog, the date: https://octobersveryown.blogspot.com/2011/10/take-care-november-15.html\nRolling Stone 500: https://www.rollingstone.com/music/music-features/500-greatest-albums-drake-take-care-1059171/\nGrammy.com, Best Rap Album: https://www.grammy.com/awards/categories/best-rap-album/2013/\nBillboard, diamond: https://ca.billboard.com/music/rb-hip-hop/drake-diamond-riaa-39th-birthday-1236097599\n\nFootage: the artists' and outlets' own uploads (DrakeVEVO, Google Music, Native Instruments, OVO Sound, Vevo, The FADER, MTV News, the GRAMMYs, SOCAN, ASCAP, Mix with the Masters, XL Recordings, Fuse, Genius, NBC, CP24 and others), credited on screen. Photos from Wikimedia Commons, credited on screen. Cover art via Apple Music.\nMusic: YouTube Audio Library (Sleepwalker by TrackTribe; Late Truth by Audio Hertz; Faint by Anno Domini Beats; Luxery by Causmic; Papov by Yung Logos; Smokey Eye by Cheel; Violet Vape by Cheel; Squadda Bambino Tumblr by Squadda B; Autumn Wind by Dyalla; Sweet Tides by LATASHÁ; Goestories by Noir Et Blanc Vie; Awful by josh pan; Drop by Anno Domini Beats; Candelabra by LATASHÁ; Never Surrender by Anno Domini Beats; Stars and Constellations by Sarah, The Illstrumentalist; Kicking It by Dyalla; Cooked by Dyalla; Blackberry K Two by Squadda B; Behind My Back by RAGE; Princess by Ramzoid; A Caring Friend by Bad Snacks).\n\n#Drake #TakeCare #OVO",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/YProsTvPoI8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/YProsTvPoI8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/YProsTvPoI8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/YProsTvPoI8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/YProsTvPoI8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Lytton",
+        "tags": [
+          "Drake",
+          "Take Care",
+          "Drake Take Care",
+          "Take Care 15 years",
+          "Noah 40 Shebib",
+          "40",
+          "OVO",
+          "Marvins Room",
+          "Headlines",
+          "Crew Love",
+          "The Weeknd",
+          "Rihanna",
+          "Kendrick Lamar",
+          "The Motto",
+          "Boi-1da",
+          "T-Minus",
+          "Just Blaze",
+          "Chilly Gonzales",
+          "making of Take Care",
+          "Drake documentary"
+        ],
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "How Drake Made Take Care",
+          "description": "How Drake and Noah \"40\" Shebib made Take Care in Toronto in 2011, song by song: the samples, the guests and the producers, from Over My Dead Body to The Motto, and how it won Drake his first Grammy.\n\nReleased November 15, 2011. Fifteen years later it is diamond and still on the Billboard 200.\n\nChapters:\n0:00 Take Care at fifteen\n1:05 Rushed\n3:52 Home\n6:46 Over My Dead Body\n9:17 Crew Love\n10:51 Take Care\n12:35 Marvins Room\n16:09 Lord Knows\n18:03 Doing It Wrong\n20:03 Look What You've Done\n23:11 November Fifteenth\n25:08 Fifteen Years\n\nSources:\nBillboard, the first week: https://www.billboard.com/articles/news/464995/drakes-take-care-blasts-onto-billboard-200\nBillboard Q&A, Nov 2011: https://www.billboard.com/articles/news/465181/drake-the-billboard-qa\nDigital Spy, 'rushed' (archived): http://web.archive.org/web/20110123064729/http://www.digitalspy.com:80/music/news/a298915/drake-admits-last-album-was-rushed.html\nComplex, the title: https://www.complex.com/music/2011/11/drake-talks-take-care-title-andre-3000-and-being-called-emotional\nComplex, 40 on Take Care: https://www.complex.com/music/2011/11/interview-noah-40-shebib-talks-take-care-drake\nThe FADER, 40 in 2011: https://www.thefader.com/2011/10/13/noah-40-shebib-best-he-ever-had\nSound On Sound, Headlines: https://www.soundonsound.com/techniques/noah-40-shebib-recording-drakes-headlines\nMix, the recording: https://www.mixonline.com/recording/drake-take-care-366321\nRolling Stone, the studio: https://www.rollingstone.com/music/music-news/weed-top-chefs-and-rick-ross-drake-ranges-wide-on-new-album-238568/\nStereogum Q&A: https://stereogum.com/871972/stereogum-qa-drake/interviews\nComplex, Chantal Kreviazuk: https://www.complex.com/music/drake-over-my-dead-body-chantal-kreviazuk-backstory\nComplex, Brian Alexander Morgan: https://www.complex.com/music/a/brendan-frederick/brian-alexander-morgan-swv-interview\nThe FADER, Boi-1da: https://www.thefader.com/2013/08/28/beat-construction-boi-1da\nFACT, Illangelo: https://factmag.com/2013/08/27/the-weeknd-producer-illangelo-opens-up-about-debut-album-premieres-video-for-crash-landing\nRolling Stone, 40 (2020): https://www.rollingstone.com/music/music-features/noah-40-shebib-profile-1011388/\nNPR, the song's history: https://www.npr.org/sections/therecord/2011/11/07/142105010/follow-the-sample-drakes-take-care-comes-from-the-blues\nPitchfork, the review: https://pitchfork.com/reviews/albums/16039-take-care/\nRed Bull Music Academy, Gonzales: https://daily.redbullmusicacademy.com/2016/11/key-tracks-chilly-gonzales-drake-marvins-room\nSpin, the Marvins Room suit: https://www.spin.com/2013/02/drake-settles-marvins-room-lawsuit-nothing-was-the-same-new-album/\nXXL, Kendrick: https://www.xxlmag.com/train-of-thought-kendrick-lamar-speaks-on-his-take-care-feature-meeting-drake/\nVice, Just Blaze: https://www.vice.com/en/article/just-blaze-interviewed-on-roc-a-fella-the-cutting-room-producing-for-kanye-dre-kendrick-drake\nVillage Voice Q&A: https://www.villagevoice.com/2011/11/09/qa-drake-on-battle-rappers-aap-rocky-and-his-five-figure-bet-with-nelly/\nBillboard, T-Minus (2021): https://www.billboard.com/music/rb-hip-hop/black-music-month-drake-take-care-t-minus-9582340/\nDJ Booth, Chase N. Cashe: https://djbooth.net/features/2017-05-11-chase-n-cashe-interview-beat-break\nDrake's blog, the date: https://octobersveryown.blogspot.com/2011/10/take-care-november-15.html\nRolling Stone 500: https://www.rollingstone.com/music/music-features/500-greatest-albums-drake-take-care-1059171/\nGrammy.com, Best Rap Album: https://www.grammy.com/awards/categories/best-rap-album/2013/\nBillboard, diamond: https://ca.billboard.com/music/rb-hip-hop/drake-diamond-riaa-39th-birthday-1236097599\n\nFootage: the artists' and outlets' own uploads (DrakeVEVO, Google Music, Native Instruments, OVO Sound, Vevo, The FADER, MTV News, the GRAMMYs, SOCAN, ASCAP, Mix with the Masters, XL Recordings, Fuse, Genius, NBC, CP24 and others), credited on screen. Photos from Wikimedia Commons, credited on screen. Cover art via Apple Music.\nMusic: YouTube Audio Library (Sleepwalker by TrackTribe; Late Truth by Audio Hertz; Faint by Anno Domini Beats; Luxery by Causmic; Papov by Yung Logos; Smokey Eye by Cheel; Violet Vape by Cheel; Squadda Bambino Tumblr by Squadda B; Autumn Wind by Dyalla; Sweet Tides by LATASHÁ; Goestories by Noir Et Blanc Vie; Awful by josh pan; Drop by Anno Domini Beats; Candelabra by LATASHÁ; Never Surrender by Anno Domini Beats; Stars and Constellations by Sarah, The Illstrumentalist; Kicking It by Dyalla; Cooked by Dyalla; Blackberry K Two by Squadda B; Behind My Back by RAGE; Princess by Ramzoid; A Caring Friend by Bad Snacks).\n\n#Drake #TakeCare #OVO"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT27M6S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "true",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "5115",
+        "likeCount": "122",
+        "favoriteCount": "0",
+        "commentCount": "4"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "_afagJY1pbbvdOzLFmLTg7XxFTE",
+      "id": "cK6bEAA9Yog",
+      "snippet": {
+        "publishedAt": "2026-12-17T05:34:42Z",
+        "channelId": "UCY3Bvl_1t5AN3fB0xs4lDkA",
+        "title": "Drake says he was $7M in debt during Take Care and borrowed jewelry until his manager stepped in.",
+        "description": "Please like comment and subscribe",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/cK6bEAA9Yog/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/cK6bEAA9Yog/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/cK6bEAA9Yog/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/cK6bEAA9Yog/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/cK6bEAA9Yog/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Me5Wife",
+        "categoryId": "24",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Drake says he was $7M in debt during Take Care and borrowed jewelry until his manager stepped in.",
+          "description": "Please like comment and subscribe"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT57S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "1347",
+        "likeCount": "59",
+        "favoriteCount": "0",
+        "commentCount": "3"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "gYrwTXCfwGdzfNSm7SSVMN0Es78",
+      "id": "qjHpcchw2u0",
+      "snippet": {
+        "publishedAt": "2026-12-17T10:01:54Z",
+        "channelId": "UChwcoa__7NT0Y__g3qqlHTw",
+        "title": "Drake Was $7 MILLION in DEBT When Take Care Dropped… Here’s Were His Money Was Going",
+        "description": "Drake says he was $7 million in debt when Take Care dropped and had to borrow the jewelry featured on its album cover. He credits Future the Prince with turning his career around. Success in the music industry doesn’t guarantee financial security, especially without the right team.\n\n#Drake #TakeCare #MusicBusiness #ArtistManagement",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/qjHpcchw2u0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/qjHpcchw2u0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/qjHpcchw2u0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/qjHpcchw2u0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/qjHpcchw2u0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Therlbread Management",
+        "categoryId": "22",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Drake Was $7 MILLION in DEBT When Take Care Dropped… Here’s Were His Money Was Going",
+          "description": "Drake says he was $7 million in debt when Take Care dropped and had to borrow the jewelry featured on its album cover. He credits Future the Prince with turning his career around. Success in the music industry doesn’t guarantee financial security, especially without the right team.\n\n#Drake #TakeCare #MusicBusiness #ArtistManagement"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT35S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "7345",
+        "likeCount": "347",
+        "favoriteCount": "0",
+        "commentCount": "9"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 26,
+    "resultsPerPage": 26
+  }
+}

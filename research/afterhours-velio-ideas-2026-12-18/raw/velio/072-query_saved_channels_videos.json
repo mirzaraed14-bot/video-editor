@@ -1,0 +1,86 @@
+{
+ "tool": "query_saved_channels_videos",
+ "input": {
+  "listId": "c094308e-bf37-44c6-b195-9dc2c04224c6",
+  "publishedWithinDays": 14,
+  "titleContains": "Cult",
+  "orderBy": "view_count",
+  "orderDirection": "desc",
+  "limit": 50,
+  "videoType": "long"
+ },
+ "result": {
+  "resolvedSource": {
+   "id": "c094308e-bf37-44c6-b195-9dc2c04224c6",
+   "name": "GTA News, Theories & Commentary",
+   "sourceType": "saved_channels",
+   "itemCount": 247,
+   "nicheDescription": "This channel of mine is based on GTA6 Solely GTA I cover news I cover theory I cover tin foil hatch theories around the game I cover pretty much anything that is GTA The reason I like the news format or like the justice sit down format really a lot is just because it's easy for me to make because I run a lot of channels and I can just get these out quick so that's why I try to stick to topics which are easy for me to do just sitting down and I don't even have to touch the game because right now I'm not that famous so people won't really watch me playing the game So that's why I cover news that's why I cover I think topics around the game topics in the game something that is trending maybe reacting to some funny moments",
+   "llmDescription": "This channel of mine is based on GTA6 Solely GTA I cover news I cover theory I cover tin foil hatch theories around the game I cover pretty much anything that is GTA The reason I like the news format or like the justice sit down format really a lot is just because it's easy for me to make because I run a lot of channels and I can just get these out quick so that's why I try to stick to topics which are easy for me to do just sitting down and I don't even have to touch the game because right now I'm not that famous so people won't really watch me playing the game So that's why I cover news that's why I cover I think topics around the game topics in the game something that is trending maybe reacting to some funny moments\n\nQuestion: Should channels mainly posting GTA gameplay, challenges or playthroughs belong too, or should channels regularly cover GTA news, theories or commentary to qualify?\nUser answer: Require regular GTA news, theories or commentary",
+   "isUserCreatedDatabase": true
+  },
+  "rows": [
+   {
+    "id": "sAgtVu7lyrY",
+    "title": "The GTA 6 Town That Has Been Taken Over By A Cult",
+    "view_count": "429269",
+    "views_per_hour": 909,
+    "published_at": "2026-12-10T04:18:25.000Z",
+    "custom_url": "@ytgrid",
+    "multiplier": "6.50131762282668",
+    "views_per_sub": "13.9827035830619",
+    "duration": "2080",
+    "thumbnail_url": "https://i.ytimg.com/vi/sAgtVu7lyrY/hqdefault.jpg"
+   },
+   {
+    "id": "4iRt0VKFneo",
+    "title": "GTA 6’s Secret Cult Is Real ... (The Elite Theory)",
+    "view_count": "32752",
+    "views_per_hour": 321,
+    "published_at": "2026-12-13T17:37:12.000Z",
+    "custom_url": "@sectionvi",
+    "multiplier": "0.235514072454806",
+    "views_per_sub": "2.87298245614035",
+    "duration": "1386",
+    "thumbnail_url": "https://i.ytimg.com/vi/4iRt0VKFneo/sddefault.jpg"
+   },
+   {
+    "id": "9OSLQSaNWdE",
+    "title": "GTA 6's Secret Cult Tried To Summon The Gliding Man",
+    "view_count": "17800",
+    "views_per_hour": 3453,
+    "published_at": "2026-12-17T18:44:25.000Z",
+    "custom_url": "@wantedgator",
+    "multiplier": "6.0896339377352",
+    "views_per_sub": "6.4963503649635",
+    "duration": "959",
+    "thumbnail_url": "https://i.ytimg.com/vi/9OSLQSaNWdE/sddefault.jpg"
+   },
+   {
+    "id": "-phPUTujiWU",
+    "title": "Why Making GTA 6 Was So Difficult...",
+    "view_count": "14965",
+    "views_per_hour": 77,
+    "published_at": "2026-12-13T20:27:05.000Z",
+    "custom_url": "@lilpizzagaming",
+    "multiplier": "0.653436381102087",
+    "views_per_sub": "0.0219106881405564",
+    "duration": "761",
+    "thumbnail_url": "https://i.ytimg.com/vi/-phPUTujiWU/hqdefault.jpg"
+   },
+   {
+    "id": "SU_WlOdOrBk",
+    "title": "GTA 6 Players Finally Found Who's in the Cult Photos",
+    "view_count": "7635",
+    "views_per_hour": 105,
+    "published_at": "2026-12-14T23:00:30.000Z",
+    "custom_url": "@codenamereddragon",
+    "multiplier": "19.2559899117276",
+    "views_per_sub": "0.251151315789474",
+    "duration": "411",
+    "thumbnail_url": "https://i.ytimg.com/vi/SU_WlOdOrBk/sddefault.jpg"
+   }
+  ],
+  "rowCount": 5
+ }
+}

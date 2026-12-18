@@ -1,0 +1,49 @@
+{
+ "tool": "search_research_database",
+ "input": {
+  "includedKeywords": "Go Viral on YouTube Shorts",
+  "publishedWithinDays": 30,
+  "searchPriority": "relevance",
+  "is_short": false
+ },
+ "result": {
+  "query": {
+   "includedKeywords": "Go Viral on YouTube Shorts",
+   "is_short": false,
+   "exactToBroad": 50,
+   "publishedWithinDays": 30,
+   "searchPriority": "relevance",
+   "page": 0
+  },
+  "results": [
+   {
+    "id": "o5my2_-Hvsg",
+    "url": "https://www.youtube.com/watch?v=o5my2_-Hvsg",
+    "title": "How to Actually Go Viral on YouTube Shorts (Real Data)",
+    "thumbnail_url": "https://i.ytimg.com/vi/o5my2_-Hvsg/hqdefault.jpg",
+    "channel_id": "UCcu92lwn4VLVByZhpvWDEnQ",
+    "custom_url": "@miromotions",
+    "channel_thumbnail_url": "https://yt3.ggpht.com/Q2I86Yn6xSNQGqKAI4qYW7He2Ek7KUyWmbygfhAQx4D4UFf0PaxETOH5OlmIKT09IEk9MMahtHY=s800-c-k-c0x00ffffff-no-rj",
+    "published_at": "2026-12-06T12:12:31.000Z",
+    "channel_published_at": "2025-10-21T14:10:24.000Z",
+    "view_count": 126408,
+    "subscriber_count": 7710,
+    "subscribers_when_published": 7710,
+    "multiplier": 4.17615382074069,
+    "relative_outlier": 4.97306854158957,
+    "median_views": 30269,
+    "views_per_sub": 16.3953307392996,
+    "views_per_hour": 219,
+    "like_count": 2170,
+    "comment_count": 229,
+    "engagement_rate": 1.89782292259984,
+    "engagement_rate_v2": 1.89782292259984,
+    "duration": 838,
+    "is_short": false,
+    "is_livestream": false,
+    "channel_view_count": 911540,
+    "channel_video_count": 23
+   }
+  ]
+ }
+}

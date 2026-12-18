@@ -1,0 +1,98 @@
+{
+ "tool": "query_saved_channels_videos",
+ "input": {
+  "listId": "c094308e-bf37-44c6-b195-9dc2c04224c6",
+  "publishedWithinDays": 14,
+  "titleContains": "Dying",
+  "orderBy": "view_count",
+  "orderDirection": "desc",
+  "limit": 50,
+  "videoType": "long"
+ },
+ "result": {
+  "resolvedSource": {
+   "id": "c094308e-bf37-44c6-b195-9dc2c04224c6",
+   "name": "GTA News, Theories & Commentary",
+   "sourceType": "saved_channels",
+   "itemCount": 247,
+   "nicheDescription": "This channel of mine is based on GTA6 Solely GTA I cover news I cover theory I cover tin foil hatch theories around the game I cover pretty much anything that is GTA The reason I like the news format or like the justice sit down format really a lot is just because it's easy for me to make because I run a lot of channels and I can just get these out quick so that's why I try to stick to topics which are easy for me to do just sitting down and I don't even have to touch the game because right now I'm not that famous so people won't really watch me playing the game So that's why I cover news that's why I cover I think topics around the game topics in the game something that is trending maybe reacting to some funny moments",
+   "llmDescription": "This channel of mine is based on GTA6 Solely GTA I cover news I cover theory I cover tin foil hatch theories around the game I cover pretty much anything that is GTA The reason I like the news format or like the justice sit down format really a lot is just because it's easy for me to make because I run a lot of channels and I can just get these out quick so that's why I try to stick to topics which are easy for me to do just sitting down and I don't even have to touch the game because right now I'm not that famous so people won't really watch me playing the game So that's why I cover news that's why I cover I think topics around the game topics in the game something that is trending maybe reacting to some funny moments\n\nQuestion: Should channels mainly posting GTA gameplay, challenges or playthroughs belong too, or should channels regularly cover GTA news, theories or commentary to qualify?\nUser answer: Require regular GTA news, theories or commentary",
+   "isUserCreatedDatabase": true
+  },
+  "rows": [
+   {
+    "id": "Z3xir2HrlIU",
+    "title": "Rockstar CEO Makes A Shocking Announcement As GTA 6 Is Dying",
+    "view_count": "740754",
+    "views_per_hour": 3812,
+    "published_at": "2026-12-09T21:31:53.000Z",
+    "custom_url": "@spazzoyt",
+    "multiplier": "111.190933653557",
+    "views_per_sub": "661.3875",
+    "duration": "1101",
+    "thumbnail_url": "https://i.ytimg.com/vi/Z3xir2HrlIU/sddefault.jpg"
+   },
+   {
+    "id": "wANTfK-8c2U",
+    "title": "Is GTA 6 Dying Already?",
+    "view_count": "10883",
+    "views_per_hour": 12,
+    "published_at": "2026-12-12T09:06:13.000Z",
+    "custom_url": "@hyxxgaming",
+    "multiplier": "0.389443549830023",
+    "views_per_sub": "0.326816816816817",
+    "duration": "725",
+    "thumbnail_url": "https://i.ytimg.com/vi/wANTfK-8c2U/hqdefault.jpg"
+   },
+   {
+    "id": "1L2xOy5mpBQ",
+    "title": "WHY GTA 6 Feels Boring TO YOU - IS GTA VI Dying & Why Is It Getting Hate?",
+    "view_count": "8345",
+    "views_per_hour": 1,
+    "published_at": "2026-12-08T15:00:00.000Z",
+    "custom_url": "@lancentraltv",
+    "multiplier": "3.78458049886621",
+    "views_per_sub": "0.476857142857143",
+    "duration": "990",
+    "thumbnail_url": "https://i.ytimg.com/vi/1L2xOy5mpBQ/hqdefault.jpg"
+   },
+   {
+    "id": "KFfR8Vh1Z-0",
+    "title": "GTA 6 Is Dying Way Faster Than Anyone Expected... (Rockstar Panicking)",
+    "view_count": "8302",
+    "views_per_hour": null,
+    "published_at": "2026-12-11T14:30:16.000Z",
+    "custom_url": "@skypsgamer",
+    "multiplier": "0.419801779935275",
+    "views_per_sub": "0.011725988700565",
+    "duration": "690",
+    "thumbnail_url": "https://i.ytimg.com/vi/KFfR8Vh1Z-0/hqdefault.jpg"
+   },
+   {
+    "id": "6crPb-p275o",
+    "title": "GTA 6 Is Dying QUICK....",
+    "view_count": "2570",
+    "views_per_hour": 193,
+    "published_at": "2026-12-16T23:56:39.000Z",
+    "custom_url": "@affanafterhours",
+    "multiplier": "15.3892215568862",
+    "views_per_sub": "1.25980392156863",
+    "duration": "499",
+    "thumbnail_url": "https://i.ytimg.com/vi/6crPb-p275o/sddefault.jpg"
+   },
+   {
+    "id": "CDoAYgPekb4",
+    "title": "GTA 6 is DYING Already? (Modders are FIXING It)",
+    "view_count": "22",
+    "views_per_hour": 2,
+    "published_at": "2026-12-16T20:34:08.000Z",
+    "custom_url": "@vcdispatch",
+    "multiplier": "0.119565217391304",
+    "views_per_sub": "0.0023454157782516",
+    "duration": "725",
+    "thumbnail_url": "https://i.ytimg.com/vi/CDoAYgPekb4/sddefault.jpg"
+   }
+  ],
+  "rowCount": 6
+ }
+}
