@@ -155,4 +155,6 @@
 - [Raw build = framing only](feedback-raw-build-no-head-tracking.md) — no head tracking/follow/pan keys on a raw cut; tracking starts on his full-edit go (15 Dec, his words)
 - [Reviews play in the hub](feedback-reviews-in-the-hub.md) — every gated Short is posted in the hub as a <30 MiB playable file; his notes forwarded verbatim (16 Dec)
 - [Flattering face stills](feedback-flattering-face-stills.md) — a freeze of his face: eyes open, mouth closed, picked by eye from the caption's span; never mid-word (17 Dec)
+- [4K frames when yt-dlp is blocked](reference-4k-frame-grab-browser.md) — browser canvas 1:1 + zoom PNG tiles; no localhost/popups/downloads
 - [Thumbnails: AI face edit, huge text](feedback-thumbnail-fresh-image-big-text.md) — crying/new expression = AI edit of Rockstar's own shot, never a warp or a stand-in; text like video 48 (17 Dec)
+- [Thumbs: native pixels, tight zoom](feedback-thumbnail-native-pixels-tight-zoom.md) — no pasty AI upscale; zoom so shoulders drop off, no fades

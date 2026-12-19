@@ -192,3 +192,11 @@ Notes resolved in `projects/cbum-last-show/review/critique-2026-10-21-redo/NOTES
     relation + dates, in the lower-third type, with the lower-third whoosh.
 47. **His own edits this round: the score runs under the cold open too** (he laid the score's opening under 0-30.8 s and started Ch1's
     section 2.6 s later), and the tabloid page-turn went −15 dB by hand. → AW long-forms: music from frame 0.
+
+## 19 Dec 2026 · Neverland v4 review (his words, Neverland session, 18 Dec 21:43 UTC) → v5
+48. **"you're over doing it too much and it sounds cheap ... why you're not using epidemic sound".** → long-form SFX: ONE Epidemic sound per graphic entrance (v5: 56 → 18 cues for 9.7 min), airy whooshes and low reverberant hits, no ticks, no synth. Open for him: v5 left r40b and both subscribe prompts silent, which the standing memory "SFX on every graphic" does not allow; asked, not decided here.
+49. **"abrupt cutting everywhere ... Michael says children ... where I said 100 million ... you made it so that I say Hun".** → every out point = the MEASURED end of the last word + a 60-350 ms fade, never inside the word; laughs and crowd get long fades. Whole-file ASR word times run 0.1-0.25 s early: probe a narrow window around the out point (work/asr_probe.py SRC:start:end) and re-probe the final file's tail; a cut 10-20 ms before the next word's onset still passes.
+50. **"why do I freeze in some points like at the end points of my bits".** → his host rows end on the LIVE raw footage after his last word while the room is silent, never a freeze frame.
+51. **"the myself motion graphic ... you freeze my video and you just bring up myself ... very cheap editing concept".** → no freeze-frame + word-card gags on his own footage; v5 removed it and lands his line on live picture straight into the title.
+52. **"Prince's video position is also off ... his face looks too zoomed in and down ... just use the normal positioning of the overlay".** → overlays sit at their normal framing. v5 still crops Prince 1.30x to hide the TYSONPRO ad bar, so it is less zoomed than v4 but not normal; that is in the report to him.
+53. **Third-party subtitles come from clips.json 'heard', not from the cut audio:** moving a clip's out point means trimming 'heard' by hand (done for R33.1), or the subtitle keeps words the cut removed.

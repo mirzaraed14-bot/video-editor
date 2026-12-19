@@ -3,6 +3,11 @@
 Format: *lesson → change made → file*. Newest first. A lesson that repeats becomes a rule in
 `deep-talks-style.md` / `roman-urdu.md` / `PLAYBOOK.md`.
 
+## 2026-12-19: I wrote "yaar"; he types "yar" (ABW12 Sequence 06 → 05)
+- **Lesson:** count his spelling before writing a common word, because my default slips in. "yar" appears 69 times in delivered captions and "yaar" 3 times, all 3 mine on Seq 06. Likewise pese (20) vs paise (2), and kese (12) vs kaise (1).
+- **Change:** `caption_qa.py` SPELLING now warns on yaar → yar, paise → pese and kaise → kese. Seq 06 was fixed, rebuilt and re-sent.
+- **File:** `presets/instagram/affanwizu/caption_qa.py`; `projects/abw12-seq05-short/RUN.md`.
+
 ## 2026-12-18: `uv run` broke mid-session (ABW12 Sequence 06)
 - **What happened:** every `uv run` failed with "too many temporary files exist at path …\AppData\Local\uv\cache", even though the cache held only 7 `.tmp*` folders. That broke `chin-line.py` and `build.py`.
 - **Change:** run the script with its cached environment's python. For example, `C:/Users/affan/AppData/Local/uv/cache/environments-v2/chin-line-*/Scripts/python.exe workflows/chin-line.py <cut>`, and the same for `build-*` with `build.py`. `caption_qa.py` and `transcript_check.py` have no dependencies, so plain `python` runs them. The uv cache was not touched, because other sessions share it.

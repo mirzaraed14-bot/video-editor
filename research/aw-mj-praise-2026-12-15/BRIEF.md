@@ -13,6 +13,10 @@ for the 5-of-7 rule; (11) the title is not checked against AW's full title list.
 # AW MJ Short: music's biggest stars on Michael (Affan's idea, 15 Dec 2026)
 
 ## ▶ STATUS: resume here
+- **19 Dec 07:41 PKT: v6 IS THE PLAIN NAME** (checked here: sha256 2c8d5c08…, 1080x1920, 60 fps, 2272 frames). v6 = v5
+  (end-zoom only, `.v5.mov`, 71748c4d…) plus the Weeknd, Fallon, Usher and Weeknd frame-1136 fixes. The hub kept the blur
+  cut into the photo, so the 18-frame dim on Gordy is gone (the hub is telling Affan so he can veto). Three rejected
+  builds (`.v6a`/`.v6b`/`.v6c`) stay in outputs as evidence only. State: the build's `REPORT.md` / `RUN.md`.
 - **18 Dec 07:13 PKT: FULL EDIT DELIVERED to the hub's gate**: master `X:\Claude Projects\Exports\nobody-compares-to-michael.mov`
   (37.9 s, 1080x1920, 60 fps), phone copy in `projects/mj-nobody-compares/outputs/`; gate table in that job's `REPORT.md`.
   Affan cut Kendrick's "No. No." in his own timeline, which settles the question below. No music (his job).

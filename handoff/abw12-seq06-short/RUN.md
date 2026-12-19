@@ -5,6 +5,7 @@
 - File: `abw12-seq06-short.srt`, 55 cues, 0 → **48.000 s**. Style: NORMAL yellow single-line (he said "caps").
 - Baseline: **y1227** (median chin y1112 + 115; lowest chin y1192 at 21.8 s).
 - Read only; nothing changed in Premiere.
+- **2026-12-19 fix:** "yaar" → "yar" at 9.00 and 15.44 (his spelling: yar 69 vs yaar 3). The .srt was rebuilt, caption_qa PASS, and it was re-sent.
 
 ## Sequence
 - ABW12.prproj · Sequence 06: 21 V1 clips of `X:\Recordings\PBU\C1560.MP4`, 60 fps, 1080×1920, no gaps.

@@ -1696,3 +1696,12 @@ Always check the EDL bash can actually see before re-splicing.
   each scene item, with every clip's start/end/in read before and after (any change = refuse), moved 239 V1 + 239 A1 + 44 V6 clips
   onto new files in ~30 s with no activation, his playhead untouched; `isOffline()` false on all 80 media after. The bin item keeps its
   OLD name, and the readback's media basename is the new file: verifiers must check the path, not the item name.
+
+## 2026-12-18 · Neverland v4: `pr_place --resclips` removes before it places (written by the AW hub, from nvlf-edit)
+
+- If the bridge dies between the remove and the place, the clips are simply gone from the sequence. Recovery: run `--place` alone, then re-verify the clip count against the plan (v4: 442/442). Never re-run `--resclips` on a half-done sequence.
+
+## 2026-12-19 · Neverland v5: three Premiere traps
+- **A file replaced at the SAME path keeps its OLD duration in Premiere** (the project item caches it). Lay every changed media file under a NEW name (Neverland: `work/pr/renames.json`, md5 snapshots before/after a rebuild with `work/snap_media.py`).
+- **The CEP bridge drops while Premiere is busy** during long placements; placement is duplicate-safe, so resume with a loop (`projects/neverland-v5/work/place_loop2.sh`) and re-verify the clip count.
+- **Tooling on this PC:** `npx hyperframes@0.8.16` can fail with npm EEXIST: use the cached binary (HFBIN). `uv run` can fail with "too many temporary files" (same family as the broken shared uv cache). After any rebuild re-run the clean pass, recopy the music bed and regenerate the placement plans: a ripple makes old plans stale.

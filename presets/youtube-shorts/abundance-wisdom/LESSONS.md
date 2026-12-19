@@ -2145,3 +2145,8 @@ His words (typed into speed-mj-raw-build, 11:04 UTC, after the menu clips were s
 
 ## 18 Dec 2026 · YouTube 429 again from a subtitle fetch (aw-velio-ideas18, Collider Ih8lOTaCnHk, 07:41 PKT)
 - The session fetched captions with `--write-auto-subs --write-subs` to find Grint's lines and got HTTP 429, blocking YouTube for every lane, the SAME mistake as 13 Dec. The hub's go message said "a -F ... and a section around the Ron lines" but did NOT name the subtitle ban, so the 13 Dec lesson was not applied by the hub either. Change made: every hub go message for a YouTube pull now names "no --write-subs / --write-auto-subs / --list-subs, no captions of any kind" in the message itself. Lines are found from our own transcripts or Velio's transcript tools. File: this entry; flag `projects/_onyx-batch2-2026-10/.locks/youtube.BLOCKED` (07:42).
+
+## 19 Dec 2026 · "the last overlay" means the last one in TIME ORDER (Marlon v9 fixed the wrong shot)
+- Lesson: his v8 note "the last michael overlay is too much to the lft" meant the O2 podium close at the very end (~33.6-34.58 s). The session re-framed AI2 (16.18-19.02 s, the last of the two NEW slots) and the hub relayed it without checking which shot. He had to say it twice.
+- Change made: before relaying a note that names a shot by position ("last", "first", "the one after X"), the hub lists the shots in time order, measures the named one on the delivered file and puts its time range in the brief.
+- File: this entry; the hub brief to marlon-raw-build (19 Dec).

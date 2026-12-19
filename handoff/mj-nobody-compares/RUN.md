@@ -2,13 +2,35 @@
 
 Brief: `BUILD-BRIEF.md` (6 locked rows, approved 16 Dec: "Yes, build it"). Shared rules: `research/aw-mj-2026-12-14/BUILD-COMMON.md`.
 
-## ▶ STATUS: resume here (18 Dec ~07:20 PKT) — FULL EDIT DELIVERED, waiting for the hub gate / Affan's review
-- Final: `outputs/nobody-compares-to-michael.mov` (sha256 8e340ca7...b989a1), master copy
-  `X:\\Claude Projects\\Exports\\nobody-compares-to-michael.mov`, phone copy `outputs/nobody-compares-to-michael.phone.mp4`.
-  Gate table and open points: `REPORT.md`. `outputs/*.v1/v2/v3.mov` are superseded.
-- Last pass (chain3e): four smeared frames at the Weeknd camera cut fixed; the "green" flash washing Bieber's and Usher's
-  faces lowered (peak 30 -> 8, `transitions[].peak` in make_timeline).
-- A note changes only what it names: re-render just those shots (`full/build/chain3a-e.sh` show how).
+## ▶ STATUS: resume here (19 Dec ~09:00 PKT) — v6 DELIVERED = v5 (end-zoom) + his artifact note (Weeknd, Fallon, Usher); reported to the hub; hub decided to KEEP the blur cut (`cyan`) into the photo and will tell Affan so he can veto it
+- Affan's note (hub, verbatim): "artifacts as well on weekends face and on Jimmy Fam Jimmy Fallon ... on his coat ... probably a Topaz error", then "same with usher".
+  FOUND at 1:1 stage by stage (REPORT.md § v6 artifact pass): The Weeknd's blocks are in the SOURCE (423 kbps download `raw_r3.mp4`, worse after the
+  r3_m/r3_v1-3 re-encodes; already in stage A; Chronos does not add them; the grade's shadow lift and Sharpen 40 make them visible), NOT Topaz. Usher's dotted denim and the
+  Fallon tie/coat lattice are made by Topaz IRIS (they start at stage T). FIXED at the source: `src/r3_v7.mov` (`prep_src.py r3` re-run from r3_v1 with
+  `R3_DST/R3_CRF/R3_VF`, chain in `logs/r3_v7_vf.txt`: deblock + gradfun + luma-only blur (sigma 2.2) confined to the darks + chroma blur (sigma 1.5), crf 8) wired in `make_timeline.py` 'wk';
+  Iris recipe for S16/S21/S22 only (`topaz.py` `IRIS_OVERRIDE`, preblur .35 noise .55 details -.2 halo .25 blur .2 compression 1.0).
+  Weeknd frame 1136 (last frame of S12) was a torn double face in every build incl. the delivered v5 (stage_a's dedup path blended across the show's own camera cut; its cut guard misses dark pictures): FIXED with `hold_src = 8.0` for S12 in `make_timeline.py`.
+  Chains: `full/build/chain3g.sh` (Usher/Fallon/first Weeknd plate), `chain3h.sh` (chroma 0.9 plate, rejected), `chain3i.sh` (plate C2), `chain3j.sh` (FINAL: S12 hold: stage A S12 -> Topaz S12 -> finish chunk 1000 -> export).
+  Three earlier builds were REJECTED after measuring (gradfun only: crawling dither; chroma 0.9: fainter mesh left; C2 plate with the torn frame 1136); they stay in outputs as `.v6a-gradfun-rejected.mov`, `.v6b-chroma0.9-rejected.mov`, `.v6c-frame1136-torn.mov` (each with its phone copy).
+- Files: `outputs/nobody-compares-to-michael.v6.mov` = `outputs/nobody-compares-to-michael.mov` = `X:\Claude Projects\Exports\nobody-compares-to-michael.mov` (sha256 2c8d5c08...025568,
+  282,061,561 B). v5 (end-zoom only) kept as `.v5.mov` (outputs + Exports, sha256 71748c4d...dd439e), v4 as `.v4.mov`. Phone copy `outputs/nobody-compares-to-michael.phone.mp4`
+  (+ Exports), 26,231,264 B, sha256 d1920bd2...66b97, `full/build/phone_copy.sh`; also `.v6.phone.mp4` (same file); v5's is `.v5.phone.mp4`. Proof: `proof/artifacts/` (stages/, 1:1 old|new crops, phone_copy/, fallon/, silent 60 fps old|new clips incl. native 1:1 Weeknd crops, per-frame PSNR, joints).
+- Untouched: audio md5 3dfd21ed... (decoded) = v4/v5, `renders/mix.wav` f2dea01a..., `renders/caps_capcut.mov` c27d18f4... hash-identical; 1600 untouched frames PSNR >= 45.6 dB vs v5 (median bit-identical). qa.py: only the known false positive (logs/qa10.log); motion_qa re-run (logs/motion_qa10.log).
+- Decided by the hub: KEEP the blur cut (`cyan`) into the photo (v5 question answered); the 18-frame dim of Gordy is gone, the hub tells Affan. Residual / not verified: REPORT.md "Not fixed / not verified" (faint texture left in the Weeknd's darkest background; Fallon hair ~10 % softer; other dark shots not scanned for the dedup cut-guard miss).
+- Old Topaz parts backed up in `full/renders/topaz_pre_art/`; `src/r3_v3.mov` (delivered Weeknd plate), `r3_v4.mov` (rejected), `r3_v6.mov` (rejected), `r3_v7.mov` (final) kept.
+
+## (earlier status, 19 Dec ~04:30 PKT) v5 = the last-bit fix
+- Affan's note (hub, verbatim): "the last bit is doesnt properly have blurmocurve zoom in the michael celebs short". Done: the stage photo
+  (35.87-37.87) is now its own zoom layer with the house curve and shutter blur, Gordy's layer ends AT that cut, and the cut is the cyan
+  blur cut (was `expo`). Source edits: `build/make_timeline.py` (GROUPS split at 2152, photo pivot = his lips, TT[2152] 'cyan'),
+  `build/make_mj_plate.py` (zoom read from `zoom_layers.json` through finish.py's own `z_at`, same shutter sub-sampling), then
+  `finish.py centers`, plate re-render, `build/chain3f.sh` (finish chunk 2000 only + export).
+- Files: `outputs/nobody-compares-to-michael.v5.mov` (= `outputs/nobody-compares-to-michael.mov` = `X:\Claude Projects\Exports\nobody-compares-to-michael.mov`,
+  sha256 71748c4d...dd439e), the old master kept as `.v4.mov` (outputs and Exports), phone copy `outputs/nobody-compares-to-michael.phone.mp4`
+  (the old one is `.v4.phone.mp4`). Proof: `proof/last_bit/` (v4 vs v5 strips, 60 fps clips of 34.0-37.87 s, `checks_v4_vs_v5.txt`).
+- Untouched: audio md5 = v4 (3dfd21ed...), `renders/caps_capcut.mov` and `renders/mix.wav` hash-identical, frames 0-1984 bit-identical.
+- Gate table and open points: `REPORT.md`. `outputs/*.v1/v2/v3.mov` are superseded.
+- A note changes only what it names: re-render just those shots (`full/build/chain3a-f.sh` show how).
 - Engine in `full/` (code-built AW engine). Done: sources (`build/prep_src.py`), timeline 2272 frames = 37.87 s
   (`build/make_timeline.py`), head lock (`build/track.json`), captions (`captions/captions.txt`), MJ photo plate
   (`build/make_mj_plate.py`), mix + stems (`build/mix.py`, `renders/stems/`).

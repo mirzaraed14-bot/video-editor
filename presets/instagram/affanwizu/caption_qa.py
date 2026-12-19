@@ -54,6 +54,8 @@ SPELLING = [   # split / formal form → how the creator types it (reference/*.c
     (r"\bin ki\b", "inki"), (r"\baur\b", "or"), (r"\bkya\b", "kia"), (r"\bliye\b", "lye"),
     (r"\bchahiye\b", "chahye"), (r"\bhazaar\b", "hazar"), (r"\blakh\b", "lac"), (r"\bkar do\b", "kardo"),
     (r"\bkar lo\b", "karlo"), (r"\bho gaya\b", "hogya"), (r"\bho gya\b", "hogya"), (r"\bkar rahe\b", "karhe"),
+    # 2026-12-19, counted on all delivered captions.txt: yar 69 vs yaar 3 (both mine, Seq 06) · pese 20 vs paise 2 · kese 12 vs kaise 1
+    (r"\byaar\b", "yar"), (r"\bpaise\b", "pese"), (r"\bkaise\b", "kese"),
 ]
 
 def respell(txt):
