@@ -1,0 +1,105 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "M1BCEJkT4VicmggCgwIt9ze5rRw",
+  "regionCode": "PK",
+  "pageInfo": {
+    "totalResults": 84,
+    "resultsPerPage": 2
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "OV95RXNaG5jI1TVY0O8g1wIRpa8",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "57JCG06yewo"
+      },
+      "snippet": {
+        "publishedAt": "2026-08-13T11:30:18Z",
+        "channelId": "UCOhwJ2nMXHLCDAuWkM3JjTA",
+        "title": "Paris Jackson Reveals Neverland&#39;s Strict Rules: No Rides Until Chores &amp; Homework Were Done",
+        "description": "Paris said \"If you're good and you do your chores and you do your homework, you can go see some animals and ride some rides ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/57JCG06yewo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/57JCG06yewo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/57JCG06yewo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/57JCG06yewo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/57JCG06yewo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Trending Now News",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-08-13T11:30:18Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "S6mFEJ1KJyotpGJdeo-vIy5o9iE",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "5xuCQptBsRE"
+      },
+      "snippet": {
+        "publishedAt": "2026-10-19T11:20:14Z",
+        "channelId": "UC2yaV52fCJakDYjmpFBAonw",
+        "title": "Michael Jackson’s Daughter Had to Earn Neverland’s Rides 😳#shortvideo",
+        "description": "Neverland Ranch looked like every child's dream—but Paris Jackson revealed that life there came with unexpected rules. From ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/5xuCQptBsRE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/5xuCQptBsRE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/5xuCQptBsRE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/5xuCQptBsRE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/5xuCQptBsRE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/5xuCQptBsRE/sardefault.jpg",
+            "width": 768,
+            "height": 1365
+          }
+        },
+        "channelTitle": "NOW WHAT",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-10-19T11:20:14Z"
+      }
+    }
+  ]
+}
+

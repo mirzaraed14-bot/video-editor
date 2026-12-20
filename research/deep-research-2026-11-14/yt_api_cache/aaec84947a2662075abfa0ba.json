@@ -1,11 +1,266 @@
 {
   "kind": "youtube#playlistItemListResponse",
-  "etag": "mFGl4Bvk4GFgOQdxCIfLQfbVMAg",
-  "nextPageToken": "EAAaHlBUOkNBd2lFRU5HTnpGR09FUTJORVJFTURCQlEwTQ",
+  "etag": "KnxBM0KBu5H7ofUnFTZ4ih3HCnM",
+  "nextPageToken": "EAAaHlBUOkNBd2lFREU1T0RCRlF6TTBRalZDT0VVeFJEWQ",
   "items": [
     {
       "kind": "youtube#playlistItem",
-      "etag": "VcxpFxtZrkD1ysgWkNgRyXFpx1k",
+      "etag": "imrfU0PI6t-7jyj_G8vSIw7Jwn8",
+      "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LjVxU1NNS1dmUzh3",
+      "snippet": {
+        "publishedAt": "2026-12-19T14:01:27Z",
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "title": "Michael Jackson: Celebrity Of Celebrities 🏆",
+        "description": "Michael Jackson: Celebrity Of Celebrities 🏆\n\n\nChris Brown calls it cap when told he is better than Michael Jackson. Justin Bieber and The Weeknd say what Michael gave them, Kendrick Lamar can't fathom being as great without putting out the work, Usher promises to keep entertaining, and Berry Gordy calls him the greatest entertainer that ever lived.\n\n\nAll rights to the original content belong to their respective owners. No ownership is claimed over third-party material. If any content owners have concerns, they are encouraged to reach out for prompt resolution.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/5qSSMKWfS8w/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/5qSSMKWfS8w/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/5qSSMKWfS8w/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/5qSSMKWfS8w/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/5qSSMKWfS8w/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Abundance Wisdom",
+        "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
+        "position": 0,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "5qSSMKWfS8w"
+        },
+        "videoOwnerChannelTitle": "Abundance Wisdom",
+        "videoOwnerChannelId": "UCbLhNRQjyvNTqluyjKiJ8jw"
+      },
+      "contentDetails": {
+        "videoId": "5qSSMKWfS8w",
+        "videoPublishedAt": "2026-12-19T14:01:27Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "UBdPuqI4PrfHirO4twFucYIshfQ",
+      "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3Ljhzb1J0UWdvUDlv",
+      "snippet": {
+        "publishedAt": "2026-12-19T00:53:48Z",
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "title": "Why Michael Jackson LOVED Disguises 😢",
+        "description": "Why Michael Jackson LOVED Disguises 😢\n\nParis Jackson says her father was happiest in disguise. Marlon Jackson remembers walking up behind Michael in a store and knowing it was him anyway: the walk, the body language, the same shoes everywhere. Marlon says it was Michael's way of trying to experience what the rest of us take for granted.\n\nAll rights to the original content belong to their respective owners. No ownership is claimed over third-party material. If any content owners have concerns, they are encouraged to reach out for prompt resolution.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/8soRtQgoP9o/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/8soRtQgoP9o/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/8soRtQgoP9o/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/8soRtQgoP9o/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/8soRtQgoP9o/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Abundance Wisdom",
+        "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
+        "position": 1,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "8soRtQgoP9o"
+        },
+        "videoOwnerChannelTitle": "Abundance Wisdom",
+        "videoOwnerChannelId": "UCbLhNRQjyvNTqluyjKiJ8jw"
+      },
+      "contentDetails": {
+        "videoId": "8soRtQgoP9o",
+        "videoPublishedAt": "2026-12-19T00:53:48Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "zNXrYUwIZyDSPugAg4Nk4IwN6oc",
+      "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LjNvLTZNOG1QVWhj",
+      "snippet": {
+        "publishedAt": "2026-12-18T17:00:34Z",
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "title": "How The New HP Trio Got Cast 🥹",
+        "description": "They're Literally Harry, Ron, Hermione 🥹\n\nDominic McLaughlin, Arabella Stanton and Alastair Stout, HBO's new Harry, Hermione and Ron, tell Jimmy Fallon how they found out they got the part. Ron admits he is not great at finishing books.\n\nAll rights to the original content belong to their respective owners. No ownership is claimed over third-party material. If any content owners have concerns, they are encouraged to reach out for prompt resolution.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/3o-6M8mPUhc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/3o-6M8mPUhc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/3o-6M8mPUhc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/3o-6M8mPUhc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/3o-6M8mPUhc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Abundance Wisdom",
+        "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
+        "position": 2,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "3o-6M8mPUhc"
+        },
+        "videoOwnerChannelTitle": "Abundance Wisdom",
+        "videoOwnerChannelId": "UCbLhNRQjyvNTqluyjKiJ8jw"
+      },
+      "contentDetails": {
+        "videoId": "3o-6M8mPUhc",
+        "videoPublishedAt": "2026-12-18T17:00:34Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "PV-yijMQSEIilYD6l5ezb1YL54o",
+      "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LmdOUUhMTXNob2RZ",
+      "snippet": {
+        "publishedAt": "2026-12-18T09:29:07Z",
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "title": "Downey Stole Doom's Voice From A Hotel 🤣",
+        "description": "Downey Stole Doom's Voice From A Hotel 🤣\n\nRobert Downey Jr. says his Doctor Doom accent came from a man working at his hotel, and yes, he asked to record him. He told it to Jimmy Kimmel, then did the voice on the Comic-Con 2026 stage.\n\nAll rights to the original content belong to their respective owners. No ownership is claimed over third-party material. If any content owners have concerns, they are encouraged to reach out for prompt resolution.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/gNQHLMshodY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/gNQHLMshodY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/gNQHLMshodY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/gNQHLMshodY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/gNQHLMshodY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Abundance Wisdom",
+        "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
+        "position": 3,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "gNQHLMshodY"
+        },
+        "videoOwnerChannelTitle": "Abundance Wisdom",
+        "videoOwnerChannelId": "UCbLhNRQjyvNTqluyjKiJ8jw"
+      },
+      "contentDetails": {
+        "videoId": "gNQHLMshodY",
+        "videoPublishedAt": "2026-12-18T09:29:07Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "j8fk-7TInlJra8IBJoOm8WUisGI",
+      "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LjBvSnA1blFLLWxF",
+      "snippet": {
+        "publishedAt": "2026-12-17T14:10:01Z",
+        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
+        "title": "Bomb Dog's Last Day In This World💔",
+        "description": "Bomb Dog's Last Day In This World💔\n\n\nDorka was the bomb-sniffing dog nobody else wanted, until the man she deployed with adopted her after she retired. This is her last Pup Cup. 💔\n\nVideo: @dorka_bel. Early footage: The Dodo.\n\nAll rights to the original content belong to their respective owners. No ownership is claimed over third-party material. If any content owners have concerns, they are encouraged to reach out for prompt resolution.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/0oJp5nQK-lE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/0oJp5nQK-lE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/0oJp5nQK-lE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/0oJp5nQK-lE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/0oJp5nQK-lE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Abundance Wisdom",
+        "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
+        "position": 4,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "0oJp5nQK-lE"
+        },
+        "videoOwnerChannelTitle": "Abundance Wisdom",
+        "videoOwnerChannelId": "UCbLhNRQjyvNTqluyjKiJ8jw"
+      },
+      "contentDetails": {
+        "videoId": "0oJp5nQK-lE",
+        "videoPublishedAt": "2026-12-17T14:10:01Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "6KDn8lvwxEon8XCYOtqFPGemdHc",
       "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LndQU1oyd1NWTU4w",
       "snippet": {
         "publishedAt": "2026-12-17T00:00:00Z",
@@ -41,7 +296,7 @@
         },
         "channelTitle": "Abundance Wisdom",
         "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 0,
+        "position": 5,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "wPSZ2wSVMN0"
@@ -56,7 +311,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "GkxBTYrk7P5vSjPdYwtdQwIa39k",
+      "etag": "RJncN3hNNmQICHy5a_JmtBWsXKo",
       "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LndTZFllaXR2cndZ",
       "snippet": {
         "publishedAt": "2026-12-16T18:00:19Z",
@@ -92,7 +347,7 @@
         },
         "channelTitle": "Abundance Wisdom",
         "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 1,
+        "position": 6,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "wSdYeitvrwY"
@@ -107,7 +362,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "bIblhgZW1VYtL4-BIETI37qNns8",
+      "etag": "F1qpcuiJCnuJxjFKVmgj5IETJAY",
       "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LkZkUDBTZGt1bGc4",
       "snippet": {
         "publishedAt": "2026-12-16T11:00:36Z",
@@ -143,7 +398,7 @@
         },
         "channelTitle": "Abundance Wisdom",
         "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 2,
+        "position": 7,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "FdP0Sdkulg8"
@@ -158,7 +413,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "fpjTtAx1j7eF1YFMqTk7wPo1YxY",
+      "etag": "1_LxijEr5EeZYXh5BaqXR1-IwiY",
       "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3Ll9UeVBhMW1xRDY4",
       "snippet": {
         "publishedAt": "2026-12-16T04:00:31Z",
@@ -194,7 +449,7 @@
         },
         "channelTitle": "Abundance Wisdom",
         "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 3,
+        "position": 8,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "_TyPa1mqD68"
@@ -209,7 +464,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "ue6jhzj0su7K8mO6yDx6pAfLslQ",
+      "etag": "k0dw_oMpaPESxYuDKRPxeXzvRQ4",
       "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LmEzRTVFMmpPdG0w",
       "snippet": {
         "publishedAt": "2026-12-15T20:02:46Z",
@@ -245,7 +500,7 @@
         },
         "channelTitle": "Abundance Wisdom",
         "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 4,
+        "position": 9,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "a3E5E2jOtm0"
@@ -260,7 +515,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "55rmhimx1duEVTbNpQyWRE6UExw",
+      "etag": "Us02VfjvTWpcay3MPXHnr-7jiO0",
       "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LmNheVFxajRaYzVr",
       "snippet": {
         "publishedAt": "2026-12-14T05:00:04Z",
@@ -296,7 +551,7 @@
         },
         "channelTitle": "Abundance Wisdom",
         "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 5,
+        "position": 10,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "cayQqj4Zc5k"
@@ -311,7 +566,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "uH6VCeinQvb3D68U-YDHTlzq_MQ",
+      "etag": "UvxOLl-V5Knti1PbRRC4Mz4VkMM",
       "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LmM5cUJYai1wQ2Vr",
       "snippet": {
         "publishedAt": "2026-12-13T21:54:12Z",
@@ -347,7 +602,7 @@
         },
         "channelTitle": "Abundance Wisdom",
         "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 6,
+        "position": 11,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "c9qBXj-pCek"
@@ -359,265 +614,10 @@
         "videoId": "c9qBXj-pCek",
         "videoPublishedAt": "2026-12-13T21:54:12Z"
       }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "AwEQuZphS_sfe9SvP82qH-7yw74",
-      "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LnRqNmN0T2FadXdJ",
-      "snippet": {
-        "publishedAt": "2026-12-12T22:51:02Z",
-        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
-        "title": "Michael Jackson Scared The Sh*t Out Of His Kids 🤣",
-        "description": "Michael Jackson told his kids that Thriller was based on a true story, and that it happens to him on a full moon. That night, the moon was full. Prince Jackson remembers running out of the room 🤣\n\nAll rights to the original content belong to their respective owners. No ownership is claimed over third-party material. If any content owners have concerns, they are encouraged to reach out for prompt resolution.",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/tj6ctOaZuwI/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/tj6ctOaZuwI/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/tj6ctOaZuwI/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/tj6ctOaZuwI/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/tj6ctOaZuwI/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Abundance Wisdom",
-        "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 7,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "tj6ctOaZuwI"
-        },
-        "videoOwnerChannelTitle": "Abundance Wisdom",
-        "videoOwnerChannelId": "UCbLhNRQjyvNTqluyjKiJ8jw"
-      },
-      "contentDetails": {
-        "videoId": "tj6ctOaZuwI",
-        "videoPublishedAt": "2026-12-12T22:51:02Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "yCwWqRd_huzjxJNwSisHmRbocNE",
-      "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LkttdHpoNTVJaXBB",
-      "snippet": {
-        "publishedAt": "2026-12-11T11:00:30Z",
-        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
-        "title": "What Radcliffe Told New Harry 🥹",
-        "description": "What Radcliffe Told New Harry 🥹\n\n\nThis content includes excerpts from publicly available audio-visual material that have been significantly transformed through editing, sequencing, and creative enhancement.\n\nThe original material has been restructured into a new narrative format by combining clips from multiple sources, applying visual effects, sound design, and original commentary to create added meaning, context, and entertainment value. This transformation results in a distinct work that differs in purpose and presentation from the source material.\n\nThis content is intended for commentary, storytelling, and educational purposes, and incorporates original creative input throughout, including analysis and personal perspective.\n\nAll rights to the original content belong to their respective owners. No ownership is claimed over third-party material. If any content owners have concerns, they are encouraged to reach out for prompt resolution.",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/Kmtzh55IipA/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/Kmtzh55IipA/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/Kmtzh55IipA/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/Kmtzh55IipA/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/Kmtzh55IipA/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Abundance Wisdom",
-        "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 8,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "Kmtzh55IipA"
-        },
-        "videoOwnerChannelTitle": "Abundance Wisdom",
-        "videoOwnerChannelId": "UCbLhNRQjyvNTqluyjKiJ8jw"
-      },
-      "contentDetails": {
-        "videoId": "Kmtzh55IipA",
-        "videoPublishedAt": "2026-12-11T11:00:30Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "4qdOPl1h4poj5rIJCtT4g0k_tQ0",
-      "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LnEtdjJjUGpZVHZN",
-      "snippet": {
-        "publishedAt": "2026-12-11T04:00:01Z",
-        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
-        "title": "Only Time Michael Jackson SWORE 🤣",
-        "description": "Only Time Michael Jackson SWORE 🤣\n\n\nThis content includes excerpts from publicly available audio-visual material that have been significantly transformed through editing, sequencing, and creative enhancement.\n\nThe original material has been restructured into a new narrative format by combining clips from multiple sources, applying visual effects, sound design, and original commentary to create added meaning, context, and entertainment value. This transformation results in a distinct work that differs in purpose and presentation from the source material.\n\nThis content is intended for commentary, storytelling, and educational purposes, and incorporates original creative input throughout, including analysis and personal perspective.\n\nAll rights to the original content belong to their respective owners. No ownership is claimed over third-party material. If any content owners have concerns, they are encouraged to reach out for prompt resolution.",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/q-v2cPjYTvM/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/q-v2cPjYTvM/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/q-v2cPjYTvM/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/q-v2cPjYTvM/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/q-v2cPjYTvM/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Abundance Wisdom",
-        "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 9,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "q-v2cPjYTvM"
-        },
-        "videoOwnerChannelTitle": "Abundance Wisdom",
-        "videoOwnerChannelId": "UCbLhNRQjyvNTqluyjKiJ8jw"
-      },
-      "contentDetails": {
-        "videoId": "q-v2cPjYTvM",
-        "videoPublishedAt": "2026-12-11T04:00:01Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "vPM5qxqMY7sZLGSdruaj75EZNFs",
-      "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LjdsVFNpMGQyWnNZ",
-      "snippet": {
-        "publishedAt": "2026-12-10T20:13:27Z",
-        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
-        "title": "RDJ Explains DOOM To Gwyneth 😂",
-        "description": "RDJ Explains DOOM To Gwyneth 😂\n\n\nThis content includes excerpts from publicly available audio-visual material that have been significantly transformed through editing, sequencing, and creative enhancement.\n\nThe original material has been restructured into a new narrative format by combining clips from multiple sources, applying visual effects, sound design, and original commentary to create added meaning, context, and entertainment value. This transformation results in a distinct work that differs in purpose and presentation from the source material.\n\nThis content is intended for commentary, storytelling, and educational purposes, and incorporates original creative input throughout, including analysis and personal perspective.\n\nAll rights to the original content belong to their respective owners. No ownership is claimed over third-party material. If any content owners have concerns, they are encouraged to reach out for prompt resolution.",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/7lTSi0d2ZsY/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/7lTSi0d2ZsY/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/7lTSi0d2ZsY/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/7lTSi0d2ZsY/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/7lTSi0d2ZsY/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Abundance Wisdom",
-        "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 10,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "7lTSi0d2ZsY"
-        },
-        "videoOwnerChannelTitle": "Abundance Wisdom",
-        "videoOwnerChannelId": "UCbLhNRQjyvNTqluyjKiJ8jw"
-      },
-      "contentDetails": {
-        "videoId": "7lTSi0d2ZsY",
-        "videoPublishedAt": "2026-12-10T20:13:27Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "PL7PFo5Ny_2aVKmEG3b8vm63H5Y",
-      "id": "VVViTGhOUlFqeXZOVHFsdXlqS2lKOGp3LkNfb214WWxfOU4w",
-      "snippet": {
-        "publishedAt": "2026-12-08T12:34:20Z",
-        "channelId": "UCbLhNRQjyvNTqluyjKiJ8jw",
-        "title": "Draco Malfoy Kept MESSING Up This Scene 😅",
-        "description": "Tom Felton Kept MESSING Up This HP Scene 😅\n\n\n\n\nThis content includes excerpts from publicly available audio-visual material that have been significantly transformed through editing, sequencing, and creative enhancement.\n\nThe original material has been restructured into a new narrative format by combining clips from multiple sources, applying visual effects, sound design, and original commentary to create added meaning, context, and entertainment value. This transformation results in a distinct work that differs in purpose and presentation from the source material.\n\nThis content is intended for commentary, storytelling, and educational purposes, and incorporates original creative input throughout, including analysis and personal perspective.\n\nAll rights to the original content belong to their respective owners. No ownership is claimed over third-party material. If any content owners have concerns, they are encouraged to reach out for prompt resolution.",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/C_omxYl_9N0/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/C_omxYl_9N0/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/C_omxYl_9N0/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/C_omxYl_9N0/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/C_omxYl_9N0/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Abundance Wisdom",
-        "playlistId": "UUbLhNRQjyvNTqluyjKiJ8jw",
-        "position": 11,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "C_omxYl_9N0"
-        },
-        "videoOwnerChannelTitle": "Abundance Wisdom",
-        "videoOwnerChannelId": "UCbLhNRQjyvNTqluyjKiJ8jw"
-      },
-      "contentDetails": {
-        "videoId": "C_omxYl_9N0",
-        "videoPublishedAt": "2026-12-08T12:34:20Z"
-      }
     }
   ],
   "pageInfo": {
-    "totalResults": 312,
+    "totalResults": 317,
     "resultsPerPage": 12
   }
 }

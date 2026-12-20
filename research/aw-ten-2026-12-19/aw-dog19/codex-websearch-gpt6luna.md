@@ -1,0 +1,67 @@
+I found eight usable leads, but **only Tucker Budzyn, Daniel Henney’s Roscoe, and Doctor Mike’s Roxy have clearly documented owner-voice footage across multiple videos**. Several others have excellent on-camera material but don’t fully meet your multi-video requirement. I’ve marked those gaps rather than treating every lead as a confirmed fit.
+
+## Best leads
+
+1. **Courtney Budzyn — Tucker, Golden Retriever — died September 2, 2026.** TMZ reports the date and says Tucker died unexpectedly after lymphoma complications. [TMZ](https://www.tmz.com/2026/09/06/golden-retriever-influencer-tucker-budzyn-dead/)
+
+   - **Goodbye / final updates:** Courtney’s [“I’m So Sorry…”](https://www.youtube.com/watch?v=Yydm-ip0G7M) had about **1.9 million views** in the live search result; her earlier [“An Important Update…”](https://www.youtube.com/watch?v=ZtVS82e_OAA) had about **1 million**. Tucker’s [“Tucker’s love lives forever”](https://www.youtube.com/watch?v=E0nFnenFjnY) had about **838,000**; [“Tucker’s Final Mission”](https://www.youtube.com/watch?v=oPIW698Pdtk) had about **976,000**.
+   - **How they met:** Courtney created Tucker’s account after bringing him home at eight weeks old; the puppy ice-cube clip helped launch his fame. [Free Malaysia Today](https://www.freemalaysiatoday.com/category/leisure/2026/09/12/goodbye-tucker-the-golden-retriever-who-made-millions-smile)
+   - **On-camera / second speaker:** Courtney’s death announcement and earlier diagnosis update are owner-voice videos; the cited reporting describes her speaking in the death video. A separate interviewer or family member speaking in the goodbye footage was **not verified**. [TMZ](https://www.tmz.com/2026/09/06/golden-retriever-influencer-tucker-budzyn-dead/)
+   - **Why it could work:** The story already has a last-days arc, a face-to-camera goodbye, and multiple high-view follow-ups. [Free Malaysia Today](https://www.freemalaysiatoday.com/category/leisure/2026/09/12/goodbye-tucker-the-golden-retriever-who-made-millions-smile)
+
+2. **Daniel Henney — Roscoe, breed not verified — died by June 2025; exact date not verified.** Henney disclosed Roscoe’s death in a follow-up interview about two and a half years after filming the documentary. [iMBC](https://enews.imbc.com/News/ViewAmp/464075)
+
+   - **Goodbye / final-day material:** Henney directed the two-part documentary *Do Everything You Want, Roscoe*, about their final road trip during Roscoe’s cancer illness. [Part 1](https://www.youtube.com/watch?v=_BoLusZM2A8) had about **158,000 views** in the live search result; the [Part 2 short](https://www.youtube.com/shorts/dqvrUPuZcFs) covers the farewell account. [Esquire Korea](https://www.youtube.com/watch?v=_BoLusZM2A8), [Zapzee](https://zapzee.net/2025/06/10/daniel-henney-recalls-final-moments-with-beloved-roscoe-via-video-call-1/)
+   - **How they met:** Roscoe was rescued from a puppy mill and adopted by Henney; the documentary also follows Roscoe meeting his former owner. The specific story of how Henney first met Roscoe was **not verified**. [iMBC](https://enews.imbc.com/News/ViewAmp/464075)
+   - **On-camera / second speaker:** Henney speaks in the documentary and follow-up interview; Roscoe’s former owner is part of the filmed reunion story. [iMBC](https://enews.imbc.com/News/ViewAmp/464075)
+   - **Why it could work:** It has a built-in return-to-goodbye structure, with cancer, the road trip, and a reunion with Roscoe’s former owner. [Esquire Korea](https://www.youtube.com/watch?v=_BoLusZM2A8), [iMBC](https://enews.imbc.com/News/ViewAmp/464075)
+
+3. **Doctor Mike — Roxy, Siberian Husky — died before his October 1, 2025 announcement; exact date not verified.** [Dexerto](https://www.dexerto.com/youtube/doctor-mike-announces-death-of-his-dog-roxy-in-emotional-video-3260000/)
+
+   - **Goodbye / illness videos:** Mike announced the death in a personal YouTube update, described the end-of-life decision, and discussed Roxy’s cancer surgery and leg amputation. [Dexerto](https://www.dexerto.com/youtube/doctor-mike-announces-death-of-his-dog-roxy-in-emotional-video-3260000/); he also has an earlier on-camera video about [Roxy losing her leg](https://www.youtube.com/watch?v=KvBD6ioUhFo).
+   - **How they met:** Mike tells the story of getting Roxy after his mother died in [“The Story Of How I Lost My Mom & Why We Got Roxy”](https://www.youtube.com/watch?v=9vSmTRkzLvw), which had about **2.4 million views** in the live search result. [YouTube](https://www.youtube.com/watch?v=9vSmTRkzLvw)
+   - **On-camera / second speaker:** Mike speaks on camera in the update; the death account also includes his father’s grief, but a separate father interview was **not verified**. [Dexerto](https://www.dexerto.com/youtube/doctor-mike-announces-death-of-his-dog-roxy-in-emotional-video-3260000/)
+   - **Why it could work:** There’s a personal backstory, a long illness arc, and a family goodbye told directly by the owner. [YouTube](https://www.youtube.com/watch?v=9vSmTRkzLvw), [Dexerto](https://www.dexerto.com/youtube/doctor-mike-announces-death-of-his-dog-roxy-in-emotional-video-3260000/)
+
+4. **Charles and Nicole Lever — Tatum, pit bull — death date not verified; death announced October 3, 2026.** [Q106.5](https://q1065.fm/maine-tatum-talks-rescue-dog-dies/)
+
+   - **Goodbye video:** The couple shared a video about Tatum’s final days and thanked followers; a view count for that original post was **not verified**. [Q106.5](https://q1065.fm/maine-tatum-talks-rescue-dog-dies/)
+   - **How they met:** The Levers adopted Tatum from a rescue; Charles had narrated his everyday life in the account’s videos. [Q106.5](https://q1065.fm/maine-tatum-talks-rescue-dog-dies/), [Mic](https://www.mic.com/life/what-its-like-pet-influencer-money)
+   - **On-camera / second speaker:** Tatum’s account had a large video archive with Charles voicing Tatum and the owners appearing on the account; Charles also gave an earlier interview. Whether the goodbye itself is HD face-to-camera footage is **not verified**. [Q106.5](https://q1065.fm/maine-tatum-talks-rescue-dog-dies/), [Mic](https://www.mic.com/life/what-its-like-pet-influencer-money)
+   - **Why it could work:** The character voice and rescue backstory are established, and the couple’s goodbye video reportedly covers his final days. [Q106.5](https://q1065.fm/maine-tatum-talks-rescue-dog-dies/)
+
+5. **Ryan Rustan — Sugar, breed not verified — died March 30, 2026.** AP reported that the 16-year-old surfing dog died Monday, March 30, after battling cancer. [AP](https://apnews.com/article/5b8e27124344127401a3fa516aea3a0a)
+
+   - **Goodbye / final-day material:** Rustan arranged a “last wave” day after Sugar’s diagnosis; the later goodbye announcement said she died in her owner’s arms. A video view count for the original farewell post was **not verified**. [Matador Network](https://matadornetwork.com/read/sugar-surf-dog-last-wave/), [AP](https://apnews.com/article/5b8e27124344127401a3fa516aea3a0a)
+   - **How they met:** Rustan told KNX that Sugar was rescued in Oakland 15 years earlier, badly underweight and injured. [KNX](https://www.audacy.com/knxnews/news/local/sugar-five-time-world-champion-surfing-dog-has-died)
+   - **On-camera / second speaker:** Rustan gave an interview to KNX reporter Emily Valdez and spoke at Sugar’s Surfers’ Hall of Fame ceremony; that supplies owner voice and an outside speaker, though multiple separate on-camera story videos were **not verified**. [KNX](https://www.audacy.com/knxnews/news/local/sugar-five-time-world-champion-surfing-dog-has-died), [AP](https://apnews.com/article/5b8e27124344127401a3fa516aea3a0a)
+   - **Why it could work:** “Rescue to surfing champion” gives a clear meeting-to-goodbye arc, and the last-wave event is strong visual material. [Matador Network](https://matadornetwork.com/read/sugar-surf-dog-last-wave/)
+
+6. **Kelly Ripa and Mark Consuelos — Chewie, Shih Tzu — death date not verified; the goodbye was discussed on *Live with Kelly and Mark* on February 5, 2025.** [ET](https://www.youtube.com/watch?v=XEHb8qCFyWs)
+
+   - **Goodbye / tribute:** Ripa cried on the live show as Consuelos announced they had said goodbye; ET’s short about it had about **4.2 million views** in the live search result. [ET](https://www.youtube.com/watch?v=pCzm7cqmvh0), [ET](https://www.youtube.com/watch?v=XEHb8qCFyWs)
+   - **How they met:** Ripa adopted Chewie on the show in 2007. [ET](https://www.youtube.com/watch?v=XEHb8qCFyWs)
+   - **On-camera / second speaker:** Ripa and Consuelos both speak on camera in the goodbye segment, and the show has earlier on-camera discussion of Chewie’s declining health. [ET](https://www.youtube.com/watch?v=XEHb8qCFyWs), [People/Yahoo](https://www.yahoo.com/lifestyle/kelly-ripa-gets-emotional-over-212908675.html)
+   - **Why it could work:** It has an unusually strong outside-proof number and a clear on-camera conversation between the two owners. The final-day footage and exact death date are **not verified**. [ET](https://www.youtube.com/watch?v=pCzm7cqmvh0)
+
+7. **John Barrowman — Captain Jack Harkness, Jack Russell — died shortly before Barrowman’s January 2026 announcement; exact date not verified.** [JOE](https://www.joe.co.uk/news/john-barrowman-faces-backlash-for-sharing-video-cradling-his-dead-dog-519928)
+
+   - **Goodbye video:** Barrowman filmed himself holding Jack and speaking about Jack waiting for him to return home; the available report does not show a view count. [JOE](https://www.joe.co.uk/news/john-barrowman-faces-backlash-for-sharing-video-cradling-his-dead-dog-519928)
+   - **How they met:** Jack was named after Barrowman’s *Torchwood* character and lived with him for 18 years; how they first met or adopted him is **not verified**. [JOE](https://www.joe.co.uk/news/john-barrowman-faces-backlash-for-sharing-video-cradling-his-dead-dog-519928)
+   - **On-camera / second speaker:** The goodbye is direct owner-to-camera speech. Additional separate on-camera videos about Jack’s history, or a second speaker, were **not verified**. [JOE](https://www.joe.co.uk/news/john-barrowman-faces-backlash-for-sharing-video-cradling-his-dead-dog-519928)
+   - **Why it could work:** The goodbye itself is unusually direct and emotionally legible, but it lacks the verified “how we met” footage your format needs. [JOE](https://www.joe.co.uk/news/john-barrowman-faces-backlash-for-sharing-video-cradling-his-dead-dog-519928)
+
+8. **Jimmy Fallon — Gary Frick Jr., breed not verified — death date not verified; Fallon announced it October 20, 2025.** [LateNighter](https://latenighter.com/news/jimmy-fallons-dog-and-tonight-show-star-gary-frick-jr-has-died/)
+
+   - **Goodbye / tribute:** Fallon shared a written tribute and photos; a direct on-camera goodbye video was **not verified**. [TMZ](https://www.tmz.com/2025/10/20/jimmy-fallon-dog-gary-dead/)
+   - **How they met:** Gary appeared on *Late Night* in a political-pundit bit, and Fallon adopted her after the segment. [LateNighter](https://latenighter.com/news/jimmy-fallons-dog-and-tonight-show-star-gary-frick-jr-has-died/)
+   - **On-camera / second speaker:** Gary appeared in recurring Fallon show segments, and Fallon told the adoption story in an interview; the goodbye itself is not documented as owner-voice footage. [LateNighter](https://latenighter.com/news/jimmy-fallons-dog-and-tonight-show-star-gary-frick-jr-has-died/)
+   - **Why it could work:** The meet story and archive footage are unusually easy to source, but the absence of a filmed goodbye makes it a **near-fit**, not a strict match. [LateNighter](https://latenighter.com/news/jimmy-fallons-dog-and-tonight-show-star-gary-frick-jr-has-died/)
+
+## Top three for footage plus outside proof
+
+1. **Tucker Budzyn:** Multiple owner-led videos and view counts from roughly **838,000 to 1.9 million** were visible in the live search results, with the death announcement itself described as Courtney speaking in a tearful video. [Tucker’s goodbye](https://www.youtube.com/watch?v=Yydm-ip0G7M), [follow-up](https://www.youtube.com/watch?v=E0nFnenFjnY), [TMZ](https://www.tmz.com/2026/09/06/golden-retriever-influencer-tucker-budzyn-dead/)
+2. **Kelly Ripa / Chewie:** The direct on-camera goodbye clip had about **4.2 million views**, and the segment includes both Ripa and Consuelos speaking. [ET clip](https://www.youtube.com/watch?v=pCzm7cqmvh0), [ET segment](https://www.youtube.com/watch?v=XEHb8qCFyWs)
+3. **Daniel Henney / Roscoe:** The two-part documentary is the richest structured story footage in this set, with Henney speaking on camera and a former-owner reunion; the surfaced Part 1 result had about **158,000 views**. [Part 1](https://www.youtube.com/watch?v=_BoLusZM2A8), [Part 2 farewell coverage](https://www.youtube.com/shorts/dqvrUPuZcFs), [iMBC](https://enews.imbc.com/News/ViewAmp/464075)
+
+I did **not** find a verifiable October–December 2026 dog-death story that also meets the owner-on-camera-across-several-videos requirement. The freshest well-documented fit I found was Tucker, who died in September; Tatum was announced in October, but the original goodbye’s view count and face-to-camera format could not be confirmed. [Tucker source](https://www.tmz.com/2026/09/06/golden-retriever-influencer-tucker-budzyn-dead/), [Tatum source](https://q1065.fm/maine-tatum-talks-rescue-dog-dies/)

@@ -20,3 +20,10 @@ a mismatched lesson sells the wrong thing.
 or (b) a lesson that is genuinely about faceless Shorts (e.g. how faceless channels ride the moment). He also likes the lead-magnet
 format "Give me 15 minutes, I'll teach you what I learned in 10,000 hours of Shorts" (low reach, high conversion) as a separate video;
 every claim in it must be his recorded words. Related: [[project-affanwiz-channel]].
+
+**Amendment, 20 Dec 2026 (Affan, rejecting "10 Times Streamers Revealed How Much They Actually Make"):** "it doesn't sit right with me promoting a skool community its hard to transition".
+- A countdown of streamers' Twitch and sponsor money has no road into faceless Shorts. The money is theirs, and his members can't do it.
+- His Kai video worked as a door because the money it showed was TikTok money, which is short-form money.
+- **Before pitching any AffanWiz idea, write the one sentence that turns the video's payoff into the Skool (faceless clip Shorts with commentary).** If it sounds bolted on, drop the idea, whatever its numbers.
+- Doors that work: the famous moment went viral through clips or Shorts ("How John Kiriakou Went Viral Overnight - Copy This", 1,275), the money shown is Shorts money (Kai's TikTok balance), or the news is about faceless channels (MrBeast Was Right: the AI-Shorts flood and faceless demonetization).
+- This narrows option (a) above. A money breakdown of a famous creator is a door only when the money is Shorts or clip money.

@@ -1,11 +1,373 @@
 {
   "kind": "youtube#playlistItemListResponse",
-  "etag": "OCs-sikSH1bnK1OXNK4ya5o4_XE",
-  "nextPageToken": "EAAaHlBUOkNESWlFRVk1TmtZMk9VRXlPVGxHTkRRM01FRQ",
+  "etag": "IIh5Jou40VRbDtdyTrVlSwRIGgo",
+  "nextPageToken": "EAAaHlBUOkNESWlFRUZCTmpnd1FqSTFNekU0TlVNd01FVQ",
   "items": [
     {
       "kind": "youtube#playlistItem",
-      "etag": "4l2r392lS0QacS0gJXGw-DvqVkQ",
+      "etag": "Akc1rm5pVnr_cWhqh5jDiNmi2Uk",
+      "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLl9DSnBqSVFYampv",
+      "snippet": {
+        "publishedAt": "2026-12-19T00:00:13Z",
+        "channelId": "UCPD_bxCRGpmmeQcbe2kpPaA",
+        "title": "catch me rowing my way to the movies this weekend 🚣",
+        "description": "have you seen Doomsday yet?",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/_CJpjIQXjjo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/_CJpjIQXjjo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/_CJpjIQXjjo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/_CJpjIQXjjo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/_CJpjIQXjjo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "First We Feast",
+        "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
+        "position": 0,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "_CJpjIQXjjo"
+        },
+        "videoOwnerChannelTitle": "First We Feast",
+        "videoOwnerChannelId": "UCPD_bxCRGpmmeQcbe2kpPaA"
+      },
+      "contentDetails": {
+        "videoId": "_CJpjIQXjjo",
+        "videoPublishedAt": "2026-12-19T00:00:13Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "nFT_ZmP-wyMmskHBjHmPEm7fR8I",
+      "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLlZRN2NuaUJXX2pV",
+      "snippet": {
+        "publishedAt": "2026-12-18T20:00:31Z",
+        "channelId": "UCPD_bxCRGpmmeQcbe2kpPaA",
+        "title": "👀 Have you watched this year’s Hot Ones Holiday Extravaganza yet?",
+        "description": "Tune in for an extra holiday helping of spicy wings to close out the year! It all benefits our charity partner @rescueorg , so if you’re able, please consider smashing the donation button under the video. We can’t do it without you, Spice Lords!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/VQ7cniBW_jU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/VQ7cniBW_jU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/VQ7cniBW_jU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/VQ7cniBW_jU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/VQ7cniBW_jU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "First We Feast",
+        "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
+        "position": 1,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "VQ7cniBW_jU"
+        },
+        "videoOwnerChannelTitle": "First We Feast",
+        "videoOwnerChannelId": "UCPD_bxCRGpmmeQcbe2kpPaA"
+      },
+      "contentDetails": {
+        "videoId": "VQ7cniBW_jU",
+        "videoPublishedAt": "2026-12-18T20:00:31Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "ItB5SDox46Bg_Zb0xORAbnWftEE",
+      "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLmc2aE1heGVZYkc4",
+      "snippet": {
+        "publishedAt": "2026-12-18T17:00:04Z",
+        "channelId": "UCPD_bxCRGpmmeQcbe2kpPaA",
+        "title": "Ethan Hawke's reaction to EVERY WING on Hot Ones 🔥🥵",
+        "description": "The legendary Ethan Hawke stopped by for a good cause!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/g6hMaxeYbG8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/g6hMaxeYbG8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/g6hMaxeYbG8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/g6hMaxeYbG8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/g6hMaxeYbG8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "First We Feast",
+        "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
+        "position": 2,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "g6hMaxeYbG8"
+        },
+        "videoOwnerChannelTitle": "First We Feast",
+        "videoOwnerChannelId": "UCPD_bxCRGpmmeQcbe2kpPaA"
+      },
+      "contentDetails": {
+        "videoId": "g6hMaxeYbG8",
+        "videoPublishedAt": "2026-12-18T17:00:04Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "5G7wfRagev5Me3lJ2KkvCYV_hCc",
+      "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLjg3RlBxWHpqN2ZN",
+      "snippet": {
+        "publishedAt": "2026-12-17T19:00:16Z",
+        "channelId": "UCPD_bxCRGpmmeQcbe2kpPaA",
+        "title": "❄️ The Hot Ones Holiday Extravaganza is LIVE!",
+        "description": "See Ethan Hawke tackle the Wings of Death, and if you’re able, please consider donating to @rescueorg to support their impactful work around the globe. Happy holidays, Spice Lords!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/87FPqXzj7fM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/87FPqXzj7fM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/87FPqXzj7fM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/87FPqXzj7fM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/87FPqXzj7fM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "First We Feast",
+        "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
+        "position": 3,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "87FPqXzj7fM"
+        },
+        "videoOwnerChannelTitle": "First We Feast",
+        "videoOwnerChannelId": "UCPD_bxCRGpmmeQcbe2kpPaA"
+      },
+      "contentDetails": {
+        "videoId": "87FPqXzj7fM",
+        "videoPublishedAt": "2026-12-17T19:00:16Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "Xes0SVRW6QLE6jk0JUkjASj__Lc",
+      "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLndpZ2tlbkpDRE8w",
+      "snippet": {
+        "publishedAt": "2026-12-17T18:00:27Z",
+        "channelId": "UCPD_bxCRGpmmeQcbe2kpPaA",
+        "title": "we’ve all had a game of Bop it! like this 🔥",
+        "description": "we’ve all had a game of Bop it! like this 🔥",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/wigkenJCDO0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/wigkenJCDO0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/wigkenJCDO0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/wigkenJCDO0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/wigkenJCDO0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "First We Feast",
+        "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
+        "position": 4,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "wigkenJCDO0"
+        },
+        "videoOwnerChannelTitle": "First We Feast",
+        "videoOwnerChannelId": "UCPD_bxCRGpmmeQcbe2kpPaA"
+      },
+      "contentDetails": {
+        "videoId": "wigkenJCDO0",
+        "videoPublishedAt": "2026-12-17T18:00:27Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "Uy5oSN5R57PEWkwrtQclb4QRaCs",
+      "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLlZhRk1NYmczancw",
+      "snippet": {
+        "publishedAt": "2026-12-17T16:00:37Z",
+        "channelId": "UCPD_bxCRGpmmeQcbe2kpPaA",
+        "title": "Ethan Hawke Decks the Halls For the Hot Ones Holiday Extravaganza | Hot Ones",
+        "description": "Ethan Hawke is in the hot seat for the Sixth Annual Hot Ones Holiday Extravaganza! This end-of-year special is our little way of saying thank you to the fans and helping to raise money for our charity partner, the International Rescue Committee. As he takes on wings of death, Hawke drops knowledge darts about everything from acting techniques, to New York City dining, to the meaning of holiday traditions. We hope you enjoy the show, and if you’re a fan of Hot Ones, we’d appreciate nothing more than a donation to the IRC—just smash that donation button! Happy Holidays!\n\n\nBUY HOT ONES HOT SAUCE NOW: http://hotones.com/\n\nBUY HOT ONES ROULETTE GAME: https://tinyurl.com/hotonesroulette\n\nSIGN UP FOR THE HOT ONES MONTHLY HOT SAUCE SUBSCRIPTION: https://bit.ly/2veY50P\n\nSIGN UP FOR THE FIRST WE FEAST NEWSLETTER: https://mailchi.mp/firstwefeast/signup\n\nhttp://firstwefeast.com/\nhttp://hotones.com/",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/VaFMMbg3jw0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/VaFMMbg3jw0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/VaFMMbg3jw0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/VaFMMbg3jw0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/VaFMMbg3jw0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/VaFMMbg3jw0/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "First We Feast",
+        "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
+        "position": 5,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "VaFMMbg3jw0"
+        },
+        "videoOwnerChannelTitle": "First We Feast",
+        "videoOwnerChannelId": "UCPD_bxCRGpmmeQcbe2kpPaA"
+      },
+      "contentDetails": {
+        "videoId": "VaFMMbg3jw0",
+        "videoPublishedAt": "2026-12-17T16:00:37Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "uV7-RsnPaLKSHAtSo24oYSH4vXk",
+      "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLk9TcWYyaFQyRzJB",
+      "snippet": {
+        "publishedAt": "2026-12-17T16:00:00Z",
+        "channelId": "UCPD_bxCRGpmmeQcbe2kpPaA",
+        "title": "BADA BOOM! Ethan Hawke takes on the Wings of Death NOW!",
+        "description": "Check out Ethan Hawke on our brand new Hot Ones Holiday Extravaganza and donate if you can to IRC!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/OSqf2hT2G2A/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/OSqf2hT2G2A/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/OSqf2hT2G2A/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/OSqf2hT2G2A/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/OSqf2hT2G2A/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "First We Feast",
+        "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
+        "position": 6,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "OSqf2hT2G2A"
+        },
+        "videoOwnerChannelTitle": "First We Feast",
+        "videoOwnerChannelId": "UCPD_bxCRGpmmeQcbe2kpPaA"
+      },
+      "contentDetails": {
+        "videoId": "OSqf2hT2G2A",
+        "videoPublishedAt": "2026-12-17T16:00:00Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "4Ea_OspDebu5f_1iI9wx075uvoA",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLmNqdHFMVDQzbndr",
       "snippet": {
         "publishedAt": "2026-12-17T00:30:34Z",
@@ -41,7 +403,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 0,
+        "position": 7,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "cjtqLT43nwk"
@@ -56,7 +418,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "DPlxItPfIlR2T9h8PATxSaH-9o4",
+      "etag": "EzcR3gRSqRCHNV7rhOBy5d6P2a8",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLkZjT2lWUlFuVG1B",
       "snippet": {
         "publishedAt": "2026-12-16T20:30:15Z",
@@ -92,7 +454,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 1,
+        "position": 8,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "FcOiVRQnTmA"
@@ -107,7 +469,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "A1NSZtMpW0l7u8Qk5eUn9FVY4P0",
+      "etag": "1hSljUFg7OQLY-0uAMayKAXIhb4",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLnRuSlZPMGs3dndn",
       "snippet": {
         "publishedAt": "2026-12-16T16:00:16Z",
@@ -143,7 +505,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 2,
+        "position": 9,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "tnJVO0k7vwg"
@@ -158,7 +520,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "b2tOtrY15dWRJ5-zeb6HCVK7qtk",
+      "etag": "ef9WdquylZZ15Uv3LCW0KV7w4kU",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLjZHMkNxczBtUEJz",
       "snippet": {
         "publishedAt": "2026-12-16T01:00:28Z",
@@ -194,7 +556,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 3,
+        "position": 10,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "6G2Cqs0mPBs"
@@ -209,7 +571,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "8bwFCFIMe70-OaXnglrnE9uyPSQ",
+      "etag": "tS_1LCBovDtLIGmcr_Cmj5NVxk4",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLnRFcU5pQ3hVQjZv",
       "snippet": {
         "publishedAt": "2026-12-15T20:00:09Z",
@@ -245,7 +607,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 4,
+        "position": 11,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "tEqNiCxUB6o"
@@ -260,7 +622,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "CmqRsyyAwMFv3UxZGSDg7SWnDT8",
+      "etag": "eUnu51ZB1WGWq3lIlz1FSjNlywM",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLk9uRnFHSjZZOVZn",
       "snippet": {
         "publishedAt": "2026-12-15T00:00:35Z",
@@ -296,7 +658,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 5,
+        "position": 12,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "OnFqGJ6Y9Vg"
@@ -311,7 +673,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "XieMGnYEPyS0PcRoTz6utGNUMZE",
+      "etag": "7ST0dygVO33xYG7xmaGRI5jaoGs",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLkczWWJnUmJZcm53",
       "snippet": {
         "publishedAt": "2026-12-14T18:00:13Z",
@@ -352,7 +714,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 6,
+        "position": 13,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "G3YbgRbYrnw"
@@ -367,7 +729,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "tmM1Wcy4wR6FI5tZw705jPAkL1A",
+      "etag": "vMeOzlBf3yeb2iWstHWmXh2aCkA",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLkVublV4RUlVVWdR",
       "snippet": {
         "publishedAt": "2026-12-14T18:00:03Z",
@@ -403,7 +765,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 7,
+        "position": 14,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "EnnUxEIUUgQ"
@@ -418,7 +780,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "cOjR6bx84hgT4_t-dLe7LqXSx2k",
+      "etag": "7jKYFsP_YxbCpHewzbp0apKotAU",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLnA4d19OVVVEWEQ0",
       "snippet": {
         "publishedAt": "2026-12-13T20:00:26Z",
@@ -454,7 +816,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 8,
+        "position": 15,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "p8w_NUUDXD4"
@@ -469,7 +831,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Jmr4yO6eMtH4vJr9tynshBWoGug",
+      "etag": "Waa83Phbln32PS6gTsDRft9N1Pc",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLm1TMGpObm15S3U4",
       "snippet": {
         "publishedAt": "2026-12-13T17:00:29Z",
@@ -505,7 +867,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 9,
+        "position": 16,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "mS0jNnmyKu8"
@@ -520,7 +882,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "_eNSXfn_D00ojpkL0zSH4He9R7M",
+      "etag": "J9UOSLdjYqgDkMDPUgNDiRDcHa0",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLllkVE1PN0U4Y0E4",
       "snippet": {
         "publishedAt": "2026-12-13T00:00:22Z",
@@ -556,7 +918,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 10,
+        "position": 17,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "YdTMO7E8cA8"
@@ -571,7 +933,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "eTMiWhMTpN9WAs3MrPun7BTnj4o",
+      "etag": "0ZFcwuVGcqh9cgH6_-dxab0-5ks",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLktGelRTMi13dXMw",
       "snippet": {
         "publishedAt": "2026-12-12T20:00:09Z",
@@ -607,7 +969,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 11,
+        "position": 18,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "KFzTS2-wus0"
@@ -622,7 +984,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "2lNYIBMCgDWBtrnL1jd1W2R_Gug",
+      "etag": "HQXk1Wwu_MCe4filJqz7jM16edQ",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLnJEVDE3NTJadWpv",
       "snippet": {
         "publishedAt": "2026-12-12T17:00:05Z",
@@ -658,7 +1020,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 12,
+        "position": 19,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "rDT1752Zujo"
@@ -673,7 +1035,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "QvXAPK0yEL_Z9HeHJl7M-VGPCmw",
+      "etag": "Ty3HN5CGIt5hpY5HgihkEPFHceM",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLkxDeXFQUW1mWUJF",
       "snippet": {
         "publishedAt": "2026-12-11T23:00:17Z",
@@ -709,7 +1071,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 13,
+        "position": 20,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "LCyqPQmfYBE"
@@ -724,7 +1086,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "8Lk9qPuHIwEOwx72THNk3IYdKiA",
+      "etag": "B_iXyEOuN7tC2vyQOOMX4e_5kuw",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLmJUcVFBRUFWLVlZ",
       "snippet": {
         "publishedAt": "2026-12-11T17:00:03Z",
@@ -760,7 +1122,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 14,
+        "position": 21,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "bTqQAEAV-YY"
@@ -775,7 +1137,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "kcyipuGwilrDG887RbgFiPfRpJ4",
+      "etag": "ckzYe9q7dNCECo1ltW-t_VOzyiU",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLjVXaUkzd2hiZlRZ",
       "snippet": {
         "publishedAt": "2026-12-11T02:00:02Z",
@@ -811,7 +1173,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 15,
+        "position": 22,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "5WiI3whbfTY"
@@ -826,7 +1188,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "T0qomlNk-8UF3iSe8LX7CukdrGE",
+      "etag": "_ZO0nNA5DF25yM84gehZE65IjL4",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLkNMU0dzUVJLMHB3",
       "snippet": {
         "publishedAt": "2026-12-10T16:00:26Z",
@@ -862,7 +1224,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 16,
+        "position": 23,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "CLSGsQRK0pw"
@@ -877,7 +1239,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "uHM4bH0xjIMRfNy7uZzPyKB2oYU",
+      "etag": "C8b1T3G-rysm-sQLIasr45nh7ZM",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLkJQWXFCSTRYMVNZ",
       "snippet": {
         "publishedAt": "2026-12-10T16:00:10Z",
@@ -918,7 +1280,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 17,
+        "position": 24,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "BPYqBI4X1SY"
@@ -933,7 +1295,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "ha3yrXxUEw1VdwxESOzYjgb8xNk",
+      "etag": "uHWNjklECEhreJd2CNhK1zQ5cFA",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLkl6TklzaGpnSjln",
       "snippet": {
         "publishedAt": "2026-12-10T00:00:39Z",
@@ -969,7 +1331,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 18,
+        "position": 25,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "IzNIshjgJ9g"
@@ -984,7 +1346,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "MrLeBSiqrXo3nd_54R8jnPio4-4",
+      "etag": "HvFrghG_0_TxCBrg1dkPgxuYpGs",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLndqRzRHM0pLSlNj",
       "snippet": {
         "publishedAt": "2026-12-09T20:00:12Z",
@@ -1020,7 +1382,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 19,
+        "position": 26,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "wjG4G3JKJSc"
@@ -1035,7 +1397,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "31IBiKV_NMuwdfp_KefgcAVnDpc",
+      "etag": "ww9YHYwvkZta6Fnc324gvBwmpLM",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLmtENEtVRnZMT01Z",
       "snippet": {
         "publishedAt": "2026-12-09T00:00:39Z",
@@ -1071,7 +1433,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 20,
+        "position": 27,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "kD4KUFvLOMY"
@@ -1086,7 +1448,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "S9AcpIBgwBn0xFsWRvpp22BW4QQ",
+      "etag": "ECxTI8JVaJAzdAcl0bluU2EmJDs",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLndWNzJnb2xoUUd3",
       "snippet": {
         "publishedAt": "2026-12-08T18:00:18Z",
@@ -1122,7 +1484,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 21,
+        "position": 28,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "wV72golhQGw"
@@ -1137,7 +1499,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "h-TiqUI7waTWjo6fJBWGNHhrzB0",
+      "etag": "2PqqunxVFXiBBI0myNReacmV--M",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLmNpQ1RFejAtUlBz",
       "snippet": {
         "publishedAt": "2026-12-07T19:00:26Z",
@@ -1173,7 +1535,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 22,
+        "position": 29,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "ciCTEz0-RPs"
@@ -1188,7 +1550,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "8yUM3AWeZmmA70q6-YpdLVckBro",
+      "etag": "wN8id-Ui-QByTUh6tlCMd-ocp1Y",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLmVydmo0UG9qYmdN",
       "snippet": {
         "publishedAt": "2026-12-07T19:00:21Z",
@@ -1229,7 +1591,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 23,
+        "position": 30,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "ervj4PojbgM"
@@ -1244,7 +1606,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "A9UdmILcVZpryLq2FdWKf7Kf6VQ",
+      "etag": "Zg9SlVi0CzcUscrNkCiHc1T2A-M",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLnhhUjhGdDFreW1J",
       "snippet": {
         "publishedAt": "2026-12-07T19:00:20Z",
@@ -1280,7 +1642,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 24,
+        "position": 31,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "xaR8Ft1kymI"
@@ -1295,7 +1657,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Cx5Rl2TpOvtpIwVdn0lYW6EMScA",
+      "etag": "E0DkmOC_vmfe-C0OOsSbpGPOehk",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLmRHZGhfOHpnWi1Z",
       "snippet": {
         "publishedAt": "2026-12-06T21:30:38Z",
@@ -1331,7 +1693,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 25,
+        "position": 32,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "dGdh_8zgZ-Y"
@@ -1346,7 +1708,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "rBVf8gdLGrqo0tsKwuP_SYUsqnE",
+      "etag": "QZh0dNQSnCw9QOqKe5GtmfIDggI",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLlh3aC1RTGI1T0Nj",
       "snippet": {
         "publishedAt": "2026-12-06T16:00:37Z",
@@ -1387,7 +1749,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 26,
+        "position": 33,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "Xwh-QLb5OCc"
@@ -1402,7 +1764,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "oo7rLAVowiXl33JuaWjk17WOnCg",
+      "etag": "58Ybn85WAsjqxcGhEm0J80fcgVk",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLkRUVW1KRXBucVVz",
       "snippet": {
         "publishedAt": "2026-12-06T00:00:22Z",
@@ -1438,7 +1800,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 27,
+        "position": 34,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "DTUmJEpnqUs"
@@ -1453,7 +1815,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "A7di06XZzVZ4gpR-3iZ0EcpavHM",
+      "etag": "UKjnwXiJYdH0A8J8vSjFVl72_2Q",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLnoxUlNhXy1CYlhr",
       "snippet": {
         "publishedAt": "2026-12-05T19:00:06Z",
@@ -1489,7 +1851,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 28,
+        "position": 35,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "z1RSa_-BbXk"
@@ -1504,7 +1866,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "8evHrXus8uGhBJEwhwnXpGYJoBw",
+      "etag": "jJUgf9NyeaPMLxJ7ji430XvT1P4",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLlV3X1JlTlJpRlpZ",
       "snippet": {
         "publishedAt": "2026-12-05T17:00:03Z",
@@ -1540,7 +1902,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 29,
+        "position": 36,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "Uw_ReNRiFZY"
@@ -1555,7 +1917,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "KKnBpw7NJjHZY5JArOeWFeotfW8",
+      "etag": "C4iQQsjxwpTCirqyO9-qUs4vQTU",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLlRnR2NhSVcxcUxJ",
       "snippet": {
         "publishedAt": "2026-12-05T00:00:34Z",
@@ -1596,7 +1958,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 30,
+        "position": 37,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "TgGcaIW1qLI"
@@ -1611,7 +1973,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "_tV1p0iOdbm4r4ygclRCJ_Nwogw",
+      "etag": "M_I4To6Grcw0TteiI-tYbV_A4dw",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLmVYU1hkdzRQU0hz",
       "snippet": {
         "publishedAt": "2026-12-04T17:30:09Z",
@@ -1647,7 +2009,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 31,
+        "position": 38,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "eXSXdw4PSHs"
@@ -1662,7 +2024,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "dB1KadGv9B9HeEAbY6YwcviOlUQ",
+      "etag": "T2LvU6pFs9HSfFKO2Z7HZR1jDwU",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLkFnV29mSWFFSm1N",
       "snippet": {
         "publishedAt": "2026-12-04T01:30:31Z",
@@ -1698,7 +2060,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 32,
+        "position": 39,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "AgWofIaEJmM"
@@ -1713,7 +2075,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "NlcmEf0-oQDgX7ZUUAkYsbMTTEA",
+      "etag": "Y_QSsQLPqs4u4R1jP9PVts2HdQ0",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLmVydUlEa2tKV3ZB",
       "snippet": {
         "publishedAt": "2026-12-03T16:55:04Z",
@@ -1749,7 +2111,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 33,
+        "position": 40,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "eruIDkkJWvA"
@@ -1764,7 +2126,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "N1_0_l9vaNCZvOnWvognABAhaiw",
+      "etag": "zOTEFrDaYAnsmwuoUduSHSZRoaA",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLnR6RlNhSy00b09R",
       "snippet": {
         "publishedAt": "2026-12-03T16:00:30Z",
@@ -1805,7 +2167,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 34,
+        "position": 41,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "tzFSaK-4oOQ"
@@ -1820,7 +2182,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "WWx4NHjPBDB3XmvdyeSP4XQWfmU",
+      "etag": "OP42WNOA1mwyDxkz8R7K801wx3c",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLmZWelgxMU5MNkNj",
       "snippet": {
         "publishedAt": "2026-12-03T00:00:33Z",
@@ -1856,7 +2218,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 35,
+        "position": 42,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "fVzX11NL6Cc"
@@ -1871,7 +2233,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "tPzAajIAcZ6ngewnFQKZQU0cOwA",
+      "etag": "pEqZgA5T_YBpb7gCmWMPKlrR2NI",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLjlLMDhqRzVTUG5z",
       "snippet": {
         "publishedAt": "2026-12-02T20:00:19Z",
@@ -1907,7 +2269,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 36,
+        "position": 43,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "9K08jG5SPns"
@@ -1922,7 +2284,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "LWnXp-k4U2RsSAvlhLWnMYD4kZU",
+      "etag": "IPtYxqmOjK41lfo_PzAZ3Et6AJ0",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLl9wODVvS2NZcW44",
       "snippet": {
         "publishedAt": "2026-12-02T18:00:09Z",
@@ -1963,7 +2325,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 37,
+        "position": 44,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "_p85oKcYqn8"
@@ -1978,7 +2340,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "cbspuyUk5BD0Pm4SYzyrTGTAm-U",
+      "etag": "-25nLUPmrXbP3p11mZDND4k1VOs",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLmlpRWRZM0hESXBN",
       "snippet": {
         "publishedAt": "2026-12-02T18:00:06Z",
@@ -2014,7 +2376,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 38,
+        "position": 45,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "iiEdY3HDIpM"
@@ -2029,7 +2391,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "XlfmERxWlCyyiRQ3rLxBZupA8Ec",
+      "etag": "NSrtJbORAuGYcmAnY3Tx0YNB52U",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLk1JYmRjMENPMFFB",
       "snippet": {
         "publishedAt": "2026-12-01T19:00:32Z",
@@ -2065,7 +2427,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 39,
+        "position": 46,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "MIbdc0CO0QA"
@@ -2080,7 +2442,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "RNGURM207jGoGaA1lSLzLwsEjVM",
+      "etag": "socc4fu--cOFQDzx4f8ypW99_lI",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLkJwUGR3VjVmd3pn",
       "snippet": {
         "publishedAt": "2026-12-01T00:00:39Z",
@@ -2116,7 +2478,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 40,
+        "position": 47,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "BpPdwV5fwzg"
@@ -2131,7 +2493,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "lji2NzTgf2ZYq0rp8DAYSOWxYZs",
+      "etag": "65Y0c4k_tQLv_4g6sh63pTkZwmU",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLlRhYTc3ekZGR2RF",
       "snippet": {
         "publishedAt": "2026-11-30T19:00:20Z",
@@ -2167,7 +2529,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 41,
+        "position": 48,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "Taa77zFFGdE"
@@ -2182,7 +2544,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Gjo0ZhVW-pKvjP-4110iP2cbc0U",
+      "etag": "w4X7f2S4cvN0StJCbX2BbllWbWg",
       "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLkFVQVVFN1o4UFlv",
       "snippet": {
         "publishedAt": "2026-11-29T20:30:16Z",
@@ -2218,7 +2580,7 @@
         },
         "channelTitle": "First We Feast",
         "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 42,
+        "position": 49,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "AUAUE7Z8PYo"
@@ -2230,367 +2592,10 @@
         "videoId": "AUAUE7Z8PYo",
         "videoPublishedAt": "2026-11-29T20:30:16Z"
       }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "TY4hn6GfbHEM_Hn1zgpmSKqxeEI",
-      "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLmZ4SFh3aXFUNnB3",
-      "snippet": {
-        "publishedAt": "2026-11-29T17:00:36Z",
-        "channelId": "UCPD_bxCRGpmmeQcbe2kpPaA",
-        "title": "Steve Harvey the GOAT??",
-        "description": "tryna stay Druski!",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/fxHXwiqT6pw/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/fxHXwiqT6pw/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/fxHXwiqT6pw/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/fxHXwiqT6pw/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/fxHXwiqT6pw/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "First We Feast",
-        "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 43,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "fxHXwiqT6pw"
-        },
-        "videoOwnerChannelTitle": "First We Feast",
-        "videoOwnerChannelId": "UCPD_bxCRGpmmeQcbe2kpPaA"
-      },
-      "contentDetails": {
-        "videoId": "fxHXwiqT6pw",
-        "videoPublishedAt": "2026-11-29T17:00:36Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "uuFqQVxj22nJTtXfDsDb-9sy318",
-      "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLjFZTjB2eHdLcUZz",
-      "snippet": {
-        "publishedAt": "2026-11-29T01:00:16Z",
-        "channelId": "UCPD_bxCRGpmmeQcbe2kpPaA",
-        "title": "what's our tag team name?",
-        "description": "The Miz takes on Hot Ones Game Night!",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/1YN0vxwKqFs/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/1YN0vxwKqFs/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/1YN0vxwKqFs/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/1YN0vxwKqFs/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/1YN0vxwKqFs/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "First We Feast",
-        "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 44,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "1YN0vxwKqFs"
-        },
-        "videoOwnerChannelTitle": "First We Feast",
-        "videoOwnerChannelId": "UCPD_bxCRGpmmeQcbe2kpPaA"
-      },
-      "contentDetails": {
-        "videoId": "1YN0vxwKqFs",
-        "videoPublishedAt": "2026-11-29T01:00:16Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "ROwJ50ohMsOAxeQUpol-OYLRQSs",
-      "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLi1OLXFSMDFFT25R",
-      "snippet": {
-        "publishedAt": "2026-11-28T19:00:05Z",
-        "channelId": "UCPD_bxCRGpmmeQcbe2kpPaA",
-        "title": "Sarah Paulson FREAKS OUT 🧽🤣",
-        "description": "the woman hates to see a sponge coming",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/-N-qR01EOnQ/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/-N-qR01EOnQ/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/-N-qR01EOnQ/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/-N-qR01EOnQ/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/-N-qR01EOnQ/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "First We Feast",
-        "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 45,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "-N-qR01EOnQ"
-        },
-        "videoOwnerChannelTitle": "First We Feast",
-        "videoOwnerChannelId": "UCPD_bxCRGpmmeQcbe2kpPaA"
-      },
-      "contentDetails": {
-        "videoId": "-N-qR01EOnQ",
-        "videoPublishedAt": "2026-11-28T19:00:05Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "ue6EINohkJr64DgbMsub_HOQ29U",
-      "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLnc0b1A1dVAtUzl3",
-      "snippet": {
-        "publishedAt": "2026-11-28T16:00:02Z",
-        "channelId": "UCPD_bxCRGpmmeQcbe2kpPaA",
-        "title": "\"I'm grateful!\" 🙌🙌 Druski on staying humble!",
-        "description": "Druski was awesome on the newest Hot Ones!",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/w4oP5uP-S9w/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/w4oP5uP-S9w/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/w4oP5uP-S9w/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/w4oP5uP-S9w/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/w4oP5uP-S9w/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "First We Feast",
-        "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 46,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "w4oP5uP-S9w"
-        },
-        "videoOwnerChannelTitle": "First We Feast",
-        "videoOwnerChannelId": "UCPD_bxCRGpmmeQcbe2kpPaA"
-      },
-      "contentDetails": {
-        "videoId": "w4oP5uP-S9w",
-        "videoPublishedAt": "2026-11-28T16:00:02Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "37si47MXR3z4D0OUssX4o-c32Xw",
-      "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLmk1ejZIdDdPWmpz",
-      "snippet": {
-        "publishedAt": "2026-11-27T19:00:07Z",
-        "channelId": "UCPD_bxCRGpmmeQcbe2kpPaA",
-        "title": "people won't believe it unless you show it 🍑🍑",
-        "description": "Sarah Paulson keeping a secret?",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/i5z6Ht7OZjs/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/i5z6Ht7OZjs/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/i5z6Ht7OZjs/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/i5z6Ht7OZjs/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/i5z6Ht7OZjs/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "First We Feast",
-        "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 47,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "i5z6Ht7OZjs"
-        },
-        "videoOwnerChannelTitle": "First We Feast",
-        "videoOwnerChannelId": "UCPD_bxCRGpmmeQcbe2kpPaA"
-      },
-      "contentDetails": {
-        "videoId": "i5z6Ht7OZjs",
-        "videoPublishedAt": "2026-11-27T19:00:07Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "xnWKaNPghai8nBNhOHeODeMtuak",
-      "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLmFQbXpNNVlpQkRJ",
-      "snippet": {
-        "publishedAt": "2026-11-27T17:00:22Z",
-        "channelId": "UCPD_bxCRGpmmeQcbe2kpPaA",
-        "title": "Druski's reaction to EVERY WING on Hot Ones 🔥🥵",
-        "description": "Da bomb has defeated many before, and it will defeat many more",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/aPmzM5YiBDI/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/aPmzM5YiBDI/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/aPmzM5YiBDI/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/aPmzM5YiBDI/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/aPmzM5YiBDI/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "First We Feast",
-        "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 48,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "aPmzM5YiBDI"
-        },
-        "videoOwnerChannelTitle": "First We Feast",
-        "videoOwnerChannelId": "UCPD_bxCRGpmmeQcbe2kpPaA"
-      },
-      "contentDetails": {
-        "videoId": "aPmzM5YiBDI",
-        "videoPublishedAt": "2026-11-27T17:00:22Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "NLE67JPOJYpmin8VVNpjY-Opl_k",
-      "id": "VVVQRF9ieENSR3BtbWVRY2JlMmtwUGFBLkt1MzY0bXhiYU13",
-      "snippet": {
-        "publishedAt": "2026-11-27T01:00:22Z",
-        "channelId": "UCPD_bxCRGpmmeQcbe2kpPaA",
-        "title": "Druski has a BLACK BELT?!🥋🥋",
-        "description": "do not mess with Druski",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/Ku364mxbaMw/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/Ku364mxbaMw/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/Ku364mxbaMw/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/Ku364mxbaMw/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/Ku364mxbaMw/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "First We Feast",
-        "playlistId": "UUPD_bxCRGpmmeQcbe2kpPaA",
-        "position": 49,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "Ku364mxbaMw"
-        },
-        "videoOwnerChannelTitle": "First We Feast",
-        "videoOwnerChannelId": "UCPD_bxCRGpmmeQcbe2kpPaA"
-      },
-      "contentDetails": {
-        "videoId": "Ku364mxbaMw",
-        "videoPublishedAt": "2026-11-27T01:00:22Z"
-      }
     }
   ],
   "pageInfo": {
-    "totalResults": 3717,
+    "totalResults": 3724,
     "resultsPerPage": 50
   }
 }

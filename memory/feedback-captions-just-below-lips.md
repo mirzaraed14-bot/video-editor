@@ -17,6 +17,8 @@ position for the whole video. The down-to-up entrance animation is fine; the bas
 
 **Why:** the eye should rest in one place under the mouth; a caption that changes height on cuts "messes with the viewer's head".
 
+- 2026-12-20 (AW Tella, all eight Shorts): *"for all videos, the characters like the faces and the lips are somewhat here because the captions are normally here."* His cursor put the lips at about y 720-780 and the captions at about y 960 of 1920, so frame faces DOWN to sit just above the caption line.
+
 **How to apply:** pick one caption y per video, just under the lips where the face usually sits (`ig_capy.py` constant mode), and make
 the FRAMING consistent (face at the same height in every speaker shot) so that one y works everywhere; lay cards out around the caption
 band instead of moving the caption. Punctuation and animation rules: [[feedback-caption-punctuation]]. Related: [[project-onyx-sample-shorts]].

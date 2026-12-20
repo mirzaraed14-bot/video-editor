@@ -1,0 +1,144 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "WYAJWqhGizwD26ssG_3_4Evjx4c",
+  "regionCode": "PK",
+  "pageInfo": {
+    "totalResults": 1000000,
+    "resultsPerPage": 3
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "4vRsDeajHpH1nZ18_eYS2bP2ckU",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "6m5P_n5njCQ"
+      },
+      "snippet": {
+        "publishedAt": "2018-10-04T20:34:52Z",
+        "channelId": "UCUT8RoNBTJvwW1iErP6-b-A",
+        "title": "How Much MONEY Do Twitch Streamers REALLY Make? (Inside Look from a Top Streamer)",
+        "description": "Disguised Toast gives you an indepth look on how much income Twitch Streamers, such as Ninja, Shroud, Dr Disrespect, really ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/6m5P_n5njCQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/6m5P_n5njCQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/6m5P_n5njCQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/6m5P_n5njCQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/6m5P_n5njCQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Disguised Toast",
+        "liveBroadcastContent": "none",
+        "publishTime": "2018-10-04T20:34:52Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "KU-DLVTFyf-GkGkSZq4XqTjVSv4",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "0ELCCp7HV0s"
+      },
+      "snippet": {
+        "publishedAt": "2025-01-24T23:37:01Z",
+        "channelId": "UCEXGXQdYgm-DFqx-5CVdenQ",
+        "title": "How Much MONEY do Small Streamers Make?",
+        "description": "In this video I break down exactly how much money I've made as a Small Twitch Streamer, how to make money on Twitch, how to ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/0ELCCp7HV0s/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/0ELCCp7HV0s/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/0ELCCp7HV0s/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/0ELCCp7HV0s/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/0ELCCp7HV0s/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "JonnyMackaronny",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-01-24T23:37:01Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "_-mLcJR6pisqfduOT9zVEnEORN0",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "FOJuOyEz6A0"
+      },
+      "snippet": {
+        "publishedAt": "2025-09-23T22:00:29Z",
+        "channelId": "UCeBQ24VfikOriqSdKtomh0w",
+        "title": "How Much MONEY Twitch Streamers Actually Make | Stable Ronaldo",
+        "description": "Full Episode ▻ “Harder Than A 9-5 Job!” Stable Ronaldo on Making $400000/Month & Losing Everything Video From ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/FOJuOyEz6A0/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/FOJuOyEz6A0/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/FOJuOyEz6A0/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/FOJuOyEz6A0/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/FOJuOyEz6A0/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "The Iced Coffee Hour Clips",
+        "liveBroadcastContent": "none",
+        "publishTime": "2025-09-23T22:00:29Z"
+      }
+    }
+  ]
+}
+

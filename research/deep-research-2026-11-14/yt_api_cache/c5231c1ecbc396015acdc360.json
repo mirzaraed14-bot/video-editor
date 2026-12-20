@@ -1,0 +1,86 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "SNpiNqiAvASIpjYbQKyc_UXxXfA",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "v4logVxEFdUrP-6-Wjv46KZDCjc",
+      "id": "_YZed0l-jAw",
+      "snippet": {
+        "publishedAt": "2026-12-17T02:09:37Z",
+        "channelId": "UC8-Th83bH_thdKZDJCrn88g",
+        "title": "’Twas the Night Before #AvengersDoomsday… #FallonTonight",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/_YZed0l-jAw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/_YZed0l-jAw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/_YZed0l-jAw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/_YZed0l-jAw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/_YZed0l-jAw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/_YZed0l-jAw/sardefault.jpg",
+            "width": 608,
+            "height": 1081
+          }
+        },
+        "channelTitle": "The Tonight Show Starring Jimmy Fallon",
+        "categoryId": "23",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "’Twas the Night Before #AvengersDoomsday… #FallonTonight",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT1M37S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": true,
+        "regionRestriction": {
+          "allowed": [
+            "GU",
+            "MP",
+            "PR",
+            "US",
+            "VI"
+          ]
+        },
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "statistics": {
+        "viewCount": "394755",
+        "likeCount": "47628",
+        "favoriteCount": "0",
+        "commentCount": "522"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 1,
+    "resultsPerPage": 1
+  }
+}

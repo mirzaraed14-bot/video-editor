@@ -1,11 +1,67 @@
 {
   "kind": "youtube#playlistItemListResponse",
-  "etag": "P4i2RZKS4uJQVuXDI_3dm-VUI0E",
-  "nextPageToken": "EAAaHlBUOkNESWlFREpHTWpKQlEwTTFNVEUzTVVFME5rSQ",
+  "etag": "8bFGnjCrsG-ohgnK9SeTECus3Fw",
+  "nextPageToken": "EAAaHlBUOkNESWlFRVUyTVRnek9FUTNRakJDUlRRd1JqYw",
   "items": [
     {
       "kind": "youtube#playlistItem",
-      "etag": "MSXVvpmOo48M8mtHYGfy8iX8zbI",
+      "etag": "b4vKbDPWs7SMAcRfEg8lmJgn5GI",
+      "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLmZJcUJrM0xXU0dB",
+      "snippet": {
+        "publishedAt": "2026-12-18T02:54:42Z",
+        "channelId": "UCowirCf964M3B3nT71OYJuQ",
+        "title": "‘AVENGERS: DOOMSDAY’ cast on the character interactions fans can look forward to #AvengersDoomsday",
+        "description": "The cast of ‘AVENGERS: DOOMSDAY’ reveals which of their favorite Marvel characters they’re most excited for fans to see come together.\n\n#AvengersDoomsday #film #popculture",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/fIqBk3LWSGA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/fIqBk3LWSGA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/fIqBk3LWSGA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/fIqBk3LWSGA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/fIqBk3LWSGA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/fIqBk3LWSGA/sardefault.jpg",
+            "width": 1327,
+            "height": 2360
+          }
+        },
+        "channelTitle": "Pop Base",
+        "playlistId": "UUowirCf964M3B3nT71OYJuQ",
+        "position": 0,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "fIqBk3LWSGA"
+        },
+        "videoOwnerChannelTitle": "Pop Base",
+        "videoOwnerChannelId": "UCowirCf964M3B3nT71OYJuQ"
+      },
+      "contentDetails": {
+        "videoId": "fIqBk3LWSGA",
+        "videoPublishedAt": "2026-12-18T02:54:42Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "_C5OMGuKTxcLvEGU6LDYaBQutW8",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLmxQZy1DNkt5NWVV",
       "snippet": {
         "publishedAt": "2026-12-17T02:37:50Z",
@@ -46,7 +102,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 0,
+        "position": 1,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "lPg-C6Ky5eU"
@@ -61,7 +117,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Ndoc1YGlXNTMAx4PCxjmJVIh5FI",
+      "etag": "XRT75GPf9AsXwDRIQ9rm76RUfkY",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLkptLTFnU2NTLTJZ",
       "snippet": {
         "publishedAt": "2026-12-17T00:10:06Z",
@@ -97,7 +153,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 1,
+        "position": 2,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "Jm-1gScS-2Y"
@@ -112,7 +168,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "sgU6ghYh_vb3F6NKWjCF2WBuSAs",
+      "etag": "CxS6vvTf8eOWofR-aEVcXfluYGs",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLjQwNDdqRmxuTGpZ",
       "snippet": {
         "publishedAt": "2026-12-16T16:49:50Z",
@@ -148,7 +204,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 2,
+        "position": 3,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "4047jFlnLjY"
@@ -163,7 +219,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "kOryexMowtrkOXVD3wj-rJETTwY",
+      "etag": "j3--QFi7BRvNOZ8KGox6_AlidC4",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLkFLLVQzTDhfOVVn",
       "snippet": {
         "publishedAt": "2026-12-16T04:03:13Z",
@@ -199,7 +255,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 3,
+        "position": 4,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "AK-T3L8_9Ug"
@@ -214,7 +270,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "JEaVcdZLHoEmZBmeGaN0u7Ztgdo",
+      "etag": "vKgvJK25vJMzQt8t2cJLZeDxzxc",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLnRZb0tLczQ5cGtV",
       "snippet": {
         "publishedAt": "2026-12-15T18:01:59Z",
@@ -255,7 +311,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 4,
+        "position": 5,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "tYoKKs49pkU"
@@ -270,7 +326,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Mi8YhsmfI8L6WajKwHSZl1G9Gcc",
+      "etag": "pjKc6yNkllhF0t5lHUlfpmtOQKY",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLk5IRzJia2hPM3dF",
       "snippet": {
         "publishedAt": "2026-12-15T02:01:14Z",
@@ -306,7 +362,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 5,
+        "position": 6,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "NHG2bkhO3wE"
@@ -321,7 +377,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Mig8NzCmWgKK5iNol7C9K7LF-Ig",
+      "etag": "RkXpflZEtHnrRmNpXK05nPQTUJc",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLi1QMEdsOVEyMnJJ",
       "snippet": {
         "publishedAt": "2026-12-15T00:00:59Z",
@@ -357,7 +413,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 6,
+        "position": 7,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "-P0Gl9Q22rI"
@@ -372,7 +428,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "w3_JcEeXD9BkWMlWG7TpEVC9Tlg",
+      "etag": "U02FRuJSRQ8rOFXD1yTNQUsFJ4g",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLm9wcGNDZHZ5ai1n",
       "snippet": {
         "publishedAt": "2026-12-14T22:02:08Z",
@@ -413,7 +469,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 7,
+        "position": 8,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "oppcCdvyj-g"
@@ -428,13 +484,13 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "vzKUBsBSph5BY7vCTcYSQP0Kzbg",
+      "etag": "9iGhUPJ3nbehRRFn-BzItrueNiQ",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLmxHSFBuOTBNcU1J",
       "snippet": {
         "publishedAt": "2026-12-14T20:00:02Z",
         "channelId": "UCowirCf964M3B3nT71OYJuQ",
         "title": "Tinashe Goes Vinyl Shopping with PopBase | Crate Run",
-        "description": "Tinashe goes vinyl shopping with PopBase.\n\nCREDITS\nDirector: Xavier Andrews\nProducers: PopBase & Xavier Andrews\nEditor: Brian Hammonds\nInterviewer: Jonise Boyd\nDirector of Photography: Noah Red\nCamera Operator: Bryce \"J\" Hodges\nGaffer: Harrison Orwig\nSound: Edward Thomson\nProduction Assistant / BTS: Sumaya Skeeters",
+        "description": "Tinashe goes vinyl shopping with PopBase.\n\nCREDITS\nDirector: Xavier Andrews\nProducers: PopBase & Xavier Andrews\nEditor: Brian Hammonds\nInterviewer: Jonise Boyd\nDirector of Photography: Noah Red\nCamera Operator: Bryce \"J\" Hodges\nGaffer: Harrison Orwig\nSound: Edward Thomson\nProduction Assistant / BTS: Sumaya Skeeters\nLocation: Record Safari (Los Angeles, CA)",
         "thumbnails": {
           "default": {
             "url": "https://i.ytimg.com/vi/lGHPn90MqMI/default.jpg",
@@ -464,7 +520,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 8,
+        "position": 9,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "lGHPn90MqMI"
@@ -479,7 +535,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "glDLacfdbP0SVuJqARcz7XcT8wQ",
+      "etag": "-gADWixwFm1i8Ie59XM0IKRNBZA",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLk9vTF9pa19rV1Nn",
       "snippet": {
         "publishedAt": "2026-12-14T16:41:32Z",
@@ -511,11 +567,16 @@
             "url": "https://i.ytimg.com/vi/OoL_ik_kWSg/maxresdefault.jpg",
             "width": 1280,
             "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/OoL_ik_kWSg/sardefault.jpg",
+            "width": 1327,
+            "height": 2360
           }
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 9,
+        "position": 10,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "OoL_ik_kWSg"
@@ -530,7 +591,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "BfNynmF1Z1XlSrs4msOk1g_MLFY",
+      "etag": "kupO-p47tMeFBpzmUlxEL9MCleo",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLlNWTDBDRmJET01z",
       "snippet": {
         "publishedAt": "2026-12-13T23:35:31Z",
@@ -571,7 +632,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 10,
+        "position": 11,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "SVL0CFbDOMs"
@@ -586,7 +647,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "4ciyrZksquGietgnEciKH6pErLk",
+      "etag": "ArX6eOEhcAFItS8Nj7T2R4y30aA",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLllEX2VRcWl3d19n",
       "snippet": {
         "publishedAt": "2026-12-12T17:00:17Z",
@@ -627,7 +688,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 11,
+        "position": 12,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "YD_eQqiww_g"
@@ -642,7 +703,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "br_I0AA6UKf5MD7TSqnSwkx3o3U",
+      "etag": "D0zAjIluVU-kDufk4qD1XDQuHI4",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLkNRbmllaTNZLTU0",
       "snippet": {
         "publishedAt": "2026-12-11T03:59:43Z",
@@ -678,7 +739,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 12,
+        "position": 13,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "CQniei3Y-54"
@@ -693,7 +754,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "tBaJF1NoVE4xI5YhIH0o5_jo5b0",
+      "etag": "TA07THjcb_zp1SwVn_b7w03NmeA",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLmMtY2lxU1FnZF80",
       "snippet": {
         "publishedAt": "2026-12-11T03:55:54Z",
@@ -729,7 +790,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 13,
+        "position": 14,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "c-ciqSQgd_4"
@@ -744,7 +805,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "D088DWsBVAUAGmPsn02gYJkIH1g",
+      "etag": "9SNhpd9UyOue6dDqbBiGdQM9sTM",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLjJ1M3RyU2F0Qjln",
       "snippet": {
         "publishedAt": "2026-12-11T02:18:52Z",
@@ -780,7 +841,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 14,
+        "position": 15,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "2u3trSatB9g"
@@ -795,7 +856,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "pRdHwu3AzANd17Rho4WNECsDpV0",
+      "etag": "tueUPOFZTbPiPrBi39eJp3ZtVM0",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLnR2XzFuM1A3d3RV",
       "snippet": {
         "publishedAt": "2026-12-09T04:57:14Z",
@@ -831,7 +892,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 15,
+        "position": 16,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "tv_1n3P7wtU"
@@ -846,7 +907,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "a9OGDR4-JL4YaRSRfeITkByKAvY",
+      "etag": "Lk3vl2miucT8FFtxt7Of_Y4I9PU",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLmkzSkhlQVJ4V253",
       "snippet": {
         "publishedAt": "2026-12-07T22:22:48Z",
@@ -882,7 +943,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 16,
+        "position": 17,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "i3JHeARxWnw"
@@ -897,7 +958,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "3xGj0oHbva8acyV_UR0piP9RXLY",
+      "etag": "Oot1y6Nicz1zxYUjZ02lCmE59cg",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLk8wOUhFa2ZTWlgw",
       "snippet": {
         "publishedAt": "2026-12-07T22:20:33Z",
@@ -933,7 +994,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 17,
+        "position": 18,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "O09HEkfSZX0"
@@ -948,7 +1009,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "KY7etqeksEQJIGR9OFCTYLhOtAs",
+      "etag": "E-l1u_UM9PAtmDLuMhYqFU11tHY",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLmwyMmdYTUJxVXdj",
       "snippet": {
         "publishedAt": "2026-12-07T22:14:51Z",
@@ -984,7 +1045,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 18,
+        "position": 19,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "l22gXMBqUwc"
@@ -999,7 +1060,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "ROIj_Fl3uGaHrclnsRGcinEIbZ4",
+      "etag": "lsvnuHADPbVS6HreNUnoULlweX0",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLmFMUE5IR0w3UUlJ",
       "snippet": {
         "publishedAt": "2026-12-07T22:11:13Z",
@@ -1035,7 +1096,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 19,
+        "position": 20,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "aLPNHGL7QII"
@@ -1050,7 +1111,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "7E12_kMPNhifrPZjhSP0U5M2V_E",
+      "etag": "gFtD5gQceElYiLrwHFTkhhtfTI0",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLmVSdnlfdThyWFRr",
       "snippet": {
         "publishedAt": "2026-12-05T08:40:05Z",
@@ -1086,7 +1147,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 20,
+        "position": 21,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "eRvy_u8rXTk"
@@ -1101,7 +1162,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Vm2nVrD1UIAPnD8K8hny3obQNiM",
+      "etag": "jxd2K6_3Z4nS_nNLcR_H93BAj24",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLmlKUWtiQjdMbUR3",
       "snippet": {
         "publishedAt": "2026-12-05T08:33:35Z",
@@ -1137,7 +1198,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 21,
+        "position": 22,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "iJQkbB7LmDw"
@@ -1152,7 +1213,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "GST7GnDZLXtKzO8jbvcbhd8yWhc",
+      "etag": "E_wHU0Riq_yepNgLiIhsj2lh_ig",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLmxnYmw4TWtxRnZV",
       "snippet": {
         "publishedAt": "2026-12-05T08:30:41Z",
@@ -1188,7 +1249,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 22,
+        "position": 23,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "lgbl8MkqFvU"
@@ -1203,7 +1264,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "XAyQ51QIOZF_NnqVT4G1anOdOyo",
+      "etag": "gIzUIkwJt7-ofBYf5L7XBgpXo8E",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLkRYVTNWZEs5NTYw",
       "snippet": {
         "publishedAt": "2026-12-05T08:26:24Z",
@@ -1239,7 +1300,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 23,
+        "position": 24,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "DXU3VdK9560"
@@ -1254,7 +1315,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "ciX_QRC2E1wmA_FK4Y6ERbbu4Rs",
+      "etag": "_-B4TT_6Mr6FCmE-bA7GdLGUkWE",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLmFQMGVNRW1PaExr",
       "snippet": {
         "publishedAt": "2026-12-05T08:23:24Z",
@@ -1290,7 +1351,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 24,
+        "position": 25,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "aP0eMEmOhLk"
@@ -1305,7 +1366,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "fsZKC8ZVOkh-KeIi4dlmsMutCmk",
+      "etag": "yZW_OWFrPzIUEk94sZOPAZJu_VM",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLmpPbXhlLW5ETC04",
       "snippet": {
         "publishedAt": "2026-12-05T08:20:37Z",
@@ -1341,7 +1402,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 25,
+        "position": 26,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "jOmxe-nDL-8"
@@ -1356,7 +1417,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "weSdI1OElGII4odP-zcjLkamC9c",
+      "etag": "hZPu672gdB3wRApJvj6KbEh2zfA",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLmJGRndIX2FjSXdn",
       "snippet": {
         "publishedAt": "2026-12-05T08:16:26Z",
@@ -1392,7 +1453,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 26,
+        "position": 27,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "bFFwH_acIwg"
@@ -1407,7 +1468,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "ydKzvC4vpwvqGvE09L1R0Go4sI0",
+      "etag": "laVpjmPxaEdzqBWki21bNT7tOMk",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLkdkcXU5TXpOV1Zz",
       "snippet": {
         "publishedAt": "2026-12-05T08:13:42Z",
@@ -1443,7 +1504,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 27,
+        "position": 28,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "Gdqu9MzNWVs"
@@ -1458,7 +1519,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "UzV7MWS4iSSHf5dnvL4jO0eSGAY",
+      "etag": "d1OsrheOK9K6u_ui0klaU08ha50",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLmFaWDVlb0VNZm9B",
       "snippet": {
         "publishedAt": "2026-12-05T08:09:51Z",
@@ -1494,7 +1555,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 28,
+        "position": 29,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "aZX5eoEMfoA"
@@ -1509,7 +1570,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "0pg2y8kMWERvPvtu3VDY9dqqwP4",
+      "etag": "XTr5bRlB-Zh9_HR6vIZKhXJw_Ac",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLmR4Nll5UlZwQ3ZJ",
       "snippet": {
         "publishedAt": "2026-12-05T08:08:35Z",
@@ -1545,7 +1606,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 29,
+        "position": 30,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "dx6YyRVpCvI"
@@ -1560,7 +1621,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Ud2XQpgzWGfVU1-UQeP1eYi52so",
+      "etag": "OKdRd6tQ3ga6Y0QNt5zvvPU_PaI",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLk5KRGg1dlkzVTMw",
       "snippet": {
         "publishedAt": "2026-12-05T08:06:48Z",
@@ -1596,7 +1657,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 30,
+        "position": 31,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "NJDh5vY3U30"
@@ -1611,7 +1672,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "2owmUcccSxbYWjREIuVS996FVIM",
+      "etag": "swlB0k01_LbiTCveszx8Z35ljF0",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLlpTU0JaNk5IT25V",
       "snippet": {
         "publishedAt": "2026-12-05T07:05:37Z",
@@ -1647,7 +1708,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 31,
+        "position": 32,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "ZSSBZ6NHOnU"
@@ -1662,7 +1723,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "dBQp-wVmKcKKRhZVcfKsTT_YV1A",
+      "etag": "uMXzGRdryoYvXj-u-Pm1h28SG6A",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLmdzREJlaktfVUNJ",
       "snippet": {
         "publishedAt": "2026-12-05T07:03:22Z",
@@ -1698,7 +1759,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 32,
+        "position": 33,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "gsDBejK_UCI"
@@ -1713,7 +1774,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "_htCo9go4gdyZjdWks7L3rqwVTU",
+      "etag": "wpk-lro-junS8yZ0z2U_Rubz-KM",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLnVFeGdrbnRIZjhV",
       "snippet": {
         "publishedAt": "2026-12-05T07:00:34Z",
@@ -1749,7 +1810,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 33,
+        "position": 34,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "uExgkntHf8U"
@@ -1764,7 +1825,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "0s_uou9ESU_aR3zWQ9oinScg0Fg",
+      "etag": "xyo_uLl8J7jeje2RaUNScUoUfPw",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLnFlWGQ0cmZBcTQw",
       "snippet": {
         "publishedAt": "2026-12-05T06:57:39Z",
@@ -1800,7 +1861,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 34,
+        "position": 35,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "qeXd4rfAq40"
@@ -1815,7 +1876,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "M4pTAi2z8GJd_eUAkOmsEg1ydaY",
+      "etag": "VfL3cIfMa-43w3zszJPBbIEVX8g",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLktyZ0tURzdNQzZN",
       "snippet": {
         "publishedAt": "2026-12-05T06:53:19Z",
@@ -1851,7 +1912,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 35,
+        "position": 36,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "KrgKTG7MC6M"
@@ -1866,7 +1927,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "B0mZRhCAEq81MrY-xvJ-HEi4q3U",
+      "etag": "kX-MKobfhmRhKhJMjDQDlYJb-Bk",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLllHcDdqc3hLV1pB",
       "snippet": {
         "publishedAt": "2026-12-05T06:39:43Z",
@@ -1902,7 +1963,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 36,
+        "position": 37,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "YGp7jsxKWZA"
@@ -1917,7 +1978,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Vdi-YBXIDu59ecvf7NEs9obsaeg",
+      "etag": "hLqccYyAmakstKhtvdgVZVs8pxQ",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLkZfTnpMQ29kazZN",
       "snippet": {
         "publishedAt": "2026-12-05T06:36:51Z",
@@ -1953,7 +2014,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 37,
+        "position": 38,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "F_NzLCodk6M"
@@ -1968,7 +2029,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "uGB-rSIXEGNfR2Ah5oiPCBiYDmk",
+      "etag": "ED03NkY54f3MEL_NtkQ64-aA92g",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLlhndExyLXNSVnNN",
       "snippet": {
         "publishedAt": "2026-12-05T06:33:06Z",
@@ -2004,7 +2065,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 38,
+        "position": 39,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "XgtLr-sRVsM"
@@ -2019,7 +2080,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "D60hTIwod8JK-K69KM_Eg3q3Ock",
+      "etag": "JfDbI037Wwj6cqzntDGS6gjs4UE",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLjNuNUtFaC1XUDBV",
       "snippet": {
         "publishedAt": "2026-12-05T06:08:58Z",
@@ -2055,7 +2116,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 39,
+        "position": 40,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "3n5KEh-WP0U"
@@ -2070,7 +2131,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "g0lAs8SzotYQDcpg-V-Wg7P8aPY",
+      "etag": "X2ca3QIA8Q88KPwkIzHIrpDGYWU",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLmtFLW1neFByNml3",
       "snippet": {
         "publishedAt": "2026-12-05T06:00:30Z",
@@ -2106,7 +2167,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 40,
+        "position": 41,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "kE-mgxPr6iw"
@@ -2121,7 +2182,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "eQqkLI20LcleaRwJZb3YpzqT5Xs",
+      "etag": "5dIIeBWoVEgi-bjRpG0GCSFKP78",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLk9pN29FOXNCN3M0",
       "snippet": {
         "publishedAt": "2026-12-05T05:50:29Z",
@@ -2157,7 +2218,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 41,
+        "position": 42,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "Oi7oE9sB7s4"
@@ -2172,7 +2233,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "gZ2bNZaCr24lBTcmGq7gL6cduas",
+      "etag": "5_sTIBHkkcnzcwzc9pA0RekTLqM",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLm0xMkZXSy1laEJn",
       "snippet": {
         "publishedAt": "2026-12-05T05:46:01Z",
@@ -2208,7 +2269,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 42,
+        "position": 43,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "m12FWK-ehBg"
@@ -2223,7 +2284,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "8RN-bFLW6lx-RCq7aERUySHwcxw",
+      "etag": "5SEPt3Oo8nI15tQoJEfvU72OFgg",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLmtUVWd6SmtGZG9B",
       "snippet": {
         "publishedAt": "2026-12-05T05:32:55Z",
@@ -2259,7 +2320,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 43,
+        "position": 44,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "kTUgzJkFdoA"
@@ -2274,7 +2335,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "fpN6SHG6O_SiN6guGIfSQz3Zgo0",
+      "etag": "3whwS8BjGNfMOVkoECAikgvcAE4",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLmtNSmM0NllkaHdj",
       "snippet": {
         "publishedAt": "2026-12-05T05:25:19Z",
@@ -2310,7 +2371,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 44,
+        "position": 45,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "kMJc46Ydhwc"
@@ -2325,7 +2386,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "pc01gM16ixoeiDKCiPSO7AjShV4",
+      "etag": "QnrHsMoVNYrJyDcEaMTa37e1zHI",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLnFPUjJ1ZWQ5NnJB",
       "snippet": {
         "publishedAt": "2026-12-05T05:22:07Z",
@@ -2361,7 +2422,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 45,
+        "position": 46,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "qOR2ued96rA"
@@ -2376,7 +2437,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "wh5dZzkkTRRdOAxquK4i3tNKhFU",
+      "etag": "k1-FqDPsb0ie0JDAWFLRKbOlexg",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLnNsV1NtdTEzTnZn",
       "snippet": {
         "publishedAt": "2026-12-05T05:04:16Z",
@@ -2412,7 +2473,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 46,
+        "position": 47,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "slWSmu13Nvg"
@@ -2427,7 +2488,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "6iFC61jj9j3jeE6KSqN-Fai4zPQ",
+      "etag": "IqD8jv34nDO-KE6K9ngAyBFYsJI",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLk5nRXV0UzZkRFZr",
       "snippet": {
         "publishedAt": "2026-12-05T05:03:16Z",
@@ -2463,7 +2524,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 47,
+        "position": 48,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "NgEutS6dDVk"
@@ -2478,7 +2539,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "jFyZHb5kKMk6yPbJR4unjXWdlt8",
+      "etag": "Br65_2j0Qlic1jlPp25sVtc_S1Y",
       "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLnFoR1RzMDJwdVdj",
       "snippet": {
         "publishedAt": "2026-12-05T05:02:14Z",
@@ -2514,7 +2575,7 @@
         },
         "channelTitle": "Pop Base",
         "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 48,
+        "position": 49,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "qhGTs02puWc"
@@ -2526,61 +2587,10 @@
         "videoId": "qhGTs02puWc",
         "videoPublishedAt": "2026-12-05T05:02:14Z"
       }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "bCTzt0mUch7FasWOeUXSwgsVgb4",
-      "id": "VVVvd2lyQ2Y5NjRNM0IzblQ3MU9ZSnVRLkVtQXY3QVJ5eWFr",
-      "snippet": {
-        "publishedAt": "2026-12-05T05:01:50Z",
-        "channelId": "UCowirCf964M3B3nT71OYJuQ",
-        "title": "Stella Lefty arrives at the iHeartRadio Jingle Ball in LA",
-        "description": "Stella Lefty arrives at the iHeartRadio Jingle Ball in LA.\n\n#stellalefty #iheartradio #jingleball #music #popculture",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/EmAv7ARyyak/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/EmAv7ARyyak/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/EmAv7ARyyak/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/EmAv7ARyyak/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/EmAv7ARyyak/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Pop Base",
-        "playlistId": "UUowirCf964M3B3nT71OYJuQ",
-        "position": 49,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "EmAv7ARyyak"
-        },
-        "videoOwnerChannelTitle": "Pop Base",
-        "videoOwnerChannelId": "UCowirCf964M3B3nT71OYJuQ"
-      },
-      "contentDetails": {
-        "videoId": "EmAv7ARyyak",
-        "videoPublishedAt": "2026-12-05T05:01:50Z"
-      }
     }
   ],
   "pageInfo": {
-    "totalResults": 395,
+    "totalResults": 396,
     "resultsPerPage": 50
   }
 }

@@ -1,11 +1,291 @@
 {
   "kind": "youtube#playlistItemListResponse",
-  "etag": "-yqMp0VqJcAvVsQjTpIxOQfUlcE",
-  "nextPageToken": "EAAaHlBUOkNESWlFRE0zUlVZMVJFSTBNMEV5UVRJMFJUaw",
+  "etag": "tdWhjF95SbYPphzkylPfMZyVBa8",
+  "nextPageToken": "EAAaHlBUOkNESWlFRVpETURFNU5UTkdOemc1TjBZNFF6RQ",
   "items": [
     {
       "kind": "youtube#playlistItem",
-      "etag": "z8LQgOov70WvnukwXH9gH3Uzzg8",
+      "etag": "11xbzXTzsiQfy68GWnGPYN3Ny5w",
+      "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLnJYNlM4cElqZ2Rv",
+      "snippet": {
+        "publishedAt": "2026-12-17T18:00:10Z",
+        "channelId": "UCIsbLox_y9dCIMLd8tdC6qg",
+        "title": "\"I had to finish this trilogy because I had to make a very important shot.\"",
+        "description": "From reading the books to directing the screen, Denis Villeneuve breaks down the powerful, prophetic image that drove his entire strategy for the trilogy. \n\nStill haven’t subscribed to Vanity Fair on YouTube? ►► http://bit.ly/2z6Ya9M\r\n\r\nWant to stay in the know? Subscribe to Vanity Fair Magazine and be exquisitely informed ►► http://vntyfr.com/2RuQGW2\r\n\r\nABOUT VANITY FAIR\r\nArts and entertainment, business and media, politics, and world affairs—Vanity Fair’s features and exclusive videos capture the people, places, and ideas that define modern culture.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rX6S8pIjgdo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rX6S8pIjgdo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rX6S8pIjgdo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/rX6S8pIjgdo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/rX6S8pIjgdo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/rX6S8pIjgdo/sardefault.jpg",
+            "width": 1080,
+            "height": 1920
+          }
+        },
+        "channelTitle": "Vanity Fair",
+        "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
+        "position": 0,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "rX6S8pIjgdo"
+        },
+        "videoOwnerChannelTitle": "Vanity Fair",
+        "videoOwnerChannelId": "UCIsbLox_y9dCIMLd8tdC6qg"
+      },
+      "contentDetails": {
+        "videoId": "rX6S8pIjgdo",
+        "videoPublishedAt": "2026-12-17T18:00:10Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "G4hlX4rlKCGkUp9-5EAFt_2_ubs",
+      "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLkx0bHdIQ19JRUlv",
+      "snippet": {
+        "publishedAt": "2026-12-17T17:00:07Z",
+        "channelId": "UCIsbLox_y9dCIMLd8tdC6qg",
+        "title": "How Hans Zimmer Created the Score for 'Dune: Part Three' | Vanity Fair",
+        "description": "Hans Zimmer takes us inside the music of Dune: Part Three. The legendary composer breaks down how he created the film’s score, exploring the musical choices, creative inspirations, and sonic elements that bring Denis Villeneuve’s latest chapter in the Dune saga to life. Watch as Zimmer reveals the process behind scoring one of cinema’s most anticipated films.\n\nStill haven’t subscribed to Vanity Fair on YouTube? ►► http://bit.ly/2z6Ya9M\r\n\r\nWant to stay in the know? Subscribe to Vanity Fair Magazine and be exquisitely informed ►► http://vntyfr.com/2RuQGW2\r\n\r\nABOUT VANITY FAIR\r\nArts and entertainment, business and media, politics, and world affairs—Vanity Fair’s features and exclusive videos capture the people, places, and ideas that define modern culture.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/LtlwHC_IEIo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/LtlwHC_IEIo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/LtlwHC_IEIo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/LtlwHC_IEIo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/LtlwHC_IEIo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/LtlwHC_IEIo/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Vanity Fair",
+        "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
+        "position": 1,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "LtlwHC_IEIo"
+        },
+        "videoOwnerChannelTitle": "Vanity Fair",
+        "videoOwnerChannelId": "UCIsbLox_y9dCIMLd8tdC6qg"
+      },
+      "contentDetails": {
+        "videoId": "LtlwHC_IEIo",
+        "videoPublishedAt": "2026-12-17T17:00:07Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "xdWrUqUgBHm-Zu5iA_Y2G6RZ5Pw",
+      "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLk1rRXNVZkdCcGZr",
+      "snippet": {
+        "publishedAt": "2026-12-17T16:34:58Z",
+        "channelId": "UCIsbLox_y9dCIMLd8tdC6qg",
+        "title": "Jesse Eisenberg takes us on location to Brook Arts Center to discuss directing The Debut.",
+        "description": "Step inside the Brook Arts Center with Jesse Eisenberg on the latest episode of Directors on Location as he gives an inside look into making The Debut.1\n\nStill haven’t subscribed to Vanity Fair on YouTube? ►► http://bit.ly/2z6Ya9M\r\n\r\nWant to stay in the know? Subscribe to Vanity Fair Magazine and be exquisitely informed ►► http://vntyfr.com/2RuQGW2\r\n\r\nABOUT VANITY FAIR\r\nArts and entertainment, business and media, politics, and world affairs—Vanity Fair’s features and exclusive videos capture the people, places, and ideas that define modern culture.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/MkEsUfGBpfk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/MkEsUfGBpfk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/MkEsUfGBpfk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/MkEsUfGBpfk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/MkEsUfGBpfk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/MkEsUfGBpfk/sardefault.jpg",
+            "width": 1080,
+            "height": 1920
+          }
+        },
+        "channelTitle": "Vanity Fair",
+        "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
+        "position": 2,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "MkEsUfGBpfk"
+        },
+        "videoOwnerChannelTitle": "Vanity Fair",
+        "videoOwnerChannelId": "UCIsbLox_y9dCIMLd8tdC6qg"
+      },
+      "contentDetails": {
+        "videoId": "MkEsUfGBpfk",
+        "videoPublishedAt": "2026-12-17T16:34:58Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "Y1MvhXM6Dup60IRyGIlM3gDgXQc",
+      "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLkJsOF95YVBuQmM0",
+      "snippet": {
+        "publishedAt": "2026-12-17T16:34:23Z",
+        "channelId": "UCIsbLox_y9dCIMLd8tdC6qg",
+        "title": "\"It's kind of a big subject. I think it's going to be tricky.\"",
+        "description": "David Byrne opens up about writing a song about Elon Musk for Alex Gibney's latest documentary. 🎬\n\nStill haven’t subscribed to Vanity Fair on YouTube? ►► http://bit.ly/2z6Ya9M\r\n\r\nWant to stay in the know? Subscribe to Vanity Fair Magazine and be exquisitely informed ►► http://vntyfr.com/2RuQGW2\r\n\r\nABOUT VANITY FAIR\r\nArts and entertainment, business and media, politics, and world affairs—Vanity Fair’s features and exclusive videos capture the people, places, and ideas that define modern culture.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Bl8_yaPnBc4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Bl8_yaPnBc4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Bl8_yaPnBc4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Bl8_yaPnBc4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Bl8_yaPnBc4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/Bl8_yaPnBc4/sardefault.jpg",
+            "width": 1080,
+            "height": 1920
+          }
+        },
+        "channelTitle": "Vanity Fair",
+        "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
+        "position": 3,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Bl8_yaPnBc4"
+        },
+        "videoOwnerChannelTitle": "Vanity Fair",
+        "videoOwnerChannelId": "UCIsbLox_y9dCIMLd8tdC6qg"
+      },
+      "contentDetails": {
+        "videoId": "Bl8_yaPnBc4",
+        "videoPublishedAt": "2026-12-17T16:34:23Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "HotkbBhIUqOHd8VDTvdUEj1jYY4",
+      "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLndFVk54SFhCdHhB",
+      "snippet": {
+        "publishedAt": "2026-12-17T16:33:45Z",
+        "channelId": "UCIsbLox_y9dCIMLd8tdC6qg",
+        "title": "From past film roles to the ultimate Batman movie debate—who won the most points?",
+        "description": "Watch the cast of 'Dune: Part Three' test their IMDb knowledge and debate their ultimate favorite Batman movies. \n\nStill haven’t subscribed to Vanity Fair on YouTube? ►► http://bit.ly/2z6Ya9M\r\n\r\nWant to stay in the know? Subscribe to Vanity Fair Magazine and be exquisitely informed ►► http://vntyfr.com/2RuQGW2\r\n\r\nABOUT VANITY FAIR\r\nArts and entertainment, business and media, politics, and world affairs—Vanity Fair’s features and exclusive videos capture the people, places, and ideas that define modern culture.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/wEVNxHXBtxA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/wEVNxHXBtxA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/wEVNxHXBtxA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/wEVNxHXBtxA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/wEVNxHXBtxA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/wEVNxHXBtxA/sardefault.jpg",
+            "width": 1080,
+            "height": 1920
+          }
+        },
+        "channelTitle": "Vanity Fair",
+        "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
+        "position": 4,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "wEVNxHXBtxA"
+        },
+        "videoOwnerChannelTitle": "Vanity Fair",
+        "videoOwnerChannelId": "UCIsbLox_y9dCIMLd8tdC6qg"
+      },
+      "contentDetails": {
+        "videoId": "wEVNxHXBtxA",
+        "videoPublishedAt": "2026-12-17T16:33:45Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "29RTKO9A5ugrdsiQzc6JXoxEpaA",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLmxoY1I2enpjZFh3",
       "snippet": {
         "publishedAt": "2026-12-16T17:00:03Z",
@@ -46,7 +326,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 0,
+        "position": 5,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "lhcR6zzcdXw"
@@ -61,7 +341,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "-wslYL5LsUemY2zLi13lOgCAA7s",
+      "etag": "YVAIVM0SWB1jTk2TxrLqwHV_g0U",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLkxvYS1fNVBwNEEw",
       "snippet": {
         "publishedAt": "2026-12-15T18:00:06Z",
@@ -102,7 +382,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 1,
+        "position": 6,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "Loa-_5Pp4A0"
@@ -117,7 +397,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "hl5dTKTABJxbZ8sSu8IT4fC4W1s",
+      "etag": "ngYcLHOhjlCI9jPy4pc0-0soekw",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLkpudW9uYktaVGNR",
       "snippet": {
         "publishedAt": "2026-12-15T17:00:03Z",
@@ -158,7 +438,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 2,
+        "position": 7,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "JnuonbKZTcQ"
@@ -173,7 +453,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "kYSJNVaY5j2VRqHbysSl8-jf_PM",
+      "etag": "uW7oOd7BuNFQI12p5VngE1mM-mY",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLmZiMzItVnBxQlVn",
       "snippet": {
         "publishedAt": "2026-12-14T17:00:03Z",
@@ -214,7 +494,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 3,
+        "position": 8,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "fb32-VpqBUg"
@@ -229,7 +509,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "F_8Cf2TU-aWIOVuwNIR7237IrM4",
+      "etag": "BiTvtHHL9CeJ5GGJ8aLXfZjnP6Q",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLjQwUVB3NHpWQ3dz",
       "snippet": {
         "publishedAt": "2026-12-11T17:00:10Z",
@@ -270,7 +550,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 4,
+        "position": 9,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "40QPw4zVCws"
@@ -285,7 +565,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "zEMIObyZZqZcIs2Os_vfBBC3OKU",
+      "etag": "5InS6yaNK6LY_UH6WMMMVkYbmJ0",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLnFtM0I5alBJeGF3",
       "snippet": {
         "publishedAt": "2026-12-09T17:22:25Z",
@@ -326,7 +606,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 5,
+        "position": 10,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "qm3B9jPIxaw"
@@ -341,7 +621,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "NDEG0k50_hflUA4lX1mksq1W9Fg",
+      "etag": "yIXZ9EBg7RSs_JB5NysjMS3Z0yk",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLnV5ZlJBYU80S2tn",
       "snippet": {
         "publishedAt": "2026-12-09T17:21:05Z",
@@ -382,7 +662,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 6,
+        "position": 11,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "uyfRAaO4Kkg"
@@ -397,7 +677,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "EXFsekQGQmPVJlSXYd8s87gCB1k",
+      "etag": "ZWz9Rsbdp0XXtTUs2xt1p0-CBK0",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLmVoVzd4S2M2NWd3",
       "snippet": {
         "publishedAt": "2026-12-09T17:00:18Z",
@@ -438,7 +718,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 7,
+        "position": 12,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "ehW7xKc65gw"
@@ -453,7 +733,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "TtEfm5GgNUFMXMYqf7_kxsayrz0",
+      "etag": "vM48URiKE7LI0GvLhSvx6JxMZBc",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLktZVHIxQkFhOWJV",
       "snippet": {
         "publishedAt": "2026-12-08T17:00:12Z",
@@ -494,7 +774,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 8,
+        "position": 13,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "KYTr1BAa9bU"
@@ -509,7 +789,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "dyL829V8IJLvL5UFroW-47lbciA",
+      "etag": "L1bKZXPYpVkxgsy03ZfUtnPs3zA",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLkZHZlFxUW9DbHlR",
       "snippet": {
         "publishedAt": "2026-12-07T17:00:09Z",
@@ -550,7 +830,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 9,
+        "position": 14,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "FGfQqQoClyQ"
@@ -565,7 +845,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "a69K3hW0u4CH0E75_JzDEmkQcP4",
+      "etag": "_KThAxVpjhYLubHQEc7rB-JYoRc",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLm1LWldJRUlVclFr",
       "snippet": {
         "publishedAt": "2026-12-04T20:51:31Z",
@@ -606,7 +886,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 10,
+        "position": 15,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "mKZWIEIUrQk"
@@ -621,7 +901,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Q3Ij_TtH1AbTG5Z49twwsWWyOWo",
+      "etag": "1uZu3w23FxU7L7qlF-8-2DjRmpo",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLk0yMVZWU3VuZDkw",
       "snippet": {
         "publishedAt": "2026-12-04T20:46:18Z",
@@ -662,7 +942,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 11,
+        "position": 16,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "M21VVSund90"
@@ -677,7 +957,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "dANVmzOvwn0YEq1iBgqVkCZj5Dc",
+      "etag": "IJz8_43IRfg1YsMCQJQwWOeCNCg",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLkdBYnl6YlBpR1Y4",
       "snippet": {
         "publishedAt": "2026-12-04T18:00:05Z",
@@ -718,7 +998,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 12,
+        "position": 17,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "GAbyzbPiGV8"
@@ -733,7 +1013,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "S7j6CZgssJJyXa08oiNalNq_kBA",
+      "etag": "fRdvxNanly8y7duQFUkv_n3PFsw",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLmU3NXF0eF8xTDJj",
       "snippet": {
         "publishedAt": "2026-12-04T17:00:09Z",
@@ -774,7 +1054,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 13,
+        "position": 18,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "e75qtx_1L2c"
@@ -789,7 +1069,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "mblxtrAebdpe3PhCtuPJsGMTf3w",
+      "etag": "WqUaqIXXuy2iW5TfAg-vPIcbGcw",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLnV3bTZQdDRaS29F",
       "snippet": {
         "publishedAt": "2026-12-03T17:50:33Z",
@@ -830,7 +1110,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 14,
+        "position": 19,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "uwm6Pt4ZKoE"
@@ -845,7 +1125,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "9UU-n3J_HriqZQ1raiuQraXHgqE",
+      "etag": "m-T4y18Cajbu-93kBuuRPZeeLwE",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLlNPaXdoaDBNRkpF",
       "snippet": {
         "publishedAt": "2026-12-03T17:00:13Z",
@@ -886,7 +1166,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 15,
+        "position": 20,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "SOiwhh0MFJE"
@@ -901,7 +1181,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "jDtqtKNv-cPn7YjfSCBX2A3brcg",
+      "etag": "eJsYe1vSMkM1iJbwXK5TRKGK0DA",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLkU2MDU3OHhUZkVN",
       "snippet": {
         "publishedAt": "2026-12-02T18:02:36Z",
@@ -942,7 +1222,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 16,
+        "position": 21,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "E60578xTfEM"
@@ -957,7 +1237,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Xe1aurmEdRCfSisX7yKXGwgD8pg",
+      "etag": "NX6jcDo6LPbhsLV9i48Q8b3oYso",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLjNib0dFX3J1UzFj",
       "snippet": {
         "publishedAt": "2026-12-02T17:00:20Z",
@@ -998,7 +1278,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 17,
+        "position": 22,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "3boGE_ruS1c"
@@ -1013,7 +1293,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "5bphZRggvwTPBiAXLlDinjNkYUI",
+      "etag": "GdHvyrzPRUnmZ4Kt64i154pk1LM",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLmpJZTdJOFBYdVhr",
       "snippet": {
         "publishedAt": "2026-12-01T17:00:04Z",
@@ -1054,7 +1334,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 18,
+        "position": 23,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "jIe7I8PXuXk"
@@ -1069,7 +1349,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "ouDIN-yBvKL2y2Ag15ac6SDFTQk",
+      "etag": "QothlohRWrg0cA1QWkkHZx-bhIs",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLmN0SUtZYmVTT0tn",
       "snippet": {
         "publishedAt": "2026-11-23T22:19:15Z",
@@ -1110,7 +1390,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 19,
+        "position": 24,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "ctIKYbeSOKg"
@@ -1125,7 +1405,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "WheARKc8zP0THN-NXGoB0cKu5vI",
+      "etag": "4YUFFY0jF86ZewSXVqeqc9RtX-s",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLkNfcHVzR3o4TlRF",
       "snippet": {
         "publishedAt": "2026-11-23T17:00:02Z",
@@ -1166,7 +1446,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 20,
+        "position": 25,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "C_pusGz8NTE"
@@ -1181,7 +1461,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "08ImHlyudjffnnPSam019DdMavg",
+      "etag": "fCAvIhqkkc9dab7UQ349ivdf55Y",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLmFCa0I2NHBfVmJB",
       "snippet": {
         "publishedAt": "2026-11-20T17:00:03Z",
@@ -1222,7 +1502,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 21,
+        "position": 26,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "aBkB64p_VbA"
@@ -1237,7 +1517,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "G8LQ0LM2o6xALo0YKB3uVP9FFfc",
+      "etag": "vAI7qIu5-Txn6lkMw9AvlJ4BlKk",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLlB3LU9zcS1KVDlz",
       "snippet": {
         "publishedAt": "2026-11-19T20:49:01Z",
@@ -1278,7 +1558,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 22,
+        "position": 27,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "Pw-Osq-JT9s"
@@ -1293,7 +1573,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "CL4phPV5BF67-Q37bIXnhME-5cg",
+      "etag": "Ab_gSTcMuUtx5FUXFiEWolMqym4",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLmZNNDkzVXhaWTRN",
       "snippet": {
         "publishedAt": "2026-11-19T17:00:03Z",
@@ -1334,7 +1614,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 23,
+        "position": 28,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "fM493UxZY4M"
@@ -1349,7 +1629,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "F4N4j5d48jSl6vhFem2Yg3MnCK0",
+      "etag": "BGtTyCRgLMNExpu2fbgdFGqrG3U",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLmJfeUlndTA3X1pn",
       "snippet": {
         "publishedAt": "2026-11-17T18:00:02Z",
@@ -1390,7 +1670,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 24,
+        "position": 29,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "b_yIgu07_Zg"
@@ -1405,7 +1685,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Lk-CCghY3Hfo7SbKxAXuwZwJcSg",
+      "etag": "J3ENFgytEnJwzEF_ArIMkEkV6Vw",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLmJRUllFU3dZQjFF",
       "snippet": {
         "publishedAt": "2026-11-15T17:00:09Z",
@@ -1446,7 +1726,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 25,
+        "position": 30,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "bQRYESwYB1E"
@@ -1461,7 +1741,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "rKgLEGiDjNmefzMMXfI29l_qLXY",
+      "etag": "OMJKCnlRkLGFMcl0o53Ft-bRwww",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLjViV1FWV09SSnJr",
       "snippet": {
         "publishedAt": "2026-11-13T17:00:06Z",
@@ -1502,7 +1782,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 26,
+        "position": 31,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "5bWQVWORJrk"
@@ -1517,7 +1797,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "HoFgAz7w-vgj3d8x1szPv38KJbM",
+      "etag": "w0yKcGIDGDIAZGAuuiSanfgi7Tc",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLmJuZGZCbGpfTjV3",
       "snippet": {
         "publishedAt": "2026-11-12T17:00:21Z",
@@ -1558,7 +1838,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 27,
+        "position": 32,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "bndfBlj_N5w"
@@ -1573,7 +1853,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "qbpHGuqSGKJfezv6vCW0U7yZbxk",
+      "etag": "YxkSYCFMqlBpG9mGIF0kIefjOkQ",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLmNCU0pNOW5ZWjBB",
       "snippet": {
         "publishedAt": "2026-11-12T17:00:13Z",
@@ -1609,7 +1889,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 28,
+        "position": 33,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "cBSJM9nYZ0A"
@@ -1624,7 +1904,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "kAKaJJhhJJTB2FtlgD1jFjZiHdc",
+      "etag": "y9k79Hx8bUwrnTNgnEE0Zc4K42I",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLm9Zd0VzTkpVbkVB",
       "snippet": {
         "publishedAt": "2026-11-11T18:00:04Z",
@@ -1660,7 +1940,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 29,
+        "position": 34,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "oYwEsNJUnEA"
@@ -1675,7 +1955,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "oPcpBm1pZV_0HYfXWo7uBPuzgwA",
+      "etag": "BD4bI1qQcsL0Pp2j7MJgMzb7ahE",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLndaQ0ZwcWgyTF9B",
       "snippet": {
         "publishedAt": "2026-11-11T17:00:08Z",
@@ -1716,7 +1996,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 30,
+        "position": 35,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "wZCFpqh2L_A"
@@ -1731,7 +2011,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "WrDbituJn-gGQpWCuaWV1hRRpAY",
+      "etag": "TbL8s5e4k0pd9N5kBZajaYl_z-c",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLmVzUzI4cEsyb2x3",
       "snippet": {
         "publishedAt": "2026-11-06T17:00:15Z",
@@ -1767,7 +2047,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 31,
+        "position": 36,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "esS28pK2olw"
@@ -1782,7 +2062,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "tKovO1sresLggTDIxDOhEQL_7qA",
+      "etag": "SSOa4ox2_ZPiyzfFsUQ08bIBths",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLkZFeHNyWXpibDcw",
       "snippet": {
         "publishedAt": "2026-11-05T17:00:15Z",
@@ -1818,7 +2098,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 32,
+        "position": 37,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "FExsrYzbl70"
@@ -1833,7 +2113,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "3u5RDWYnk0vlL0HvVWEQVoF4E-M",
+      "etag": "gjwKpTlx_be9BzZ_D53afQoiCK0",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLm12SU51VHNPbEFj",
       "snippet": {
         "publishedAt": "2026-11-05T17:00:14Z",
@@ -1874,7 +2154,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 33,
+        "position": 38,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "mvINuTsOlAc"
@@ -1889,7 +2169,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "gG3TivmC4a4pwPf4ZMczDHPC--s",
+      "etag": "D34dtwh9KzlluS3nT4xfIIb2Zj0",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLnhTM2x1TWtOYmhR",
       "snippet": {
         "publishedAt": "2026-11-04T19:00:04Z",
@@ -1930,7 +2210,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 34,
+        "position": 39,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "xS3luMkNbhQ"
@@ -1945,7 +2225,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "t4a34EYhSwJYWcxNiTjXDDJCklc",
+      "etag": "k7vKmFvF4kTx41OEgCgTOWmFFjY",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLjg4UkRBZjMwazlF",
       "snippet": {
         "publishedAt": "2026-11-03T20:50:01Z",
@@ -1981,7 +2261,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 35,
+        "position": 40,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "88RDAf30k9E"
@@ -1996,7 +2276,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "_Vj-zMeEa-cEPB-9ilPqLE6xWR8",
+      "etag": "BgfUsIK31DR3g8VpP9VSKqctkxw",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLmVJR0F3X0pzdFl3",
       "snippet": {
         "publishedAt": "2026-10-30T17:56:07Z",
@@ -2037,7 +2317,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 36,
+        "position": 41,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "eIGAw_JstYw"
@@ -2052,7 +2332,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "z6e5P6dbCENCew43vMQwXB49rtE",
+      "etag": "6JVd4J-_35tNW0Qe7-2n_wwIFqE",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLkk1dWw0QkJabHZB",
       "snippet": {
         "publishedAt": "2026-10-29T16:00:07Z",
@@ -2093,7 +2373,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 37,
+        "position": 42,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "I5ul4BBZlvA"
@@ -2108,7 +2388,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "v0vH53AWT_qz7oWXMf9bfoxicuU",
+      "etag": "4FfydXXGdOfOSudT5gCgeDepfSc",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLkhJRkoyaHJBNkEw",
       "snippet": {
         "publishedAt": "2026-10-26T17:32:50Z",
@@ -2149,7 +2429,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 38,
+        "position": 43,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "HIFJ2hrA6A0"
@@ -2164,7 +2444,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "p5782IaZQihcxqsNS4gH84VZJhg",
+      "etag": "Ci-7cSZPkd7J2xR4IW0ZBXKVWc0",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLkdrS19GcE9ILXg4",
       "snippet": {
         "publishedAt": "2026-10-26T17:32:10Z",
@@ -2205,7 +2485,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 39,
+        "position": 44,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "GkK_FpOH-x8"
@@ -2220,7 +2500,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "tMAXPVu4vXfLyT7CHBkznwRyMVQ",
+      "etag": "0p1yzRGxzNeeGEgOpST2oEJKPYo",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLng5RjJmekNOZnNB",
       "snippet": {
         "publishedAt": "2026-10-26T17:30:24Z",
@@ -2261,7 +2541,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 40,
+        "position": 45,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "x9F2fzCNfsA"
@@ -2276,7 +2556,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "O6ydIGKrHbDfrAnGrZIuDhSB36o",
+      "etag": "Msff54w8GkExv9paMPJ21bCpaOs",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLjZTZGF1NzJFWWFz",
       "snippet": {
         "publishedAt": "2026-10-26T17:24:09Z",
@@ -2317,7 +2597,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 41,
+        "position": 46,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "6Sdau72EYas"
@@ -2332,7 +2612,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "hiSFjrCPR68KiDpAvoP-7uaHRDQ",
+      "etag": "FCxfI2QpKq3GFl60mIkKSe5b97A",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLnpzN1ZCcDBrMmUw",
       "snippet": {
         "publishedAt": "2026-10-26T17:23:02Z",
@@ -2373,7 +2653,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 42,
+        "position": 47,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "zs7VBp0k2e0"
@@ -2388,7 +2668,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "skZYYXRPqGkxL1vkiJ3PqlJiUWg",
+      "etag": "PmyzP-Ee2DNSLDlH-nwNixDMgd0",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLlBsT3dkcnU5Unc4",
       "snippet": {
         "publishedAt": "2026-10-26T16:00:04Z",
@@ -2429,7 +2709,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 43,
+        "position": 48,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "PlOwdru9Rw8"
@@ -2444,7 +2724,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "U6qspvmyjQ7C-OsJv9EOEAkKNpo",
+      "etag": "KVuDjRXzJdREAd7OztnIo5VoWrY",
       "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLkFKeTBYYVRCbzlR",
       "snippet": {
         "publishedAt": "2026-10-20T21:57:25Z",
@@ -2485,7 +2765,7 @@
         },
         "channelTitle": "Vanity Fair",
         "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 44,
+        "position": 49,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "AJy0XaTBo9Q"
@@ -2497,290 +2777,10 @@
         "videoId": "AJy0XaTBo9Q",
         "videoPublishedAt": "2026-10-20T21:57:25Z"
       }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "XXzU5qxxvYFBoyVPPXFQW-I3ogc",
-      "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLnVpVWYwcHZ0Mmtr",
-      "snippet": {
-        "publishedAt": "2026-10-16T17:58:04Z",
-        "channelId": "UCIsbLox_y9dCIMLd8tdC6qg",
-        "title": "Nara Smith shows you how she designs a tablescape for a dinner party.",
-        "description": "Nara Smith shows you how she puts on a dinner party \n\nStill haven’t subscribed to Vanity Fair on YouTube? ►► http://bit.ly/2z6Ya9M\r\n\r\nWant to stay in the know? Subscribe to Vanity Fair Magazine and be exquisitely informed ►► http://vntyfr.com/2RuQGW2\r\n\r\nABOUT VANITY FAIR\r\nArts and entertainment, business and media, politics, and world affairs—Vanity Fair’s features and exclusive videos capture the people, places, and ideas that define modern culture.",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/uiUf0pvt2kk/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/uiUf0pvt2kk/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/uiUf0pvt2kk/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/uiUf0pvt2kk/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/uiUf0pvt2kk/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "fhd": {
-            "url": "https://i.ytimg.com/vi/uiUf0pvt2kk/fhddefault.jpg",
-            "width": 1920,
-            "height": 1080
-          }
-        },
-        "channelTitle": "Vanity Fair",
-        "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 45,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "uiUf0pvt2kk"
-        },
-        "videoOwnerChannelTitle": "Vanity Fair",
-        "videoOwnerChannelId": "UCIsbLox_y9dCIMLd8tdC6qg"
-      },
-      "contentDetails": {
-        "videoId": "uiUf0pvt2kk",
-        "videoPublishedAt": "2026-10-16T17:58:04Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "fw4eWzlE1mf8GYNVG-zYSL7bnig",
-      "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLmR6ZEplR2RQWGFz",
-      "snippet": {
-        "publishedAt": "2026-10-15T16:00:03Z",
-        "channelId": "UCIsbLox_y9dCIMLd8tdC6qg",
-        "title": "Nara Smith's Guide to the Perfect Dinner Party | Vanity Fair",
-        "description": "Nara Smith is inviting you to dinner! Nara takes us insider her approach to hosting, from setting the table to creating the perfect atmosphere for her guests. Follow along as she shares her process for bringing a dinner party to life, with all the thoughtful details that make an evening around the table special.  \n\nNara Smith’s debut cookbook “Homemade” will release on October 13, 2026. \n\nStill haven’t subscribed to Vanity Fair on YouTube? ►► http://bit.ly/2z6Ya9M\r\n\r\nWant to stay in the know? Subscribe to Vanity Fair Magazine and be exquisitely informed ►► http://vntyfr.com/2RuQGW2\r\n\r\nABOUT VANITY FAIR\r\nArts and entertainment, business and media, politics, and world affairs—Vanity Fair’s features and exclusive videos capture the people, places, and ideas that define modern culture.",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/dzdJeGdPXas/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/dzdJeGdPXas/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/dzdJeGdPXas/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/dzdJeGdPXas/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/dzdJeGdPXas/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "fhd": {
-            "url": "https://i.ytimg.com/vi/dzdJeGdPXas/fhddefault.jpg",
-            "width": 1920,
-            "height": 1080
-          }
-        },
-        "channelTitle": "Vanity Fair",
-        "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 46,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "dzdJeGdPXas"
-        },
-        "videoOwnerChannelTitle": "Vanity Fair",
-        "videoOwnerChannelId": "UCIsbLox_y9dCIMLd8tdC6qg"
-      },
-      "contentDetails": {
-        "videoId": "dzdJeGdPXas",
-        "videoPublishedAt": "2026-10-15T16:00:03Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "HPT0DO5Bgg8CTzuQjVGRh6O8pSs",
-      "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLmtpY3VfUHBKbngw",
-      "snippet": {
-        "publishedAt": "2026-10-13T16:37:00Z",
-        "channelId": "UCIsbLox_y9dCIMLd8tdC6qg",
-        "title": "Florence Pugh \"could not believe\" she got a role in Dune.",
-        "description": "Florence Pugh looks back at working on the set of Dune \n\nStill haven’t subscribed to Vanity Fair on YouTube? ►► http://bit.ly/2z6Ya9M\r\n\r\nWant to stay in the know? Subscribe to Vanity Fair Magazine and be exquisitely informed ►► http://vntyfr.com/2RuQGW2\r\n\r\nABOUT VANITY FAIR\r\nArts and entertainment, business and media, politics, and world affairs—Vanity Fair’s features and exclusive videos capture the people, places, and ideas that define modern culture.",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/kicu_PpJnx0/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/kicu_PpJnx0/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/kicu_PpJnx0/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/kicu_PpJnx0/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/kicu_PpJnx0/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "fhd": {
-            "url": "https://i.ytimg.com/vi/kicu_PpJnx0/fhddefault.jpg",
-            "width": 1920,
-            "height": 1080
-          }
-        },
-        "channelTitle": "Vanity Fair",
-        "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 47,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "kicu_PpJnx0"
-        },
-        "videoOwnerChannelTitle": "Vanity Fair",
-        "videoOwnerChannelId": "UCIsbLox_y9dCIMLd8tdC6qg"
-      },
-      "contentDetails": {
-        "videoId": "kicu_PpJnx0",
-        "videoPublishedAt": "2026-10-13T16:37:00Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "46gejaRMcwKQE17s-NCOu9IAY-U",
-      "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLjQzODN4Rm9IdWNr",
-      "snippet": {
-        "publishedAt": "2026-10-12T18:04:57Z",
-        "channelId": "UCIsbLox_y9dCIMLd8tdC6qg",
-        "title": "\"I remember the night before, I saw it in my head.\"",
-        "description": "The night before filming this emotional scene in 'Midsommar,' Florence Pugh had envisioned it in her head. \n\nStill haven’t subscribed to Vanity Fair on YouTube? ►► http://bit.ly/2z6Ya9M\r\n\r\nWant to stay in the know? Subscribe to Vanity Fair Magazine and be exquisitely informed ►► http://vntyfr.com/2RuQGW2\r\n\r\nABOUT VANITY FAIR\r\nArts and entertainment, business and media, politics, and world affairs—Vanity Fair’s features and exclusive videos capture the people, places, and ideas that define modern culture.",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/4383xFoHuck/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/4383xFoHuck/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/4383xFoHuck/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/4383xFoHuck/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/4383xFoHuck/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "fhd": {
-            "url": "https://i.ytimg.com/vi/4383xFoHuck/fhddefault.jpg",
-            "width": 1920,
-            "height": 1080
-          }
-        },
-        "channelTitle": "Vanity Fair",
-        "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 48,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "4383xFoHuck"
-        },
-        "videoOwnerChannelTitle": "Vanity Fair",
-        "videoOwnerChannelId": "UCIsbLox_y9dCIMLd8tdC6qg"
-      },
-      "contentDetails": {
-        "videoId": "4383xFoHuck",
-        "videoPublishedAt": "2026-10-12T18:04:57Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "htWmMmh-j3EDqsc_sYNW7G7NCWI",
-      "id": "VVVJc2JMb3hfeTlkQ0lNTGQ4dGRDNnFnLjV5dmRtMU1VUlM4",
-      "snippet": {
-        "publishedAt": "2026-10-08T17:49:34Z",
-        "channelId": "UCIsbLox_y9dCIMLd8tdC6qg",
-        "title": "Here's hoping the 2026 Hollywood Cover boys watch 'Primetime' together soon.",
-        "description": "Here's hoping the 2026 Hollywood Cover boys watch 'Primetime' together soon.\n\nStill haven’t subscribed to Vanity Fair on YouTube? ►► http://bit.ly/2z6Ya9M\r\n\r\nWant to stay in the know? Subscribe to Vanity Fair Magazine and be exquisitely informed ►► http://vntyfr.com/2RuQGW2\r\n\r\nABOUT VANITY FAIR\r\nArts and entertainment, business and media, politics, and world affairs—Vanity Fair’s features and exclusive videos capture the people, places, and ideas that define modern culture.",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/5yvdm1MURS8/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/5yvdm1MURS8/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/5yvdm1MURS8/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/5yvdm1MURS8/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/5yvdm1MURS8/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "fhd": {
-            "url": "https://i.ytimg.com/vi/5yvdm1MURS8/fhddefault.jpg",
-            "width": 1920,
-            "height": 1080
-          }
-        },
-        "channelTitle": "Vanity Fair",
-        "playlistId": "UUIsbLox_y9dCIMLd8tdC6qg",
-        "position": 49,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "5yvdm1MURS8"
-        },
-        "videoOwnerChannelTitle": "Vanity Fair",
-        "videoOwnerChannelId": "UCIsbLox_y9dCIMLd8tdC6qg"
-      },
-      "contentDetails": {
-        "videoId": "5yvdm1MURS8",
-        "videoPublishedAt": "2026-10-08T17:49:34Z"
-      }
     }
   ],
   "pageInfo": {
-    "totalResults": 3685,
+    "totalResults": 3690,
     "resultsPerPage": 50
   }
 }

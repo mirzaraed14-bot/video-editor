@@ -1,11 +1,281 @@
 {
   "kind": "youtube#playlistItemListResponse",
-  "etag": "TN8M8094ee13Cwjg1pVfFe6gEO8",
-  "nextPageToken": "EAAaHlBUOkNESWlFREk0UkVSRVJEVXlPRU5HT1RFMVFqUQ",
+  "etag": "dW4nBdaNIA5ZseX7BTMQYDPxm8s",
+  "nextPageToken": "EAAaHlBUOkNESWlFRGc1TURreVF6UTBSamxFTWpnMk1FSQ",
   "items": [
     {
       "kind": "youtube#playlistItem",
-      "etag": "aSuDUYKH0SAKjoFiU4OzJ6Wbukw",
+      "etag": "EH1oIlfvRw2Z2ZSdFFSJjCcwdVo",
+      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnQ2cjc4Y2k4UDFn",
+      "snippet": {
+        "publishedAt": "2026-12-19T02:00:10Z",
+        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
+        "title": "A K-Pop Group Styled Me For A Week Feat. NCT 127",
+        "description": "Time to get BLINGY!!! 5 baddies, 1 closet. NCT 127 stopped by Lindsay’s closet and dressed her for an entire week. Whose look was your fave? From work attire to a Coachella fit, would you trust them as your stylists? #NCT127 #BLINGY\n\n00:00 Intro\n01:00 Welcome NCT 127 to the Closet!\n04:19 Monday: TAEYONG Styles Me!\n08:55 Tuesday: HAECHAN Styles Me!\n12:54 Wednesday: YUTA Styles Me!\n17:17 Thursday: JAEHYUN Styles Me!\n21:08 Slay or Nay\n21:17 Friday: JOHNNY Styles Me\n\nWatch more K-Pop groups style Lindsay: youtube.com/show/VLPLlyKGB2y5v3alCrq7A4fqDWDJHbVY7iEd?sbp=QAE%3D \n\nCREDITS\nExecutive Video Producer: Lindsay Webster\nLead Producer: Hannah So\nSenior Video Producer: Joyce Louis-Jean\nTalent Relations & Bookings Manager: Mariam Balogun\nEditor: Hannah So and Lindsay Webster\nManaging Producer: Daraius Jaikaria\nLine Producer: Darren Portilla\nProduction Coordinator Jenell Manzi\nDirector of Photography: Steven Gatti\nSound Operator: Micheal Crumley\nCam Operator: Alex Hinsky\nCam Operator: Karim Dakkon\nArt Director: Alyssa Harrell\nArt PA: Dan Lopez\nArt PA: Desiray Melendez\nPost Production Supervisor: Jill Chipley\nAssistant Editor: Ryan Reyes\nPost Production Coordinator: Chanin Russo",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/t6r78ci8P1g/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/t6r78ci8P1g/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/t6r78ci8P1g/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/t6r78ci8P1g/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/t6r78ci8P1g/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/t6r78ci8P1g/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "BuzzFeed Celeb",
+        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
+        "position": 0,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "t6r78ci8P1g"
+        },
+        "videoOwnerChannelTitle": "BuzzFeed Celeb",
+        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
+      },
+      "contentDetails": {
+        "videoId": "t6r78ci8P1g",
+        "videoPublishedAt": "2026-12-19T02:00:10Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "MQFR2WaE0Rv7vwlXoFiD8mdlgPs",
+      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Li0tMG9xWHVwdWpN",
+      "snippet": {
+        "publishedAt": "2026-12-19T01:00:11Z",
+        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
+        "title": "Time to get BLINGY!!! 5 baddies, 1 closet. NCT 127 styled Lindsay for a week! Watch it at 6pm PT",
+        "description": "Whose look was your fave? From work attire to a Coachella fit, would you trust them as your stylists? #NCT127 #BLINGY",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/--0oqXupujM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/--0oqXupujM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/--0oqXupujM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/--0oqXupujM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/--0oqXupujM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/--0oqXupujM/sardefault.jpg",
+            "width": 1778,
+            "height": 3160
+          }
+        },
+        "channelTitle": "BuzzFeed Celeb",
+        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
+        "position": 1,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "--0oqXupujM"
+        },
+        "videoOwnerChannelTitle": "BuzzFeed Celeb",
+        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
+      },
+      "contentDetails": {
+        "videoId": "--0oqXupujM",
+        "videoPublishedAt": "2026-12-19T01:00:11Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "3K9d1eG8RL6jWl0SmwO-nQJNvtg",
+      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LjNsblRwUWVfeER3",
+      "snippet": {
+        "publishedAt": "2026-12-17T19:30:03Z",
+        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
+        "title": "I'll never get tired of it 🙂\u200d↕️ Stream A Mariah Carey Christmas Live on BuzzFeed & BuzzFeed TV!",
+        "description": "Watch it here: https://www.buzzfeed.com/mariah-carey-christmas",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/3lnTpQe_xDw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/3lnTpQe_xDw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/3lnTpQe_xDw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/3lnTpQe_xDw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/3lnTpQe_xDw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "BuzzFeed Celeb",
+        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
+        "position": 2,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "3lnTpQe_xDw"
+        },
+        "videoOwnerChannelTitle": "BuzzFeed Celeb",
+        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
+      },
+      "contentDetails": {
+        "videoId": "3lnTpQe_xDw",
+        "videoPublishedAt": "2026-12-17T19:30:03Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "4OlF89B04lObHSGm19dIrOITlxk",
+      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LlBGc1o5TXprX3FJ",
+      "snippet": {
+        "publishedAt": "2026-12-17T19:28:23Z",
+        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
+        "title": "Epik High: The Puppy Interview | Impressions",
+        "description": "what if what i think i sound like, isn’t what i sound like?? \n\nWatch Epik High play with the CUTEST puppies now live on BuzzFeed Celeb on YouTube! #EpikHigh #HighSkool",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/PFsZ9Mzk_qI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/PFsZ9Mzk_qI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/PFsZ9Mzk_qI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/PFsZ9Mzk_qI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/PFsZ9Mzk_qI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "uhd": {
+            "url": "https://i.ytimg.com/vi/PFsZ9Mzk_qI/uhddefault.jpg",
+            "width": 3840,
+            "height": 2160
+          }
+        },
+        "channelTitle": "BuzzFeed Celeb",
+        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
+        "position": 3,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "PFsZ9Mzk_qI"
+        },
+        "videoOwnerChannelTitle": "BuzzFeed Celeb",
+        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
+      },
+      "contentDetails": {
+        "videoId": "PFsZ9Mzk_qI",
+        "videoPublishedAt": "2026-12-17T19:28:23Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "vwMtfIf1Tt7setY2Hl8RPsA-Nzo",
+      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LjhZaGwtWlhPQXNr",
+      "snippet": {
+        "publishedAt": "2026-12-17T18:00:22Z",
+        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
+        "title": "CHRISTMAS CAME EARLY 🐶🎄 and with A Mariah Carey Christmas: Live in Concert too!!",
+        "description": "Oh what's that? ANOTHER Mariah Carey Christmas present?? Let us present... A Mariah Carey Christmas: Live in Concert!! You can stream it now on BuzzFeed.com and BuzzFeed TV through January 6th! \n\nWatch it here: https://www.buzzfeed.com/mariah-carey-christmas\n\n#MariahCarey #PuppyInterview",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/8Yhl-ZXOAsk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/8Yhl-ZXOAsk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/8Yhl-ZXOAsk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/8Yhl-ZXOAsk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/8Yhl-ZXOAsk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "BuzzFeed Celeb",
+        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
+        "position": 4,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "8Yhl-ZXOAsk"
+        },
+        "videoOwnerChannelTitle": "BuzzFeed Celeb",
+        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
+      },
+      "contentDetails": {
+        "videoId": "8Yhl-ZXOAsk",
+        "videoPublishedAt": "2026-12-17T18:00:22Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "UayxvAOroXexV9n4W6f-tvrZdWU",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnNNNDNkNUs0R1Yw",
       "snippet": {
         "publishedAt": "2026-12-17T01:00:27Z",
@@ -46,7 +316,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 0,
+        "position": 5,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "sM43d5K4GV0"
@@ -61,7 +331,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "F6M9V9CzaLKBKwH_263KMtKsHtY",
+      "etag": "q_XVEB3zkz0oFhlnGlRBP2LIQjY",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LlVGSTdmR3NtTWRF",
       "snippet": {
         "publishedAt": "2026-12-16T23:30:10Z",
@@ -102,7 +372,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 1,
+        "position": 6,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "UFI7fGsmMdE"
@@ -117,7 +387,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "1vQ2fz_Va0becsRkAFOARuU0Qlg",
+      "etag": "1nLloART8aMDqBcDh5LAHQFuguA",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnZ5cmRxYS1Ra0lr",
       "snippet": {
         "publishedAt": "2026-12-16T23:07:37Z",
@@ -158,7 +428,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 2,
+        "position": 7,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "vyrdqa-QkIk"
@@ -173,7 +443,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "qpd35-NmG8GcWvbGzGS5eYQw7e4",
+      "etag": "5_ySK6dFJ3ghtBuSD0m-mPwWvqk",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LlBDVW1CWFd4YVdn",
       "snippet": {
         "publishedAt": "2026-12-16T20:00:21Z",
@@ -214,7 +484,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 3,
+        "position": 8,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "PCUmBXWxaWg"
@@ -229,7 +499,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "mHAVIOy3KySKpekxTN3VDsvnfD4",
+      "etag": "gfN1oe2p0dU_BkJzR7g-0EyMAc4",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LkJzcV9pSXo3c2JV",
       "snippet": {
         "publishedAt": "2026-12-16T18:30:31Z",
@@ -270,7 +540,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 4,
+        "position": 9,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "Bsq_iIz7sbU"
@@ -285,7 +555,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "7gTie8oZjDRfSPScenbgXJXRViI",
+      "etag": "R5Qv8rWkbrH_C6M4Oo1XI_EQNP0",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LkJTT09CQmJVeTRN",
       "snippet": {
         "publishedAt": "2026-12-15T23:30:41Z",
@@ -326,7 +596,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 5,
+        "position": 10,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "BSOOBBbUy4M"
@@ -341,7 +611,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "0R5beWtDmQhdDzW6mqTAUb9nm-E",
+      "etag": "eDu7orhWZHkyHHHl_dQsAtl2YVU",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LmRKQVVpb2xBa2hj",
       "snippet": {
         "publishedAt": "2026-12-15T21:30:39Z",
@@ -382,7 +652,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 6,
+        "position": 11,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "dJAUiolAkhc"
@@ -397,7 +667,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "heNcYtLP3ZM5ZaBIGEMjo7LlC7s",
+      "etag": "U6NAGCcm2EF5WlVuNExNyev2O3c",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LldKQXp6ZWZzSnV3",
       "snippet": {
         "publishedAt": "2026-12-15T18:03:55Z",
@@ -438,7 +708,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 7,
+        "position": 12,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "WJAzzefsJuw"
@@ -453,7 +723,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "3jL1Prr4OFvxWp6oIanpBiiLdWU",
+      "etag": "McAse7KOBsN9xxD6ekTpDJea-5E",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Lm54YWcxV29DYVZ3",
       "snippet": {
         "publishedAt": "2026-12-15T18:00:06Z",
@@ -494,7 +764,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 8,
+        "position": 13,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "nxag1WoCaVw"
@@ -509,7 +779,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "PM5wr7ZzB2dc8polaRxBYHT-2vQ",
+      "etag": "xD472fSdBVzMO6t6gwybkEbDv9k",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Ll9UQnphdHpDVWw4",
       "snippet": {
         "publishedAt": "2026-12-12T19:00:23Z",
@@ -545,7 +815,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 9,
+        "position": 14,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "_TBzatzCUl8"
@@ -560,7 +830,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "SLm7C_cUTf1I3NM_4ES3_u7XLik",
+      "etag": "4i-gUUknD_M6lPoznhsjIC0vEd8",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LmNPTm1sTGllWjVN",
       "snippet": {
         "publishedAt": "2026-12-11T22:30:34Z",
@@ -601,7 +871,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 10,
+        "position": 15,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "cONmlLieZ5M"
@@ -616,7 +886,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "bk84b9rzuiDBmtD_WjNBlzhKjy8",
+      "etag": "7yev9t_kKsVpT6XcDsYdC_agVSs",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Lm9nZ2ZVOG05Umg4",
       "snippet": {
         "publishedAt": "2026-12-11T19:00:12Z",
@@ -657,7 +927,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 11,
+        "position": 16,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "oggfU8m9Rh8"
@@ -672,7 +942,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "q9dolNGOhkMNGZ7MD5LR4xxyLFc",
+      "etag": "eOMP1-3g7Cf2YB3I6H5uTEZ1tNE",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Lk5TdXROVE5DRnVB",
       "snippet": {
         "publishedAt": "2026-12-10T20:00:24Z",
@@ -713,7 +983,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 12,
+        "position": 17,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "NSutNTNCFuA"
@@ -728,7 +998,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "-tYDbEA8HHY-2kfX9pbfivQnms4",
+      "etag": "29EV_Ts51bmGFfmDXF1DbO6Jr_U",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnpucXRyNVFSRk1J",
       "snippet": {
         "publishedAt": "2026-12-10T02:01:04Z",
@@ -769,7 +1039,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 13,
+        "position": 18,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "znqtr5QRFMI"
@@ -784,7 +1054,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "ez1c5DNMAxg4UEUh998O8SFpOLg",
+      "etag": "SZkBZx1GHSaPECrEBZcq9RnJXDc",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LjdFQVp1bnc5YTFz",
       "snippet": {
         "publishedAt": "2026-12-10T01:15:09Z",
@@ -825,7 +1095,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 14,
+        "position": 19,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "7EAZunw9a1s"
@@ -840,7 +1110,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "7OLWVA1Gxyp9lrxJf0FKblMuQIA",
+      "etag": "7sexnrDYFFJALZYMsY8jEXhsot8",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LmZhaWxMQVRrVnNB",
       "snippet": {
         "publishedAt": "2026-12-10T00:22:23Z",
@@ -881,7 +1151,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 15,
+        "position": 20,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "failLATkVsA"
@@ -896,7 +1166,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "la6-yPePimO6jBhIo_YD5JmxTGU",
+      "etag": "d3gYfk07gVbohZDpADw-8msYtKY",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LjJZTzZXZFJvNzY4",
       "snippet": {
         "publishedAt": "2026-12-05T19:00:44Z",
@@ -937,7 +1207,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 16,
+        "position": 21,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "2YO6WdRo768"
@@ -952,7 +1222,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "OPVHeJ1N6i-yc-UBHWtqFkYZyJI",
+      "etag": "4Gn5aFPKGEH8ESmyfHNH3uc-L24",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Lk14dWprRnlVSzg0",
       "snippet": {
         "publishedAt": "2026-12-05T00:00:29Z",
@@ -993,7 +1263,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 17,
+        "position": 22,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "MxujkFyUK84"
@@ -1008,7 +1278,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "fWDA0VhydZxBnsHvDxDGVhl9qbg",
+      "etag": "AJEcXnjqvb7ozAOfNluOxsGH1is",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LktRSGRZN3ROS29B",
       "snippet": {
         "publishedAt": "2026-12-04T22:20:31Z",
@@ -1049,7 +1319,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 18,
+        "position": 23,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "KQHdY7tNKoA"
@@ -1064,7 +1334,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "UObmnSGhX6HH6d7k3rrI7QNcQiw",
+      "etag": "aN3jrhfunqsZZDnEue6d0Pj2fuo",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LmU4QVI3cDVkbTZV",
       "snippet": {
         "publishedAt": "2026-12-04T21:05:59Z",
@@ -1105,7 +1375,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 19,
+        "position": 24,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "e8AR7p5dm6U"
@@ -1120,7 +1390,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "jwdXdu3KEF5yh5nLfxXCg3SOrVg",
+      "etag": "C2NZhPw3tcFXNWg3jGhth-XLdCE",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LkRWRnFKblRFaGZJ",
       "snippet": {
         "publishedAt": "2026-12-04T21:00:37Z",
@@ -1161,7 +1431,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 20,
+        "position": 25,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "DVFqJnTEhfI"
@@ -1176,7 +1446,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "yiS-NRTo8AsNKxaB-hAiqtITPik",
+      "etag": "MC0aj1bbHQcUyswo9m5wXJZrkpY",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LndNakxHMFM0dVhv",
       "snippet": {
         "publishedAt": "2026-12-02T00:45:29Z",
@@ -1217,7 +1487,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 21,
+        "position": 26,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "wMjLG0S4uXo"
@@ -1232,7 +1502,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "F3Gjoik5r8HcFxmBnqf9eFxK_6g",
+      "etag": "4t_uQGKPIRaKSnBjWaY97X10CoI",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LkJaRDJWNTIzdjJZ",
       "snippet": {
         "publishedAt": "2026-12-01T22:00:31Z",
@@ -1273,7 +1543,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 22,
+        "position": 27,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "BZD2V523v2Y"
@@ -1288,7 +1558,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "UVBtePVuwwHjWZGM-RouwPlFXHI",
+      "etag": "Y_fe8_BlCAyKLw0vh5dyBD41BPk",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LlA4VWR4TGNGeUNj",
       "snippet": {
         "publishedAt": "2026-12-01T20:01:32Z",
@@ -1329,7 +1599,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 23,
+        "position": 28,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "P8UdxLcFyCc"
@@ -1344,7 +1614,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "krCnAe7iX6-8YtY3dqcEwrK7Wbk",
+      "etag": "SochEZVqRdm5sXWSeHUNVyB_sFc",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LllhZmFseTluUXJr",
       "snippet": {
         "publishedAt": "2026-12-01T20:00:02Z",
@@ -1385,7 +1655,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 24,
+        "position": 29,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "Yafaly9nQrk"
@@ -1400,7 +1670,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "aOzg-E_lfCekUbOPmXsPdn5TiGg",
+      "etag": "ky5F8Uw5FagePBEqph8AgjzjuXU",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LjAtTVc3clg1RlFv",
       "snippet": {
         "publishedAt": "2026-11-26T20:00:38Z",
@@ -1441,7 +1711,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 25,
+        "position": 30,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "0-MW7rX5FQo"
@@ -1456,7 +1726,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "ROghIftQpqGVyBvL6MDaLXWRRKw",
+      "etag": "_uQz0wY9jw6tSqE5Yag6hjb9tzs",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Lk5VOFRBTk5ub1Ew",
       "snippet": {
         "publishedAt": "2026-11-26T03:55:18Z",
@@ -1492,7 +1762,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 26,
+        "position": 31,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "NU8TANNnoQ0"
@@ -1507,7 +1777,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "1TxyuHtDrnxz2xDEZKLKf3RZoyc",
+      "etag": "nRFkhiJStNfD0NCJeBSbWWuLehU",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LjJfYWxqQnRtYlJN",
       "snippet": {
         "publishedAt": "2026-11-26T02:10:53Z",
@@ -1543,7 +1813,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 27,
+        "position": 32,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "2_aljBtmbRM"
@@ -1558,7 +1828,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "cJLRMmp0RVgkHymNTfgkD26qpg8",
+      "etag": "xd5C0HgRbjbbjMCyz73JMRGSy6k",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnVjVzJxZUNXaFlz",
       "snippet": {
         "publishedAt": "2026-11-25T23:29:11Z",
@@ -1599,7 +1869,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 28,
+        "position": 33,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "ucW2qeCWhYs"
@@ -1614,7 +1884,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "tdx2j5FbmdnNP2xvtwnN2b_Tbig",
+      "etag": "akBXZzcwSb4iT7hV0wby88GI79w",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnZvT1dKbElmM3Rj",
       "snippet": {
         "publishedAt": "2026-11-25T22:15:24Z",
@@ -1655,7 +1925,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 29,
+        "position": 34,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "voOWJlIf3tc"
@@ -1670,7 +1940,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "TmmLOSx5fpHCXZ-14F87_sURMZo",
+      "etag": "pcrMfqr-myQRZr0s5WsO5iLXttM",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Lk1iX1Q0aHQyZnZj",
       "snippet": {
         "publishedAt": "2026-11-25T19:41:51Z",
@@ -1711,7 +1981,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 30,
+        "position": 35,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "Mb_T4ht2fvc"
@@ -1726,7 +1996,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "2nq0JAk8Hwp0NUdTMmXVOVwiA2E",
+      "etag": "WbnWsddJ-ueH5PVkx7NpUyWCgD8",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Lkw1aTJUNW1hQmVv",
       "snippet": {
         "publishedAt": "2026-11-24T23:45:02Z",
@@ -1767,7 +2037,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 31,
+        "position": 36,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "L5i2T5maBeo"
@@ -1782,7 +2052,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "8fnw979VbJrGKVROEZE8XUsIsT0",
+      "etag": "yT7gma8fvj_a4ABS-H4Pqvldnhg",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnNkeV9TMVY1S1Bv",
       "snippet": {
         "publishedAt": "2026-11-24T23:06:39Z",
@@ -1823,7 +2093,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 32,
+        "position": 37,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "sdy_S1V5KPo"
@@ -1838,7 +2108,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "whEmhsXRGJiJ2z3DfvFZeiltgFU",
+      "etag": "8W2c22b81FjO800W3Q8X-hgX3AE",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnV0RXJsQXl1b1RB",
       "snippet": {
         "publishedAt": "2026-11-24T20:30:08Z",
@@ -1879,7 +2149,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 33,
+        "position": 38,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "utErlAyuoTA"
@@ -1894,7 +2164,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "vuJrtK74tS9TA-goa4f9RKAtil0",
+      "etag": "tOOOES4outYVz12EBnexteIMpCQ",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnhmR0pzYmVlVzQ4",
       "snippet": {
         "publishedAt": "2026-11-24T20:00:29Z",
@@ -1935,7 +2205,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 34,
+        "position": 39,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "xfGJsbeeW48"
@@ -1950,7 +2220,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "_ptOEGdWAWHza0QVPjiyQw5QS6w",
+      "etag": "QPgk-tftl15LanO-dDxskWJvwcE",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Ll9PaGVqczRlVkxv",
       "snippet": {
         "publishedAt": "2026-11-24T18:00:33Z",
@@ -1991,7 +2261,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 35,
+        "position": 40,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "_Ohejs4eVLo"
@@ -2006,7 +2276,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "7pOXjQraXu6PhvnjBggq91ebx3Q",
+      "etag": "bEc4DFluN3tBIjHa2njnBCmOAeg",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnQyQ0JxMFhCbjZ3",
       "snippet": {
         "publishedAt": "2026-11-23T23:11:33Z",
@@ -2047,7 +2317,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 36,
+        "position": 41,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "t2CBq0XBn6w"
@@ -2062,7 +2332,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "ofP_82JaLXV7n2oA4XmEMlxRFXA",
+      "etag": "_ms6qoysRoWE5ZHVL8OcuHvCjNs",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LjJlSUlZbGZ4dEdF",
       "snippet": {
         "publishedAt": "2026-11-21T01:00:07Z",
@@ -2103,7 +2373,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 37,
+        "position": 42,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "2eIIYlfxtGE"
@@ -2118,7 +2388,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "8u1PnJjgBFeiSHUed_tlgvzEq2s",
+      "etag": "GUh8q2ZRmI5_8JNd3MSnPr-gAZ0",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Lm4wVUpRNVRxVUc0",
       "snippet": {
         "publishedAt": "2026-11-21T00:17:08Z",
@@ -2159,7 +2429,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 38,
+        "position": 43,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "n0UJQ5TqUG4"
@@ -2174,7 +2444,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "i-e_y5Plw6np-o_UDqy3YYb6iRs",
+      "etag": "Co74e4pdjbvncLwYHOLa74NyeA4",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LjY2aWdfRGFUM3lF",
       "snippet": {
         "publishedAt": "2026-11-20T18:00:33Z",
@@ -2215,7 +2485,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 39,
+        "position": 44,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "66ig_DaT3yE"
@@ -2230,7 +2500,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "sO0zC29f8ggZNoF7snXAV9ArMdU",
+      "etag": "sgCxggj-sWY8lWjmSO5gQ7cJymw",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnFUamlqNWxvSVRZ",
       "snippet": {
         "publishedAt": "2026-11-20T00:00:17Z",
@@ -2271,7 +2541,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 40,
+        "position": 45,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "qTjij5loITY"
@@ -2286,7 +2556,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "ENC3kMbRG4Mzm4Wyq1WQ7_pgFu0",
+      "etag": "n7qmccI_KrNSRJkhLsBgQts19lI",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LmVZbklRZncxT0Fj",
       "snippet": {
         "publishedAt": "2026-11-19T23:03:26Z",
@@ -2327,7 +2597,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 41,
+        "position": 46,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "eYnIQfw1OAc"
@@ -2342,7 +2612,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "1BpWcCoUnqCo1DEVgrc97VV3Q6g",
+      "etag": "bpAVXWKbPkdqQX9SmB0cO8-UX1g",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LmlSQ2FaRmFoS09z",
       "snippet": {
         "publishedAt": "2026-11-19T23:00:39Z",
@@ -2383,7 +2653,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 42,
+        "position": 47,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "iRCaZFahKOs"
@@ -2398,7 +2668,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "owXSpO6JClMjSb_Q0Kw57R1a22A",
+      "etag": "0jm7xwZR1XvLBVaDLoTTpZtYW6E",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LllYNjNkdnhRa2g0",
       "snippet": {
         "publishedAt": "2026-11-19T20:40:38Z",
@@ -2439,7 +2709,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 43,
+        "position": 48,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "YX63dvxQkh4"
@@ -2454,7 +2724,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "ueIWBdFoMssn-p6iSiRxOeqgEuc",
+      "etag": "pqAEYPS0pGB9A7pMWf9N9YUqOic",
       "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LmxvOFIzeS10RWs4",
       "snippet": {
         "publishedAt": "2026-11-19T00:56:05Z",
@@ -2495,7 +2765,7 @@
         },
         "channelTitle": "BuzzFeed Celeb",
         "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 44,
+        "position": 49,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "lo8R3y-tEk8"
@@ -2507,290 +2777,10 @@
         "videoId": "lo8R3y-tEk8",
         "videoPublishedAt": "2026-11-19T00:56:05Z"
       }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "32n-b7Fy8PN4oSD3TWm26uCZlNc",
-      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LkNMMEJsQ19rek5n",
-      "snippet": {
-        "publishedAt": "2026-11-18T23:00:08Z",
-        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
-        "title": "BOYNEXTDOOR: The Puppy Interview",
-        "description": "Calling all ONEDOOR! The cute and charming boys of BOYNEXTDOOR stopped by BuzzFeed to answer some questions while playing with the cutest puppies ever. #BOYNEXTDOOR #Animal #ONEDOOR \n\n🐶: https://www.angelcitypits.org/\n\nWatch more celebs play with puppies here ➡️ https://www.youtube.com/playlist?list=PLlyKGB2y5v3ac_UCmQYpk17QwJOwAhglZ \n\n00:00 - Intro\n02:25 - Which Animals Do the Members Resemble?\n03:09 - Too Cute To Get In Trouble\n04:21 - Freestyle Rap or Song About Puppies\n04:44 - First Impressions\n05:37 - If BOYNEXTDOOR Lived Next Door To Each Other\n05:52 - Flight with Justin Bieber\n06:31 - Adlibs or Random Things In Future Songs\n07:04 - No Prep Powerpoint Presentation\n07:45 - Love Languages\n07:59 - Search History\n08:42 - American Slang\n09:06 - Best Pickup Lines\n09:37 - Hidden Talents\n10:03 - Aliens vs. Ghosts Debate\n10:32 - Hot Takes and Unpopular Opinions\n10:55 - BTS Role Models & Dream Collaborations\n11:27 - Future Covers\n12:10 - Wildest Lucid Dreams\n12:28 - Trusting Members to Pet Sit\n12:51 - Favorite Dance Moves\n13:19 - Riding Horses\n13:50 - Maknae Rulebook\n14:11 - BOYNEXTDOOR Dreams\n14:34 - Name the Puppies! \n\nCREDITS\nLead Producer: Hannah So\nSenior Video Producer: Joyce Louis-Jean\nTalent Relations & Bookings Manager: Mariam Balogun\nEditor: Oliver Rogue, Lauren Longoria and Erik Fashingbauer\nManaging Producer: Daraius Jaikaria\nLine Producer:  Darren Portilla\nProduction Coordinator Jenell Manzi\nDirector of Photography: Steven Gatti\nSound Operator: Micheal Crumley\nCam Operator: Alex Hinsky\nCam Operator: Ginger Port\nCam Operator: Karim Dakkon\nPhoto: Luke Fontana\nPost Production Supervisor: Jill Chipley\nAssistant Editor: Ryan Reyes\nPost Production Coordinator: Chanin Russo",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/CL0BlC_kzNg/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/CL0BlC_kzNg/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/CL0BlC_kzNg/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/CL0BlC_kzNg/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/CL0BlC_kzNg/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "fhd": {
-            "url": "https://i.ytimg.com/vi/CL0BlC_kzNg/fhddefault.jpg",
-            "width": 1920,
-            "height": 1080
-          }
-        },
-        "channelTitle": "BuzzFeed Celeb",
-        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 45,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "CL0BlC_kzNg"
-        },
-        "videoOwnerChannelTitle": "BuzzFeed Celeb",
-        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
-      },
-      "contentDetails": {
-        "videoId": "CL0BlC_kzNg",
-        "videoPublishedAt": "2026-11-18T23:00:08Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "lCpECTJGJwmMHhCcQVEwcie51Pk",
-      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3Lk8yQmN3ZUlxOFZV",
-      "snippet": {
-        "publishedAt": "2026-11-18T22:00:13Z",
-        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
-        "title": "Calling all ONEDOOR! BOYNEXTDOOR stopped by BuzzFeed to play with the cutest puppies ever!",
-        "description": "",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/O2BcweIq8VU/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/O2BcweIq8VU/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/O2BcweIq8VU/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/O2BcweIq8VU/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/O2BcweIq8VU/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "shortsAspectRatio": {
-            "url": "https://i.ytimg.com/vi/O2BcweIq8VU/sardefault.jpg",
-            "width": 1778,
-            "height": 3160
-          }
-        },
-        "channelTitle": "BuzzFeed Celeb",
-        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 46,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "O2BcweIq8VU"
-        },
-        "videoOwnerChannelTitle": "BuzzFeed Celeb",
-        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
-      },
-      "contentDetails": {
-        "videoId": "O2BcweIq8VU",
-        "videoPublishedAt": "2026-11-18T22:00:13Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "npRWVGVzyy5Tl6me-5A_vDyocyo",
-      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LnE5OUVEbjhxLWxR",
-      "snippet": {
-        "publishedAt": "2026-11-18T00:31:08Z",
-        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
-        "title": "honestly, cast them in a k-drama, i wanna see this unfold 😆",
-        "description": "honestly, cast them in a k-drama, i wanna see this unfold 😆 Watch WAYF BOYS find out how much rizz they have now live on BuzzFeed Celeb on YouTube! #WAYFBOYS #A4M",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/q99EDn8q-lQ/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/q99EDn8q-lQ/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/q99EDn8q-lQ/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/q99EDn8q-lQ/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/q99EDn8q-lQ/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "shortsAspectRatio": {
-            "url": "https://i.ytimg.com/vi/q99EDn8q-lQ/sardefault.jpg",
-            "width": 1778,
-            "height": 3160
-          }
-        },
-        "channelTitle": "BuzzFeed Celeb",
-        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 47,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "q99EDn8q-lQ"
-        },
-        "videoOwnerChannelTitle": "BuzzFeed Celeb",
-        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
-      },
-      "contentDetails": {
-        "videoId": "q99EDn8q-lQ",
-        "videoPublishedAt": "2026-11-18T00:31:08Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "2e9wJkENuM3X8tSSC5B0oiE9PQM",
-      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LmZpUmJlVGZLRXE0",
-      "snippet": {
-        "publishedAt": "2026-11-17T20:31:28Z",
-        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
-        "title": "yeah we're finding love in this club alright 😆",
-        "description": "yeah we're finding love in this club alright 😆 Watch WAYF BOYS find out how much rizz they have now live on BuzzFeed Celeb on YouTube! #WAYFBOYS #A4M",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/fiRbeTfKEq4/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/fiRbeTfKEq4/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/fiRbeTfKEq4/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/fiRbeTfKEq4/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/fiRbeTfKEq4/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "shortsAspectRatio": {
-            "url": "https://i.ytimg.com/vi/fiRbeTfKEq4/sardefault.jpg",
-            "width": 1778,
-            "height": 3160
-          }
-        },
-        "channelTitle": "BuzzFeed Celeb",
-        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 48,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "fiRbeTfKEq4"
-        },
-        "videoOwnerChannelTitle": "BuzzFeed Celeb",
-        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
-      },
-      "contentDetails": {
-        "videoId": "fiRbeTfKEq4",
-        "videoPublishedAt": "2026-11-17T20:31:28Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "lfYCBLOIZUexZF3_DR5gx5sx_xs",
-      "id": "VVVQUlVnQWxfTVY5UGFqc3JHX0JtVDl3LmZ5WmJjYlRiR0dR",
-      "snippet": {
-        "publishedAt": "2026-11-17T00:24:59Z",
-        "channelId": "UCPRUgAl_MV9PajsrG_BmT9w",
-        "title": "yeah these would work on me actually 😅",
-        "description": "yeah these would work on me actually 😅 WAYF BOYS stopped by the BuzzFeed Celeb studio to test the limits of their own cha[rizz]ma! Watch it on BuzzFeed Celeb on YouTube! #WAYFBOYS #A4M #endingfairy",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/fyZbcbTbGGQ/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/fyZbcbTbGGQ/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/fyZbcbTbGGQ/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/fyZbcbTbGGQ/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/fyZbcbTbGGQ/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "shortsAspectRatio": {
-            "url": "https://i.ytimg.com/vi/fyZbcbTbGGQ/sardefault.jpg",
-            "width": 1778,
-            "height": 3160
-          }
-        },
-        "channelTitle": "BuzzFeed Celeb",
-        "playlistId": "UUPRUgAl_MV9PajsrG_BmT9w",
-        "position": 49,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "fyZbcbTbGGQ"
-        },
-        "videoOwnerChannelTitle": "BuzzFeed Celeb",
-        "videoOwnerChannelId": "UCPRUgAl_MV9PajsrG_BmT9w"
-      },
-      "contentDetails": {
-        "videoId": "fyZbcbTbGGQ",
-        "videoPublishedAt": "2026-11-17T00:24:59Z"
-      }
     }
   ],
   "pageInfo": {
-    "totalResults": 2955,
+    "totalResults": 2960,
     "resultsPerPage": 50
   }
 }

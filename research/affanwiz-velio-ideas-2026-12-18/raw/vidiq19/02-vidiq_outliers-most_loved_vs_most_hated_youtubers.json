@@ -1,0 +1,13 @@
+{
+ "tool": "vidiq_outliers",
+ "input": {
+  "keyword": "most loved vs most hated youtubers",
+  "contentType": "long",
+  "limit": "50",
+  "language": "en",
+  "publishedWithin": "oneYear",
+  "userGoal": "Check if a long-form 'Most Loved vs Most Hated Shorts YouTubers of 2026' ranking video can get views on a small creator-education channel"
+ },
+ "timestamp_utc": "2026-12-19T18:26:27.376Z",
+ "result": "Input validation error: Invalid arguments for tool vidiq_outliers: limit: Invalid input: expected number, received string"
+}

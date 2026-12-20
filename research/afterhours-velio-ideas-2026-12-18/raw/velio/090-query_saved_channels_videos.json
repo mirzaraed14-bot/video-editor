@@ -1,0 +1,12 @@
+{
+ "tool": "query_saved_channels_videos",
+ "input": {
+  "listId": "c094308e-bf37-44c6-b195-9dc2c04224c6",
+  "publishedWithinDays": "4",
+  "orderBy": "views_per_hour",
+  "orderDirection": "desc",
+  "limit": "50",
+  "videoType": "long"
+ },
+ "result": "MCP error -32602: Input validation error: Invalid arguments for tool query_saved_channels_videos: [\n  {\n    \"expected\": \"number\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"publishedWithinDays\"\n    ],\n    \"message\": \"Invalid input: expected number, received string\"\n  },\n  {\n    \"expected\": \"number\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"limit\"\n    ],\n    \"message\": \"Invalid input: expected number, received string\"\n  }\n]"
+}

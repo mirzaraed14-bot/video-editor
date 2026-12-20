@@ -1,0 +1,45 @@
+{
+ "tool": "search_research_database",
+ "input": {
+  "includedKeywords": "Never Make Shorts Like",
+  "searchPriority": "outlier-desc"
+ },
+ "result": {
+  "query": {
+   "includedKeywords": "Never Make Shorts Like",
+   "is_short": false,
+   "exactToBroad": 50,
+   "searchPriority": "outlier-desc",
+   "page": 0
+  },
+  "results": [
+   {
+    "id": "WTqUoZt4k8g",
+    "url": "https://www.youtube.com/watch?v=WTqUoZt4k8g",
+    "title": "You Will Never Make Shorts like RicksClips (Here's Why)",
+    "thumbnail_url": "https://i.ytimg.com/vi/WTqUoZt4k8g/hqdefault.jpg",
+    "channel_id": "UCcu92lwn4VLVByZhpvWDEnQ",
+    "custom_url": "@miromotions",
+    "channel_thumbnail_url": "https://yt3.ggpht.com/Q2I86Yn6xSNQGqKAI4qYW7He2Ek7KUyWmbygfhAQx4D4UFf0PaxETOH5OlmIKT09IEk9MMahtHY=s800-c-k-c0x00ffffff-no-rj",
+    "published_at": "2026-11-15T15:52:41.000Z",
+    "channel_published_at": null,
+    "view_count": 107348,
+    "subscriber_count": 6790,
+    "multiplier": 8.16955859969559,
+    "relative_outlier": 8.08348554033486,
+    "median_views": 13140,
+    "views_per_sub": 15.8097201767305,
+    "views_per_hour": 12,
+    "like_count": 2459,
+    "comment_count": 170,
+    "engagement_rate": 2.449044229981,
+    "engagement_rate_v2": 2.449044229981,
+    "duration": 477,
+    "is_short": false,
+    "is_livestream": false,
+    "channel_view_count": 813832,
+    "channel_video_count": 21
+   }
+  ]
+ }
+}

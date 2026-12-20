@@ -78,6 +78,7 @@
 - [No face-cam reactions](feedback-no-face-cam-reactions.md) — Onyx 11-27: code-built BEFORE/AFTER review replaces his reaction; email S7
 - [Onyx sample = the permitted Short, enhanced](feedback-onyx-sample-is-the-permitted-short.md) — re-edit the exact permitted Short; enhance from the episode
 - [AW Shorts: base style + creative layer](feedback-aw-shorts-base-plus-creative.md) — every full edit adds creative transitions/VFX on the base style; goal 1M subs by end of 2027 (18 Dec)
+- [AW full edits: house engine only](feedback-aw-full-edit-house-engine.md) — fork the shipped Hermione kit (Topaz, grade, head lock, gates); 4-6 % each, never "lean"; hub compares full-size vs an approved Short before "finished" (20 Dec)
 - [AW subscribe CTA](feedback-aw-subscribe-cta.md) — 2 subtle mid SUBSCRIBE prompts, END SCREEN off; kit abundance-wisdom/cta/, README § 12
 - [Bolt Motivation look](feedback-bolt-motivation-look.md) — AW template = projects/mj-son-step-outside/ + stacked splits & cutaways (README § 13)
 - [AW transition zoom](feedback-aw-transition-zoom.md) — one push-in per SHOT CHANGE, speeds into the cut; no sine ease or flip-flops
@@ -93,7 +94,7 @@
 - [No below-bar pitches](feedback-no-below-bar-pitches.md) — if nothing clears the bar, say "no pick" first
 - [The Michael Jackson of each space](feedback-mega-famous-per-niche.md) — AW wins on the most famous thing per space; new lanes name it first
 - [Max effort on every asset](feedback-max-effort-every-asset.md) — every sequence/pick/pitch passes MAX-EFFORT-GATE.md first
-- [AffanWiz teaches faceless only](feedback-affanwiz-teach-faceless.md) — AffanWiz lessons match his Skool (faceless Shorts); no face-led format lessons
+- [AffanWiz teaches faceless only](feedback-affanwiz-teach-faceless.md) — AffanWiz lessons match his Skool (faceless Shorts); no face-led format lessons; the payoff must turn into Skool in one natural line, so streamer Twitch money fails (20 Dec)
 - [AffanWiz Studio access](reference-affanwiz-studio-access.md) — Studio not reachable from Chrome; ask Affan for impressions/CTR/AVD
 - [Natural speech, whole lines](feedback-natural-speech-whole-lines.md) — never cut him mid-phrase; one-take and transition lines stay whole
 - [Subtle transitions](feedback-subtle-transitions.md) — Skool VSL: soft dissolves, no zoom transitions, no CTA push, head centred
@@ -102,11 +103,12 @@
 - [Don't disturb his Premiere](feedback-dont-disturb-his-premiere.md) — never move his playhead; no parallel large-v3 ASR; no write once he is in our delivered sequence, idle or not (12-08)
 - [Velio: catch formats early](feedback-velio-catch-formats-early.md) — its job is formats BEFORE they go viral; the Trending tab is the early layer (empty for AW), Formats = title shapes only
 - [Velio trial](project-velio-trial.md) — bought 18 Dec to prove it improves ideation/packaging; every pitched idea logged V/V+/U; keep-or-cancel by 14 Jan
-- [vidIQ connector](reference-vidiq-connector.md) — on his account, free 170 credits/mo; outliers 5 credits; AW test 18 Dec: no winner/flop separation
+- [vidIQ connector](reference-vidiq-connector.md) — on his account, free 170 credits/mo; outliers ~5 credits (Shorts), ~7 (long-form); AW test 18 Dec: no winner/flop separation
 - [YouTube Data API keys](reference-youtube-data-api-key.md) — one key per job (GTA watcher, AW research); metadata only, no downloads
 - [News Shorts get GPU priority](feedback-news-shorts-gpu-priority.md) — time-sensitive Shorts outrank research on gpu.lock; never kill
 - [AffanWiz: borrowed faces, Skool members](feedback-affanwiz-borrowed-faces.md) — goal = Skool members; borrowed faces carry the point; stats-backed ideas
 - [AffanWiz ideas = viral variations](feedback-affanwiz-viral-variations.md) — DESK formats only (sit at his table); one change to an already-viral video (any niche, link + numbers), curiosity first; never self-generated; only video 4 of 23 Nov kept (11-28)
+- [AffanWiz: no negative Tate](feedback-affanwiz-no-negative-tate.md) — never pitch a downfall/exposé Tate video; neutral angle only if he asks (20 Dec)
 - [Plain words only](feedback-plain-words-only.md) — Scott: plain everyday words, no coined terms
 - [Time words match the post date](feedback-time-words-match-post-date.md) — check every today/this week/this month line against the post date
 - [DOAC kit](reference-doac-kit.md) — projects/_client-scott-clary/_doac-kit (30 fps check, 60 fps final)
@@ -144,6 +146,7 @@
 - [Reactions: every line, whole video](feedback-reaction-keep-his-lines-deliver-full.md) — GTA 48 (12-01): keep every line in his order, deliver the whole timeline (no pilot gate), labels only from his words
 - [Tight cuts, retakes, zooms, music](feedback-tight-cuts-retakes-zooms-music.md) — 12-01: cut his failed retakes, 20/15 ms pads, ~10 hard-cut zooms/min, music OUT under every zoom
 - [GTA speculation: "reportedly" is enough](feedback-gta-speculation-reportedly.md) — theory videos: rumour beats in, on screen too, said "reportedly"; no hard fact-check on them (12-03)
+- [GTA: tinfoil theories with proof](feedback-gta-tinfoil-theories-with-proof.md) — 20 Dec: lead with outlandish story theories, each built on in-game proof; opinion takes are not theories
 - [Faces never flashed out](feedback-faces-never-flashed-out.md) — no preset washes a face or whitens dark skin; skin organic, apart from the backdrop (12-03)
 - [Never ask to lift blocks](feedback-never-ask-to-lift-blocks.md) — YouTube/IG blocks are ours: hub probes + clears itself, a block never stops outreach at zero; never ask Affan to "lift" (12-08)
 - [No STOP jargon](feedback-no-stop-jargon.md) — never say "STOP 1/STOP 2" to him: "the raw cut" / "the full edit"; the pause after the raw cut stays (12-08)

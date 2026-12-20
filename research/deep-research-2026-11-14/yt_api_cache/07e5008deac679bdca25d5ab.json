@@ -1,11 +1,113 @@
 {
   "kind": "youtube#playlistItemListResponse",
-  "etag": "ZIJ1SpSyHj4KY_4n2bWi327hAyU",
-  "nextPageToken": "EAAaHlBUOkNESWlFRVUzUWpWR1FqRTBOMFJDT0RSRU9UTQ",
+  "etag": "cfEejPlq2dXGTaWN6RsX8TOnaXE",
+  "nextPageToken": "EAAaHlBUOkNESWlFRVJFTnpBMU1rVTBNMFU0T1VVeE16Zw",
   "items": [
     {
       "kind": "youtube#playlistItem",
-      "etag": "lTmEHQf9dcKEHvBQVh9dV6tp9Ts",
+      "etag": "3M2wyOBcKjINaq4l0j8LZCWiOMI",
+      "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLnRhbHN4cTJobXNz",
+      "snippet": {
+        "publishedAt": "2026-12-19T15:00:22Z",
+        "channelId": "UCIEv3lZ_tNXHzL3ox-_uUGQ",
+        "title": "I’m here to rescue this hockey puck of a cake so Christmas isn't ruined for you ! #hexcladpartner",
+        "description": "I’m here to rescue this hockey puck of a cake so Christmas isn't ruined for you ! Catch the whole season of Next Level Baker on @hulu now ! #hexcladpartner",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/talsxq2hmss/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/talsxq2hmss/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/talsxq2hmss/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/talsxq2hmss/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/talsxq2hmss/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Gordon Ramsay",
+        "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
+        "position": 0,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "talsxq2hmss"
+        },
+        "videoOwnerChannelTitle": "Gordon Ramsay",
+        "videoOwnerChannelId": "UCIEv3lZ_tNXHzL3ox-_uUGQ"
+      },
+      "contentDetails": {
+        "videoId": "talsxq2hmss",
+        "videoPublishedAt": "2026-12-19T15:00:22Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "6o__BwU2FIsyxx9T3O5VH5qx9dA",
+      "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLmUzOFNlVVc2TE5r",
+      "snippet": {
+        "publishedAt": "2026-12-17T19:05:43Z",
+        "channelId": "UCIEv3lZ_tNXHzL3ox-_uUGQ",
+        "title": "Not many people can call me baby queen…only the Avengers 🤣 @marvel",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/e38SeUW6LNk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/e38SeUW6LNk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/e38SeUW6LNk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/e38SeUW6LNk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/e38SeUW6LNk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Gordon Ramsay",
+        "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
+        "position": 1,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "e38SeUW6LNk"
+        },
+        "videoOwnerChannelTitle": "Gordon Ramsay",
+        "videoOwnerChannelId": "UCIEv3lZ_tNXHzL3ox-_uUGQ"
+      },
+      "contentDetails": {
+        "videoId": "e38SeUW6LNk",
+        "videoPublishedAt": "2026-12-17T19:05:43Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "kZnxh_XFpEPQ4UjVCwVvz-QuzOE",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLmRTUWF2S2RkSGRF",
       "snippet": {
         "publishedAt": "2026-12-15T17:00:26Z",
@@ -41,7 +143,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 0,
+        "position": 2,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "dSQavKddHdE"
@@ -56,7 +158,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "fYmCJrfT323-jcRqcc_gsJ3BXqw",
+      "etag": "yU6q3hkatYvfrYv4Tllit1OwgpU",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLmxhVko3dEd4b0tv",
       "snippet": {
         "publishedAt": "2026-12-14T17:00:03Z",
@@ -92,7 +194,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 1,
+        "position": 3,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "laVJ7tGxoKo"
@@ -107,7 +209,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "cLXidi0Wwl_WsgZVrdt2PY9kNTY",
+      "etag": "bIk13vAfbSFcKvQccsERy0KPox4",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLmdaWks5bzduNE5Z",
       "snippet": {
         "publishedAt": "2026-12-12T17:00:01Z",
@@ -143,7 +245,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 2,
+        "position": 4,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "gZZK9o7n4NY"
@@ -158,7 +260,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "3tf36o6-DwKF-3u_ufiCA2Zr8bA",
+      "etag": "Q7s29bPUyJkVOzPjBPmv_8V5voQ",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLlpkZFhKdldDcWdJ",
       "snippet": {
         "publishedAt": "2026-12-12T15:00:24Z",
@@ -194,7 +296,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 3,
+        "position": 5,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "ZddXJvWCqgI"
@@ -209,7 +311,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "EEiSfG6hZI1ogszOfnP2AIAHnYU",
+      "etag": "BvdkqsvHV92mcLt5i9An_-yJcfg",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLnV5MDZvbENUay1j",
       "snippet": {
         "publishedAt": "2026-12-09T17:00:12Z",
@@ -245,7 +347,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 4,
+        "position": 6,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "uy06olCTk-c"
@@ -260,7 +362,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "GIrKYoTrTukWxGtK-kXBZEmqcvE",
+      "etag": "e5pso1PbR_RUWQ15njDpfZVmRYQ",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLmNubjBBQ2lpdXk0",
       "snippet": {
         "publishedAt": "2026-12-07T17:00:33Z",
@@ -296,7 +398,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 5,
+        "position": 7,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "cnn0ACiiuy4"
@@ -311,7 +413,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "x79R8mleNZSHopJAGCh_1NMwi4k",
+      "etag": "mv_UMapzosKqA2UJ_fTUGgGtFAM",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLlN6TU1WSnFnRmtn",
       "snippet": {
         "publishedAt": "2026-12-05T17:00:07Z",
@@ -347,7 +449,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 6,
+        "position": 8,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "SzMMVJqgFkg"
@@ -362,7 +464,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "3VtABuidA7iIfDFtw7nHeHYAXpc",
+      "etag": "qaa-umBs1dsXORIG3PCxf7FXVSk",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLkRWc3dDa2Nrb1Bz",
       "snippet": {
         "publishedAt": "2026-12-05T15:00:39Z",
@@ -398,7 +500,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 7,
+        "position": 9,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "DVswCkckoPs"
@@ -413,7 +515,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "m_7UTghHnNcQFOgXqqhX-vFkEXo",
+      "etag": "U2bkaOe2HKzxke9uRECI2NlIvlE",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLjBIWHBDLVhpM3JJ",
       "snippet": {
         "publishedAt": "2026-11-30T17:00:08Z",
@@ -449,7 +551,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 8,
+        "position": 10,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "0HXpC-Xi3rI"
@@ -464,7 +566,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "RbJfGve2i4CTsCpmyTW9PII9KvA",
+      "etag": "pW9XJ3IdQ0cSe4qnworrC6PZgUo",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLkxHVDU1cG5aNEN3",
       "snippet": {
         "publishedAt": "2026-11-28T17:00:08Z",
@@ -500,7 +602,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 9,
+        "position": 11,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "LGT55pnZ4Cw"
@@ -515,7 +617,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Dg5En2lDnNmysL5793O7kvX2tG4",
+      "etag": "pgVkZAn-oJsEB9QO8a9_50XfpV0",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLlBkcnR5eUlkS25v",
       "snippet": {
         "publishedAt": "2026-11-28T15:00:05Z",
@@ -551,7 +653,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 10,
+        "position": 12,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "PdrtyyIdKno"
@@ -566,7 +668,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "G6uKR68i4FDxESvEC6M1EmiLVoM",
+      "etag": "Uj-yktHJQYa4iDmWrh6zAcgAM_g",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLkpqYmNLMEpBd25F",
       "snippet": {
         "publishedAt": "2026-11-25T17:00:18Z",
@@ -602,7 +704,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 11,
+        "position": 13,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "JjbcK0JAwnE"
@@ -617,7 +719,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "-uSegh9C8erdio70oE2vL-klJEw",
+      "etag": "XAPBUaA18ckuI3ghHKiSjoC09uM",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLmxpYTBUMFZaTV9B",
       "snippet": {
         "publishedAt": "2026-11-23T17:00:16Z",
@@ -653,7 +755,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 12,
+        "position": 14,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "lia0T0VZM_A"
@@ -668,7 +770,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "AJlw03mp8ExJbE4JEJ6blWzG-Fs",
+      "etag": "cU4hCY2LUYjf_8m7ZfXYnOOOEvY",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLmZBZ0p1c3FjSDUw",
       "snippet": {
         "publishedAt": "2026-11-21T17:00:05Z",
@@ -704,7 +806,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 13,
+        "position": 15,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "fAgJusqcH50"
@@ -719,7 +821,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "vQ1UA2LE1kOdrIgQK5OMPg0CEyA",
+      "etag": "1bl-YOyJrggP_7xIXXimY6dIxsc",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLnJOZlRlcHdMeVJN",
       "snippet": {
         "publishedAt": "2026-11-21T15:00:14Z",
@@ -755,7 +857,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 14,
+        "position": 16,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "rNfTepwLyRM"
@@ -770,7 +872,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "BfyIt1CuH5RMc6wTt-jWe37xYc4",
+      "etag": "4UuQO0dhKMKaYAz_AjHIaC61vAo",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLnl2QzMyOUY0cU5N",
       "snippet": {
         "publishedAt": "2026-11-18T17:00:20Z",
@@ -806,7 +908,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 15,
+        "position": 17,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "yvC329F4qNM"
@@ -821,7 +923,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "NYtfUyqXW8lBfiSO2CMiZgpjK3M",
+      "etag": "8HLf1xwTqYsinHrfWq9MjiWBiPw",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLkNLYnptNGp2V3lN",
       "snippet": {
         "publishedAt": "2026-11-16T17:00:27Z",
@@ -857,7 +959,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 16,
+        "position": 18,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "CKbzm4jvWyM"
@@ -872,7 +974,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "xMewduVLexdnjy5RWMdv8auZHZ4",
+      "etag": "0KAWyY8ZDsX00bhjhXxQYHLG3eY",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLjhBNElSbk5neTdr",
       "snippet": {
         "publishedAt": "2026-11-14T17:00:22Z",
@@ -908,7 +1010,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 17,
+        "position": 19,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "8A4IRnNgy7k"
@@ -923,7 +1025,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "W-DlKrVfbIgb3xseFRXQs3S4G9U",
+      "etag": "_hk8zLF3kFa4wVHUF3Jwa830GUw",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLjdzWVJOa3Npd1Rv",
       "snippet": {
         "publishedAt": "2026-11-11T17:00:04Z",
@@ -959,7 +1061,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 18,
+        "position": 20,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "7sYRNksiwTo"
@@ -974,7 +1076,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "tE60MJkTH3cQl3TEykzdNmcGd-k",
+      "etag": "c79bh_XHjYBs7_ZIA6f8BpMe334",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLnNpZjNtbjlVRkg0",
       "snippet": {
         "publishedAt": "2026-11-09T17:00:32Z",
@@ -1010,7 +1112,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 19,
+        "position": 21,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "sif3mn9UFH4"
@@ -1025,7 +1127,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "mMlOju7BH7_bp-3Mb0LBMSJmbHs",
+      "etag": "hE3WIa7SxccpZLR4gqhxe_ny5RI",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLjY5LWZIeExTVG9B",
       "snippet": {
         "publishedAt": "2026-11-07T17:00:01Z",
@@ -1061,7 +1163,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 20,
+        "position": 22,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "69-fHxLSToA"
@@ -1076,7 +1178,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "cdoMFdBs4ApUANe7ojRv2N9LFgI",
+      "etag": "X60byfVNLyUS9moSlpnzVzt8G5U",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLkkta3g0c2V5RTd3",
       "snippet": {
         "publishedAt": "2026-11-04T17:00:35Z",
@@ -1112,7 +1214,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 21,
+        "position": 23,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "I-kx4seyE7w"
@@ -1127,7 +1229,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "qkU16Ncup0Kf4qIJHDUD4oIaBPA",
+      "etag": "x580jNQrgNlL8EwEwnFRSqyhe-k",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLjJOQXpSRGpjZFJr",
       "snippet": {
         "publishedAt": "2026-11-02T17:00:03Z",
@@ -1163,7 +1265,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 22,
+        "position": 24,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "2NAzRDjcdRk"
@@ -1178,7 +1280,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "vBKpj0fPSa1VCY5WY1muewG-6x4",
+      "etag": "6_3g-kpg8kDA2qX27BxmP2Hcuo0",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLjBOeGxkYmQzb1Ew",
       "snippet": {
         "publishedAt": "2026-10-31T17:00:15Z",
@@ -1214,7 +1316,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 23,
+        "position": 25,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "0Nxldbd3oQ0"
@@ -1229,7 +1331,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "GY7rNr04PTmPGZErZUCgfjUTUPU",
+      "etag": "vX7gH0LxwJ4wTKURmOn-dtayG8M",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLkZ4ajVpczZ1UE5n",
       "snippet": {
         "publishedAt": "2026-10-28T17:00:27Z",
@@ -1265,7 +1367,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 24,
+        "position": 26,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "Fxj5is6uPNg"
@@ -1280,7 +1382,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "FrJ4vhDbiE0y7-UhCujGyPnL4kc",
+      "etag": "iqTB5UA37lgbyURE7DH8kwqTqq4",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLk1RLTlMR01TZnlB",
       "snippet": {
         "publishedAt": "2026-10-26T17:00:01Z",
@@ -1316,7 +1418,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 25,
+        "position": 27,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "MQ-9LGMSfyA"
@@ -1331,7 +1433,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "qZQtnPQxnCsQ-RR_IHerC02VKfA",
+      "etag": "BNYqjcWlUq9MuXxgxkAQHWoukp0",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLjJNUGlPVGltb3d3",
       "snippet": {
         "publishedAt": "2026-10-23T23:00:16Z",
@@ -1367,7 +1469,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 26,
+        "position": 28,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "2MPiOTimoww"
@@ -1382,7 +1484,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "zmYqB2wVEbJXt5aa7mLL_BfaLtg",
+      "etag": "PiJgrdCnzm2QqaFBwPK6_S1D8Cg",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLlZ2aW5MRzEwRTJZ",
       "snippet": {
         "publishedAt": "2026-10-21T16:00:06Z",
@@ -1418,7 +1520,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 27,
+        "position": 29,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "VvinLG10E2Y"
@@ -1433,7 +1535,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "2wh4QFJPTzUdrb0hvtkkLAaQTj8",
+      "etag": "jsaZekciejHl-C5RqUftGAPksN0",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLm9JR2tMaFh0VFhV",
       "snippet": {
         "publishedAt": "2026-10-19T16:00:18Z",
@@ -1469,7 +1571,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 28,
+        "position": 30,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "oIGkLhXtTXU"
@@ -1484,7 +1586,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "UdmThsanzCOiSwO1fPIxUdiivn0",
+      "etag": "cyRuwzJ4aKgOcdxI3o7qcoIbNhM",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLmpydFJneFJROHk0",
       "snippet": {
         "publishedAt": "2026-10-17T16:00:19Z",
@@ -1520,7 +1622,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 29,
+        "position": 31,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "jrtRgxRQ8y4"
@@ -1535,7 +1637,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "f9GsLVGSCmaKQymPzEFuLAo95kA",
+      "etag": "3k_zERkbzfhNWj0T2QiAvBelYP0",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLnFXdE5XZy1PLXpv",
       "snippet": {
         "publishedAt": "2026-10-14T16:00:30Z",
@@ -1571,7 +1673,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 30,
+        "position": 32,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "qWtNWg-O-zo"
@@ -1586,7 +1688,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "jr9OnaPvAxSpKQeBlFO2MoiUfHQ",
+      "etag": "4FtJsFqzY9IrpHePhyEYsgf7PA8",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLjFfaVdJcGdVMnFn",
       "snippet": {
         "publishedAt": "2026-10-12T16:00:27Z",
@@ -1622,7 +1724,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 31,
+        "position": 33,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "1_iWIpgU2qg"
@@ -1637,7 +1739,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "i8xG3UirmTqotpUNUt7df6OV7IQ",
+      "etag": "4u5TgRK_Q9lgYsgBqEh9_N6LeEw",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLkxBbXc5RGdNUVhz",
       "snippet": {
         "publishedAt": "2026-10-10T16:00:17Z",
@@ -1673,7 +1775,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 32,
+        "position": 34,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "LAmw9DgMQXs"
@@ -1688,7 +1790,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "mNRn_cF7IX79t2bHSQPxydlG8OI",
+      "etag": "Y8CZ5BXQuedhtlWoc3ZxEKZFZfc",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLkR3RDRyd25LYlI0",
       "snippet": {
         "publishedAt": "2026-10-07T16:00:24Z",
@@ -1724,7 +1826,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 33,
+        "position": 35,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "DwD4rwnKbR4"
@@ -1739,7 +1841,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "ss66aeLg0h9mcZ8xI1YX8h80Slk",
+      "etag": "2-nx3Ncq_69CFS7Ly-h95oCC6Rc",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLkFudC1HNm9IVVdF",
       "snippet": {
         "publishedAt": "2026-10-05T16:00:25Z",
@@ -1775,7 +1877,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 34,
+        "position": 36,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "Ant-G6oHUWE"
@@ -1790,7 +1892,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "_5NTSPAXHl7KZg1ncrds-L3kN_w",
+      "etag": "7-nDepeR67q706fP4aI4cny5cZQ",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLnUtSEhvNmhBSmNZ",
       "snippet": {
         "publishedAt": "2026-10-03T16:00:34Z",
@@ -1826,7 +1928,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 35,
+        "position": 37,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "u-HHo6hAJcY"
@@ -1841,7 +1943,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Ua6-Ke5YO6LLKHA6llIak1X7e64",
+      "etag": "_wei88_pY-KUQ75GeNgDGngkiTQ",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLnYwUXFrTEplSnFF",
       "snippet": {
         "publishedAt": "2026-09-30T16:00:20Z",
@@ -1877,7 +1979,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 36,
+        "position": 38,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "v0QqkLJeJqE"
@@ -1892,7 +1994,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "GujICFHVeuvWm2vPbcauIpwGJ-0",
+      "etag": "HTdAV2XaF445ojCtc3VhiR1NAe8",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLlF0SEQzOXVzR2JF",
       "snippet": {
         "publishedAt": "2026-09-28T16:00:29Z",
@@ -1928,7 +2030,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 37,
+        "position": 39,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "QtHD39usGbE"
@@ -1943,7 +2045,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "UhOkRQENPw3Yf_QRS5GcITuBUTg",
+      "etag": "Bsh9HqHcYBO6AxzVKGF0D481xb4",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLlFWMktGelBoYU1j",
       "snippet": {
         "publishedAt": "2026-09-25T23:00:14Z",
@@ -1979,7 +2081,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 38,
+        "position": 40,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "QV2KFzPhaMc"
@@ -1994,7 +2096,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "ech1p6DejxuvAtDdI3Pc2BI5uq8",
+      "etag": "wDNHW40Yc_p_vBXFknSHvC-rUeQ",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLkFRNTdLRkFNWGFJ",
       "snippet": {
         "publishedAt": "2026-09-23T16:00:36Z",
@@ -2030,7 +2132,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 39,
+        "position": 41,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "AQ57KFAMXaI"
@@ -2045,7 +2147,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "W2FPO5wcvx4bwH2sdMMxItEb8h0",
+      "etag": "j2dgev1eqjzBVHelGFDlE4JANLE",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLmJXcFc1WG1mQkE0",
       "snippet": {
         "publishedAt": "2026-09-21T16:00:31Z",
@@ -2081,7 +2183,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 40,
+        "position": 42,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "bWpW5XmfBA4"
@@ -2096,7 +2198,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "t3NV-YFugo5eFHwE3KpK04C2pAQ",
+      "etag": "vCoRPkkF-LoDppe-klPr5PvBuFs",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLnFaR1RUdzh0WnVj",
       "snippet": {
         "publishedAt": "2026-09-19T16:00:01Z",
@@ -2132,7 +2234,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 41,
+        "position": 43,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "qZGTTw8tZuc"
@@ -2147,7 +2249,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "3QQdS_YCKMFKA62GNjdkrjPxduw",
+      "etag": "cLMReNijC0WQkOnoFIzMsX0c6O0",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLjd3dlgwTWpNOFNz",
       "snippet": {
         "publishedAt": "2026-09-16T16:00:16Z",
@@ -2183,7 +2285,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 42,
+        "position": 44,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "7wvX0MjM8Ss"
@@ -2198,7 +2300,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "GMEvuqpWslinQEgc7tkx0RCSa-E",
+      "etag": "7P0Mcm6VrGRJiPZOZm5j9npSH2c",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLmltMW0xVHA4M0l3",
       "snippet": {
         "publishedAt": "2026-09-14T16:00:34Z",
@@ -2234,7 +2336,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 43,
+        "position": 45,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "im1m1Tp83Iw"
@@ -2249,7 +2351,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "mHrUyrMYVo3PaDU5cl4jOWI0LJo",
+      "etag": "ulMTGbtEzhLpvM8I7BbimSJemEs",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLmwxVnItdl9ETjFV",
       "snippet": {
         "publishedAt": "2026-09-12T16:00:12Z",
@@ -2285,7 +2387,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 44,
+        "position": 46,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "l1Vr-v_DN1U"
@@ -2300,7 +2402,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "I4KkH22QaprIPef-LTKO6Fed7IY",
+      "etag": "mB_HLCCIsG87fh6UVyMWpPGQhuk",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLlFCcklmZ05jblMw",
       "snippet": {
         "publishedAt": "2026-09-09T16:00:28Z",
@@ -2336,7 +2438,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 45,
+        "position": 47,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "QBrIfgNcnS0"
@@ -2351,7 +2453,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "eSqjyK-knI-vtQudurU8OYuR0Lg",
+      "etag": "wU1n8p9Km7sR0qNiHDiSLA06fE4",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLmJPenNpYjJIN3FV",
       "snippet": {
         "publishedAt": "2026-09-07T16:00:09Z",
@@ -2387,7 +2489,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 46,
+        "position": 48,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "bOzsib2H7qU"
@@ -2402,7 +2504,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "6-Iy6Im9lNykAioSNhGP2xsxsLU",
+      "etag": "QToJqfOHBt4KlPRNBevchs0fM-c",
       "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLmpFZjFtTHhZWk1J",
       "snippet": {
         "publishedAt": "2026-09-05T16:00:36Z",
@@ -2438,7 +2540,7 @@
         },
         "channelTitle": "Gordon Ramsay",
         "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 47,
+        "position": 49,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "jEf1mLxYZMI"
@@ -2450,112 +2552,10 @@
         "videoId": "jEf1mLxYZMI",
         "videoPublishedAt": "2026-09-05T16:00:36Z"
       }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "PvcGYsVWuVFTu6GE0SCtnJCpB8Q",
-      "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLkVVbEU3U1ktNTFz",
-      "snippet": {
-        "publishedAt": "2026-09-02T16:00:39Z",
-        "channelId": "UCIEv3lZ_tNXHzL3ox-_uUGQ",
-        "title": "\"You're Gonna Kill Someone!\" | Full Episode | Kitchen Nightmares",
-        "description": "Season 2, Episode 7: Chef Ramsay heads to Cranbury, New Jersey to help two friends who bought a French Bistro they used to work in; a disgusting discovery in a kitchen cooler forces Ramsay to shut the restaurant down on the busiest night of the year.\n\nThe home of Gordon Ramsay on YouTube. Recipe tutorials, tips, techniques and the best bits from the archives. From full episodes to compilations, we have new uploads every week - subscribe now to stay up to date!\n\nEnjoyed our video? Make sure to like and comment!\n\nIf you liked this clip check out the rest of Gordon's channels:\nhttp://www.youtube.com/kitchennightmares\nhttp://www.youtube.com/thefword\nhttp://www.youtube.com/allinthekitchen\n\nMore Gordon Ramsay:\nWebsite: http://www.gordonramsay.com\nTikTok: https://www.tiktok.com/@gordonramsayofficial\nInstagram: https://www.instagram.com/gordongram\nFacebook: http://www.facebook.com/GordonRamsay\nTwitter: http://www.twitter.com/GordonRamsay\n\n\"You're Gonna Kill Someone!\" | Full Episode | Kitchen Nightmares\nhttps://www.youtube.com/channel/UCIEv3lZ_tNXHzL3ox-_uUGQ\n\n#GordonRamsay #GordonRamsayRecipes #GordonRamsayCooking #KitchenNightmares",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/EUlE7SY-51s/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/EUlE7SY-51s/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/EUlE7SY-51s/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/EUlE7SY-51s/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/EUlE7SY-51s/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Gordon Ramsay",
-        "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 48,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "EUlE7SY-51s"
-        },
-        "videoOwnerChannelTitle": "Gordon Ramsay",
-        "videoOwnerChannelId": "UCIEv3lZ_tNXHzL3ox-_uUGQ"
-      },
-      "contentDetails": {
-        "videoId": "EUlE7SY-51s",
-        "videoPublishedAt": "2026-09-02T16:00:39Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "ziHCiRsBaTp8GjW-nrT3xp8_y-g",
-      "id": "VVVJRXYzbFpfdE5YSHpMM294LV91VUdRLm5fTnpIZnZIN2dv",
-      "snippet": {
-        "publishedAt": "2026-08-31T16:00:17Z",
-        "channelId": "UCIEv3lZ_tNXHzL3ox-_uUGQ",
-        "title": "When The Food Is So Bad You Need A Priest To Bless It | Kitchen Nightmares | Gordon Ramsay",
-        "description": "Season 2, Episode 6: The owners of J. Willy's Bar and Grille are $1.2 million in debt and contact chef Gordon Ramsay in hope that he can help give them a fresh start; Gordon brings in fresh ingredients and teaches the inexperienced cooks how to make various dishes.\n\nThe home of Gordon Ramsay on YouTube. Recipe tutorials, tips, techniques and the best bits from the archives. From full episodes to compilations, we have new uploads every week - subscribe now to stay up to date!\n\nEnjoyed our video? Make sure to like and comment!\n\nIf you liked this clip check out the rest of Gordon's channels:\nhttp://www.youtube.com/kitchennightmares\nhttp://www.youtube.com/thefword\nhttp://www.youtube.com/allinthekitchen\n\nMore Gordon Ramsay:\nWebsite: http://www.gordonramsay.com\nTikTok: https://www.tiktok.com/@gordonramsayofficial\nInstagram: https://www.instagram.com/gordongram\nFacebook: http://www.facebook.com/GordonRamsay\nTwitter: http://www.twitter.com/GordonRamsay\n\nWhen The Food Is So Bad You Need A Priest To Bless It | Kitchen Nightmares | Gordon Ramsay\nhttps://www.youtube.com/channel/UCIEv3lZ_tNXHzL3ox-_uUGQ\n\n#GordonRamsay #GordonRamsayRecipes #GordonRamsayCooking #KitchenNightmares",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/n_NzHfvH7go/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/n_NzHfvH7go/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/n_NzHfvH7go/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/n_NzHfvH7go/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/n_NzHfvH7go/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Gordon Ramsay",
-        "playlistId": "UUIEv3lZ_tNXHzL3ox-_uUGQ",
-        "position": 49,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "n_NzHfvH7go"
-        },
-        "videoOwnerChannelTitle": "Gordon Ramsay",
-        "videoOwnerChannelId": "UCIEv3lZ_tNXHzL3ox-_uUGQ"
-      },
-      "contentDetails": {
-        "videoId": "n_NzHfvH7go",
-        "videoPublishedAt": "2026-08-31T16:00:17Z"
-      }
     }
   ],
   "pageInfo": {
-    "totalResults": 2170,
+    "totalResults": 2172,
     "resultsPerPage": 50
   }
 }

@@ -1,0 +1,48 @@
+{
+ "tool": "search_research_database",
+ "input": {
+  "includedKeywords": "GTA 6 disappointing",
+  "publishedWithinDays": 35,
+  "searchPriority": "relevance"
+ },
+ "result": {
+  "query": {
+   "includedKeywords": "GTA 6 disappointing",
+   "is_short": false,
+   "exactToBroad": 50,
+   "publishedWithinDays": 35,
+   "searchPriority": "relevance",
+   "page": 0
+  },
+  "results": [
+   {
+    "id": "iJ36M65SqzE",
+    "url": "https://www.youtube.com/watch?v=iJ36M65SqzE",
+    "title": "Why GTA 6 Is Disappointing Everyone",
+    "thumbnail_url": "https://i.ytimg.com/vi/iJ36M65SqzE/hqdefault.jpg",
+    "channel_id": "UCATv5ZaUfWKN65L0N3CC6Aw",
+    "custom_url": "@nickjo123",
+    "channel_thumbnail_url": "https://yt3.ggpht.com/5_K_f7gXUNAVvxDmdnJqXHex4bvP7ATcAD7urOK0Ieym_lbH6q76FAgws8xDVwLzEGKfA13eMQ=s800-c-k-c0x00ffffff-no-rj",
+    "published_at": "2026-11-22T01:46:32.000Z",
+    "channel_published_at": "2015-07-25T14:48:29.000Z",
+    "view_count": 13487,
+    "subscriber_count": 3570,
+    "subscribers_when_published": 3520,
+    "multiplier": 36.255376344086,
+    "relative_outlier": 37.7759103641457,
+    "median_views": 372,
+    "views_per_sub": 3.77787114845938,
+    "views_per_hour": 1,
+    "like_count": 57,
+    "comment_count": 36,
+    "engagement_rate": 0.689552902795284,
+    "engagement_rate_v2": 0.689552902795284,
+    "duration": 751,
+    "is_short": false,
+    "is_livestream": false,
+    "channel_view_count": 479096,
+    "channel_video_count": 399
+   }
+  ]
+ }
+}

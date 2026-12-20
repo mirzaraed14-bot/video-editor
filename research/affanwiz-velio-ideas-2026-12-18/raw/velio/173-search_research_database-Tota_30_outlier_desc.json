@@ -1,0 +1,19 @@
+{
+ "tool": "search_research_database",
+ "input": {
+  "includedKeywords": "Tota",
+  "searchPriority": "outlier-desc",
+  "publishedWithinDays": 30
+ },
+ "result": {
+  "query": {
+   "includedKeywords": "Tota",
+   "is_short": false,
+   "exactToBroad": 50,
+   "publishedWithinDays": 30,
+   "searchPriority": "outlier-desc",
+   "page": 0
+  },
+  "results": []
+ }
+}

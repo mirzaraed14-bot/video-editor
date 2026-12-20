@@ -1,11 +1,113 @@
 {
   "kind": "youtube#playlistItemListResponse",
-  "etag": "u1q1wkTYMr2NRQxRlLf1TUsktIg",
-  "nextPageToken": "EAAaHlBUOkNESWlFRGswTmtNd09Ua3hNRFEwUWpKQ09VSQ",
+  "etag": "4fD68Gm6gBtyGIRJGAGvt8i755k",
+  "nextPageToken": "EAAaHlBUOkNESWlFREpHTjBRNVFqbEZSVEZCUlVZek5ERQ",
   "items": [
     {
       "kind": "youtube#playlistItem",
-      "etag": "VbsFoETIJz5D_iOfSA20BL1ku8I",
+      "etag": "IZwiXLgOzv--ON_GWcxVh2_GKqk",
+      "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLkVxWko2NS1hQUhF",
+      "snippet": {
+        "publishedAt": "2026-12-19T15:17:34Z",
+        "channelId": "UCHQGLo1aUVpVYJHCwsjdbfg",
+        "title": "Chris Hemsworth's Issue With The Mcu😳😱",
+        "description": "#marvel #avengers #doomsday #thor #chrishemsworth",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/EqZJ65-aAHE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/EqZJ65-aAHE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/EqZJ65-aAHE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/EqZJ65-aAHE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/EqZJ65-aAHE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "HeroSnips",
+        "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
+        "position": 0,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "EqZJ65-aAHE"
+        },
+        "videoOwnerChannelTitle": "HeroSnips",
+        "videoOwnerChannelId": "UCHQGLo1aUVpVYJHCwsjdbfg"
+      },
+      "contentDetails": {
+        "videoId": "EqZJ65-aAHE",
+        "videoPublishedAt": "2026-12-19T15:17:34Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "KDLk-Na31ugeqj8uqKEH2618Ln4",
+      "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLkVCSEFFUTZkWFhB",
+      "snippet": {
+        "publishedAt": "2026-12-18T15:33:49Z",
+        "channelId": "UCHQGLo1aUVpVYJHCwsjdbfg",
+        "title": "Chis Evans About His New Costume😂",
+        "description": "#marvel #avengers #doomsday #captainamerica #steverogers #chrisevans",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/EBHAEQ6dXXA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/EBHAEQ6dXXA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/EBHAEQ6dXXA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/EBHAEQ6dXXA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/EBHAEQ6dXXA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "HeroSnips",
+        "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
+        "position": 1,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "EBHAEQ6dXXA"
+        },
+        "videoOwnerChannelTitle": "HeroSnips",
+        "videoOwnerChannelId": "UCHQGLo1aUVpVYJHCwsjdbfg"
+      },
+      "contentDetails": {
+        "videoId": "EBHAEQ6dXXA",
+        "videoPublishedAt": "2026-12-18T15:33:49Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "idInYFPL0h2-hB6GATU65NCmjEk",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLjVFZFhYMVRWdV9z",
       "snippet": {
         "publishedAt": "2026-12-17T11:44:18Z",
@@ -41,7 +143,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 0,
+        "position": 2,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "5EdXX1TVu_s"
@@ -56,7 +158,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "JvxBapkBbD8VA5muHLFx5HcOIZM",
+      "etag": "y2CllDeO37fyzEVRp8ovAKfrHzQ",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLmo3MVBoQ0V4eXgw",
       "snippet": {
         "publishedAt": "2026-12-16T12:28:57Z",
@@ -92,7 +194,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 1,
+        "position": 3,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "j71PhCExyx0"
@@ -107,7 +209,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "vjduGnN3hSHXELCWhk80mWri2_Q",
+      "etag": "nX_3hrXOdslYTvbRHHWnRdpNwXc",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLl9kVTdPSWNKZWln",
       "snippet": {
         "publishedAt": "2026-12-15T22:09:57Z",
@@ -148,7 +250,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 2,
+        "position": 4,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "_dU7OIcJeig"
@@ -163,7 +265,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "AQE01jmuWc6QvXkOOSNatRou4ng",
+      "etag": "ouX036wLNqYx2NrniiiOxpfwbco",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLnVsU1lGbjBSM2FN",
       "snippet": {
         "publishedAt": "2026-12-15T11:33:51Z",
@@ -199,7 +301,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 3,
+        "position": 5,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "ulSYFn0R3aM"
@@ -214,7 +316,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "6Ox61GJ7QNatz1DThxztCoxIxPo",
+      "etag": "oVblvSrSCgWwTGlnOBpAoZYeHzs",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLmZNSDVnWjR1bDVZ",
       "snippet": {
         "publishedAt": "2026-12-14T15:04:19Z",
@@ -250,7 +352,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 4,
+        "position": 6,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "fMH5gZ4ul5Y"
@@ -265,7 +367,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "xR6iC_t0R36hE1ZO6RerFRfWeB4",
+      "etag": "v44yaiHggYj7yKEWkcNY5Zvza5Q",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLnU0MG94U0pETFlB",
       "snippet": {
         "publishedAt": "2026-12-14T11:51:58Z",
@@ -301,7 +403,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 5,
+        "position": 7,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "u40oxSJDLYA"
@@ -316,7 +418,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "7IUHyNa3OFvqkXloMyvZvd-ptOM",
+      "etag": "KCOHM-Ttwrk4QOY7mkFbgmuHOCY",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLk1FS201dVRPMmZZ",
       "snippet": {
         "publishedAt": "2026-12-13T15:54:35Z",
@@ -352,7 +454,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 6,
+        "position": 8,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "MEKm5uTO2fY"
@@ -367,7 +469,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "pg6QoQLCRSctasK-6LO-OpNug4A",
+      "etag": "xhBrxn8rGs6Hq1jtkM6SAmC4ilM",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLnhZdUl6eUZncmhJ",
       "snippet": {
         "publishedAt": "2026-12-12T13:05:32Z",
@@ -403,7 +505,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 7,
+        "position": 9,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "xYuIzyFgrhI"
@@ -418,7 +520,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Xx8ZtjfXTEQX-N5PhwZc5N1aYG4",
+      "etag": "HBJTTffRXWF95FExmjnnlM2L2uE",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLjVxSTY4WnVnYk9Z",
       "snippet": {
         "publishedAt": "2026-12-11T14:51:01Z",
@@ -454,7 +556,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 8,
+        "position": 10,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "5qI68ZugbOY"
@@ -469,7 +571,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Vcu-aFDedbM-RaO8xbrrC23LXXQ",
+      "etag": "SqOA10cWLgOXDqWFgmjUr0AuYc0",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLktiRkgxTTZWZHc4",
       "snippet": {
         "publishedAt": "2026-12-10T14:17:26Z",
@@ -505,7 +607,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 9,
+        "position": 11,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "KbFH1M6Vdw8"
@@ -520,7 +622,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "MeQlIRRdAAecdedDeqew_2mtcxQ",
+      "etag": "uyC365JgbKpgttmbrHGpEP2U3YI",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLjE4TlR5U0R4dko0",
       "snippet": {
         "publishedAt": "2026-12-09T14:37:43Z",
@@ -556,7 +658,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 10,
+        "position": 12,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "18NTySDxvJ4"
@@ -571,7 +673,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "VSTmg5vAQE4MYYNFoSOMXZ-dmxE",
+      "etag": "oLG8IPY3iVgnWLH5RyeaDrn6Dp0",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLkhqRmF0ckE1MzlB",
       "snippet": {
         "publishedAt": "2026-12-08T13:15:55Z",
@@ -607,7 +709,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 11,
+        "position": 13,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "HjFatrA539A"
@@ -622,7 +724,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "HVvhSShsBphSzZkt2b9U1DKyHBQ",
+      "etag": "sYm5e3WQ_sQa8iwI96yek79G8SA",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLk50aGxLNjl4cmFB",
       "snippet": {
         "publishedAt": "2026-12-07T14:31:48Z",
@@ -658,7 +760,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 12,
+        "position": 14,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "NthlK69xraA"
@@ -673,7 +775,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "To3qPR8oKIwfw1zUZiHp0dSQGr8",
+      "etag": "PY6u38i-NTdMHbbxiFtDgPzJ-Ak",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLkxvWDlBQkN4MFZj",
       "snippet": {
         "publishedAt": "2026-12-06T14:53:55Z",
@@ -709,7 +811,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 13,
+        "position": 15,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "LoX9ABCx0Vc"
@@ -724,7 +826,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "SQ92eVUjmkGC0hLf8vixTMMKxXE",
+      "etag": "8z9IJaBmllTJFh4jv37YjMSAfnU",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLk01RFFvZVJBdFF3",
       "snippet": {
         "publishedAt": "2026-12-05T14:49:38Z",
@@ -760,7 +862,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 14,
+        "position": 16,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "M5DQoeRAtQw"
@@ -775,7 +877,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "xYWOryWAcre7xUplCB_N-LyNlik",
+      "etag": "sUz6sdnyps4bkG3bB7IqAVZFS-w",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLkcwYkpZTGhJQ1dN",
       "snippet": {
         "publishedAt": "2026-12-04T14:36:45Z",
@@ -811,7 +913,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 15,
+        "position": 17,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "G0bJYLhICWM"
@@ -826,7 +928,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "0Aib5G85R8kZ_Wslw4KKD9d31VM",
+      "etag": "Jgm2d_zqxaJpJrxpnLImpO_PERY",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLmVFbTdWWXRORkNB",
       "snippet": {
         "publishedAt": "2026-12-03T14:33:10Z",
@@ -862,7 +964,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 16,
+        "position": 18,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "eEm7VYtNFCA"
@@ -877,7 +979,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Yd4o0tY3uNXBooDDUhuqZHyHuJE",
+      "etag": "YdUfyX258aZksnGGoVkdLVrxWuo",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLkhONkt2TWJSY3Fj",
       "snippet": {
         "publishedAt": "2026-12-02T12:25:14Z",
@@ -913,7 +1015,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 17,
+        "position": 19,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "HN6KvMbRcqc"
@@ -928,7 +1030,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "je-vRTaFEXAxa_-hrVEwsvCgwMA",
+      "etag": "gV9l6d6R8pBx97nNSWyCq0OIc8w",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLjlvdDlLWW9GQ01Z",
       "snippet": {
         "publishedAt": "2026-12-01T16:51:27Z",
@@ -964,7 +1066,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 18,
+        "position": 20,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "9ot9KYoFCMY"
@@ -979,7 +1081,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "B9nvuclA1YvTsjz5a9fT5PetJws",
+      "etag": "oFcA9Ux5bJmqYq0dG9t7GVAwfwU",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLmRmVC1PTU41cWM0",
       "snippet": {
         "publishedAt": "2026-11-30T15:27:57Z",
@@ -1015,7 +1117,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 19,
+        "position": 21,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "dfT-OMN5qc4"
@@ -1030,7 +1132,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "0RXvUUIDMCIb22WG5qbYHeZMQqM",
+      "etag": "Pm1xLWQJZ8boT0VhiHD9jBQtQLk",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLkRRUFVGQnJISkNr",
       "snippet": {
         "publishedAt": "2026-11-29T14:02:08Z",
@@ -1066,7 +1168,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 20,
+        "position": 22,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "DQPUFBrHJCk"
@@ -1081,7 +1183,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "3HJfS9G_dBMcEMt_EihygIz4wQY",
+      "etag": "2YErqDWIsaIJenbGqImrH_mPau4",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLnptbVJneWMtaUhn",
       "snippet": {
         "publishedAt": "2026-11-28T15:00:31Z",
@@ -1117,7 +1219,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 21,
+        "position": 23,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "zmmRgyc-iHg"
@@ -1132,7 +1234,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "6BxtYrLO_kuaGYgUHWcNXlp6XqU",
+      "etag": "wcBkysMa066-zjJecf27JHONm1g",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLjd0akQ3RGRiU2pJ",
       "snippet": {
         "publishedAt": "2026-11-27T14:01:29Z",
@@ -1168,7 +1270,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 22,
+        "position": 24,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "7tjD7DdbSjI"
@@ -1183,7 +1285,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "_huXFdk2nyAQNkqbhYIi364wQjw",
+      "etag": "7ugohiWYd57oK7hAzjC6oAPxWWU",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLlBOOGwxd0lTQ2Nj",
       "snippet": {
         "publishedAt": "2026-11-26T14:32:22Z",
@@ -1219,7 +1321,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 23,
+        "position": 25,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "PN8l1wISCcc"
@@ -1234,7 +1336,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "4RbFT8lYORBtfWTy-C_n4WN_d1o",
+      "etag": "s8G0RadB3eLPB5oC4SrDzpPkIrc",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLkVzMVZhTHJ5NDZJ",
       "snippet": {
         "publishedAt": "2026-11-25T15:11:15Z",
@@ -1270,7 +1372,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 24,
+        "position": 26,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "Es1VaLry46I"
@@ -1285,7 +1387,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "hpVadpW8ouhRlPcjqxh2b8VwiOE",
+      "etag": "r4DXv1cgqr5tpi86QbNEd0KYMm4",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLi1lcXFFenE4SlJZ",
       "snippet": {
         "publishedAt": "2026-11-24T15:08:09Z",
@@ -1321,7 +1423,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 25,
+        "position": 27,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "-eqqEzq8JRY"
@@ -1336,7 +1438,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "RGW8aHS7vUFl-HIbES1sjK9CLgg",
+      "etag": "vPBOEYHge03Scb-gVF19Wrwc3Fc",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLlQ1UThGeTcwNXp3",
       "snippet": {
         "publishedAt": "2026-11-23T15:01:00Z",
@@ -1372,7 +1474,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 26,
+        "position": 28,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "T5Q8Fy705zw"
@@ -1387,7 +1489,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "oIx940Xn8qsYZTTfLTYNi009NtU",
+      "etag": "88W3fulBb4fR1bfa30pLu_iAErQ",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLmpucW9rdTAzSWhz",
       "snippet": {
         "publishedAt": "2026-11-22T17:48:10Z",
@@ -1423,7 +1525,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 27,
+        "position": 29,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "jnqoku03Ihs"
@@ -1438,7 +1540,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "G5zfIfxgLil0_czk8woloflDSFI",
+      "etag": "bLyeX_zQbijQxetA_wGzCFEi_kk",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLkd5Mkx1WHBWQUZZ",
       "snippet": {
         "publishedAt": "2026-11-20T13:23:39Z",
@@ -1474,7 +1576,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 28,
+        "position": 30,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "Gy2LuXpVAFY"
@@ -1489,7 +1591,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "oIrAjs9jkMxFqNKAbXC2RVeGJ5w",
+      "etag": "DlIcvGdq1TD_iiKP-8gqjq-R-L4",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLlhWVHlYNTF2aVVz",
       "snippet": {
         "publishedAt": "2026-11-19T16:17:03Z",
@@ -1525,7 +1627,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 29,
+        "position": 31,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "XVTyX51viUs"
@@ -1540,7 +1642,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "yyG084NKoLZt0IzxPD3PDL1O3oc",
+      "etag": "ZVCZn1m3X6Zhf5JkLV2cS94-h6E",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLnNVRmRnYTl2ZkVr",
       "snippet": {
         "publishedAt": "2026-11-18T14:21:59Z",
@@ -1576,7 +1678,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 30,
+        "position": 32,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "sUFdga9vfEk"
@@ -1591,7 +1693,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "iVulTy7-7PhZYgcF0VGNv-VfLZg",
+      "etag": "-4k83CV30S9_KOTA5btM7bf3Yps",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLlFRUU5HNkRBb0Jn",
       "snippet": {
         "publishedAt": "2026-11-17T14:32:25Z",
@@ -1627,7 +1729,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 31,
+        "position": 33,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "QQQNG6DAoBg"
@@ -1642,7 +1744,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "rzbo8PpgXt9XJHi3t4usl1vTQcU",
+      "etag": "Jc2WpDmi4rp5yOXsgt1bvEVIqOs",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLlV4ZUxWZmlSYUVn",
       "snippet": {
         "publishedAt": "2026-11-16T18:18:17Z",
@@ -1678,7 +1780,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 32,
+        "position": 34,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "UxeLVfiRaEg"
@@ -1693,7 +1795,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "eg2RdIfmaGBKtL1ZJ-rwOoPhS1s",
+      "etag": "aSCL2PJDi7VQQszI19B0ORc69Ks",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLm5jV1NLTF9TS0FB",
       "snippet": {
         "publishedAt": "2026-11-14T17:57:57Z",
@@ -1729,7 +1831,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 33,
+        "position": 35,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "ncWSKL_SKAA"
@@ -1744,7 +1846,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "YJrehr8FamKTc9QUTScAuVgrE5c",
+      "etag": "CIPtWVQKwBsgil4ejOW0xVjdiwQ",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLlIwcmFPQy12cXdZ",
       "snippet": {
         "publishedAt": "2026-11-13T13:41:47Z",
@@ -1780,7 +1882,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 34,
+        "position": 36,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "R0raOC-vqwY"
@@ -1795,7 +1897,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "85EfZkZa-t1RM3y-QfexEKOCabY",
+      "etag": "n3jjhjAM8rfn0gvsA6YeJriYhRU",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLnJZbmk0c3FWYlhj",
       "snippet": {
         "publishedAt": "2026-11-12T15:07:21Z",
@@ -1831,7 +1933,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 35,
+        "position": 37,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "rYni4sqVbXc"
@@ -1846,7 +1948,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "VRgV-GyEe2k5ZTIrJ-zouKb0vD0",
+      "etag": "Ch_pM_OIguaE5vqdpcuiyo_zJKE",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLjZXek1nWk9UZkU4",
       "snippet": {
         "publishedAt": "2026-11-11T15:25:52Z",
@@ -1882,7 +1984,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 36,
+        "position": 38,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "6WzMgZOTfE8"
@@ -1897,7 +1999,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Cbc2fZWpz90ThAUsEomFBw2hWKg",
+      "etag": "pAavuJ2s1Kb7aq4Jm4sTxNGP0eY",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLlRPR2djUzdxQjNF",
       "snippet": {
         "publishedAt": "2026-11-10T15:05:28Z",
@@ -1933,7 +2035,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 37,
+        "position": 39,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "TOGgcS7qB3E"
@@ -1948,7 +2050,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "_7y6qHR2UcLAp7vIR5Xpvjhi5bU",
+      "etag": "SyfN-s7bV0GptxnmRaTWPbEBcJw",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLmt3SzlkVmw0ZHdB",
       "snippet": {
         "publishedAt": "2026-11-09T14:27:48Z",
@@ -1984,7 +2086,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 38,
+        "position": 40,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "kwK9dVl4dwA"
@@ -1999,7 +2101,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "d-PgP8NdqTXz4gsmJ-FAhcYdyV4",
+      "etag": "ZSHM9u1C4T-Uq0zhG5bXBMTa-us",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLjV2TE1yd0ZNOU5R",
       "snippet": {
         "publishedAt": "2026-11-08T14:56:34Z",
@@ -2035,7 +2137,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 39,
+        "position": 41,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "5vLMrwFM9NQ"
@@ -2050,7 +2152,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "XLNqdluKnUjENZhx7W9GAzB3EE8",
+      "etag": "i75RB_Il1hSGcBcanCaZgXYaaLk",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLk9VNWZWTm9UQV9J",
       "snippet": {
         "publishedAt": "2026-11-06T14:24:09Z",
@@ -2086,7 +2188,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 40,
+        "position": 42,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "OU5fVNoTA_I"
@@ -2101,7 +2203,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "jmJTj1bLahwKbaCu5XVUzx7R-G0",
+      "etag": "fpVVIpVV2ETBbmGgvKJ0_2J9y34",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLmZjaWdTMFZQbFBv",
       "snippet": {
         "publishedAt": "2026-11-05T14:13:52Z",
@@ -2137,7 +2239,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 41,
+        "position": 43,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "fcigS0VPlPo"
@@ -2152,7 +2254,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "oQhDjhAWdpVdBE2jSTiprJKEAN8",
+      "etag": "e2UgncsFh8WGOrMzx_ywdTEQevc",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLmkxaTd4cG5CdFdZ",
       "snippet": {
         "publishedAt": "2026-11-04T14:57:13Z",
@@ -2188,7 +2290,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 42,
+        "position": 44,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "i1i7xpnBtWY"
@@ -2203,7 +2305,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Qt4Pf57eB6B3b1YHgLBGfzQzCTc",
+      "etag": "SjGzrIpKHIrZqlFijmy3mGviuII",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLnJES1FtX05oc1c0",
       "snippet": {
         "publishedAt": "2026-11-03T13:07:58Z",
@@ -2239,7 +2341,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 43,
+        "position": 45,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "rDKQm_NhsW4"
@@ -2254,7 +2356,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "rK_Fs1jAn-6fonQkPU7wL6dJl5k",
+      "etag": "rw7xqZgTW8HJTFoWsZzRhuvdJ2g",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLjYwWF90MkhmSWNz",
       "snippet": {
         "publishedAt": "2026-10-30T12:40:21Z",
@@ -2290,7 +2392,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 44,
+        "position": 46,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "60X_t2HfIcs"
@@ -2305,7 +2407,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "V4K6vh3MAvJh5vW_h4LM8T56B2k",
+      "etag": "74pqmLAsCfEGqOji-JrEhDe_RFA",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLmc0cDFSTjlIc0s0",
       "snippet": {
         "publishedAt": "2026-10-29T14:59:29Z",
@@ -2341,7 +2443,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 45,
+        "position": 47,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "g4p1RN9HsK4"
@@ -2356,7 +2458,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "IbbhTBqwQAWPdUuon2o_ZTyKJWQ",
+      "etag": "9NvFmARDg2MjE5LT4M-TjMMr0UE",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLlV3ZENTNm9pY2Vv",
       "snippet": {
         "publishedAt": "2026-10-28T14:41:09Z",
@@ -2392,7 +2494,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 46,
+        "position": 48,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "UwdCS6oiceo"
@@ -2407,7 +2509,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "uTtkKHzDps0lo6yCsDtuDO64H-k",
+      "etag": "n29Px_Af1Y8SgGAYQMVSdorOV00",
       "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLmtpQkx5QVZqbkNz",
       "snippet": {
         "publishedAt": "2026-10-27T14:39:07Z",
@@ -2443,7 +2545,7 @@
         },
         "channelTitle": "HeroSnips",
         "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 47,
+        "position": 49,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "kiBLyAVjnCs"
@@ -2455,112 +2557,10 @@
         "videoId": "kiBLyAVjnCs",
         "videoPublishedAt": "2026-10-27T14:39:07Z"
       }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "7eQfdOaPtlFFJ49hWrYVygvN1e8",
-      "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLnlRcXltLW5OVHdj",
-      "snippet": {
-        "publishedAt": "2026-10-26T14:01:48Z",
-        "channelId": "UCHQGLo1aUVpVYJHCwsjdbfg",
-        "title": "Secret Behind Thanos Played By Josh Brolin",
-        "description": "#marvel #avengers #thanos #joshbrolin",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/yQqym-nNTwc/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/yQqym-nNTwc/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/yQqym-nNTwc/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/yQqym-nNTwc/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/yQqym-nNTwc/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "HeroSnips",
-        "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 48,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "yQqym-nNTwc"
-        },
-        "videoOwnerChannelTitle": "HeroSnips",
-        "videoOwnerChannelId": "UCHQGLo1aUVpVYJHCwsjdbfg"
-      },
-      "contentDetails": {
-        "videoId": "yQqym-nNTwc",
-        "videoPublishedAt": "2026-10-26T14:01:48Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "OfjI9hI3Eoc4Ny1aRhV1ZkfbX_U",
-      "id": "VVVIUUdMbzFhVVZwVllKSEN3c2pkYmZnLkhYVzMwUVhWME9j",
-      "snippet": {
-        "publishedAt": "2026-10-23T10:31:51Z",
-        "channelId": "UCHQGLo1aUVpVYJHCwsjdbfg",
-        "title": "Alan Ritchson Reveals What Kept Him Out of Prison!",
-        "description": "#primevideo #reacher #alanritchson",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/HXW30QXV0Oc/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/HXW30QXV0Oc/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/HXW30QXV0Oc/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/HXW30QXV0Oc/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/HXW30QXV0Oc/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "HeroSnips",
-        "playlistId": "UUHQGLo1aUVpVYJHCwsjdbfg",
-        "position": 49,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "HXW30QXV0Oc"
-        },
-        "videoOwnerChannelTitle": "HeroSnips",
-        "videoOwnerChannelId": "UCHQGLo1aUVpVYJHCwsjdbfg"
-      },
-      "contentDetails": {
-        "videoId": "HXW30QXV0Oc",
-        "videoPublishedAt": "2026-10-23T10:31:51Z"
-      }
     }
   ],
   "pageInfo": {
-    "totalResults": 321,
+    "totalResults": 323,
     "resultsPerPage": 50
   }
 }

@@ -9,16 +9,16 @@ API rows (Pass 2): `API-NUMBERS.md:<line>` = `raw/api/API-NUMBERS.md`, exact cou
 | WantedGator | (browser only) - 9OSLQSaNWdE / GTA 6's Billionaires Hold Secret Rituals For The Gliding Man / WantedGator / 19,377 views / 5h ago / 15:59 (Velio DB title for the sam | in the quoted line |  |  |  |  | searches-2026-12-18.md:188, searches-2026-12-18.md:190, searches-2026-12-18.md:195 |
 | n12o7dL2TAA | (browser only) n12o7dL2TAA / Lucia From GTA 6 Is ACTUALLY A Psychopath / HealthyGamerGG / 587K · 5d ago | in the quoted line |  |  |  |  | searches-2026-12-18.md:26, searches-2026-12-18.md:37, searches-2026-12-18.md:99 |
 | v2ne7XzuQt4 | Lucia is the REAL Villain of GTA 6 | 207282 | 186000 | 23858 | 3068 | 2026-12-07 | velio-videos.csv (raw 015 041 053); searches-2026-12-18.md:100 |
-| 0XfaqKma2IQ | GTA 6 Players Are Leaving Lucia in Prison… And Rockstar Saw  | 176235 | 1200 | 464 |  | 2026-11-28 | velio-videos.csv (raw 036 041 052 053 081 086 088) |
+| 0XfaqKma2IQ | GTA 6 Players Are Leaving Lucia in Prison… And Rockstar Saw  | 176235 | 1200 | 464 |  | 2026-11-28 | velio-videos.csv (raw 036 041 052 053 081 086) |
 | 23J_r4BJwq4 | What Happens If You Don't Pick Up Lucia From Prison In GTA 6 | 90920 | 1460 | 489 | 536 | 2026-11-27 | velio-videos.csv (raw 013 041 052 081 086) |
 | lWX8GR5_vjE | Lucia's Deserved And Satisfying Fall In GTA 6 | 78995 | 2250 | 11501.0 |  | 2026-11-29 | velio-videos.csv (raw 041 053) |
 | rwa1LTzqj7o | Why Everyone Is Wrong About GTA 6's Relationship | 46437 | 5000 | 1195 | 546 | 2026-12-01 | velio-videos.csv (raw 029) |
-| dvtOjVLf71A | Was Lucia The Worst Character in GTA 6? | 10170 | 2010 | 16084 | 228 | 2026-12-12 | velio-videos.csv (raw 006) |
-| s74R7LD41eA | GTA 6 - Lucia Breaks Up With Jason Scene (Lowest Relationshi | 1771133 | 557000 | 89894 | 2864 | 2026-12-04 | velio-videos.csv (raw 014 015 029); API-NUMBERS.md:91 |
+| dvtOjVLf71A | Was Lucia The Worst Character in GTA 6? | 10170 | 2010 | 16084 | 228 | 2026-12-12 | velio-videos.csv (raw 006 144) |
+| s74R7LD41eA | GTA 6 - Lucia Breaks Up With Jason Scene (Lowest Relationshi | 1771133 | 557000 | 89894 | 2864 | 2026-12-04 | velio-videos.csv (raw 014 015 029); API-NUMBERS.md:91, API-NUMBERS.md:321 |
 | ldr6EDxN4zM | Jason & Lucia's Relationship Levels [GTA 6] | 245632 | 117000 | 11300 | 70 | 2026-12-09 | velio-videos.csv (raw 014 015 029) |
 | 3CbNSH_SBO8 | GTA 6 – Lucia Actress Manni L. Perez WINS Best Performance!  | 2233695 | 737000 | 43769 | 1699 | 2026-12-11 | velio-videos.csv (raw 002 015); searches-2026-12-18.md:38 |
 | B7kigyLp7dg | (browser only) B7kigyLp7dg / GTA-6 is WORSE Than I Thought! / Dhruv Rathee / Dhruv Rathee / 5.8M · 2d ago | in the quoted line |  |  |  |  | searches-2026-12-18.md:77, searches-2026-12-18.md:101, searches-2026-12-18.md:131 |
-| WF6GyeH6MeQ | GTA 6 EXPOSED By Dhruv Rathee...My HONEST Reaction / The GTA | 140297 | 355000 | 169937 |  | 2026-12-16 | velio-videos.csv (raw 054 056); searches-2026-12-18.md:136, searches-2026-12-18.md:149 |
+| WF6GyeH6MeQ | GTA 6 EXPOSED By Dhruv Rathee...My HONEST Reaction / The GTA | 140297 | 355000 | 169937 |  | 2026-12-16 | velio-videos.csv (raw 054 056 136); searches-2026-12-18.md:136, searches-2026-12-18.md:149, API-NUMBERS.md:463 |
 | mFBpXfLNXEk | (browser only) mFBpXfLNXEk / CNN Guest Blames GTA 6 for the Milwaukee Mosque Attack… Seriously? / Colion Noir / 51K · 22h ago | in the quoted line |  |  |  |  | searches-2026-12-18.md:132, searches-2026-12-18.md:150, API-NUMBERS.md:78 |
 | qHZmZnk3QlY | GTA 6 Is Destroying Relationships | 334982 | 6800 | 8133 | 680 | 2026-12-05 | velio-videos.csv (raw 004); searches-2026-12-18.md:92, searches-2026-12-18.md:179 |
 | NC4Lzzc96oQ | Apparently, Playing GTA 6 Means You're a "Beta Male" and "Lo | 66211 | 11800 | 2026 | 687 | 2026-11-18 | velio-videos.csv (raw 031) |
@@ -47,18 +47,38 @@ API rows (Pass 2): `API-NUMBERS.md:<line>` = `raw/api/API-NUMBERS.md`, exact cou
 | ljt3j4nqeSE | The Strange Case of Niko Bellic in GTA 6 | 54199 | 9400 | 5026 | 70 | 2026-12-10 | velio-videos.csv (raw 010) |
 | i1xCwriq_gY | (browser only) i1xCwriq_gY / GTA 6 showed us the SAD FATE of Niko Bellic / killersam / 35K · 3d ago | in the quoted line |  |  |  |  | searches-2026-12-18.md:45 |
 | E6Io1rm9IAk | NIKO, WHAT HAVE THEY DONE TO YOU | 27249 | 108000 | 39322 |  | 2026-12-10 | velio-videos.csv (raw 042) |
-| R8RZusv9Tg8 | GTA 4 Explains What Niko Bellic Does in GTA 6 ... (The 2008  | 22695 | 11400 | 106943 |  | 2026-12-17 | velio-videos.csv (raw 042 054 056); searches-2026-12-18.md:118, searches-2026-12-18.md:152 |
+| R8RZusv9Tg8 | GTA 4 Explains What Niko Bellic Does in GTA 6 ... (The 2008  | 22695 | 11400 | 106943 |  | 2026-12-17 | velio-videos.csv (raw 042 054 056 093 100 113); searches-2026-12-18.md:118, searches-2026-12-18.md:152, API-NUMBERS.md:393 |
 | dZYF4JauJ6A | Why Niko Bellic Is In GTA 6.. | 9947 | 2030 | 1534 | 17 | 2026-11-21 | velio-videos.csv (raw 010 042); channel-videos-2026-12-18.md:14, channel-videos-2026-12-18.md:37, searches-2026-12-18.md:158 |
 | x_LiC3BT7FY | Epic Games Thinks AI Can Build GTA 6? Rockstar Disagrees. | 117869 | 2400000 | 79868 |  | 2026-12-16 | velio-videos.csv (raw 054 056 066 067) |
 | pEsiu_Lnj7Y | You Can't Escape 6 Stars In GTA 6...WHO DECIDED THAT!? | 344925 | 2830 | 665 | 318 | 2026-11-26 | velio-videos.csv (raw 003) |
-| 9Rx9U873QSk | The DISTURBING Lore Behind Jason Avoiding Mandy - GTA 6 Lore | 11662 | 54000 | 1996 |  | 2026-12-08 | velio-videos.csv (raw 077) |
-| OrbCJ3Dsik0 | What Happens If LUCIA Meets MANDY in GTA 6? | 309617 | 6250 | 1773 | 72 | 2026-12-10 | velio-videos.csv (raw 001 013 015 035 041 077); API-NUMBERS.md:101 |
+| 9Rx9U873QSk | The DISTURBING Lore Behind Jason Avoiding Mandy - GTA 6 Lore | 11662 | 54000 | 1996 |  | 2026-12-08 | velio-videos.csv (raw 077 099) |
+| OrbCJ3Dsik0 | What Happens If LUCIA Meets MANDY in GTA 6? | 309617 | 6250 | 1773 | 72 | 2026-12-10 | velio-videos.csv (raw 001 013 015 035 041 077 099); API-NUMBERS.md:101 |
 | bgze4XxzbUQ | (browser only) / bgze4XxzbUQ / 2026-12-10T13:06:15Z / ObbersGTA / 11827409 / videos-mandy-2026-12-18.json / Lucia's Perfect Revenge on Mandy in GTA 6 #gta #gta6 #gta | in the quoted line |  |  |  |  | API-NUMBERS.md:85 |
-| OsZHHIfqDI0 | GTA 6 vs Vice City: What's Left of Tommy's City? | 1308766 | 3150 | 5442 |  | 2026-11-28 | velio-videos.csv (raw 037 052 081 086 088) |
+| OsZHHIfqDI0 | GTA 6 vs Vice City: What's Left of Tommy's City? | 1308766 | 3150 | 5442 |  | 2026-11-28 | velio-videos.csv (raw 037 052 081 086) |
 | V8Fy1upeb7I | Vercetti Estate & Malibu Club Removed from GTA 6? 😱 / GTA 6  | 376812 | 354000 | 225267 |  | 2026-12-10 | velio-videos.csv (raw 073) |
-| a2XtEZuvIio | The REAL Reason Valentina Betrayed Raul in GTA 6 | 208246 | 9810 | 1394 |  | 2026-12-10 | velio-videos.csv (raw 035) |
-| P7BCDlwjkhE | Everyone Is WRONG About Valentina In GTA 6 | 40505 | 1950 | 54753 | 82 | 2026-12-11 | velio-videos.csv (raw 024 061) |
-| 3IDlLhmNQcM | You Missed the Point of Mattia in GTA 6 | 303128 | 2400000 | 699998 |  | 2026-12-15 | velio-videos.csv (raw 034 045 054 056 070) |
+| a2XtEZuvIio | The REAL Reason Valentina Betrayed Raul in GTA 6 | 208246 | 9810 | 1394 |  | 2026-12-10 | velio-videos.csv (raw 035 095); API-NUMBERS.md:334 |
+| P7BCDlwjkhE | Everyone Is WRONG About Valentina In GTA 6 | 40505 | 1950 | 54753 | 82 | 2026-12-11 | velio-videos.csv (raw 024 061 095 143) |
+| 3IDlLhmNQcM | You Missed the Point of Mattia in GTA 6 | 303128 | 2400000 | 699998 |  | 2026-12-15 | velio-videos.csv (raw 034 045 054 056 070 093 117); API-NUMBERS.md:353, API-NUMBERS.md:407, API-NUMBERS.md:418 |
+| Y69EcYCD7ps | GTA 6’s Ending Isn’t an Ending  (The Hard Drive Theory) [SPO | 3667902 | 11400 | 4509 |  | 2026-11-25 | velio-videos.csv (raw 036 037 093 100 113); API-NUMBERS.md:391 |
+| q4WCIIBGDdM | GTA 6's Ending Points to Liberty City (The Hard Drive Theory | 288549 | 11400 | 70418 |  | 2026-12-08 | velio-videos.csv (raw 045 100 113 120); API-NUMBERS.md:392 |
+| BwpVtUISZwM | GTA 6's Biggest Villain and the Return of Michael De Santa ( | 249813 | 11400 | 106942 |  | 2026-12-11 | velio-videos.csv (raw 034 056 068 100 113); API-NUMBERS.md:333, API-NUMBERS.md:381 |
+| 3rKZ7QBuQaY | GTA 6: Raul's Story Might Be Deeper Than We Thought ... (The | 206843 | 11400 | 74819 |  | 2026-12-10 | velio-videos.csv (raw 100 113); API-NUMBERS.md:335, API-NUMBERS.md:382 |
+| vZoi2GKe9Pk | (browser only) / vZoi2GKe9Pk / 2026-12-13T18:41:16Z / Mingo Atlas / 210477 / videos-vidiq-finds-2026-12-19.json / GTA 6 KILLED the Wrong Couple (And You Missed It) / | in the quoted line |  |  |  |  | API-NUMBERS.md:360, API-NUMBERS.md:415, VIDIQ-NUMBERS.md:15 |
+| Z4oxJ_lj3Fk | Why Lester CAN'T Hack The Hard Drive in GTA 6 [Hard Drive Th | 12570 | 54800 | 1252 |  | 2026-12-17 | velio-videos.csv (raw 100 113); API-NUMBERS.md:394 |
+| aSvEHNLEV7I | (browser only) / aSvEHNLEV7I / 2026-12-16T20:00:32Z / Vice Radio / 2725 / videos-vidiq-finds-2026-12-19.json / Valentina Has To Return In GTA 6 Story DLC And Here's  | in the quoted line |  |  |  |  | API-NUMBERS.md:358, VIDIQ-NUMBERS.md:25, VIDIQ-NUMBERS.md:45 |
+| amUp2hTD8nE | (browser only) / amUp2hTD8nE / 2026-11-27T20:39:51Z / Sokker Gaming / 76061 / videos-vidiq-finds-2026-12-19.json / The Text That Changes Valentina’s Story in GTA 6 / | in the quoted line |  |  |  |  | API-NUMBERS.md:357, VIDIQ-NUMBERS.md:28 |
+| Dk_ghhNQigU | (browser only) / Dk_ghhNQigU / 2026-12-15T01:51:26Z / AFGuidesHD / 112593 / videos-vidiq-finds-2026-12-19.json / Lucia Can Actually Betray Raul and Jason in First Im | in the quoted line |  |  |  |  | API-NUMBERS.md:359, VIDIQ-NUMBERS.md:40, VIDIQ-NUMBERS.md:47 |
+| 2tKyGF1pe0w | (browser only) / 2tKyGF1pe0w / 007-vidiq_outliers.json / ZelexFPS / 134.5K / 8.9x / 2026-12-18 / GTA 6 – Lucia & Bret's Secret Dialogue / | in the quoted line |  |  |  |  | VIDIQ-NUMBERS.md:74 |
+| zLTTaL69kDw | GTA 6: Jason and Lucia's Messed Up Love Story | 7806 | 1640 | 270 |  | 2026-12-15 | velio-videos.csv (raw 098) |
+| QvcOqyhkXg8 | GTA 6: Rockstar Discusses Cut Content & Hints at GTA 6's Fut | 1129563 | 2390000 | 157588 |  | 2026-11-30 | velio-videos.csv (raw 037 096) |
+| 3m5VwWMXhfA | (browser only) / 3m5VwWMXhfA / 2026-12-03T22:00:10Z / TmarTn2 / 1275530 / videos-valentina-2026-12-19.json / GTA 6 - Rockstar's Singleplayer Expansion DLC Plans & Cu | in the quoted line |  |  |  |  | API-NUMBERS.md:325 |
+| W3TMGR9f02g | Rockstar's 20 Year Plan For GTA 6's Map: Project Americas Ma | 350431 | 2300 | 3679 |  | 2026-12-03 | velio-videos.csv (raw 096) |
+| HOR_xO1lbws | (browser only) / HOR_xO1lbws / 2026-12-17T17:00:19Z / IGN / 443621 / videos-mapexp-2026-12-19.json / GTA 6: What To Expect in 2027 / | in the quoted line |  |  |  |  | API-NUMBERS.md:262 |
+| HjkyriN_b1Y | (browser only) / HjkyriN_b1Y / 2026-12-18T23:15:18Z / InkTV / 164486 / videos-mapexp-2026-12-19.json / GTA 6 Players Just Found A Map Expansion!? / | in the quoted line |  |  |  |  | API-NUMBERS.md:266, VIDIQ-NUMBERS.md:12, VIDIQ-NUMBERS.md:92 |
+| iiC7BmPkGVQ | (browser only) / iiC7BmPkGVQ / 2026-12-18T18:01:59Z / Hazard / 104713 / videos-mapexp-2026-12-19.json / Rockstar Just Revealed What Comes After GTA 6 / | in the quoted line |  |  |  |  | API-NUMBERS.md:270, VIDIQ-NUMBERS.md:17, VIDIQ-NUMBERS.md:95 |
+| Q9ttgxVhTpQ | (browser only) / Q9ttgxVhTpQ / 2026-12-18T22:35:10Z / Road VI / 9891 / 17 / videos-finalists-2026-12-19.json / GTA 6's Self Aware NPCs Tried to Warn Us (Mind Control | in the quoted line |  |  |  |  | API-NUMBERS.md:414, VIDIQ-NUMBERS.md:104 |
+| GvtHpN2wpmA | (browser only) / GvtHpN2wpmA / 2026-12-17T18:26:46Z / press x to doubt / 160348 / videos-hollowearth-2026-12-19.json / GTA 6's Hollow Earth Gets Dark Fast / | in the quoted line |  |  |  |  | API-NUMBERS.md:206, API-NUMBERS.md:376, API-NUMBERS.md:416 |
+| bHKL5J9MJps | (browser only) / bHKL5J9MJps / 2026-12-10T13:35:03Z / xGarbett / 7519 / videos-hollowearth-2026-12-19.json / GTA 6 - Jason Visits the Hollow Earth Guy & Returns Days | in the quoted line |  |  |  |  | API-NUMBERS.md:233 |
 
 ## Non-video figures
 | claim | source |

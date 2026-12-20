@@ -22,3 +22,4 @@ Cost: these jobs run inside one long caption session, so a per-job % is not mete
 | 2026-12-16 | ABW12 · Seq 03 (new cut, C1553) | `abw12-c1553-short` | normal ("caps", a talk on the Urdu content market) + no-echo voice WAV | 85 | delivered (WAV not placed, asked) |
 | 2026-12-18 | ABW12 · Seq 06 | `abw12-seq06-short` | normal ("caps", a talk on Marvel gatekeeping before Avengers Doomsday) | 55 | delivered |
 | 2026-12-19 | ABW12 · Seq 05 | `abw12-seq05-short` | normal ("caps", a talk: a master's as a blanket against taunts) | 61 | delivered |
+| 2026-12-20 | ABW12 · Seq 08 | `abw12-seq08-short` | normal ("caps", a talk: ego-stroke edits vs videos people share) | 45 | delivered |

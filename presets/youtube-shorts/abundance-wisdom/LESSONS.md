@@ -2150,3 +2150,8 @@ His words (typed into speed-mj-raw-build, 11:04 UTC, after the menu clips were s
 - Lesson: his v8 note "the last michael overlay is too much to the lft" meant the O2 podium close at the very end (~33.6-34.58 s). The session re-framed AI2 (16.18-19.02 s, the last of the two NEW slots) and the hub relayed it without checking which shot. He had to say it twice.
 - Change made: before relaying a note that names a shot by position ("last", "first", "the one after X"), the hub lists the shots in time order, measures the named one on the delivered file and puts its time range in the brief.
 - File: this entry; the hub brief to marlon-raw-build (19 Dec).
+
+## 2026-12-20 — eight full edits rejected: "not even the base editing"
+- **Lesson:** a full edit built on a lean compositor (no Topaz, head lock, grade, zoom table, kit gates) is not an AW edit, and the hub called four of them finished. Affan: "This is literally not my style", "these are not even drafts and you're portraying them as final renders", "how can you make eight ... with 3% usage".
+- **Change made:** all eight are rebuilt on a fork of `projects/hp-literally-the-trio/build/` (the engine behind the shipped `Hermione Final YT.mov`), base style first, then a creative layer unique to each, pilot first (Thor) through a hub gate with full-size side-by-sides against Hermione Final YT. A code build is budgeted at the measured 4-6 %, split across the weekly reset when needed, never cut.
+- **Files:** `research/aw-ten-2026-12-19/REVISION-BRIEF.md`, `memory/feedback-aw-full-edit-house-engine.md`.

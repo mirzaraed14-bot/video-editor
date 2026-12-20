@@ -1,11 +1,638 @@
 {
   "kind": "youtube#playlistItemListResponse",
-  "etag": "FnP6e6fpIs8PIU2HBQ26gfFnPGs",
-  "nextPageToken": "EAAaHlBUOkNESWlFRVk0T1VJeU9ERTJSRE0yUmpoRVFVTQ",
+  "etag": "sVPCuWRG3kN-7fAZjcF_3nBWLm8",
+  "nextPageToken": "EAAaHlBUOkNESWlFRGN5UlVVNU9EVXlRamN4TVVNeVEwSQ",
   "items": [
     {
       "kind": "youtube#playlistItem",
-      "etag": "aX-ZHrlGHw9iwGQO-keKMmKc-7U",
+      "etag": "FAbynjJm5jAYfxuU3rWbtxH17QU",
+      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLnJiREZTTVNDeGM0",
+      "snippet": {
+        "publishedAt": "2026-12-18T20:30:23Z",
+        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
+        "title": "Out of Control Red Carpet Moments | Marvel Studios' Avengers: Doomsday World Premiere",
+        "description": "The delightfully unhinged chemistry of this cast ensures there's no doom and gloom on the World Premiere... well, maybe one Doom.\n\nAvengers: Doomsday is only in theaters December 18, 2026.\n\n► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rbDFSMSCxc4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rbDFSMSCxc4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rbDFSMSCxc4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/rbDFSMSCxc4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/rbDFSMSCxc4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "uhd": {
+            "url": "https://i.ytimg.com/vi/rbDFSMSCxc4/uhddefault.jpg",
+            "width": 3840,
+            "height": 2160
+          }
+        },
+        "channelTitle": "Marvel Entertainment",
+        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
+        "position": 0,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "rbDFSMSCxc4"
+        },
+        "videoOwnerChannelTitle": "Marvel Entertainment",
+        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
+      },
+      "contentDetails": {
+        "videoId": "rbDFSMSCxc4",
+        "videoPublishedAt": "2026-12-18T20:30:23Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "_JKB5fVkxKXaQGBTJd27su1QvLM",
+      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLlZHcUtLZS02OGRF",
+      "snippet": {
+        "publishedAt": "2026-12-18T20:15:03Z",
+        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
+        "title": "The countdown is over.",
+        "description": "Avengers: Doomsday is now playing in theaters everywhere. Get tickets now. \n\n► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/VGqKKe-68dE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/VGqKKe-68dE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/VGqKKe-68dE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/VGqKKe-68dE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/VGqKKe-68dE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Marvel Entertainment",
+        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
+        "position": 1,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "VGqKKe-68dE"
+        },
+        "videoOwnerChannelTitle": "Marvel Entertainment",
+        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
+      },
+      "contentDetails": {
+        "videoId": "VGqKKe-68dE",
+        "videoPublishedAt": "2026-12-18T20:15:03Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "BzF7XQyeQZztJ_-1IEKeZFNlnMw",
+      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLmVHY1kzWnNiLTZn",
+      "snippet": {
+        "publishedAt": "2026-12-18T20:00:31Z",
+        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
+        "title": "It’s Chip Zdarsky’s House of Ideas.  We’re just living in it.",
+        "description": "‘The Avengers’ #2 is on sale now at your local comic shop.\n\n► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/eGcY3Zsb-6g/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/eGcY3Zsb-6g/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/eGcY3Zsb-6g/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/eGcY3Zsb-6g/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/eGcY3Zsb-6g/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Marvel Entertainment",
+        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
+        "position": 2,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "eGcY3Zsb-6g"
+        },
+        "videoOwnerChannelTitle": "Marvel Entertainment",
+        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
+      },
+      "contentDetails": {
+        "videoId": "eGcY3Zsb-6g",
+        "videoPublishedAt": "2026-12-18T20:00:31Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "OVx37J_-5fkId7pX1I4VOnm4mUQ",
+      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLktOQnR4QVdpTXBF",
+      "snippet": {
+        "publishedAt": "2026-12-18T19:41:48Z",
+        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
+        "title": "The Cast of Avengers: Doomsday brought their fashion A-game 📸 🏆",
+        "description": "Enjoy the fashion on the Green Carpet for Avengers: Doomsday, now playing in theaters everywhere. Get tickets now. \n\n► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/KNBtxAWiMpE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/KNBtxAWiMpE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/KNBtxAWiMpE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/KNBtxAWiMpE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/KNBtxAWiMpE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Marvel Entertainment",
+        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
+        "position": 3,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "KNBtxAWiMpE"
+        },
+        "videoOwnerChannelTitle": "Marvel Entertainment",
+        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
+      },
+      "contentDetails": {
+        "videoId": "KNBtxAWiMpE",
+        "videoPublishedAt": "2026-12-18T19:41:48Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "r7zYnYPF4jnZD3u9o_l0JCRfopI",
+      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLnEwRzFaY1l2WWhv",
+      "snippet": {
+        "publishedAt": "2026-12-18T19:00:38Z",
+        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
+        "title": "This definitely isn’t Chip trying to manifest writing ‘Amazing Spider-Man.’",
+        "description": "‘The Avengers’ #2 is on sale now at your local comic shop.\n\n► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/q0G1ZcYvYho/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/q0G1ZcYvYho/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/q0G1ZcYvYho/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/q0G1ZcYvYho/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/q0G1ZcYvYho/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Marvel Entertainment",
+        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
+        "position": 4,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "q0G1ZcYvYho"
+        },
+        "videoOwnerChannelTitle": "Marvel Entertainment",
+        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
+      },
+      "contentDetails": {
+        "videoId": "q0G1ZcYvYho",
+        "videoPublishedAt": "2026-12-18T19:00:38Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "cAtvGM4NmxZMYIH1V4mVl3FthCE",
+      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLlJrMlZOaFRCczBB",
+      "snippet": {
+        "publishedAt": "2026-12-18T18:06:34Z",
+        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
+        "title": "Speak softly and carry the biggest hammer you’ve ever seen.",
+        "description": "‘The Avengers’ #2 is on sale now at your local comic shop.\n\n► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Rk2VNhTBs0A/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Rk2VNhTBs0A/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Rk2VNhTBs0A/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Rk2VNhTBs0A/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Rk2VNhTBs0A/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Marvel Entertainment",
+        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
+        "position": 5,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Rk2VNhTBs0A"
+        },
+        "videoOwnerChannelTitle": "Marvel Entertainment",
+        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
+      },
+      "contentDetails": {
+        "videoId": "Rk2VNhTBs0A",
+        "videoPublishedAt": "2026-12-18T18:06:34Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "kx8ARJ9dYvDBHwG-gHRwvhnIUI4",
+      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLk54Uy1fYks2V1lJ",
+      "snippet": {
+        "publishedAt": "2026-12-18T17:30:38Z",
+        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
+        "title": "Avengers: Doomsday | Now Playing in Theaters",
+        "description": "Back together again.\n\nAvengers: Doomsday is now playing in theaters everywhere. Get tickets now. \n\n► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/NxS-_bK6WYI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/NxS-_bK6WYI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/NxS-_bK6WYI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/NxS-_bK6WYI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/NxS-_bK6WYI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/NxS-_bK6WYI/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Marvel Entertainment",
+        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
+        "position": 6,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "NxS-_bK6WYI"
+        },
+        "videoOwnerChannelTitle": "Marvel Entertainment",
+        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
+      },
+      "contentDetails": {
+        "videoId": "NxS-_bK6WYI",
+        "videoPublishedAt": "2026-12-18T17:30:38Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "MC714M3-gsXUw577xsaUR9PhGzU",
+      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLmFiRjZWcmNhSnp3",
+      "snippet": {
+        "publishedAt": "2026-12-18T17:17:41Z",
+        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
+        "title": "Thank you ❤️",
+        "description": "Experience Avengers: Doomsday now playing in theaters everywhere. Get tickets now.\n\n► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/abF6VrcaJzw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/abF6VrcaJzw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/abF6VrcaJzw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/abF6VrcaJzw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/abF6VrcaJzw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Marvel Entertainment",
+        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
+        "position": 7,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "abF6VrcaJzw"
+        },
+        "videoOwnerChannelTitle": "Marvel Entertainment",
+        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
+      },
+      "contentDetails": {
+        "videoId": "abF6VrcaJzw",
+        "videoPublishedAt": "2026-12-18T17:17:41Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "rgBFKUhCzRFJDXxPu5VBs1ScmjQ",
+      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLldtQXhqakQ2dzFv",
+      "snippet": {
+        "publishedAt": "2026-12-17T20:10:51Z",
+        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
+        "title": "What they said.",
+        "description": "Avengers: Doomsday is now playing in theaters everywhere. Get tickets now.\n\n► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/WmAxjjD6w1o/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/WmAxjjD6w1o/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/WmAxjjD6w1o/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/WmAxjjD6w1o/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/WmAxjjD6w1o/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Marvel Entertainment",
+        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
+        "position": 8,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "WmAxjjD6w1o"
+        },
+        "videoOwnerChannelTitle": "Marvel Entertainment",
+        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
+      },
+      "contentDetails": {
+        "videoId": "WmAxjjD6w1o",
+        "videoPublishedAt": "2026-12-17T20:10:51Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "eDFG7mEV9ndOGtxdyXoUNqC1EuY",
+      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLm5lTy1la3JpbVVr",
+      "snippet": {
+        "publishedAt": "2026-12-17T16:00:26Z",
+        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
+        "title": "Prepare for everything.",
+        "description": "Don't miss Lewis Pullman, Simu Liu, Danny Ramirez, and Anthony Mackie on the big screen in Avengers: Doomsday, in theaters everywhere this Friday. \n\n► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/neO-ekrimUk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/neO-ekrimUk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/neO-ekrimUk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/neO-ekrimUk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/neO-ekrimUk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Marvel Entertainment",
+        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
+        "position": 9,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "neO-ekrimUk"
+        },
+        "videoOwnerChannelTitle": "Marvel Entertainment",
+        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
+      },
+      "contentDetails": {
+        "videoId": "neO-ekrimUk",
+        "videoPublishedAt": "2026-12-17T16:00:26Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "tw_L_Hx_JTkhdG6DdnUvWV5uSVA",
+      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLkg2TXhLT3N3MHFv",
+      "snippet": {
+        "publishedAt": "2026-12-17T15:00:07Z",
+        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
+        "title": "Snowy NYC with Spidey | 10 Hour LoFi | Your Friendly Neighborhood Spider-Man",
+        "description": "Put your headphones on like Spidey and enjoy a LoFi version of the \"Your Friendly Neighborhood Spider-Man\" theme song set to a snow-filled New York City backdrop. Featuring easter eggs from the show like Gwen swinging by, Doctor Strange falling through a portal, and a certain green-colored glider, drop the easter eggs you find in the comments ⬇️ \n\nMarvel Animation's Your Friendly Neighborhood Spider-Man is now streaming on @disneyplus and Season 2 starts streaming on January 13, 2027. \n\n► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/H6MxKOsw0qo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/H6MxKOsw0qo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/H6MxKOsw0qo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/H6MxKOsw0qo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/H6MxKOsw0qo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "uhd": {
+            "url": "https://i.ytimg.com/vi/H6MxKOsw0qo/uhddefault.jpg",
+            "width": 3840,
+            "height": 2160
+          }
+        },
+        "channelTitle": "Marvel Entertainment",
+        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
+        "position": 10,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "H6MxKOsw0qo"
+        },
+        "videoOwnerChannelTitle": "Marvel Entertainment",
+        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
+      },
+      "contentDetails": {
+        "videoId": "H6MxKOsw0qo",
+        "videoPublishedAt": "2026-12-17T15:00:07Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "H_FfGCDWlQP31zHXoUH96qeARhE",
+      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLmd1U0JpNEZIMnRV",
+      "snippet": {
+        "publishedAt": "2026-12-17T14:00:40Z",
+        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
+        "title": "Locked in.",
+        "description": "Avengers: Doomsday arrives in theaters everywhere this Friday.\n\n► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/guSBi4FH2tU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/guSBi4FH2tU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/guSBi4FH2tU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/guSBi4FH2tU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/guSBi4FH2tU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Marvel Entertainment",
+        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
+        "position": 11,
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "guSBi4FH2tU"
+        },
+        "videoOwnerChannelTitle": "Marvel Entertainment",
+        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
+      },
+      "contentDetails": {
+        "videoId": "guSBi4FH2tU",
+        "videoPublishedAt": "2026-12-17T14:00:40Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "etag": "1O3lj1baiJFiXfwa__G9at8LC4M",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLkc0RkcwYjlUZXJr",
       "snippet": {
         "publishedAt": "2026-12-17T01:26:36Z",
@@ -41,7 +668,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 0,
+        "position": 12,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "G4FG0b9Terk"
@@ -56,7 +683,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "uHLADs6uj1528DACIZru1T5jqww",
+      "etag": "AtEqhgKiqCrhmGPc0ziMQRx1AX0",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLlRVX0tSLTREQ2Y0",
       "snippet": {
         "publishedAt": "2026-12-17T01:24:44Z",
@@ -92,7 +719,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 1,
+        "position": 13,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "TU_KR-4DCf4"
@@ -107,7 +734,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "_P4JJdRI1_y6UG9VhjwtIF5cEz4",
+      "etag": "KEfpdYGVTdE6IEMmvQ73nD5yYis",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLl9ldzFqVmJvck1N",
       "snippet": {
         "publishedAt": "2026-12-17T01:23:19Z",
@@ -148,7 +775,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 2,
+        "position": 14,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "_ew1jVborMM"
@@ -163,7 +790,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "tVYKP9Bmy8YRuvibt4oB8dAkq9Y",
+      "etag": "agKTXHiYFBimrxyO2R-3nEBaFVA",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLmNsQ19UUHRjam9v",
       "snippet": {
         "publishedAt": "2026-12-17T01:21:01Z",
@@ -199,7 +826,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 3,
+        "position": 15,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "clC_TPtcjoo"
@@ -214,7 +841,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "GVp24NwPTz6jpC0ds7P2aKl1_PM",
+      "etag": "7c9OBu3A6xTVN94jrVrVWvq_nkc",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLnZObVk5TFlrWEJj",
       "snippet": {
         "publishedAt": "2026-12-17T01:19:22Z",
@@ -250,7 +877,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 4,
+        "position": 16,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "vNmY9LYkXBc"
@@ -265,7 +892,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "X__GJ2X1iEtyaHDl9wzsLRWeUak",
+      "etag": "BFTxkSM71VpN_CxyQ_094DacuzU",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLkRrbDdXMllwMUJj",
       "snippet": {
         "publishedAt": "2026-12-17T01:16:45Z",
@@ -297,11 +924,16 @@
             "url": "https://i.ytimg.com/vi/Dkl7W2Yp1Bc/maxresdefault.jpg",
             "width": 1280,
             "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/Dkl7W2Yp1Bc/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
           }
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 5,
+        "position": 17,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "Dkl7W2Yp1Bc"
@@ -316,7 +948,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "3RvIJzDh59WBKkv9ras7CfzCAQ0",
+      "etag": "zPGeO5UGxTyajRe16BXDbcNR_uo",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLkhTZ3R2NExieXhR",
       "snippet": {
         "publishedAt": "2026-12-17T01:14:28Z",
@@ -352,7 +984,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 6,
+        "position": 18,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "HSgtv4LbyxQ"
@@ -367,7 +999,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "RnvhS_HwLhKPF2IzpMiehnWy15g",
+      "etag": "zibp_LrD2xZ4CCWpZgkMWsbcWWE",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLjI0bjBNcjNQcThj",
       "snippet": {
         "publishedAt": "2026-12-17T00:54:39Z",
@@ -403,7 +1035,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 7,
+        "position": 19,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "24n0Mr3Pq8c"
@@ -418,7 +1050,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "-YePEr55dpoooScBpw9M6tWgWVc",
+      "etag": "Kk32WHi0SVPaX7BJ0n0ci1Aqn2k",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLi1qWEtVTGI1OTRv",
       "snippet": {
         "publishedAt": "2026-12-17T00:47:59Z",
@@ -454,7 +1086,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 8,
+        "position": 20,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "-jXKULb594o"
@@ -469,7 +1101,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "ftrwD4_1S3fJSXtwDQHKr3P7qXc",
+      "etag": "05UVQ8ZTSKMi7r7T8ePQ7vFKcr0",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLlpDMUZ3RzZaX0lN",
       "snippet": {
         "publishedAt": "2026-12-17T00:27:05Z",
@@ -505,7 +1137,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 9,
+        "position": 21,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "ZC1FwG6Z_IM"
@@ -520,7 +1152,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "JzSERrB9Pcmf0AjDNzkNekBaPYg",
+      "etag": "ykJ0jxm3VOE0gVIJagkLIKJnbso",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLnBEdlg5STB3V1FN",
       "snippet": {
         "publishedAt": "2026-12-17T00:23:45Z",
@@ -556,7 +1188,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 10,
+        "position": 22,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "pDvX9I0wWQM"
@@ -571,7 +1203,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "ITwV852vy2oE80_5SGWeK-Xh8Sg",
+      "etag": "0oYTZgaVyw7-SU7010BDwYy0JUI",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLjB4c05mc0JxTThR",
       "snippet": {
         "publishedAt": "2026-12-17T00:18:36Z",
@@ -607,7 +1239,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 11,
+        "position": 23,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "0xsNfsBqM8Q"
@@ -622,7 +1254,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "HVtVtuQ8_lRz5szVC7fsldTESuA",
+      "etag": "Yjzf2GuOVySmyolkKHxbm4uH8PI",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLm5rR0tscUt6VGV3",
       "snippet": {
         "publishedAt": "2026-12-17T00:02:44Z",
@@ -654,11 +1286,16 @@
             "url": "https://i.ytimg.com/vi/nkGKlqKzTew/maxresdefault.jpg",
             "width": 1280,
             "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/nkGKlqKzTew/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
           }
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 12,
+        "position": 24,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "nkGKlqKzTew"
@@ -673,7 +1310,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "jFu43C7mPzS8Q14aInc2GlTSxEw",
+      "etag": "6g5sdXi9IR06OfozowJYhXayi2Y",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLnVJczQwTzdhSFpN",
       "snippet": {
         "publishedAt": "2026-12-17T00:00:49Z",
@@ -714,7 +1351,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 13,
+        "position": 25,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "uIs40O7aHZM"
@@ -729,7 +1366,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "nUrkl07JbHxZVhb4HxQQyEgKDrc",
+      "etag": "ZxSv99Mwwa-xJOc37rPvGWO8oYI",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLlN0LVJacTNHOUlV",
       "snippet": {
         "publishedAt": "2026-12-16T23:15:57Z",
@@ -770,7 +1407,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 14,
+        "position": 26,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "St-RZq3G9IU"
@@ -785,7 +1422,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Y8_Ow3Og9y8U5hp4VULsBA-PdNw",
+      "etag": "2Xn3PBCDrVYNirvX2Vr19hG_WDg",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLm1zS0JTQVJDSGxV",
       "snippet": {
         "publishedAt": "2026-12-16T23:00:39Z",
@@ -821,7 +1458,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 15,
+        "position": 27,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "msKBSARCHlU"
@@ -836,7 +1473,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "Pyr-qaJHy_l8u4erl-PWKTMx94w",
+      "etag": "BTcJbzk15_mEB8ndKVLIPG9jMiY",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLmNQNDlnZnlxYTNr",
       "snippet": {
         "publishedAt": "2026-12-16T22:45:02Z",
@@ -872,7 +1509,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 16,
+        "position": 28,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "cP49gfyqa3k"
@@ -887,7 +1524,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "TNaOBDgGF8Qif_uv-jeIT6XI6_8",
+      "etag": "nh7QZ-APJsavO4RsMSUx4G4GxO8",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLjczWU56NXR3dnVN",
       "snippet": {
         "publishedAt": "2026-12-16T22:32:57Z",
@@ -928,7 +1565,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 17,
+        "position": 29,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "73YNz5twvuM"
@@ -943,7 +1580,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "h4UQxsF1mywi07CZvPjugJovVJY",
+      "etag": "3EZtEMZ3WvVzse8K8Jdt0_i4888",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLjdQaG9oNlpERnRr",
       "snippet": {
         "publishedAt": "2026-12-16T22:00:45Z",
@@ -984,7 +1621,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 18,
+        "position": 30,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "7Phoh6ZDFtk"
@@ -999,7 +1636,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "vCOLN0tSr0wEz4Ge7b-i238d4CE",
+      "etag": "70QC37VKkafqCBtRampiS4-DRsA",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLks4VmJsenFXY1BR",
       "snippet": {
         "publishedAt": "2026-12-16T17:00:21Z",
@@ -1035,7 +1672,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 19,
+        "position": 31,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "K8VblzqWcPQ"
@@ -1050,7 +1687,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "-pKfZeEqGAXcQpfkwsFrU8Nxa-s",
+      "etag": "3P0wV5-l9P7s7MCz3dKOYwWoYCw",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLjEtd2VENEhaX1VN",
       "snippet": {
         "publishedAt": "2026-12-16T15:00:21Z",
@@ -1091,7 +1728,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 20,
+        "position": 32,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "1-weD4HZ_UM"
@@ -1106,7 +1743,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "foWNrys52R2BhtyDHmzR1XU2LYE",
+      "etag": "egAlVbrexahCYn6NjFKZvy2jTZ8",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLlBXQ3lIMGRybk5R",
       "snippet": {
         "publishedAt": "2026-12-15T23:45:15Z",
@@ -1142,7 +1779,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 21,
+        "position": 33,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "PWCyH0drnNQ"
@@ -1157,7 +1794,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "YWRgNIlxU9yphYYfXram2Wiueqs",
+      "etag": "KzXNpJk__8pAjQipXOM6ftrC-sQ",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLjJrdXA0SHcxZndj",
       "snippet": {
         "publishedAt": "2026-12-15T23:30:22Z",
@@ -1193,7 +1830,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 22,
+        "position": 34,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "2kup4Hw1fwc"
@@ -1208,7 +1845,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "2Kqvu27YBv316EdrQODNh-mtkFQ",
+      "etag": "7ebEzTpFMcTyfi2ER0WopcgU02g",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLlN3Y2hkY0ZYYlE0",
       "snippet": {
         "publishedAt": "2026-12-15T22:54:21Z",
@@ -1244,7 +1881,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 23,
+        "position": 35,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "SwchdcFXbQ4"
@@ -1259,7 +1896,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "x-Bj6j4Glly4nQHt1wRW6cJUtu8",
+      "etag": "lQ6XtOniEDYQEjIH5BqWuNH034E",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLmszZ3NSRWZ3TllJ",
       "snippet": {
         "publishedAt": "2026-12-15T22:00:18Z",
@@ -1295,7 +1932,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 24,
+        "position": 36,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "k3gsREfwNYI"
@@ -1310,7 +1947,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "ASJeJ1Ed-AES7ZeJemXD64E-rmo",
+      "etag": "ZsUG1VfVpQQ6PxtaPNuFj5m5IbM",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLm9PbmRGM0pGTkM0",
       "snippet": {
         "publishedAt": "2026-12-15T21:45:39Z",
@@ -1346,7 +1983,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 25,
+        "position": 37,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "oOndF3JFNC4"
@@ -1361,7 +1998,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "PKjuJaJkP457HsDCOyqQkpse7dI",
+      "etag": "XGdmEnVnSvcLfJ86rYmNwN49tYI",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLlZRcXhkaWJXclhZ",
       "snippet": {
         "publishedAt": "2026-12-15T21:30:20Z",
@@ -1397,7 +2034,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 26,
+        "position": 38,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "VQqxdibWrXY"
@@ -1412,7 +2049,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "gHCuXC6tavMUllrzGTv0CEi0rbE",
+      "etag": "KGGGC6_mPTpLMaa4gX7YD8AxZyo",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLnhyM29ZVHkxQnRN",
       "snippet": {
         "publishedAt": "2026-12-15T21:15:01Z",
@@ -1448,7 +2085,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 27,
+        "position": 39,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "xr3oYTy1BtM"
@@ -1463,7 +2100,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "3xlo9zNXYXTAOEd7824kV6badTc",
+      "etag": "R1Jg0r8c1B5lcRg4CifHwbyfqPs",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLmxLLWU1S2RBblVJ",
       "snippet": {
         "publishedAt": "2026-12-15T21:00:22Z",
@@ -1499,7 +2136,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 28,
+        "position": 40,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "lK-e5KdAnUI"
@@ -1514,7 +2151,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "meMuODB7QYJ1ffNJgN1_3_pzTZk",
+      "etag": "1lo5VA6Wsl3QFkQ7mx3k3pWP-Mg",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLnNMQzRscDBZSy1j",
       "snippet": {
         "publishedAt": "2026-12-15T20:45:28Z",
@@ -1550,7 +2187,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 29,
+        "position": 41,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "sLC4lp0YK-c"
@@ -1565,7 +2202,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "fJt_QDvCjhYOOvKrD3uf8InGvPg",
+      "etag": "_ZOrxT-3E_H10mIirDhs57y70FU",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLjhkZ29fcmZOemZj",
       "snippet": {
         "publishedAt": "2026-12-15T20:30:07Z",
@@ -1601,7 +2238,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 30,
+        "position": 42,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "8dgo_rfNzfc"
@@ -1616,7 +2253,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "XscD9GvBuTdQvwJseoSgNZmAAxw",
+      "etag": "mUsuQxUIa9oJZP6krkdbxCgv8NI",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLmZ1YnRidUJ3dHRZ",
       "snippet": {
         "publishedAt": "2026-12-15T20:15:09Z",
@@ -1652,7 +2289,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 31,
+        "position": 43,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "fubtbuBwttY"
@@ -1667,7 +2304,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "jWxeG_RIUzsHXBI2XfoymsTfHmE",
+      "etag": "NOP1kKJYa1JN0Nm0OhZIlmEpBKU",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLlZZYkx5X0xOLS1F",
       "snippet": {
         "publishedAt": "2026-12-15T20:00:01Z",
@@ -1703,7 +2340,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 32,
+        "position": 44,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "VYbLy_LN--E"
@@ -1718,7 +2355,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "hrOQBo7JNhckcWoEnFOE2yKet44",
+      "etag": "l2sgrCdDJlzsKkXbvFPvoh1blMs",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLm9fY1BUMWZhYmJn",
       "snippet": {
         "publishedAt": "2026-12-15T19:47:44Z",
@@ -1754,7 +2391,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 33,
+        "position": 45,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "o_cPT1fabbg"
@@ -1769,7 +2406,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "cRi4jldtHzK0XYLzr1P4BgswbRw",
+      "etag": "v5OQoowxez_uWH1jWVZNf-3ncI4",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLkE0d3F4NVU0UFpF",
       "snippet": {
         "publishedAt": "2026-12-15T19:30:36Z",
@@ -1805,7 +2442,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 34,
+        "position": 46,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "A4wqx5U4PZE"
@@ -1820,7 +2457,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "qt23piFItiudlFXYHgrQ959K01o",
+      "etag": "3t8i6FDwsNHOnbZlsUr0XEEYc9s",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLnpkNVBnd05DY1d3",
       "snippet": {
         "publishedAt": "2026-12-15T19:15:22Z",
@@ -1856,7 +2493,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 35,
+        "position": 47,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "zd5PgwNCcWw"
@@ -1871,7 +2508,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "J3uGWrbiF5HZ34rRfF8xC8Heat4",
+      "etag": "XJ2fYwB3LaWK_8q34oqZYBvLwGQ",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLmdnSVpWY1FSdmRJ",
       "snippet": {
         "publishedAt": "2026-12-15T19:00:01Z",
@@ -1907,7 +2544,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 36,
+        "position": 48,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "ggIZVcQRvdI"
@@ -1922,7 +2559,7 @@
     },
     {
       "kind": "youtube#playlistItem",
-      "etag": "2k8kbRq550rllC0S2XvzFPSc3x8",
+      "etag": "YH7OCx1g6GLqWKd9UqOy8qOcx2s",
       "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLmFRbkNDa3JITFE4",
       "snippet": {
         "publishedAt": "2026-12-15T18:45:36Z",
@@ -1958,7 +2595,7 @@
         },
         "channelTitle": "Marvel Entertainment",
         "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 37,
+        "position": 49,
         "resourceId": {
           "kind": "youtube#video",
           "videoId": "aQnCCkrHLQ8"
@@ -1970,657 +2607,10 @@
         "videoId": "aQnCCkrHLQ8",
         "videoPublishedAt": "2026-12-15T18:45:36Z"
       }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "xDlOx48q4j6s4VK2k93JBJWaASA",
-      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLkdHZnl6eHVia0tR",
-      "snippet": {
-        "publishedAt": "2026-12-15T18:25:07Z",
-        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
-        "title": "Hello from Hayley Atwell at the World Premiere of Avengers: Doomsday 👋",
-        "description": "► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/GGfyzxubkKQ/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/GGfyzxubkKQ/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/GGfyzxubkKQ/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/GGfyzxubkKQ/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/GGfyzxubkKQ/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Marvel Entertainment",
-        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 38,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "GGfyzxubkKQ"
-        },
-        "videoOwnerChannelTitle": "Marvel Entertainment",
-        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
-      },
-      "contentDetails": {
-        "videoId": "GGfyzxubkKQ",
-        "videoPublishedAt": "2026-12-15T18:25:07Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "hU9wGNtuz-uE1bfHgZpSUxHXlMs",
-      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLlR1YmVOakVOUmtj",
-      "snippet": {
-        "publishedAt": "2026-12-15T18:15:40Z",
-        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
-        "title": "Kathryn Newton stuns on the green carpet of the World Premiere of Avengers: Doomsday ✨",
-        "description": "► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/TubeNjENRkc/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/TubeNjENRkc/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/TubeNjENRkc/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/TubeNjENRkc/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/TubeNjENRkc/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Marvel Entertainment",
-        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 39,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "TubeNjENRkc"
-        },
-        "videoOwnerChannelTitle": "Marvel Entertainment",
-        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
-      },
-      "contentDetails": {
-        "videoId": "TubeNjENRkc",
-        "videoPublishedAt": "2026-12-15T18:15:40Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "5TZstybpPy7pIuCZNboxqRfMeVY",
-      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLmxMS2FwVmxoOThB",
-      "snippet": {
-        "publishedAt": "2026-12-15T18:00:41Z",
-        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
-        "title": "Lewis Pullman has pulled up to the World Premiere of Avengers: Doomsday 🔥",
-        "description": "► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/lLKapVlh98A/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/lLKapVlh98A/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/lLKapVlh98A/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/lLKapVlh98A/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/lLKapVlh98A/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Marvel Entertainment",
-        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 40,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "lLKapVlh98A"
-        },
-        "videoOwnerChannelTitle": "Marvel Entertainment",
-        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
-      },
-      "contentDetails": {
-        "videoId": "lLKapVlh98A",
-        "videoPublishedAt": "2026-12-15T18:00:41Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "uydudbXptjfXNfQigA1aD-sWnj4",
-      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLkRWSDZyTGdIRjg0",
-      "snippet": {
-        "publishedAt": "2026-12-15T17:15:10Z",
-        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
-        "title": "Winston Duke is King M’Baku 👑",
-        "description": "► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/DVH6rLgHF84/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/DVH6rLgHF84/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/DVH6rLgHF84/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/DVH6rLgHF84/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/DVH6rLgHF84/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Marvel Entertainment",
-        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 41,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "DVH6rLgHF84"
-        },
-        "videoOwnerChannelTitle": "Marvel Entertainment",
-        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
-      },
-      "contentDetails": {
-        "videoId": "DVH6rLgHF84",
-        "videoPublishedAt": "2026-12-15T17:15:10Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "WJjGueFFK2TaYfGVYDN8D_7WQCk",
-      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLmFXcUZlTk95Q3pZ",
-      "snippet": {
-        "publishedAt": "2026-12-15T16:46:38Z",
-        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
-        "title": "For all time, always 💚",
-        "description": "Tom Hiddleston and Owen Wilson reunite at the Avengers: Doomsday World Premiere.\n\n► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/aWqFeNOyCzY/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/aWqFeNOyCzY/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/aWqFeNOyCzY/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/aWqFeNOyCzY/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/aWqFeNOyCzY/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Marvel Entertainment",
-        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 42,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "aWqFeNOyCzY"
-        },
-        "videoOwnerChannelTitle": "Marvel Entertainment",
-        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
-      },
-      "contentDetails": {
-        "videoId": "aWqFeNOyCzY",
-        "videoPublishedAt": "2026-12-15T16:46:38Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "TE8qAe_pPNr4K71mCPlNKy2LHnk",
-      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLkItc3AtbEhaSjJV",
-      "snippet": {
-        "publishedAt": "2026-12-15T14:00:11Z",
-        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
-        "title": "Legendary Moments from the Marvel Studios' Avengers: Doomsday World Premiere",
-        "description": "Relive the best moments with the MCU cast from the red -- actually green! -- carpet world premiere of Marvel Studios' Avengers: Doomsday!\n\nAvengers: Doomsday is only in theaters December 18, 2026.\n\n► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/B-sp-lHZJ2U/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/B-sp-lHZJ2U/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/B-sp-lHZJ2U/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/B-sp-lHZJ2U/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/B-sp-lHZJ2U/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "uhd": {
-            "url": "https://i.ytimg.com/vi/B-sp-lHZJ2U/uhddefault.jpg",
-            "width": 3840,
-            "height": 2160
-          }
-        },
-        "channelTitle": "Marvel Entertainment",
-        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 43,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "B-sp-lHZJ2U"
-        },
-        "videoOwnerChannelTitle": "Marvel Entertainment",
-        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
-      },
-      "contentDetails": {
-        "videoId": "B-sp-lHZJ2U",
-        "videoPublishedAt": "2026-12-15T14:00:11Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "WMOFzzZepUaS_-v_zZxTjGsy-4s",
-      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLnIxV0JOdnRRRlhj",
-      "snippet": {
-        "publishedAt": "2026-12-15T10:30:03Z",
-        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
-        "title": "Jon Favreau Talks About the Evolution of the MCU Since Iron Man | Avengers: Doomsday World Premiere",
-        "description": "Jon Favreau (Happy Hogan) talks the legacy of the MCU and how far it has come.\n\nAvengers: Doomsday is only in theaters December 18, 2026. \n\n► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/r1WBNvtQFXc/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/r1WBNvtQFXc/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/r1WBNvtQFXc/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/r1WBNvtQFXc/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/r1WBNvtQFXc/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "uhd": {
-            "url": "https://i.ytimg.com/vi/r1WBNvtQFXc/uhddefault.jpg",
-            "width": 3840,
-            "height": 2160
-          }
-        },
-        "channelTitle": "Marvel Entertainment",
-        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 44,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "r1WBNvtQFXc"
-        },
-        "videoOwnerChannelTitle": "Marvel Entertainment",
-        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
-      },
-      "contentDetails": {
-        "videoId": "r1WBNvtQFXc",
-        "videoPublishedAt": "2026-12-15T10:30:03Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "fVdfSaUza78hBH6qrKISq7v-gdE",
-      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLkY1UXVUUjlLOU1v",
-      "snippet": {
-        "publishedAt": "2026-12-15T10:15:10Z",
-        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
-        "title": "Winston Duke's M'Baku Returns as King of Wakanda | Avengers: Doomsday World Premiere",
-        "description": "Who wins in a footrace Winston Duke or M'Baku?\n\nAvengers: Doomsday is only in theaters December 18, 2026. \n\n► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/F5QuTR9K9Mo/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/F5QuTR9K9Mo/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/F5QuTR9K9Mo/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/F5QuTR9K9Mo/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/F5QuTR9K9Mo/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "uhd": {
-            "url": "https://i.ytimg.com/vi/F5QuTR9K9Mo/uhddefault.jpg",
-            "width": 3840,
-            "height": 2160
-          }
-        },
-        "channelTitle": "Marvel Entertainment",
-        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 45,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "F5QuTR9K9Mo"
-        },
-        "videoOwnerChannelTitle": "Marvel Entertainment",
-        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
-      },
-      "contentDetails": {
-        "videoId": "F5QuTR9K9Mo",
-        "videoPublishedAt": "2026-12-15T10:15:10Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "BtDL0m2RJRYxrnEP4LSkj_5oL8g",
-      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLktnajBuQ0QwSVlJ",
-      "snippet": {
-        "publishedAt": "2026-12-15T10:00:01Z",
-        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
-        "title": "Letitia Wright on What Shuri & the MCU Has Taught Her | Avengers: Doomsday World Premiere",
-        "description": "Letitia Wright talks about Shuri continuing to take on the mantle of the Black Panther. \n\nAvengers: Doomsday is only in theaters December 18, 2026.\n\n► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/Kgj0nCD0IYI/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/Kgj0nCD0IYI/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/Kgj0nCD0IYI/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/Kgj0nCD0IYI/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/Kgj0nCD0IYI/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "uhd": {
-            "url": "https://i.ytimg.com/vi/Kgj0nCD0IYI/uhddefault.jpg",
-            "width": 3840,
-            "height": 2160
-          }
-        },
-        "channelTitle": "Marvel Entertainment",
-        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 46,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "Kgj0nCD0IYI"
-        },
-        "videoOwnerChannelTitle": "Marvel Entertainment",
-        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
-      },
-      "contentDetails": {
-        "videoId": "Kgj0nCD0IYI",
-        "videoPublishedAt": "2026-12-15T10:00:01Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "Vm9Hcs4-Qf_VzGFMfHsP9KEpi4k",
-      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLmRBU3AxWDJLVE1N",
-      "snippet": {
-        "publishedAt": "2026-12-15T09:45:06Z",
-        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
-        "title": "Alan Cumming Returns to Marvel as Nightcrawler in Avengers: Doomsday! | World Premiere",
-        "description": "Alan Cumming reuniting with the X-Men all these years later and entering the MCU.\n\nAvengers: Doomsday is only in theaters December 18, 2026.\n\n► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/dASp1X2KTMM/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/dASp1X2KTMM/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/dASp1X2KTMM/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/dASp1X2KTMM/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/dASp1X2KTMM/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "uhd": {
-            "url": "https://i.ytimg.com/vi/dASp1X2KTMM/uhddefault.jpg",
-            "width": 3840,
-            "height": 2160
-          }
-        },
-        "channelTitle": "Marvel Entertainment",
-        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 47,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "dASp1X2KTMM"
-        },
-        "videoOwnerChannelTitle": "Marvel Entertainment",
-        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
-      },
-      "contentDetails": {
-        "videoId": "dASp1X2KTMM",
-        "videoPublishedAt": "2026-12-15T09:45:06Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "t5EeczzpLbKcrvu0q-8bpftgwwg",
-      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLlR6QmRlSkNLeDZj",
-      "snippet": {
-        "publishedAt": "2026-12-15T09:30:31Z",
-        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
-        "title": "Sebastian Stan Speaks on Bucky Barnes' Journey in the MCU | Avengers: Doomsday World Premiere",
-        "description": "Sebastian Stan speaks on portraying Bucky in over 10 Marvel projects and his character arc throughout Avengers: Doomsday, only in theaters December 18, 2026. \n\n► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/TzBdeJCKx6c/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/TzBdeJCKx6c/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/TzBdeJCKx6c/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/TzBdeJCKx6c/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/TzBdeJCKx6c/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "uhd": {
-            "url": "https://i.ytimg.com/vi/TzBdeJCKx6c/uhddefault.jpg",
-            "width": 3840,
-            "height": 2160
-          }
-        },
-        "channelTitle": "Marvel Entertainment",
-        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 48,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "TzBdeJCKx6c"
-        },
-        "videoOwnerChannelTitle": "Marvel Entertainment",
-        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
-      },
-      "contentDetails": {
-        "videoId": "TzBdeJCKx6c",
-        "videoPublishedAt": "2026-12-15T09:30:31Z"
-      }
-    },
-    {
-      "kind": "youtube#playlistItem",
-      "etag": "TvBWcHTg0SV3MXq_9FYCqOD9CX8",
-      "id": "VVV2QzREOG9uVWZYenZqVE9NLWRCZkVBLm9NOElKak9OQjdJ",
-      "snippet": {
-        "publishedAt": "2026-12-15T09:15:23Z",
-        "channelId": "UCvC4D8onUfXzvjTOM-dBfEA",
-        "title": "Kevin Feige Celebrates the Release of Avengers: Doomsday | World Premiere",
-        "description": "Marvel Studios' President Kevin Feige celebrates the release of the newest MCU film and bringing the iconic Doctor Doom from comics to film.\n\nAvengers: Doomsday is only in theaters December 18, 2026. \n\n► SUBSCRIBE to the channel to get notified when new Marvel videos are posted: https://www.youtube.com/marvel?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite Marvel shows and movies: https://www.disneyplus.com/\n\nFollow on social media to get the latest news and announcements from Marvel:\n\nTikTok: https://www.tiktok.com/@marvel\nInstagram: https://www.instagram.com/marvel\nFacebook: https://www.facebook.com/Marvel\nX: https://x.com/marvel\n\nExperience more stories by subscribing: \n\n@Disney \n@StarWars \n@pixar \n@disneyplus",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/oM8IJjONB7I/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/oM8IJjONB7I/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/oM8IJjONB7I/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/oM8IJjONB7I/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/oM8IJjONB7I/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "uhd": {
-            "url": "https://i.ytimg.com/vi/oM8IJjONB7I/uhddefault.jpg",
-            "width": 3840,
-            "height": 2160
-          }
-        },
-        "channelTitle": "Marvel Entertainment",
-        "playlistId": "UUvC4D8onUfXzvjTOM-dBfEA",
-        "position": 49,
-        "resourceId": {
-          "kind": "youtube#video",
-          "videoId": "oM8IJjONB7I"
-        },
-        "videoOwnerChannelTitle": "Marvel Entertainment",
-        "videoOwnerChannelId": "UCvC4D8onUfXzvjTOM-dBfEA"
-      },
-      "contentDetails": {
-        "videoId": "oM8IJjONB7I",
-        "videoPublishedAt": "2026-12-15T09:15:23Z"
-      }
     }
   ],
   "pageInfo": {
-    "totalResults": 10996,
+    "totalResults": 11008,
     "resultsPerPage": 50
   }
 }

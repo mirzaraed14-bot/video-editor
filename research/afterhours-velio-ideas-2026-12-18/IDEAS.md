@@ -955,3 +955,233 @@ Velio calls: 084 (Valentina, 30 d), 085 (Mattia, 30 d), 086 (title help, Valenti
   - 088 (hook help) cut the comment's setup and put "where" first. That change went in.
   - 089 (structure) said the only Valentina breakout is Craszy's (208,246, 149.4x), so there is no shared winning formula. It advised an order of exit route, then destination, then the competing theory, then who protects her. The script already had that order, so nothing changed. Its suggestion to show the spoiler warning on screen was not taken (his rule: the warning is spoken, whole, at the open).
 - **Not done:** the API + watcher topic gate (the label reopens at 13:00 PKT), Instagram on Valentina, and his save checks (listed in the script).
+
+---
+
+## Pass 3: the 19 Dec re-check (Main Brain: "is Valentina still the best shot?")
+
+**Asked by:** the Main Brain hub, relaying Affan: re-check Valentina against what works on GTA 6 YouTube now, using Velio and vidIQ. Give 3 ranked titles, each marked evergreen or dated. He records 3 only if all 3 are safe from going stale, otherwise the top 2. Then stop and wait for his pick.
+
+**Sources used today (19 Dec):**
+- **Velio:** free queries only. `raw/velio/093-100` covers his 246-channel database, searched by title for Valentina, Expansion, DLC, Lucia, Mandy and Theory (090-092 were rejected calls). Velio's newest row is dated 18 Dec 11:00 UTC, so its data is about a day behind. No Velio help calls were used: the 8 the hub allowed were all spent on 18 Dec (051-053, then 081-089). Velio itself refused none.
+- **vidIQ:** 4 outlier searches and 1 transcript, 25 credits in all (`raw/vidiq/003-007`; 002 was a rejected call).
+  - The account now shows 15 credits left: 0 renewable and 15 add-on, renewing 17 Jan (`raw/vidiq/008`).
+  - vidIQ's credit log (`raw/vidiq/009`) lists 10 charges on 19 Dec, 50 credits in all: 25 are this session's, and the other 25 (five searches at 18:26 UTC) came from another caller on the same account. 65 at the start minus 50 = the 15 shown now.
+- **YouTube API**, label `afterhours-velio18`:
+  - 3 searches: map expansion, "where is valentina", hollow earth;
+  - 7 reads of 1 unit each.
+  - The numbers read are copied into `raw/api/API-NUMBERS.md` (19 Dec section), and the vidIQ rows into `raw/vidiq/VIDIQ-NUMBERS.md`.
+  - Today's searches are used up for Pacific 19 Dec. Files are in `raw/api/*-2026-12-19.json`.
+- **Not done:**
+  - no Instagram pass on the new finds;
+  - the claims in the DLC wave are not checked first-hand;
+  - Spazz's "Rockstar Just Responded to the Lucia Hate" (1,416 views) is not checked.
+
+**His base rate is unchanged:** the median of his last 10 uploads is 647 (`raw/api`, 18 Dec). His newest uploads: "GTA 6 Is Dying QUICK...." has 5,803 (16 Dec), and the Manni casting video has 1,887 (`raw/api/his-last-12-2026-12-19.json`).
+
+### Verdict: Valentina holds #1, and nothing I found beats it for his channel
+- **The biggest rising wave is "what comes after GTA 6"** (DLC and map expansion).
+  - IGN has 443,621 views (17 Dec), InkTV 164,486 in under a day (18 Dec), Hazard 104,713 (18 Dec).
+  - But it's tied to rumours and dates, at least 21 channels in his database are already on it since 30 Nov (each query returns at most 20 rows), and his own rumour video got 294.
+- **The hottest evergreen lane is story theory, and Valentina sits inside it.**
+  - SECTION VI's named theories:
+    - [Hard Drive Theory](https://www.youtube.com/watch?v=Y69EcYCD7ps): 3,667,902;
+    - [Pt. 2](https://www.youtube.com/watch?v=q4WCIIBGDdM): 288,549;
+    - [Pt. 3](https://www.youtube.com/watch?v=BwpVtUISZwM): 275,557 (API, 19 Dec);
+    - [Raul's Son Theory](https://www.youtube.com/watch?v=3rKZ7QBuQaY): 230,343 (API, 19 Dec);
+    - [Niko 2008 Theory](https://www.youtube.com/watch?v=R8RZusv9Tg8): 35,784 in about a day (Velio 100).
+  - Mingo Atlas, [GTA 6 KILLED the Wrong Couple](https://www.youtube.com/watch?v=vZoi2GKe9Pk): 210,477 on a 2.6K-subscriber channel (vidIQ 003, API).
+  - perfectenrager, [Why Lester CAN'T Hack The Hard Drive](https://www.youtube.com/watch?v=Z4oxJ_lj3Fk): 12,570, 10x (17 Dec, Velio 100).
+- **Hollow Earth is not ranked.** It's still producing: press x to doubt has 160,348 at 84x (17 Dec; API and vidIQ 003). But it's a dated discovery wave built on in-game exploration (my read of the titles), and he records sit-downs. Mandy theory is late too, and this week's Mandy takes ran under their usual: gtaunlockedpremium 6,573 at 0.52x (Velio 099).
+
+### The 3 ranked titles
+
+**1. Where Is Valentina?** | EVERGREEN | not a wave: a steady character lane where this title is still open | **script ready** | found by the YouTube API topic check, vidIQ and Velio queries
+- **Locked number unchanged:** 3,000 (range 1,200-7,000), 4.6x the 647 median.
+- **Demand is still rising.** Craszy's [The REAL Reason Valentina Betrayed Raul](https://www.youtube.com/watch?v=a2XtEZuvIio) (10 Dec):
+  - 208,246 on 18 Dec (Velio);
+  - 221,697 on 19 Dec (`raw/api/videos-valentina-2026-12-19.json`).
+- **Correction to Pass 2b:** "no fate video exists yet" is now out of date.
+  - Vice Radio's [Valentina Has To Return In GTA 6 Story DLC](https://www.youtube.com/watch?v=aSvEHNLEV7I) (16 Dec) is a fate video. It has 2,725 views on 631 subscribers, 3.8x, and it is framed around DLC.
+  - Sokker Gaming's [The Text That Changes Valentina's Story](https://www.youtube.com/watch?v=amUp2hTD8nE) (27 Nov, 76,061 views, 87x) ends on a "Where Did Valentina Go?" chapter (09:38 in its description, API read) and says where she went "is still open" (transcript: vidIQ 005).
+- **Sokker is not a premise conflict, but it flags one script line.**
+  - It shows the same photo text our script uses ("political connection", taken two months ago), so the Camila clue is no longer new to its 76K viewers. Our new part is where she is now and why she's still alive.
+  - Sokker gives "helping her hide money" to Jason and Lucia talking it over, not to Andrea on a call. It also asks viewers when the text arrived for them, so the timing may vary.
+  - Our script says Andrea, on a call, after the credits (lines 23-26 and 35; source: `VALENTINA-DOSSIER.md` line 37). Save check 6 is now added to the script and to the phone copy in `X:/Claude Projects/Exports/`.
+- **No "where is she" title found as of 19 Dec, about 18:30 UTC.**
+  - API search: 50 results since 1 Dec, and Craszy's is the only Valentina title.
+  - vidIQ "Valentina GTA 6" this week (006): only Vice Radio is about Valentina.
+  - vidIQ lists only breakouts, so a small new upload wouldn't show up there. The pre-record check (API plus the watcher topic check) still has to run on the day he records.
+- **Optional title shape** (Velio 100): SECTION VI's "(The ___ Theory)" tag, e.g. "Where Is Valentina? (The Senator Theory)". Use it only if he likes it.
+
+**2. Is Lucia The Real Villain?** | EVERGREEN | EARLY by the 18 Dec tag (the character format) | needs a script | card 1 from Pass 2, Instagram pass already done
+- **Locked number unchanged:** 3,500 (range 2,000-6,000), 5.4x.
+- **Order:** this is a near tie with #1 (3,500 against 3,000, with overlapping ranges). Valentina goes first because its script is ready to record now. That's a reason about recording order, not a claim that it will get more views.
+- **New this week:**
+  - AFGuidesHD, [Lucia Can Actually Betray Raul and Jason](https://www.youtube.com/watch?v=Dk_ghhNQigU) (15 Dec): 112,593, 3.6x. This is a fresh in-game hook: in a mission she can abandon them.
+  - ZelexFPS, [Lucia & Bret's Secret Dialogue](https://www.youtube.com/watch?v=2tKyGF1pe0w): 134.5K in 20 hours, 8.9x (vidIQ 007).
+  - hafugogaming, [Jason and Lucia's Messed Up Love Story](https://www.youtube.com/watch?v=zLTTaL69kDw): 7,806, 28.9x (Velio 098).
+- **19 Dec note:** no new "villain" take since 12 Dec among the newest 20 Lucia titles in his database (Velio 098).
+- **Against it:** the exact shape already exists (howleonidovich 78,995; Gypsy 207,282).
+
+**3. Is Mandy A Serial Killer?** | EVERGREEN | LATE | needs a script | card P2-1 from Pass 2
+- **Locked number unchanged:** 2,000 (range 1,000-4,000), 3.1x. About 65% to pass 647, about 20% to pass 5,000.
+- **Why it's third:**
+  - His own "GTA 6 Mandy Drama Is Insane" has 12,481 (API, 19 Dec), his best long-form since launch. But that video was about the actor drama, not the in-game character.
+  - The big in-game Mandy numbers are play tests, not takes: renzigta6 317,882 at 179x; mrbossftw 394,893 (Velio 099).
+- **Against it:**
+  - This week's Mandy takes ran under their channels' usual: gtaunlockedpremium "Mandy Is Hiding a DARK Secret" got 6,573 at 0.52x (12 Dec); apexfilmshq got 59 (17 Dec).
+  - The question is already asked by lancentraltv ("SECRET EVIL SERIAL KILLER", 2,808) and gta6sol ("Serial Killers: Top 5 Ranked (Mandy Has Zero)", 775).
+  - It's the weakest of the three.
+
+**Dated extra, not ranked: What Comes After GTA 6?** (DLC and map expansion) | DATED (rumours and news) | the biggest wave, still rising, but crowded
+- **New lock, set 19 Dec:** 1,500 (range 400-5,000), 2.3x. About 55% to pass 647, about 15% to pass 5,000.
+  - Basis: his news-type sit-downs got 294 (rumour), 1,000 (PC) and 5,803 ("Is Dying"), and the wave is crowded.
+  - That's under Mandy's 2,000, which is why it's not third.
+- **Proof:**
+  - TGG, [Rockstar Discusses Cut Content & Hints at GTA 6's Future](https://www.youtube.com/watch?v=QvcOqyhkXg8) (30 Nov): 1,134,366.
+  - TmarTn2, [Rockstar's Singleplayer Expansion DLC Plans](https://www.youtube.com/watch?v=3m5VwWMXhfA) (3 Dec): 1,275,530.
+  - Slurm, [20 Year Plan](https://www.youtube.com/watch?v=W3TMGR9f02g): 350,431, 95x.
+  - IGN, [What To Expect in 2027](https://www.youtube.com/watch?v=HOR_xO1lbws): 443,621.
+  - InkTV, [Players Just Found A Map Expansion!?](https://www.youtube.com/watch?v=HjkyriN_b1Y): 164,486.
+  - Hazard, [Rockstar Just Revealed What Comes After GTA 6](https://www.youtube.com/watch?v=iiC7BmPkGVQ): 104,713. This is almost the same title, from 18 Dec.
+- **Against it:**
+  - at least 21 channels in his database are already on it (Velio 096-097);
+  - its claims are rumours (InkTV's description: "None of this is confirmed");
+  - a Rockstar announcement or a quiet month makes it stale;
+  - his own rumour video got 294.
+
+**How many to record:** none of the three ranked titles is tied to a date, so by the hub's rule ("safe from going stale") he can record 3. Mandy's LATE tag means its wave already peaked, not that it goes stale, but it's also why Mandy is the weakest. #3 (Mandy) is clearly the weakest, so if he'd rather record 2, it's Valentina and then Lucia. The DLC idea is for a quick news upload this week only, and only if he wants one.
+
+_Cold read (Sonnet, 19 Dec): 6 defects and 2 minor items found, all fixed above: credit count, the SECTION VI numbers re-read on 19 Dec, the DLC lock's basis, LATE vs stale, Hollow Earth, the Sokker chapter source, Mandy 12,481, and the Velio file range._
+
+---
+
+## Pass 4: tinfoil theories with proof (19 Dec ~20:20-21:00 UTC; Affan typed it here)
+
+His words: "I don't mind making these type of tinfoil hat videos in fact I think these have the most potential right now ... the more crazy the theory is the more outlandish and potentially even with proof or like semi proof it can definitely work out ... make complete tin foil hat videos but with good proof like so that people don't say that he's just yapping". Memory: feedback-gta-tinfoil-theories-with-proof.md.
+
+**Cut rule (advisor):** a finalist must change how you read the main story or its characters. World mysteries (Hollow Earth, Gliding Man, Four Horsemen, meteorite) pass only if they implicate the protagonists. His "8 GTA 6 Easter Eggs With INSANE Lore" (262, raw/api/his-last-12-2026-12-19.json) was an egg LIST, so it says nothing against a single-theory video.
+
+**Sources this pass:** Velio saved list (raw/velio 101-120: titles Secret, Mystery, Hollow, Cult, Cal, Conspiracy, Connect, Clone, Immortal, Burg, Meteor, Theory, President, Fuentes, Real Jason, Mattia, Zanda, Dead, Ending; "Every Mystery", "Zanda" = 0 rows); Velio global search (raw/velio 121-124: Kat, clone, Mattia, theory); vidIQ outliers "GTA 6 theory" thisWeek (raw/vidiq/010, a refresh of 003; its one new find is Road VI); YouTube API videos reads x4 + 1 commentThreads (raw/api/*tinfoil*, *mattia*, *finalists*, comments-tgg-mattia; API-NUMBERS.md "Pass 4" section); Instagram (raw/instagram/IG-2026-12-19.md). API searches: none run; the label's 3 searches for Pacific day 2026-12-19 were already used (research/deep-research-2026-11-14/yt_api_log.jsonl: map expansion, where is valentina, hollow earth).
+
+### Ranked
+
+**1. Where Is Valentina? — stays #1, script ready.** Already the tinfoil lane (where she is + why alive + the Secret Service / president beat at script lines 75-81). SECTION VI's Faber video (BwpVtUISZwM, 276,239, API) is already folded in at script line 68 ("A popular theory is that Faber is her boss"). Lock unchanged: 3,000 (1,200-7,000).
+
+**2. "Are You Playing The Real Jason And Lucia?" (the clone theory).** The tinfoil: every time you use the chamber, the original stays behind, so the Jason and Lucia you finish the game with may be copies.
+- Proof, graded (all REPORTED by players/creators, none checked in our own footage yet):
+  - The chamber under the sewage plant: you step in and wake up outside your house, stronger (GTA Vice Snapped description, KhbxJA4Q5h0).
+  - The Frampton Islands bunker, code 3612: "a bunker full of bodies" (Code Vice mo4HvR5GMzc); "bodies that look exactly like Jason and Lucia" (GTA Vice Snapped KhbxJA4Q5h0); "Jason's body is in the tank, even when you show up as Lucia" (Trex10nyson bsF_6Th5yfQ); against it, "bodies nobody can agree on" (MCX NHgPkkh84Xo).
+  - A repeat test: clone Jason → his body at the spot; clone Lucia → a second body (MCX 1WU6eAovjyM description).
+  - Dr. Merle, flushed, walks into the club a week later with no memory (Instagram @jayify5 caption; comment 197 likes).
+  - Andrew Node's garage computer, spreadsheet "Source Status" (Code Vice description links).
+- SAVE CHECKS before scripting (he plays on PS): film the chamber and the bunker in his own save; does one body appear per use; is Jason's body there when he arrives as Lucia; read the spreadsheet on screen; is the chamber optional (if it is, the "canon" Jason may never have used it, and the video must face that hole).
+- Heat (YouTube): Shirrako "Jason Discovers Lucia Is Actually a Clone" 339,970 (26 Nov, 2.63M subs, Velio global 121-124); Trex10nyson 166,260 (28 Nov); GTA Vice Snapped 71,289 (27 Nov; Velio multiplier 154); WantedGator 30,848 (16 Dec; vidIQ 4.9x, Velio 0.50: the two disagree); Code Vice 24,460 (8 Dec; Velio global 54x on 1,190 subs, median 449).
+- Heat (Instagram): @jayify5 reel (23 Nov), first of four unlabelled counters 4,849 (likely likes); its theory comment 564 likes.
+- Other tellings: at least 7 (above + MCX x2 + SECTION VI "Aliens, Clones, CIA" 75,337). From their descriptions they ask the question ("originals or clones?"); our angle is the STORY consequence: what it means for the Jason and Lucia in the ending.
+- Not tied to a date or a news event. Tellings run 26 Nov to 16 Dec; the latest (WantedGator, 16 Dec) is 30,848 (vidIQ 4.9x, Velio 0.50).
+- Lock: 2,000 (700-5,000). A guess: proven topic, crowded, his first mystery-theory video.
+
+**DEMOTED (was #3 before the final advisor check): "Kat Knew" (Kat and Mattia's setup; his original Mattia ask).** The game appears to settle it: Craszy's video opens on Mattia's "It was you or us" and says plainly that Mattia knew (Velio transcript snippet, raw/velio/125); the disguise point ("look exactly like him and his girlfriend") is in that same opening; TGG's chapters already ask "Did Mattia Know?" (433,034). Not outlandish, already told. The kept notes: The tinfoil: Kat knew the pickup was a police trap, and her crying on the yacht was guilt. A wilder variant: Kat and Mattia were Giorgio's captives, as Jason and Lucia are in chapter 5.
+- Proof (PLAYER'S WORD from comments; check each in a cutscene capture):
+  - Kat cries on the yacht and blames "hormones": one comment reads it as "she knew it would be one of the last times she would see Lucia" (1,993 likes); another as guilt, "He knew. Thats why Katarina cries on the yacht cuz she has a guilty conscience" (806).
+  - Mattia: "They are expecting me and Kat, so you have to look like us" (comment, 106 likes).
+  - "50 Undercover Cops" (TGG chapter title).
+  - The captive reading (comment, 133 likes).
+  - About Mattia, not Kat: Apex Films, "Whether he knew about the police is never proven" (zXXHHadUJX0). The open question is LORE-GPT line 38 (X:/Claude Projects/GTA 6/research/theory-2026-12-15/LORE-GPT.md).
+- Heat: TGG "You Missed the Point of Mattia" 433,034, 1,408 comments (15 Dec, API 19 Dec; Velio 2,628 views/hr on 18 Dec); Craszy "The REAL Reason Mattia Betrayed" 9,433 in ~28 h; luhhaitigta Mattia outcome videos 79,379 / 59,853 (Velio global).
+- Gap: no THEORY title leads on Kat. Velio saved "Mattia" (9 rows, raw/velio/117) names Kat only in 3 LanCentralTV clip/guide titles; Velio global "GTA 6 Kat" (30 days) returned 0, which is weak evidence (it used a concept string).
+- Instagram: weak; the top post of a "gta 6 kat mattia" search has 1 like (only that post was opened).
+- Risk: TGG's chapters already ask "Did Mattia Know?" and "What Did Mattia Actually Know?".
+- Lock: 1,200 (500-3,500).
+
+**3 (new). Is Mandy A Serial Killer? (Pass 2 card P2-1, back in).** The tinfoil: the character Jason keeps avoiding is a killer.
+- Proof (REPORTED, from web search summaries only, raw/web/pass2-searches-2026-12-18.md; articles not opened): a severed finger in Mandy's sink, a cleaver in her car; one guide adds bleach, duct tape and wire. Rockstar hasn't commented.
+- SAVE CHECKS: film the sink and the car in his own save; confirm each object before it goes in a script.
+- Why him: his "GTA 6 Mandy Drama Is Insane" (12,481, raw/api/his-last-12-2026-12-19.json) is his best long upload since launch (it was the actor drama, not in-game Mandy).
+- Heat: perfectenrager "The DISTURBING Lore Behind Jason Avoiding Mandy" 11,662 (5.8x, Velio 077); Mandy Shorts in the millions (ObbersGTA 11,827,409, API); play tests RENZI 315,342 and mrbossftw 402,868. Long-form Mandy takes mostly ran at or under their channels' usual (Velio 077: gtaunlockedpremium 0.52x and others), so it is LATE.
+- Why it was off Pass 4's first draft: I cut it on that Velio 0.52x, the metric that disagrees with vidIQ elsewhere. That is not a reason to drop it.
+- Lock unchanged from Pass 2: 2,000 (1,000-4,000).
+
+**On #2 (clones), say in the pitch:**
+- The reports conflict. GTA Vice Snapped's opening (raw/velio/125) says the bunker holds three bodies: "a man you just met" (Merle), "one nobody can identify" and "you". MCX says one body appears per chamber use, and another MCX video says "bodies nobody can agree on". His own save decides.
+- It costs capture time: he films the chamber and the bunker himself, or uses credited clips. Pass 2 killed C42 for that format; the difference here is that the theory is about the protagonists.
+- Not read: Code Vice's "SOLVED" answer and GTA Vice Snapped's "biggest reason it might not be true". Read both (vidIQ transcript, 5 credits each, or watch muted) before scripting.
+
+**Also checked:** Jason Pixel's "Who Tipped Off the Cops in GTA 6 (MYSTERY SOLVED)" 827,518 (4 Dec, Velio 27.4x, raw/velio/127) is the 708K video THEORY-IDEAS cited. It is done at scale, so no pitch. A bare-keyword retry of Velio global "GTA 6 Kat" also returned 0 (raw/velio/126).
+
+**Not done:** the cold read ran before the Kat→Mandy swap and the clone notes (the advisor checked the swap); only one Kat Instagram post was opened; no Instagram pass for Mandy this pass; no API title search for any finalist (searches reopen 08:00 UTC 20 Dec).
+
+### Near misses and drops
+- **Mind control theory** (Road VI Q9ttgxVhTpQ, 9,891 in ~22 h on 169 subs; vidIQ 3.4x). It is the freshest theory outlier and links to the Hard Drive Theory. Its clues are described (a page 11 magazine photo, a garage wall note, two bunkers); its link to Jason and Lucia is not. Watch it.
+- **Hollow Earth** (press x to doubt GvtHpN2wpmA, 168,627, vidIQ 84x). The hottest single mystery. Jason can visit the Hollow Earth guy (bHKL5J9MJps, raw/velio/103), but it is a side mystery that doesn't change how you read the main story, and at least 6 tellings exist. Cut by the rule.
+- **"One billionaire behind every mystery"** (Zanda Burg / Andrew Node threads). The one unified Burg video underperformed: GTA Vice Snapped 1,412 (Velio 0.11). SECTION VI's Elite Theory (35,764) is low next to its Hard Drive series (227,750-3,729,362, Velio). gta6sol's "Who Killed the President Twice?" (9,488, Velio 3.3) beat its median, but it is a conspiracy roundup, not a one-man theory. Not story. Cut.
+- **Who's behind Fuentes / the president.** Already inside the Valentina script, and an existing video picks the president (EVIDENCE-V3 line 56). Dropped as a standalone.
+- **Done by others:** Mingo Atlas "Killed the Wrong Couple" 211,143; m4actual "Canon Ending Theory" 87,385 (Velio global, 152x); SECTION VI Hard Drive series.
+- **Lucia villain** (opinion, not a theory; replaced), Mandy, DLC (dated).
+
+**Cold read (Sonnet):** 11 defects found and fixed (MCX attribution, the 1,993-like comment's reading, the Kat absence claim, the API-closed source, the "optional mission" fact moved to a save check, the unified-theory evidence, the script line 68 quote, the clone-key guides removed, the Hollow Earth reason, the Instagram counters, the Apex/LORE sourcing).
+
+**Credits:** vidIQ 1 outliers call (5) → 10 left (renews 17 Jan). API videos/comment reads: 5 units. Velio help tools: none.
+
+---
+
+## Pass 5: "what exceeded expectations and what didn't" (his idea, 20 Dec PKT) | **V+** | LATE
+
+**HIS CALL (20 Dec PKT, verbatim): "fold it in and script so valentina and gta 6 missing is locked".** Option (a): video 52 is folded in. The script is `X:/Claude Projects/GTA 6/research/missing-2026-12-09/SCRIPT-FOLD-OVERHYPED.md` (status in that folder's README.md). The lineup is now Valentina (53) + this one (52, folded).
+
+**His words:** "things that exceeded our expectations in GTA6 and things that didn't exceed expectation ... either we can make a versus video or we can just make the video about things that did exceed in a separate video of things that didn't ... so 1 tinfoil hat lore type video the best one out of it and then this video or these videos".
+
+**Source tag, V+:** his idea. Velio gave the title searches and six transcript openings (raw/velio/128-147); the YouTube API (1 videos read, 99 comment threads on TGG's video), Instagram and one web search filled in the rest.
+
+**Multipliers below** are Velio's `multiplier` field (views ÷ the channel's median), quoted with the view count Velio computed them on. Small channels inflate them (GTA6 SOL's median is 124), so compare within a channel where possible.
+
+### Answer: ONE video, the debate inside it, with a verdict title. Not two.
+- **Pure praise has a ceiling.** The biggest praise-only take found after launch is MrGTA "GTA 6 Is Way Better Than We Expected" at 47,060 (API; Velio 0.61x). DarkViperAU "The Hype for GTA 6 Is Entirely Justified!" 27,394 (API; 0.36x). Two smaller ones did beat their medians: GTA Gossip "GTA 6 Haters Were WRONG About Everything…" 9,872 (API; 2.06x) and Spaces "How GTA 6 Surpassed IMPOSSIBLE Expectations" 1,525 (1.55x). OobaNem's 10,822 (79.6x) is a 2.5-hour upload, like TheDezembro's 2-hour one below; both are quoted with that note. (Before launch, dotc's "GTA 6 details are beyond my expectations" had 67,094, 7 Nov.)
+- **On the same channel, the debate beats the praise:** DarkViperAU "GTA 6 Is Apparently the Worst Game Ever Made" 477,311 (API; 5.81x) vs his "Entirely Justified" 27,394 (0.36x). Weak pair: "Apparently" suggests it reacts to the hate rather than joining it (unread), and "Entirely Justified" is a Viper Rambles episode; another Rambles episode ran 0.25x ("This Is My Most Underrated Video"). Spaces "Things Rockstar Got WRONG With GTA 6" 4,939 (4.09x) vs his "Surpassed" 1,525 (1.55x).
+- **The verdict question is the biggest title in the lane:** TGG "I Finished GTA 6. Did it Live Up to the Hype? (Spoiler Free)" 1,479,516 (API; 2.77x, 25 Nov). Its opening is a plain finished-the-game review; the two sides show up in its comments. GTA6 SOL "The Worst GTA 6 Takes (From Both Sides)" 10,511 (84.7x on a 124 median, 1 Dec).
+- **Instagram:** "gta 6 lived up to the hype" returns no results. "gta 6 overhyped": 24 posts; the 2 opened are a joke reel (@tharealjamore, first counter 7,495) and a bait reel (@paulylong, 1,403); counters unlabelled (raw/instagram/IG-2026-12-19.md). Thin either way.
+- So the "exceeded" half rides inside the debate; on its own it would likely be the weaker upload. The stronger reason for one video is in his own files: the "didn't" half already exists twice on his channel (next section).
+
+### Timing: LATE (honest)
+- The big expectations rows are all 18 Nov to 4 Dec: NOT Eight Thoughts "GTA 6 is OVERHYPED TRASH (Do NOT Buy)" 956,784 (unread; another channel posted the same title about 6.6 hours later, 12,662); Hyxx "My Biggest Problem With GTA 6…" 318,437 (23.7x); TheDezembro "GTA 6: Overhyped & Underdelivered" 185,765 (2.49x; a 2-hour video); Desplar "We Waited 13 Years for Disappointment" 37,653 (22x).
+- December comparables for a 647-median channel: WannabeYT "The WORST Things In GTA 6" 13.6x on 7,281 (Velio; API now 7,584, 13 Dec); Spaces "Things Rockstar Got WRONG" 4.09x on 4,939 (8 Dec). The only "1 month later" title found, GTA VI O'Clock's 65-minute podcast, was 0.66x on 2,867 (Velio; API now 3,367, 18 Dec).
+- Nosalgio "GTA 6... I'm Disappointed." 77,970 and Hog Leonidovich "Why GTA 6 DISAPPOINTED Everyone Who Played It" 14,953 are quoted as views only: their Velio multipliers (0.197, 0.025) contradict their views per subscriber (9.18, 6.64).
+
+### The collision with his own videos (the main risk)
+- **54 "GTA 6 Is Dying QUICK...."** (posted 17 Dec ~05:00 PKT = 16 Dec 23:56 UTC; 5,804) already said: honeymoon over, story done, no reason to grind, money useless once you have the cars and clothes, waiting for Online (JOBS.md row 54).
+- **52 "What GTA 6 is missing"** (scripted; his OK 9 Dec "Yes, with confession"; waiting on his PS5 tests 1, 4, 5 and recording) owns "nothing to buy" and the video 12 confession ("stop that at the root") (X:/Claude Projects/GTA 6/research/missing-2026-12-09/README.md).
+- Our kill log already has C45 (money) and C49 (after the story) as repeats of 54.
+- TGG's audience puts exactly those two complaints on top: "cant believe they forgot to add the ability to grind so you can buy cars and houses" (1,121 likes) and "once you beat it you feel empty" (1,058) (raw/api/API-NUMBERS.md, Pass 5; 99 threads, relevance order, one video).
+- **Two ways out (his call):** (a) fold 52 into this video: 52's nothing-to-buy part and its confession become the "didn't" half, the confession is the receipt no other telling has, and 52 stops waiting as a separate upload; or (b) keep 52 separate, and this video's "didn't" half uses only complaints 52 and 54 don't cover.
+
+### The crowd's lists, to react to (his verdicts, not ours; from TGG's comments and the openings Velio returned)
+**"Lived up":**
+- The world's detail: "some of the most impressive attention to detail I've ever seen in an open world game" (Spaces opening, raw/velio/147); "the first game in decades that has given me the feeling of astonishment" (55 likes).
+- Driving: "feels better than it ever has", said by a critic of the game (Hyxx opening, raw/velio/147).
+- Story moments: the restaurant hold-up as "Money for Nothing" kicks in (562 likes); the Chapter 4 workout montage (118).
+- The regions: each one feels like "a completely different game because of the vibe", moving "from the Keys to PG to now Vice City" (698).
+
+**"Didn't" (beyond 52/54's ground):**
+- Weather: "60 hours in and still haven't seen a drop of rain or a storm", even after the first update (991 likes; player's word, check in his save).
+- No hotel or motel to sleep in away from home (241, 210, 130).
+- The story: "10/10 game with a 6/10 story and a 4/10 endgame" (37); "the story is unfinished, no closure" (68).
+- Professional mode: shooting people in the arms and legs (115).
+
+**Argued both ways:**
+- 30 fps: GTA6 SOL frames it as "unplayable, invisible, or something you get used to"; IGN's reviewer "did not care in the slightest" (raw/velio/147).
+- Critics vs players: critics 99, tied with Ocarina of Time (many headlines; Metacritic not opened). The user score is lower (5.4 or 5.6 in late-November reports, "about six" per GTA6 SOL), and one outlet calls it review-bombed (raw/web/pass5-metacritic-2026-12-19.md). **Neither score goes in a script until Metacritic itself is read on script day.**
+
+### Title shape and lock
+- His long takes since launch: 294 (rumour) to 12,481 (Mandy Drama), with Is Dying 5,804, Manni 1,887, PC 1,000. His long lists: 157 and 262 (raw/api/his-last-12-2026-12-19.json; the Shorts are left out). So this is a TAKE with a verdict, not a ranked list. The versus runs inside (a running score on screen); the title asks the question.
+- Title candidates (unscored; no Velio help calls left): "Was GTA 6 Overhyped?" · "GTA 6 One Month Later: Was It Overhyped?" (the only "1 month later" title found ran 0.66x) · if 52 is folded in: "I Was Wrong About GTA 6" / "I Was Half Right About GTA 6" (decided by his PS5 tests, as in 52).
+- **Locked guess: 2,000 at 30 days (range 800-5,000).** Basis: Is Dying 5,804 is his closest take; this one is later in the wave and partly repeats 54, which holds it below that.
+
+### Recording plan he asked for
+- Tinfoil: **Where Is Valentina?** (script ready). The file in `X:/Claude Projects/Exports/` has save check 6 (updated 19 Dec 23:39); the copy sent to his phone before that does not, so the updated file was re-sent to his phone (20 Dec).
+- Plus this one video. The clone-or-Mandy pick is parked.
+
+**Cold read (Sonnet):** 13 defects found and fixed; the final advisor then caught 3 more (the 47,060 "biggest" needed "after launch", the DarkViperAU pair is weak, a December sentence had no support), fixed; the fixes got no second fresh read. The claims ledger's 73 ids predate Pass 5, so it checked nothing here. Fixes listed (the praise-only claim overstated, two Velio multipliers paired with newer API counts, his takes range included a Short, the 698 comment misread as pacing, 30 fps moved to "argued both ways", the "every big row" claim, the save-check-6 contradiction, Metacritic 99 moved out of the players' list, video 54's date, 99 not 100 comment threads, the Instagram caveat, multipliers now labelled).
+
+**Credits this pass:** YouTube API 2 units (1 videos read, 1 commentThreads; no searches); Velio 20 free calls (128-147), no help calls; vidIQ 0 (10 left); Instagram 4 loads (the grid, 2 posts, the "lived up" search; pace.sh before each, no block); 1 standard web search.

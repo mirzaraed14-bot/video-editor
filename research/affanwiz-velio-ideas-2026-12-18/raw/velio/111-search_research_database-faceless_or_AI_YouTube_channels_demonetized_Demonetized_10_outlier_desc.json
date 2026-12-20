@@ -1,0 +1,11 @@
+{
+ "tool": "search_research_database",
+ "input": {
+  "includedKeywords": "Demonetized",
+  "includedConcepts": "faceless or AI YouTube channels demonetized",
+  "publishedWithinDays": "10",
+  "searchPriority": "outlier-desc",
+  "is_short": "false"
+ },
+ "result": "MCP error -32602: Input validation error: Invalid arguments for tool search_research_database: [\n  {\n    \"expected\": \"boolean\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"is_short\"\n    ],\n    \"message\": \"Invalid input: expected boolean, received string\"\n  },\n  {\n    \"expected\": \"number\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"publishedWithinDays\"\n    ],\n    \"message\": \"Invalid input: expected number, received string\"\n  }\n]"
+}

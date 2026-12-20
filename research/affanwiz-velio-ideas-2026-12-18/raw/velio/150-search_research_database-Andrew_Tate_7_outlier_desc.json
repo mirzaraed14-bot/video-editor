@@ -1,0 +1,20 @@
+{
+ "tool": "search_research_database",
+ "input": {
+  "includedKeywords": "Andrew Tate",
+  "searchPriority": "outlier-desc",
+  "publishedWithinDays": 7,
+  "is_short": false
+ },
+ "result": {
+  "query": {
+   "includedKeywords": "Andrew Tate",
+   "is_short": false,
+   "exactToBroad": 50,
+   "publishedWithinDays": 7,
+   "searchPriority": "outlier-desc",
+   "page": 0
+  },
+  "results": []
+ }
+}

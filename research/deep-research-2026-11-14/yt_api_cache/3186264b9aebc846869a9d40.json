@@ -1,0 +1,86 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "PsgVJmJTVSEGBGi1wH0KP1r4bD4",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "g4Kwap7raSjdCV21uaQjRwgLumI",
+      "id": "RQywWyf6LME",
+      "contentDetails": {
+        "duration": "PT33S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "player": {
+        "embedHtml": "\u003ciframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/RQywWyf6LME\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen\u003e\u003c/iframe\u003e",
+        "embedHeight": "720",
+        "embedWidth": "405"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "uUr3Xsr3RzzZULZ4rRZQSOD5oeE",
+      "id": "Vpw3tHyuNJc",
+      "contentDetails": {
+        "duration": "PT1M21S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "player": {
+        "embedHtml": "\u003ciframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/Vpw3tHyuNJc\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen\u003e\u003c/iframe\u003e",
+        "embedHeight": "720",
+        "embedWidth": "405"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "jP3lMOUzSKUdNPwqbhFmqenf21w",
+      "id": "kUnF2e1a4Wc",
+      "contentDetails": {
+        "duration": "PT36S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "player": {
+        "embedHtml": "\u003ciframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/kUnF2e1a4Wc\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen\u003e\u003c/iframe\u003e",
+        "embedHeight": "720",
+        "embedWidth": "405"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "u3X38t9CmdJxeqQHlQMQvHFdJ9I",
+      "id": "fMOoYS12g8w",
+      "contentDetails": {
+        "duration": "PT32S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "player": {
+        "embedHtml": "\u003ciframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/fMOoYS12g8w\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen\u003e\u003c/iframe\u003e",
+        "embedHeight": "720",
+        "embedWidth": "405"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 4,
+    "resultsPerPage": 4
+  }
+}

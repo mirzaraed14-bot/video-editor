@@ -1,0 +1,11 @@
+{
+ "tool": "vidiq_outliers",
+ "input": {
+  "keyword": "GTA 6 theory",
+  "contentType": "long",
+  "language": "en",
+  "publishedWithin": "oneWeek",
+  "userGoal": "find which GTA 6 story-theory topics are breaking out this week for a sit-down commentary channel"
+ },
+ "result": "Input validation error: Invalid arguments for tool vidiq_outliers: publishedWithin: Invalid option: expected one of \"thisWeek\"|\"thisMonth\"|\"threeMonths\"|\"sixMonths\"|\"oneYear\"|\"twoYears\"|\"allTime\""
+}

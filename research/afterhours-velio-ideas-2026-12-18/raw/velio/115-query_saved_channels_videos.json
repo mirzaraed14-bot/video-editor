@@ -1,0 +1,35 @@
+{
+ "tool": "query_saved_channels_videos",
+ "input": {
+  "listId": "c094308e-bf37-44c6-b195-9dc2c04224c6",
+  "titleContains": "Fuentes",
+  "orderBy": "view_count",
+  "orderDirection": "desc"
+ },
+ "result": {
+  "resolvedSource": {
+   "id": "c094308e-bf37-44c6-b195-9dc2c04224c6",
+   "name": "GTA News, Theories & Commentary",
+   "sourceType": "saved_channels",
+   "itemCount": 246,
+   "nicheDescription": "This channel of mine is based on GTA6 Solely GTA I cover news I cover theory I cover tin foil hatch theories around the game I cover pretty much anything that is GTA The reason I like the news format or like the justice sit down format really a lot is just because it's easy for me to make because I run a lot of channels and I can just get these out quick so that's why I try to stick to topics which are easy for me to do just sitting down and I don't even have to touch the game because right now I'm not that famous so people won't really watch me playing the game So that's why I cover news that's why I cover I think topics around the game topics in the game something that is trending maybe reacting to some funny moments",
+   "llmDescription": "This channel of mine is based on GTA6 Solely GTA I cover news I cover theory I cover tin foil hatch theories around the game I cover pretty much anything that is GTA The reason I like the news format or like the justice sit down format really a lot is just because it's easy for me to make because I run a lot of channels and I can just get these out quick so that's why I try to stick to topics which are easy for me to do just sitting down and I don't even have to touch the game because right now I'm not that famous so people won't really watch me playing the game So that's why I cover news that's why I cover I think topics around the game topics in the game something that is trending maybe reacting to some funny moments\n\nQuestion: Should channels mainly posting GTA gameplay, challenges or playthroughs belong too, or should channels regularly cover GTA news, theories or commentary to qualify?\nUser answer: Require regular GTA news, theories or commentary",
+   "isUserCreatedDatabase": true
+  },
+  "rows": [
+   {
+    "id": "OmzUSVWH6yk",
+    "title": "GTA 6 Helped Me Expose Nick Fuentes for Who He Really Is!",
+    "view_count": "143",
+    "views_per_hour": 1,
+    "published_at": "2026-12-13T16:12:13.000Z",
+    "custom_url": "@jmorgamingtv",
+    "multiplier": "1.58888888888889",
+    "views_per_sub": "0.247404844290657",
+    "duration": "1536",
+    "thumbnail_url": "https://i.ytimg.com/vi/OmzUSVWH6yk/hqdefault.jpg"
+   }
+  ],
+  "rowCount": 1
+ }
+}

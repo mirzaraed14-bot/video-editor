@@ -1,0 +1,21 @@
+{
+ "tool": "search_research_database",
+ "input": {
+  "includedKeywords": "GTA 6 hype",
+  "includedConcepts": "did GTA 6 live up to the hype, overrated vs underrated, what GTA 6 got right and what it got wrong",
+  "publishedWithinDays": 20,
+  "searchPriority": "relevance"
+ },
+ "result": {
+  "query": {
+   "includedKeywords": "GTA 6 hype",
+   "includedConcepts": "did GTA 6 live up to the hype, overrated vs underrated, what GTA 6 got right and what it got wrong",
+   "is_short": false,
+   "exactToBroad": 50,
+   "publishedWithinDays": 20,
+   "searchPriority": "relevance",
+   "page": 0
+  },
+  "results": []
+ }
+}

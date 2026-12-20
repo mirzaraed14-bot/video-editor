@@ -1,0 +1,77 @@
+{
+ "tool": "search_research_database",
+ "input": {
+  "includedKeywords": "PewDiePie",
+  "searchPriority": "outlier-desc",
+  "publishedWithinDays": 30,
+  "is_short": false
+ },
+ "result": {
+  "query": {
+   "includedKeywords": "PewDiePie",
+   "is_short": false,
+   "exactToBroad": 50,
+   "publishedWithinDays": 30,
+   "searchPriority": "outlier-desc",
+   "page": 0
+  },
+  "results": [
+   {
+    "id": "4RxJzZRQt9E",
+    "url": "https://www.youtube.com/watch?v=4RxJzZRQt9E",
+    "title": "the pewdiepie vs t-series war was more racist than i remember",
+    "thumbnail_url": "https://i.ytimg.com/vi/4RxJzZRQt9E/hqdefault.jpg",
+    "channel_id": "UCilueddC3TJfp6xNjQW1B4g",
+    "custom_url": "@whirow",
+    "channel_thumbnail_url": "https://yt3.ggpht.com/bh71Li-cPUNn3zacWkOxf_4iVeQjzByQdxD4rWH2udIv35o83BknLPiGd5YxKFXaj3SA0Fxg=s800-c-k-c0x00ffffff-no-rj",
+    "published_at": "2026-11-24T09:56:00.000Z",
+    "channel_published_at": "2015-04-24T01:51:19.000Z",
+    "view_count": 660553,
+    "subscriber_count": 437000,
+    "subscribers_when_published": 437000,
+    "multiplier": 2.58963210964575,
+    "relative_outlier": 2.65347133706578,
+    "median_views": 255076,
+    "views_per_sub": 1.51156292906178,
+    "views_per_hour": 119,
+    "like_count": 21609,
+    "comment_count": 5555,
+    "engagement_rate": 4.11231195679983,
+    "engagement_rate_v2": 4.11231195679983,
+    "duration": 771,
+    "is_short": false,
+    "is_livestream": false,
+    "channel_view_count": 79174526,
+    "channel_video_count": 157
+   },
+   {
+    "id": "8NGG62VYSk8",
+    "url": "https://www.youtube.com/watch?v=8NGG62VYSk8",
+    "title": "PewDiePie Was Right About MrBeast",
+    "thumbnail_url": "https://i.ytimg.com/vi/8NGG62VYSk8/hqdefault.jpg",
+    "channel_id": "UCPl4J2aYLeslW5oP_b8Le7g",
+    "custom_url": "@bramzitv",
+    "channel_thumbnail_url": "https://yt3.ggpht.com/jNdp7gBJ_7MLr0XmPLTRNpe8LvX4gW4ZIxiDj6PZQ1Sr5v_L8T2J6EBNfPhy15vEdn_4lJQ=s800-c-k-c0x00ffffff-no-rj",
+    "published_at": "2026-12-02T19:55:11.000Z",
+    "channel_published_at": "2013-09-09T14:19:31.000Z",
+    "view_count": 199624,
+    "subscriber_count": 2670,
+    "subscribers_when_published": 2670,
+    "multiplier": 1.6095205076314,
+    "relative_outlier": 1.74311756608901,
+    "median_views": 124027,
+    "views_per_sub": 74.765543071161,
+    "views_per_hour": 91,
+    "like_count": 6951,
+    "comment_count": 103,
+    "engagement_rate": 3.5336432493087,
+    "engagement_rate_v2": 3.5336432493087,
+    "duration": 2007,
+    "is_short": false,
+    "is_livestream": false,
+    "channel_view_count": 2779892,
+    "channel_video_count": 36
+   }
+  ]
+ }
+}

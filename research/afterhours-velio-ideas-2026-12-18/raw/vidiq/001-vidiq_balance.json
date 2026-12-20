@@ -1,0 +1,16 @@
+{
+ "tool": "vidiq_balance",
+ "input": {},
+ "result": {
+  "type": "limited",
+  "totalCredits": 65,
+  "renewableCredits": 45,
+  "maxRenewableCredits": 150,
+  "renewableResetsAt": "2027-01-17T17:24:39.670409Z",
+  "addOnCredits": 20,
+  "maxAddOnCredits": 20,
+  "_credits": {
+   "used": 0
+  }
+ }
+}

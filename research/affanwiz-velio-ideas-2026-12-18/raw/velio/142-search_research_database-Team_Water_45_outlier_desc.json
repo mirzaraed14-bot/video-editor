@@ -1,0 +1,49 @@
+{
+ "tool": "search_research_database",
+ "input": {
+  "includedKeywords": "Team Water",
+  "searchPriority": "outlier-desc",
+  "publishedWithinDays": 45,
+  "is_short": false
+ },
+ "result": {
+  "query": {
+   "includedKeywords": "Team Water",
+   "is_short": false,
+   "exactToBroad": 50,
+   "publishedWithinDays": 45,
+   "searchPriority": "outlier-desc",
+   "page": 0
+  },
+  "results": [
+   {
+    "id": "JGFW2I8lEpw",
+    "url": "https://www.youtube.com/watch?v=JGFW2I8lEpw",
+    "title": "TEAM WANOS ENJOYING A DAY AT \"PARAÍSO DEL SUR\" WATER PARK",
+    "thumbnail_url": "https://i.ytimg.com/vi/JGFW2I8lEpw/hqdefault.jpg",
+    "channel_id": "UCtH0D2O5xGVP_0MZK8MMipg",
+    "custom_url": "@clipsdelchow",
+    "channel_thumbnail_url": "https://yt3.ggpht.com/hPyjKW7vGMc2TUABwAz7x70fqwqMXxSj9WWBZEKgRFuDAKxEGIrv6VL-xsMj4wb5-RPsYG0TlA=s800-c-k-c0x00ffffff-no-rj",
+    "published_at": "2026-12-09T20:43:26.000Z",
+    "channel_published_at": "2023-01-26T15:02:43.000Z",
+    "view_count": 19662,
+    "subscriber_count": 5360,
+    "subscribers_when_published": 5300,
+    "multiplier": 2.63424437299035,
+    "relative_outlier": 2.57283983140148,
+    "median_views": 7464,
+    "views_per_sub": 3.66828358208955,
+    "views_per_hour": 6,
+    "like_count": 249,
+    "comment_count": 33,
+    "engagement_rate": 1.43423863289594,
+    "engagement_rate_v2": 1.43423863289594,
+    "duration": 1487,
+    "is_short": false,
+    "is_livestream": false,
+    "channel_view_count": 12144630,
+    "channel_video_count": 3510
+   }
+  ]
+ }
+}

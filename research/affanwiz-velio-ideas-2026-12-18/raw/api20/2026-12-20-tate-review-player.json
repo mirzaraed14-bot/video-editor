@@ -1,0 +1,31 @@
+{
+  "kind": "youtube#videoListResponse",
+  "etag": "PbyuV0Boelw7-Ck5KmI4pTfZTy4",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "etag": "0ED06CElU7BS_vZMbmhFmcqUrq0",
+      "id": "2imVodfJ_NA",
+      "player": {
+        "embedHtml": "\u003ciframe width=\"405\" height=\"720\" src=\"https://www.youtube.com/embed/2imVodfJ_NA\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen\u003e\u003c/iframe\u003e",
+        "embedHeight": "720",
+        "embedWidth": "405"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "l3ysnh-9aLiNSuejyHnAKNssmiI",
+      "id": "pOzMZLdEZEA",
+      "player": {
+        "embedHtml": "\u003ciframe width=\"1280\" height=\"720\" src=\"https://www.youtube.com/embed/pOzMZLdEZEA\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen\u003e\u003c/iframe\u003e",
+        "embedHeight": "720",
+        "embedWidth": "1280"
+      }
+    }
+  ],
+  "pageInfo": {
+    "totalResults": 2,
+    "resultsPerPage": 2
+  }
+}
+

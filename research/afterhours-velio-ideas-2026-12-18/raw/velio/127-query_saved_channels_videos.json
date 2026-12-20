@@ -1,0 +1,47 @@
+{
+ "tool": "query_saved_channels_videos",
+ "input": {
+  "listId": "c094308e-bf37-44c6-b195-9dc2c04224c6",
+  "titleContains": "Tipped",
+  "orderBy": "view_count",
+  "orderDirection": "desc"
+ },
+ "result": {
+  "resolvedSource": {
+   "id": "c094308e-bf37-44c6-b195-9dc2c04224c6",
+   "name": "GTA News, Theories & Commentary",
+   "sourceType": "saved_channels",
+   "itemCount": 246,
+   "nicheDescription": "This channel of mine is based on GTA6 Solely GTA I cover news I cover theory I cover tin foil hatch theories around the game I cover pretty much anything that is GTA The reason I like the news format or like the justice sit down format really a lot is just because it's easy for me to make because I run a lot of channels and I can just get these out quick so that's why I try to stick to topics which are easy for me to do just sitting down and I don't even have to touch the game because right now I'm not that famous so people won't really watch me playing the game So that's why I cover news that's why I cover I think topics around the game topics in the game something that is trending maybe reacting to some funny moments",
+   "llmDescription": "This channel of mine is based on GTA6 Solely GTA I cover news I cover theory I cover tin foil hatch theories around the game I cover pretty much anything that is GTA The reason I like the news format or like the justice sit down format really a lot is just because it's easy for me to make because I run a lot of channels and I can just get these out quick so that's why I try to stick to topics which are easy for me to do just sitting down and I don't even have to touch the game because right now I'm not that famous so people won't really watch me playing the game So that's why I cover news that's why I cover I think topics around the game topics in the game something that is trending maybe reacting to some funny moments\n\nQuestion: Should channels mainly posting GTA gameplay, challenges or playthroughs belong too, or should channels regularly cover GTA news, theories or commentary to qualify?\nUser answer: Require regular GTA news, theories or commentary",
+   "isUserCreatedDatabase": true
+  },
+  "rows": [
+   {
+    "id": "ryOODXILNwc",
+    "title": "Who Tipped Off the Cops in GTA 6 (MYSTERY SOLVED)",
+    "view_count": "827518",
+    "views_per_hour": 622,
+    "published_at": "2026-12-04T08:00:35.000Z",
+    "custom_url": "@jasonpixelgta",
+    "multiplier": "27.3958154009137",
+    "views_per_sub": "523.745569620253",
+    "duration": "454",
+    "thumbnail_url": "https://i.ytimg.com/vi/ryOODXILNwc/hqdefault.jpg"
+   },
+   {
+    "id": "-nGKI4LqKH0",
+    "title": "Who Tipped Off the Cops in GTA 6? Look at Their Hands",
+    "view_count": "457",
+    "views_per_hour": 1,
+    "published_at": "2026-12-08T22:10:06.000Z",
+    "custom_url": "@apexfilmshq",
+    "multiplier": "0.211672070402964",
+    "views_per_sub": "0.174427480916031",
+    "duration": "346",
+    "thumbnail_url": "https://i.ytimg.com/vi/-nGKI4LqKH0/hqdefault.jpg"
+   }
+  ],
+  "rowCount": 2
+ }
+}
