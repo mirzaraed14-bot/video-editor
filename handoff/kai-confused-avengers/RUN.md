@@ -4,6 +4,16 @@ Brief: `research/aw-ten-2026-12-19/aw-doom-more19/BRIEF.md` (version A, 9 rows, 
 `research/aw-ten-2026-12-19/BUILD-GO.md` + `research/aw-mj-2026-12-14/BUILD-COMMON.md`. Hub: `local_3ae3a4cf-7107-4cdf-a50e-e1b313072860`.
 Kit forked from `projects/hp-literally-the-trio` (`analysis/fork_kit.py`). Raw cut only: framing, no tracking, no zoom, no graphics.
 
+## ▶ STATUS: resume here (21 Dec) REVISION v_next in `build_v2/` (v1 rejected by Affan: "not my style", not even the base style)
+Hub message 21 Dec: read `../../research/aw-ten-2026-12-19/REVISION-BRIEF.md` (ALL, incl. "What the first three taught"). Code only (no Premiere/AE). Fork the house engine
+`projects/hp-literally-the-trio/{build,captions}` into `build_v2/` like `projects/doomsday-cast-thor/build_v2/` (read its RUN.md Gotchas), `damon-cruise-safety-guy/build_v2`,
+`mj-kids-stayed-humble/build_v2`. His Tella notes `DIRECTION-TELLA-1220.md` win over the kit. Send hub the creative list (>= 3 catalog FX moves NOT in CREATIVE-LEDGER.md:
+taken = FX-43/47/48/23/70/13/80 (Thor), 29/55/15/14/71 (Damon), 22/49/41/37/27 (Humble)) BEFORE rendering the creative layer. No FX-15.
+GPU via `lanes/chat-only/gpuq.sh <label> ...` only, one heavy step at a time; Humble v3, Thor v3, Damon v3 first in the queue. YouTube blocked: keep the stand-in slot
+marked (Pop Base Short burned captions = the source for now; hub swaps the long-form later). Deliver `<name> v2` (next free) to `X:\Claude Projects\Exports\` + review copy < 30 MiB,
+nothing to Final Renders; one report to hub (paths, gates, full-size side-by-sides vs Hermione Final YT, creative list, usage). Usage at start of revision: 1 % (week reset); stop cleanly at 97 %.
+Hub = SendMessage to local_3ae3a4cf-7107-4cdf-a50e-e1b313072860. Base cut = his trimmed raw-cut readback (`premiere/readback.tsv`, spans = in + (end-start)); v1 segment table in `fe/build.py` SEGS.
+
 ## ▶ STATUS (20 Dec 08:07): full edit v2 = hub's 2 defect fixes done, master overwritten, Premiere clip relinked
 v2 changes: (1) zooms: 6 transition punches only at real camera/source changes (B, F1, G, H, J1, K1), now outgoing push-in speeding into the cut + incoming shot starts at 1.00 and pushes IN (no pull-out); I1+I2 = one camera -> one slow push-in over both, no punch; Kai portrait overlay = 6-frame dissolve in/out (same camera as Pop's shot), no punch. (2) deburn rewritten: banner = fixed rect, caption boxes = detected rect, filled by Coons-patch interpolation from the surrounding rows/columns + grain + feathered edge (was a padded rect + heavy blur); logo = Telea. Faint softness still possible under the banner (first ~8 s) on the shirt print. Master now 115 MB (grain). Relink: `premiere/fe_relink.py` (temp copy -> changeMediaPath -> swap -> `fe_relink2.py`), Premiere holds the master locked, so never overwrite it directly. Old build kept as `fe/build_v1.py`.
 

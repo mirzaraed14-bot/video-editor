@@ -1,3 +1,12 @@
+# ▶ STATUS: REVISION (v2) STARTED 21 Dec — resume here
+Hub (local_3ae3a4cf-7107-4cdf-a50e-e1b313072860) 21 Dec: Affan REJECTED the lean v1 on all eight ("literally not my style ... not even the base editing"). Full rebuild on the HOUSE ENGINE in `build_v2/`, CODE ONLY (no Premiere, no AE, no writes).
+- Brief (read all, especially "What the first three taught"): `research/aw-ten-2026-12-19/REVISION-BRIEF.md`. Ledger: `.../CREATIVE-LEDGER.md` (taken: FX-13,14,15(banned),22,23,27,29,37,41,43,47,48,49,55,70,71,80). Reference: `Final Renders/Hermione Final YT.mov` = `projects/hp-literally-the-trio/outputs/hp-literally-the-trio.v2.mov`.
+- Fork of `projects/hp-literally-the-trio/{build,captions}` (worked forks: doomsday-cast-thor/build_v2 (RUN.md Gotchas), damon-cruise-safety-guy/build_v2, mj-kids-stayed-humble/build_v2). Every heavy step through `lanes/chat-only/gpuq.sh <label>`, one at a time; Topaz re-runs: clear renders/topaz if the plate changed.
+- Before the creative layer: send the hub the list (move, FX code, time, why), >= 3 catalog moves not in the ledger. Deliver `Mackie CRASHED Simu Liu's Set v2` (next free) in X:\Claude Projects\Exports\ + review < 30 MiB; proofs in proof/ (side-by-sides vs Hermione, busiest 4 s 60 fps silent, ebur128); one report to the hub. Stop at 97 % usage with a resume block.
+- Mackie specifics: measure head-top/face size like Thor (720p-source rule) and choose band vs full screen from numbers; keep the v1 pizza slot (walk overlay failed; mark it); Tella notes in DIRECTION-TELLA-1220.md win.
+- [21 Dec] build_v2/ forked from doomsday-cast-thor/build_v2 (build, captions, analysis .py). Next: rewrite build_v2/build/make_timeline.py from premiere/readback.tsv (his cut), then chain via gpuq (stagea, caps, topaz, taps, stills, finish). Drop Thor-only files (ET overlay, MK/HM setups).
+- v1 (lean) files stay untouched: Exports/mackie-crashed-simu-set.{final,review}.mp4.
+
 # ▶ STATUS: FULL EDIT DELIVERED (20 Dec 2026 ~08:45 PKT) — resume here
 - **Master:** `X:\Claude Projects\Exports\mackie-crashed-simu-set.final.mp4` (1080x1920, 60 fps, H.264 crf 12, AAC 256k, -13.9 LUFS, true peak -1.1 dBTP, no music). **Review copy:** `...\mackie-crashed-simu-set.review.mp4` (22.5 MiB). NOT in Final Renders (needs his OK).
 - **Built from HIS edited sequence** (Premiere readback 20 Dec 08:07, `premiere/readback.tsv`; his sequence was never written to). All his cuts/trims kept; only the stray 40 ms "I" at the end of his A1 clip 10 (tl 14.64-14.70) dropped from the audio.

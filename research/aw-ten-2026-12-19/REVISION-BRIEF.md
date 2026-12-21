@@ -69,7 +69,35 @@ a stage to save usage: stop and resume instead.
 - Work silently (ffprobe/ffmpeg only). One message to the hub at the end: paths, gate outputs, the proof files, the
   creative list as built, anything not done and why, usage at start and end.
 
+## What the first three taught (Thor, Damon, Humble, 21 Dec): every rebuild follows these
+Affan's notes and the hub's full-size checks on the first three. Each one cost a re-render, so build them in from the start.
+1. **No dark empty area, ever.** A speaker is EITHER full screen (picture runs to every edge) OR in a CENTRED letterbox
+   band with one glowing line on top and one at the bottom, the lit blurred twin around it. Never a top window over a
+   dark blurred half, never a fade to black at the bottom to hide a banner. (Affan on Humble: "the below-half ... is dark
+   and empty"; "don't you actually watch the video you make".) A source too small to fill the frame at the lip lock goes
+   in the band (Thor: Mackie).
+2. **Burned-in banners, logos, date chips, podcast bugs:** a feathered blur box over just that element, wherever it
+   appears (band AND twin). No readable promo letters anywhere. (Affan: "blur this out because like this is promotional
+   stuff".)
+3. **Captions sit at ONE y for the whole Short**, through every insert, photo, split and transition. (Affan: "Caption
+   should constantly be just one place only.")
+4. **A black-and-white key holds through everything inside its span**: light leaks and transitions inside it are made
+   neutral too, so no colour shows until the span ends.
+5. **Head top at or below y210 on every frame**, and match Hermione's measured placement (hair top median ~y464), with
+   faces NOT smaller than Hermione's (measure eye-to-chin on both files).
+6. **No FX-15 Red Ink Bleed** (Affan on Damon: "Remove the red blob"). Any effect that renders as a flat shape reads cheap:
+   test one frame at full size before the render.
+7. **Watch your own render**: before the finish render AND on the delivered file, look at a contact sheet of EVERY
+   half-second at a size where the top band, the bottom edge and the caption line are visible. Fix what you see first.
+8. **One heavy step at a time on this PC.** Every heavy step (Topaz, finish.py render/stills, chunk renders, big encodes)
+   goes through `lanes/chat-only/gpuq.sh <label> ...` (never `gpuq-first.sh` unless the hub names your job). Never run two
+   heavy steps of your own at once: three builds rendering in parallel froze Affan's PC on 20 Dec.
+9. A Topaz re-run can silently reuse cached parts: clear `renders/topaz` when the plate changed (Humble).
+
 ## Order (Affan 20 Dec ~18:15: "Give me 3 fully built shorts so that I can upload for the day, and then the rest we can do when the reset hits")
 TODAY: Thor (pilot, running), Damon and Humble (started ~18:15, in parallel; Topaz is serial through gpuq). Stop cleanly
 at **98 %** for these three. Worked example of the fork: `projects/doomsday-cast-thor/build_v2/RUN.md` (its Gotchas line).
 AFTER the Mon 21 Dec 07:00 PKT reset: Tucker, Kai, Dumbledore, Paris, Mackie (stand-in slots swap in once YouTube clears).
+**21 Dec ~08:25, Affan:** "I want to start the other shorts as well, because in total there were 8 shorts that needed to be
+revised. So start the other shorts to be like properly rendered and made as well." -> Tucker, Kai, Dumbledore, Paris,
+Mackie start now. GPU order: Humble v3 first, then Thor v3 and Damon v3, then these five, first come first served.

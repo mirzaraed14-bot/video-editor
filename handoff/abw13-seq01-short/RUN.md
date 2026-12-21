@@ -4,7 +4,8 @@
 **2026-12-21: DELIVERED. caption_qa PASS (no warnings), .srt sent.**
 - File: `abw13-seq01-short.srt`, 135 cues, 0 → **117.100 s**. Style: NORMAL yellow single-line (he said "caps abw13").
 - Baseline: **y1205** (median chin y1090 + 115; lowest chin y1237 at 76.8 s).
-- Read only; nothing changed in Premiere.
+- Captions: read only.
+- **PICTURES (he asked, 2026-12-21): 17 stills placed on V2 of Sequence 01**, bin "Seq 01 pictures", files in `assets/pics/`. V1/A1 (62 clips each) and playhead unchanged. Project NOT saved by us. Six real frames rendered (`work/grabs/`) match the mocks. Sheet: `work/pictures-contact-sheet.png`.
 
 ## Sequence
 - ABW13.prproj · Sequence 01: 62 V1 clips of `X:\Recordings\PBU\C1567.MP4`, 60 fps, no gaps.
@@ -45,3 +46,26 @@
 - 46.80 **"collect kare heroes waghera to"**: word order as ur and hi heard it; hi also has a "you know" before "collect".
 - 13.30-15.64 quoted as his inner realization: “yar ye log to technically” / “sahi keh rhe hain”.
 - Swears: "holy shit" plain (his past captions keep "shit"); "f*cking" starred (as ABW10 Seq 40).
+
+## Pictures (V2)
+| time | picture | source |
+|---|---|---|
+| 0.00-2.88 | 01-doomsday | thedirect.com avengers-doomsday-best-look-doctor-doom-third-costume (header art) |
+| 8.98-12.47 | 02-ending-explained | YouTube search results, ComicVerse video (3.8M views on the day) |
+| 16.58-20.55 | 03-tony-stark | thedirect.com ending-explained (Endgame still) |
+| 24.97-26.23 | 04-superior-iron-man | marvel.com Superior Iron Man (2014) #1 cover |
+| 26.23-28.18 | 05-gladiator-cap | marvel.com Planet Hulk (2015) #1 cover, crop |
+| 28.18-29.98 | 06-rune-king-thor | Looper via Yahoo, panel captioned "Rune King Thor surrounded by blue magical energy" |
+| 40.72-42.23 | 07-endgame | thedirect.com avengers-endgame-portals-scene (header art) |
+| 45.10-49.50 | 08-doom-collection | thedirect.com Every MCU Hero In Doctor Doom's Collection (header art) |
+| 49.50-54.02 | 09-wanda | thedirect.com same article, VisionQuest still |
+| 58.93-63.42 | 10-loki | thedirect.com loki-season-2-retcon (Loki S2 final shot) |
+| 67.02-73.23 | 11-cut-30-minutes | comicbook.com headline, 18 Dec 2026 |
+| 76.83-79.88 | 12-doctor-doom | ew.com who-dies-avengers-doomsday (official still) |
+| 83.37-84.97 | 13-odin-force-thor | ew.com same article, Thor in Doomsday |
+| 102.37-106.93 | 14-battleworld | thedirect.com ending-explained (comic: Thor Corps kneeling to God Emperor Doom) |
+| 106.93-108.88 | 15-malice | thedirect.com sue-storm-invisible-woman-suit (comic Malice) |
+| 108.88-111.77 | 16-reed-priest | thedirect.com ending-explained header, alt text says CONCEPT, not a film frame |
+| 114.48-117.10 | 17-white-suit | thedirect.com merch-doctor-doom-third-costume (comic God Emperor Doom, crop) |
+
+No picture for: "black dhuen wala" fights (38.4), "stark ka face" (84.9, a flagged caption). White-suit film frames exist only as leaks, so the comic version is used.

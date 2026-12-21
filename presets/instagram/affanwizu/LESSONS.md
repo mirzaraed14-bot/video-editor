@@ -462,3 +462,6 @@ is now written down in [`reel-recipe.md`](reel-recipe.md), so it can be automate
 - **Whisper Urdu mishears:** teacher→ٹیٹر, bezti→ویسٹی/بیشتی, balcony→بیلگنی, mentally→پینتیلی, and it
   heard "agar" where the creator captioned "magar". → context repair when writing captions.txt, with
   unsure words flagged to the creator → `PLAYBOOK.md` § 4.
+
+- **He wants pictures of what he says under the captions (2026-12-21, ABW13 Seq 01):** first set of 17 placed on V2.
+  → placement numbers, sources and scripts → `pictures/README.md`. Read what he moves or deletes before the next set.
