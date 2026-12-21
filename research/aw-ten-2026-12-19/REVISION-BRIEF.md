@@ -69,6 +69,7 @@ a stage to save usage: stop and resume instead.
 - Work silently (ffprobe/ffmpeg only). One message to the hub at the end: paths, gate outputs, the proof files, the
   creative list as built, anything not done and why, usage at start and end.
 
-## Order (budget: 86 % now, weekly reset Mon 21 Dec 07:00 PKT)
-1. Thor (pilot, now) -> hub gate. 2. Damon (tonight if the meter allows). 3. After the reset: Humble, Tucker, then
-Kai, Dumbledore, Paris, Mackie (stand-in slots swap in once YouTube clears; the 17:30 probe is running).
+## Order (Affan 20 Dec ~18:15: "Give me 3 fully built shorts so that I can upload for the day, and then the rest we can do when the reset hits")
+TODAY: Thor (pilot, running), Damon and Humble (started ~18:15, in parallel; Topaz is serial through gpuq). Stop cleanly
+at **98 %** for these three. Worked example of the fork: `projects/doomsday-cast-thor/build_v2/RUN.md` (its Gotchas line).
+AFTER the Mon 21 Dec 07:00 PKT reset: Tucker, Kai, Dumbledore, Paris, Mackie (stand-in slots swap in once YouTube clears).

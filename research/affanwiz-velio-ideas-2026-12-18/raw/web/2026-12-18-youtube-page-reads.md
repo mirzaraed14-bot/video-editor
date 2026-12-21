@@ -85,3 +85,8 @@ reading; Velio's counts in `../velio/` are older snapshots.
   animation style using FREE AI tools, one simple master prompt, and absolutely NO CO".
 - **Fetch count:** 24 in-page fetches across 2 tabs of his signed-in Claude-in-Chrome (8 JavaScript calls): the 9-video list twice,
   RFahjn6vfYY once more, the "ricks clips" search page twice, W7L2rZVyYmY, and @RicksClips3000's /shorts and /about pages.
+
+## Premise check for "MrBeast Was Right About YouTube" (20 Dec, before the recording script)
+- One standard web search (20 Dec). Gizmodo and eWeek give the full post text, matching each other: "When AI videos are just as good as normal videos, I wonder what that will do to YouTube and how it will impact the millions of creators currently making content for a living", then "scary times". Posted on X in early October 2025 (Sportskeeda and LatestLY: 5 Oct 2025; TechCrunch's article is dated 6 Oct). Sources: https://gizmodo.com/even-mrbeast-is-worried-about-ai-slop-2000668425 , https://www.eweek.com/news/mrbeast-warns-scary-times-ai-youtube/ , https://techcrunch.com/2025/10/06/mrbeast-says-ai-could-threaten-creators-livelihoods-calling-it-scary-times-for-the-industry
+- Tubefilter (search summary): a large share of replies called him hypocritical over his AI thumbnail tool.
+- The post was not read on X itself (X needs a login); two outlets quoting the same full text is the check. The premise holds: he did warn that AI video would hit creators making content for a living.

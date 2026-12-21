@@ -361,3 +361,12 @@ Two related traps from the same job:
 - **Same job: Topaz Iris invents a dot grid on denim, tweed and knit.** For those shots use preblur 0.35, noise 0.55, details -0.2, halo 0.25, blur 0.2, compression 1.0 (`topaz.py` reads `IRIS_OVERRIDE`, JSON {shot: recipe}); costs ~5-10 % face/hair softness, so apply it per shot only.
 - **Same job: `stage_a.py`'s cut guard misses DARK source cuts.** Its dedup path uses a fixed mean-diff threshold of 22, so in a dark shot the last frame before a source camera cut becomes a flow blend of both shots (a torn double face, Weeknd frame 1136). Per-shot fix: `hold_src` in make_timeline. Real fix (not done): a threshold relative to the shot's own unique-frame diffs. Check every dark shot that ends on a source cut.
 - **Same job: `motion_qa.py` needs an ABSOLUTE master path**, and an ffmpeg `select='gte(n,a)'` without `setpts=N/60/TB` and `-fps_mode passthrough` duplicates the first frame and fakes zero motion.
+
+## 2026-12-21 — three house-engine builds at once froze the PC (AW hub)
+Three AW Short rebuilds (Thor, Damon, Humble) ran their render steps in parallel: two `build/finish.py` processes held
+~10 GB between them and free RAM fell to 5 GB of 32 GB; the PC froze and Affan had to restart it, killing all three runs
+and leaving a stale `.locks/gpu.lock` plus queue tickets. Rule from now: EVERY heavy step (Topaz, finish.py render and
+stills, chunk renders, big encodes) goes through `lanes/chat-only/gpuq.sh` so only one runs machine-wide (its memory gate
+waits for free RAM), and render processes run at below-normal priority. After a restart, move stale locks/tickets aside
+(holder pid gone) before resuming.
+- 2026-12-21 (AW hub): `gpuq-first.sh` = gpuq.sh with a priority ticket (`0_` prefix sorts ahead of every normal ticket). Same lock + memory gate; never pre-empts a running holder. Use only for the one job the hub names as first. Never edit gpuq.sh in place while waiters run (bash reads scripts by offset; a running waiter can break) — add a new file instead.

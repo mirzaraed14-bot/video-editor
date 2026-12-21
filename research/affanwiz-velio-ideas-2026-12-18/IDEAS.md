@@ -1736,3 +1736,18 @@ under 90 at day 14.**
   Velio he doesn't want.
 - **Psychology outliers** (for example biasedzaki, "Don't delete social media. Do this instead", 893,367 on 934 subs): no
   famous face and no Skool door.
+
+## Recording script: MrBeast Was Right About YouTube (20 Dec)
+
+**Affan, via the hub, 20 Dec:** "Pull up the scripts for ... the Mr. Beast video for the English brand channel. I'm about to
+record both of this right now." So the pick is MrBeast only; Jupiter is not scripted.
+- **Script:** `X:\Claude Projects\Exports\AFFANWIZ-MRBEAST-WAS-RIGHT-RECORDING-SCRIPT.txt`, 679 spoken words, about 4.5 to 5
+  minutes at a talking pace. Its sources block names a file for every number.
+- **Premise check done:** the post's full text is quoted the same way by Gizmodo and eWeek (posted on X in early October 2025,
+  after Sora 2). X itself was not read (`raw/web/2026-12-18-youtube-page-reads.md`, end).
+- **The one claim he got right:** AI video got good enough to pull millions of views (AI Shenanigans, 8,485,754, 24 Nov), and
+  YouTube's "inauthentic content" rule targets templated AI video; creators have posted at least 23 demonetization videos
+  since 1 Nov. The door: your own voice and commentary in every faceless clip.
+- **Overlap:** the AI Shenanigans number is also in the Jupiter idea (Pass 6), so if Jupiter is ever made, change that beat.
+- **Cold read:** a fresh Sonnet reader found 14 defects (wording that put words in YouTube's mouth, fragile time words, an
+  unsourced Sora 2 description, "people" for views); all fixed.

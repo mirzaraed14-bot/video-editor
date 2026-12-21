@@ -1,0 +1,55 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "q8Lh3KBrr4tqN4HRCUd4i1mrzeM",
+  "regionCode": "PK",
+  "pageInfo": {
+    "totalResults": 4,
+    "resultsPerPage": 1
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "WtU9Gdz5UodoWwRKqU4a4HbE4cc",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "rPP0f1c8gZ4"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-19T18:53:13Z",
+        "channelId": "UCyv1MvbpL_tVrzq0wBWmAxg",
+        "title": "Grand Theft Auto 6... One Month On.",
+        "description": "GTA 6 one month later... has it lived up to the hype? It's been one month since Grand Theft Auto 6 released, and after thirteen ...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/rPP0f1c8gZ4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/rPP0f1c8gZ4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/rPP0f1c8gZ4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/rPP0f1c8gZ4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/rPP0f1c8gZ4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Solo Supra",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-19T18:53:13Z"
+      }
+    }
+  ]
+}
