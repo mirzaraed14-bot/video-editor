@@ -11,13 +11,14 @@ First job: `projects/abw13-seq01-short` (17 pictures). The scripts here are that
 
 ## What gets a picture
 - Only things he names: a character, a film, a show, a headline. Not every line.
-- The page's own caption must say the picture is that thing. No fan art, no AI images, no leaked film frames.
+- The page's own caption must say the picture is that thing. No fan art, no AI images, no concept art, no toy renders, no leaked film frames, no site stickers. Article HEADER images are often composites: read the alt text and look at full size.
 
 ## Steps
 1. `list-imgs.mjs <article url>...` lists each picture with its caption. `cap.mjs list.tsv` screenshots them at native size.
 2. `pics.py` crops, mocks each one on the cut with its caption, and writes `pics.json` and a contact sheet. LOOK at the sheet.
 3. `place_pics.py 0 0` as a pilot, then the rest. `snap_check.py` snaps ends to exact frames and reads everything back.
-4. Render a few real frames with QE `exportFramePNG` (backslash path) and compare with the mocks. The bridge can report "not running" while the grabs still finish: check the folder and Premiere before retrying.
+4. Premiere locks imported files: a changed crop needs a new file name. `swap.py` replaces clips only if the timeline is untouched.
+5. Render a few real frames with QE `exportFramePNG` (backslash path) and compare with the mocks. The bridge can report "not running" while the grabs still finish: check the folder and Premiere before retrying.
 
 ## Sources
 - Work headless: The Direct (best, every picture captioned), Nerdist, EW, Yahoo/Looper.

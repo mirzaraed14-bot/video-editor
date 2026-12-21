@@ -50,7 +50,7 @@
 ## Pictures (V2)
 | time | picture | source |
 |---|---|---|
-| 0.00-2.88 | 01-doomsday | thedirect.com avengers-doomsday-best-look-doctor-doom-third-costume (header art) |
+| 0.00-2.88 | 01b-doomsday | CROP to film Doom + logo of thedirect.com avengers-doomsday-best-look-doctor-doom-third-costume (header art) |
 | 8.98-12.47 | 02-ending-explained | YouTube search results, ComicVerse video (3.8M views on the day) |
 | 16.58-20.55 | 03-tony-stark | thedirect.com ending-explained (Endgame still) |
 | 24.97-26.23 | 04-superior-iron-man | marvel.com Superior Iron Man (2014) #1 cover |
@@ -59,13 +59,15 @@
 | 40.72-42.23 | 07-endgame | thedirect.com avengers-endgame-portals-scene (header art) |
 | 45.10-49.50 | 08-doom-collection | thedirect.com Every MCU Hero In Doctor Doom's Collection (header art) |
 | 49.50-54.02 | 09-wanda | thedirect.com same article, VisionQuest still |
-| 58.93-63.42 | 10-loki | thedirect.com loki-season-2-retcon (Loki S2 final shot) |
+| 58.93-63.42 | 10b-loki | thedirect.com tom-hiddleston-avengers-doomsday-loki (Loki series still) |
 | 67.02-73.23 | 11-cut-30-minutes | comicbook.com headline, 18 Dec 2026 |
 | 76.83-79.88 | 12-doctor-doom | ew.com who-dies-avengers-doomsday (official still) |
 | 83.37-84.97 | 13-odin-force-thor | ew.com same article, Thor in Doomsday |
 | 102.37-106.93 | 14-battleworld | thedirect.com ending-explained (comic: Thor Corps kneeling to God Emperor Doom) |
 | 106.93-108.88 | 15-malice | thedirect.com sue-storm-invisible-woman-suit (comic Malice) |
-| 108.88-111.77 | 16-reed-priest | thedirect.com ending-explained header, alt text says CONCEPT, not a film frame |
-| 114.48-117.10 | 17-white-suit | thedirect.com merch-doctor-doom-third-costume (comic God Emperor Doom, crop) |
+| 108.88-111.77 | 16b-reed-richards | thedirect.com Doom-collection article, official Doomsday still (Reed confronting Doom) |
+| 114.48-117.10 | 17b-white-suit | thedirect.com merch-doctor-doom-third-costume (comic God Emperor Doom, crop) |
 
 No picture for: "black dhuen wala" fights (38.4), "stark ka face" (84.9, a flagged caption). White-suit film frames exist only as leaks, so the comic version is used.
+
+Round 2 (same day, before delivery): 01, 10, 16, 17 swapped (toy render, over-processed header, concept art, "COMICS" sticker); 05 back to 100 %. Old crops stay unused in the bin. Real frames checked in total: 02, 04, 11, 12 (round 1), 01, 05, 10, 16, 17 (round 2).
