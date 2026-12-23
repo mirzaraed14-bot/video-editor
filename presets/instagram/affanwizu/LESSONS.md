@@ -477,3 +477,8 @@ is now written down in [`reel-recipe.md`](reel-recipe.md), so it can be automate
   → `projects/abw13-seq05-short/work/asr_once2.py` step 2b (copy this asr_once from now on), `probe_take.py`, `probe_cut.py`.
 - **Gunshots read as speech:** Silero flags bangs as uncaptioned speech. Decode each stretch alone, then list it in
   `qa-allow.json` under "uncaptioned" with a reason → `caption_qa.py` shows it as ALLOWED.
+- **iska or uska: Urdu script can't tell you (2026-12-24, ABW13 C1556).** Both are written the same, so the listeners never settle it.
+  Score both readings in Hindi script against the audio: 8 spots took 2.5 min. → copy `projects/abw13-c1556-short/work/score.py`,
+  edit `T` (keep the alternatives the same length: extra words always score lower).
+- **He reuses a sequence for the next short** (range day out, C1556 in, same name and id). → always re-read the sequence on "caps";
+  never assume the same name means the same video. Name the job after the camera file.

@@ -25,3 +25,4 @@ Cost: these jobs run inside one long caption session, so a per-job % is not mete
 | 2026-12-20 | ABW12 · Seq 08 | `abw12-seq08-short` | normal ("caps", a talk: ego-stroke edits vs videos people share) | 45 | delivered |
 | 2026-12-21 | ABW13 · Seq 01 | `abw13-seq01-short` | normal ("caps abw13", a talk: Avengers Doomsday spoiler review) + 17 pictures on V2 | 135 | delivered |
 | 2026-12-23 | ABW13 · Seq 05 | `abw13-seq05-short` | normal ("caps abw13", range day: rifle scope vs iron sight, pistol on paper) | 50 | delivered |
+| 2026-12-24 | ABW13 · Seq 05 (new cut, C1556) | `abw13-c1556-short` | normal ("caps", a talk: cheap videos until you have a winner) | 50 | delivered |

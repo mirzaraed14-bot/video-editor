@@ -1,13 +1,27 @@
 # The Lexis Star Show: full-episode camera-switched edit (paid client job)
 
-## 2026-12-23: OFF-SHOW PART CUT FROM THE EXPORT. CURRENT.
+## 2026-12-23 afternoon: V4, CLIENT FEEDBACK ROUND. CURRENT. Two files in `X:\Claude Projects\Exports\`:
+`Lexis Star - Full Episode Jenelle Evans v4 (Uncensored).mov` and `... v4 (Clean).mov` (64,936 frames, 45:08, 4K, 23.976).
+Built from v3 in nine sections with one encoder setting and joined without another encode: `build/enc.sh`, `bulk.sh`, `rest.sh`, `intro.sh`, `join.sh`, check `build/qa.py`.
+Sections 03 and 07 come out of the encoder one frame late: use `03z`/`07z` (timestamps moved by one frame), else each join holds a frame.
+- Intro recoloured to the brand sheet (black #111111, white, pink #F2BACF as accent only) with new cut-outs: `intro3/work/` hair4.py (hair), fixg.py (Jenelle clean-up), comp.py + shots.py (picture), frames `intro3/f4k`, clean version of shot H `intro3/f4kclean` ("A**").
+- Theo split at 7:53 (v3 frames 11334 to 11471): `split/`. Name graphics and end screen: `gfx/` (host at frame 1240, guest at 1874, end screen from 64456, last 20 s).
+- Clean sound: `clean/clean.py`, 25 beeps listed in `clean/windows.json`. Affan 23 Dec: "needs to be subtle not a loud ass sfx": 800 Hz, 15 dB under the voice, soft edges, room tone under it.
+- **v5 (Clean), 23 Dec, Affan: censor platform names too, only a letter or two.** `Exports/Lexis Star - Full Episode Jenelle Evans v5 (Clean).mov` replaces v4 (Clean); Uncensored stays v4. Intro text ONLYF*NS (3 shots, `intro3/f4kclean`, comp.py CLEAN=1) + A**. Sound `clean/clean5.py` + `clean/plat.json` + `clean/early.json` (beeps on "sh" words start at the hiss, not the letter time) -> `cln5.npy`, 64 beeps: OnlyFans loses "fan", OF loses the F, The Hub loses "ub", plus porn / buttheads / sucks / freaking whole. Left in: "freak out" 19:24, sexy, topless, lingerie, weed. Build: `build/intro_d.sh`, `build/join5.sh d`.
+- **v6 (both versions), 24 Dec, IN PROGRESS. Affan: "color correct it also to make it look more cinematic but a subtle CC not something crazy".** Look `cc/look.py` variant F: walls about 218 -> 190, skin brightness and hue kept, cooler blacks, soft vignette 14 %, the warm wide camera matched to the others (18 shots, `cc/wide.json`). Intro, name graphics and end screen untouched. Render `cc/render.sh` (one at a time: two fill the GPU memory and stall) -> `cc/seg`; join `cc/join6.sh u|d "<name>"`; then check, upload to the private folder, swap into the client's folder only on Affan's yes. Before/after: `cc/before-after.png`.
+- Drive: client folder `Jenelle Evans` holds v4 (Uncensored), v5 (Clean) + the revised thumbnail (= `jenelle-evans-thumb-brand-mw v2.png`), checked signed out 23 Dec 23:27. v3 and the superseded v4 (Clean) are in `Jenelle Evans v4 - Affan review (private)`.
+- Section headers must be identical (`01uh/01ch/04h/09h` = tags fixed without re-encoding), see `build/join.sh`.
+- Left in on purpose, his call: buttheads 3:22, porn 11:15, sucks 19:06, freak 19:24, freaking 39:40.
+- NOT in the Premiere sequence. Still open: plug talk move, episode audio about -26 LUFS.
+
+## 2026-12-23: OFF-SHOW PART CUT FROM THE EXPORT (v3).
 Affan exported the full episode himself (E:, Final Renders, `Lexis Star - Full Episode Jenelle Evans.mov`, 47:05) and asked for the off-show part to go.
 Cut losslessly from that export with `work/ship/cut_export.py`: export 37:10.06 to 39:25.86 removed (3256 frames), join "...is two hours away." / "Okay, so tell me
 a little bit about the plug." Result `X:\Claude Projects\Exports\Lexis Star - Full Episode Jenelle Evans v3.mov`, 44:49.5 (v2 clipped the word "away" at the join; v3 = v2 with 0.6 s of sound patched, `seam.py`, `patch.py`). Checks: `work/ship/check.py`, `lip.py`, `elst.py`.
 Drive: `G:\My Drive\Jenelle Evans` (folder id 17iVNBHEUyTjW-zB3xz3FVBlUaWxrvNU6, already open to anyone with the link). NOT in the Premiere sequence: v2 there still has the part.
-Still open: plug talk NOT moved to 30:11; episode audio still about -26 LUFS; old thumbnail in the Drive folder, Affan sends the brand kit for the new one.
+Still open: plug talk NOT moved to 30:11; episode audio still about -26 LUFS.
 
-## 2026-12-22 afternoon: INTRO V2 DELIVERED (Affan's note: premium sound, no pauses, upbeat music). CURRENT.
+## 2026-12-22 afternoon: INTRO V2 DELIVERED (Affan's note: premium sound, no pauses, upbeat music).
 `Lexis Star - Intro v2` in the Lexis Star bin, saved; copy before it in `backup/`. Details and how to change it: `intro/BRIEF.md`.
 Master: `X:\Claude Projects\Exports\Lexis Star - Intro v2.1.mp4 (v2.1 = v2 + a flicker in Jenelle's hair fixed)`. Still open for Affan: plug-talk move as a separate sequence, episode audio +6 dB.
 

@@ -1,7 +1,10 @@
 # YouTubers DESTROY Avengers Doomsday (AW Short)
 
 ## ▶ STATUS: resume here (23 Dec 2026)
-FULL EDIT in progress in `build_v3/` (code only, house engine; Premiere stays read-only). Brief: `BRIEF-FULL-EDIT.md`. Next delivery = **v3**, never overwrite v1/v2 or anything in Exports.
+**v4 is the finished full edit (23 Dec), sent to Affan.** **In Final Renders on his word (23 Dec, "Put it in final renders, please"), sha256 e7dacc0f24eacee3..., matches Exports. The three stand-ins are still in it; build v5 only if he asks for the swap.** `outputs/YouTubers DESTROY Avengers Doomsday v4.mov` + `- review.mp4`, same in `X:\Claude Projects\Exports\`. Any change = v5. v3 was never sent (caption on Kermode's mouth 20.5-21.1 s). OPEN: three stand-ins (X-Men balcony, the Russos' Doomsday press tour, Reed screaming) wait for the clips; see build_v3/proof/NOTES_CHECK.md.
+- Lesson from v4: sweep EVERY speaking shot for captions on the mouth (`build_v3/build/sweep.py <file>`), not only the ones someone named.
+- Lessons from v3: a full-frame talking head that drops cannot be lifted off the caption (the picture runs out at the bottom) -> letterbox that shot. Topaz `chr-2` pulses soft/sharp on lightning -> `apo-8` for those shots (`build/fi_test.py`). `mouthcheck.py` ignores the cover clamp -> check stills. A bright source needs a lower exposure hit (`peak` on the transition).
+Full edit built in `build_v3/` (code only, house engine; Premiere stays read-only). Brief: `BRIEF-FULL-EDIT.md`. Next delivery = **v5**, never overwrite v1-v4 or anything in Exports.
 - His cut: 24 pieces, 44.4167 s, 2665 frames, `build_v3/build/cut.py` (checked against `premiere/readback.tsv`).
 - Build order: `build/mt.sh` -> `build/dialogue.py` -> captions (`captions/words_dd.py`, `make_plan.py`, `render_caps.py`, `capcut_pass.py`) -> `build/run_stage.sh` -> `topaz_real.py` -> jitter check on the plate -> `finish.py` -> `mix.py` -> `export_cta.py`.
 - Creative layer: `build/dd_fx.py` (handle tags, $17 strip, cast cards, Frost and Thaw). Loop = one zoom through the join (`loop_curve` in finish.py).

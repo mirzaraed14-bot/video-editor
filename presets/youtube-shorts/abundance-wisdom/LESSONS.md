@@ -2192,3 +2192,9 @@ His words (typed into speed-mj-raw-build, 11:04 UTC, after the menu clips were s
 - **No ghost dissolve (FX-37, type `ghost`):** a frozen frame of the other shot shows through, then the shot starts to zoom. -> Fade to black at the cut, both sides live, push-in already moving. File: memory/feedback-no-ghost-or-morph-transitions.md
 - **No morph (type `e05` match cut; FX-43 Tape Morph is the same family).** -> Same fade to black.
 - **He asked why it took so many versions.** -> Step through every transition frame by frame before the first hand-over; the hub's gate checks transitions for frozen or see-through frames.
+
+## 23 Dec 2026: Doomsday reviewers v3 -> v4 (hub gate)
+- **Lesson (captions vs lips, again):** the hub's first pass checked only the shots that looked risky and missed a caption on Kermode's mouth at 20.6 s; the build session caught it. **Change made:** the gate strips EVERY talking shot at 6 fps (crop y620-1380) and checks each caption against the mouth. A dropped head is fixed by putting that shot in the letterbox, which makes room without moving the caption line.
+- **Lesson (named shot):** Affan named Doom's two fingers and the default centre crop cut them in half. **Change made:** when he names a detail, the crop is set on that detail first, then checked at full size.
+- **Lesson (bright footage):** the brightness hit on a cut (30) turned Kermode's skin and hair white; 12 keeps the detail. Lower it per shot when the footage is already bright.
+- **Lesson (Topaz on lightning):** the chr-2 motion model pulses soft and sharp on lightning; apo-8 holds better (build session's finding, shots at 11.9-13.1 s). **Tool:** `projects/youtubers-destroy-doomsday/build_v3/build/sweep.py` sweeps every speaking shot for captions on the mouth; copy it into the next fork.
