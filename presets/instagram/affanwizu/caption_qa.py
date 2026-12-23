@@ -160,7 +160,15 @@ def main():
     # <job>/qa-allow.json: cues checked BY EAR and held long on purpose (a sung chant, a drawn-out word), each with its reason:
     # {"hanging": [{"t": 0.0, "reason": "..."}]}. Shown as ALLOWED, never silently dropped (ABW10 Seq 33's sung chant).
     allowf = os.path.join(job, "qa-allow.json")
-    allow = json.load(open(allowf, encoding="utf-8")).get("hanging", []) if os.path.exists(allowf) else []
+    allowd = json.load(open(allowf, encoding="utf-8")) if os.path.exists(allowf) else {}
+    allow = allowd.get("hanging", [])
+    # "uncaptioned": [{"from": s, "to": s, "reason": "..."}] = a blank stretch checked on its own that has sound but no words
+    # (ABW13 Seq 05: Silero hears gunshots as speech). The whole blank must sit inside from-to; shown as ALLOWED.
+    blank_ok = lambda a, b: next((x["reason"] for x in allowd.get("uncaptioned", []) if x["from"] - 0.02 <= a and b <= x["to"] + 0.02), None)
+    def uncaptioned(a, b, line):
+        why = blank_ok(a, b)
+        if why: warns.append(f"{a:7.2f}  ALLOWED  {line.split('UNCAPTIONED')[1].strip()}: {why}")
+        else: fails.append(line)
     allowed = lambda t: next((a["reason"] for a in allow if abs(a["t"] - t) < 0.06), None)
     fails, warns = [], []
     for t0, t1, txt in cues:
@@ -176,12 +184,12 @@ def main():
     edges = sorted((a, b) for a, b, _ in cues)
     end = max(e for _, e in sp) if sp else 0
     if edges and cover(edges[-1][1], end + 1) > 0.3:      # speech after the last caption ends
-        fails.append(f"{edges[-1][1]:7.2f}-{end:6.2f}  UNCAPTIONED  {cover(edges[-1][1], end + 1):.2f}s of speech after the last caption")
+        uncaptioned(edges[-1][1], end, f"{edges[-1][1]:7.2f}-{end:6.2f}  UNCAPTIONED  {cover(edges[-1][1], end + 1):.2f}s of speech after the last caption")
     if edges and cover(0, edges[0][0]) > 0.3:
-        fails.append(f"   0.00-{edges[0][0]:6.2f}  UNCAPTIONED  {cover(0, edges[0][0]):.2f}s of speech before the first caption")
+        uncaptioned(0.0, edges[0][0], f"   0.00-{edges[0][0]:6.2f}  UNCAPTIONED  {cover(0, edges[0][0]):.2f}s of speech before the first caption")
     for (a0, a1), (b0, b1) in zip(edges, edges[1:]):
         if b0 - a1 > 0.05 and cover(a1, b0) > 0.3:
-            fails.append(f"{a1:7.2f}-{b0:6.2f}  UNCAPTIONED  {cover(a1, b0):.2f}s of speech inside a caption gap")
+            uncaptioned(a1, b0, f"{a1:7.2f}-{b0:6.2f}  UNCAPTIONED  {cover(a1, b0):.2f}s of speech inside a caption gap")
     words = os.path.join(job, "transcript", "words.json")
     if os.path.exists(words):
         d = json.load(open(words, encoding="utf-8"))

@@ -1,0 +1,105 @@
+{
+  "kind": "youtube#searchListResponse",
+  "etag": "gfoNNuxedtOMO-F-XiymIZCXJxU",
+  "regionCode": "PK",
+  "pageInfo": {
+    "totalResults": 49,
+    "resultsPerPage": 2
+  },
+  "items": [
+    {
+      "kind": "youtube#searchResult",
+      "etag": "xLTfpoXvq0jmsCzk6lTpd7ZUcOs",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "XSJ1GLg33Ds"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-19T18:26:09Z",
+        "channelId": "UCsUbO5KhqiPRifXaBkSdoSQ",
+        "title": "Doomsday isn&#39;t the problem - Marvel is",
+        "description": "Doomsday wasn't a bad film, but Marvel must pay for its sins.",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/XSJ1GLg33Ds/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/XSJ1GLg33Ds/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/XSJ1GLg33Ds/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/XSJ1GLg33Ds/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/XSJ1GLg33Ds/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "Rigatomii",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-19T18:26:09Z"
+      }
+    },
+    {
+      "kind": "youtube#searchResult",
+      "etag": "sKF0wCjuTdNwFeie1Gq0m8O-FJY",
+      "id": {
+        "kind": "youtube#video",
+        "videoId": "Ros-Bq4YzTs"
+      },
+      "snippet": {
+        "publishedAt": "2026-12-18T14:30:12Z",
+        "channelId": "UCJLwmGyts7PW8_XkeYCUBYQ",
+        "title": "Disney&#39;s Corporate Greed Shows with Avengers Doomsday Infinity Vision Post Credit Scene",
+        "description": "Disney and Marvel are paywalling the Avengers Doomsday Post Credit Scene. Pretty gross. Thanks for watching!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Ros-Bq4YzTs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Ros-Bq4YzTs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Ros-Bq4YzTs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Ros-Bq4YzTs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Ros-Bq4YzTs/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/Ros-Bq4YzTs/sardefault.jpg",
+            "width": 1080,
+            "height": 1920
+          }
+        },
+        "channelTitle": "Shut The Phill Up",
+        "liveBroadcastContent": "none",
+        "publishTime": "2026-12-18T14:30:12Z"
+      }
+    }
+  ]
+}
+

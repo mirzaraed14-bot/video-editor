@@ -1,0 +1,9 @@
+# The fact behind the Short (web search 22 Dec 2026, search summaries, pages not opened in full)
+Disney told IGN the post-credits scene is only in Infinity Vision screenings: https://www.capitalfm.com/news/tv-film/avengers-doomsday-post-credit-scene-infinity-vision/ ; https://www.inverse.com/entertainment/avengers-doomsday-post-credits-scene-infinity-vision-exclusive ; https://dexerto.com/tv-movies/avengers-doomsday-post-credits-scene-wont-be-shown-to-everyone-3437112
+Regular screenings still have the earlier credits scene (a Patrick Stewart tribute). So say "post-credits scene" or "last scene", never "the ending".
+Infinity Vision is a Disney label for premium big screens, not only IMAX.
+OPENED AND READ 22 Dec: https://blogmickey.com/2026/12/disney-confirms-avengers-doomsday-post-credits-scene-limited-to-infinity-vision/ : a Disney representative confirmed to IGN on 15 Dec that the post-credits scene plays only at Infinity Vision screenings; about 5,500 certified screens worldwide. IGN's own page (linked there) was not opened: the browser tool would not load ign.com.
+OPENED AND READ 22 Dec (second round):
+- https://www.capitalfm.com/news/tv-film/avengers-doomsday-post-credit-scene-infinity-vision/ (updated 21 Dec): a Disney representative confirmed to IGN that the post-credits scene is only in Infinity Vision screenings. The label needs, among other things, a screen at least 45 feet wide; 5,500 screens worldwide reported.
+- https://www.inverse.com/entertainment/avengers-doomsday-post-credits-scene-infinity-vision-exclusive (17 Dec): Infinity Vision shows two scenes, one mid-credits and one after the final credits. Regular screenings show the mid-credits scene only.
+SETTLED: everybody gets the mid-credits scene; only the LAST one is held back. SAFE ON SCREEN: "Doomsday's last post-credits scene only plays on Infinity Vision screens." Do not state its length, or that every premium ticket has it.

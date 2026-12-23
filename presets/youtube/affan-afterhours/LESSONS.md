@@ -1060,3 +1060,11 @@ Build: `X:/Claude Projects/GTA 6/thumbnails/gta54-dead/` (README ▶ STATUS). Ro
 - **Lesson (never stretch thumbnail letters):** squeezing the font to 0.42-0.46 to fill the height → "You just stretched the text brh it looks bad". → Change: keep the video 48 shapes (0.80 short lines, 0.74 a long line). A 16-letter line plus one short line can only fill about 55 %; say so and show a three-line version beside the two-line one. → File: gta54-dead/compose_v10.py.
 - **Final (17 Dec):** he picked the three-line stack and had the question mark removed: WHY IT'S / GETTING / HATED.
   → File: gta54-dead/out/v11_final.
+
+## 22 Dec 2026 · video 52 thumbnail, "Was GTA 6 Overhyped..." (WHAT WE EXPECTED / VS / WHAT WE GOT): version B is LIVE (used as sent, round 1)
+Build: `X:/Claude Projects/GTA 6/thumbnails/gta54-overhyped/` (README = status + rebuild commands).
+- **Lesson (compare skin with the source file, by number, before sending):** our first grade had lifted Lucia's cheek from 0.41 to 0.60 brightness and it only showed beside Rockstar's original. → Change: near-neutral grade; `work/check.py` measures cheeks and foreheads against the source, pass = within 0.03. → File: gta54-overhyped/compose.py `grade()`.
+- **Lesson (keep the sunset rim light, never repaint it):** turning her gold-lit ponytail brown looked painted at 100 %; Rockstar's own rim matches Jason's rim light on navy. → Change: only shade it evenly behind the text (`--hair`). → File: compose.py, cleanup.py.
+- **Finding (Internet Anarchist's background):** it is one plate on all his thumbnails: a very dark lake + mountains photo with thin cracks. Recovered from three of his thumbnails, reusable as `work/ia_plate_3840.npy`. → File: gta54-overhyped/plate.py.
+- **Finding (a 16-letter first line stays small):** at natural letter shape WHAT WE EXPECTED is 60 px of 720; wrapped on two lines it is 115. Show his exact layout first and the wrapped one beside it.
+- **Lesson (look the title up before assigning it a job number):** the thumbnail was logged under 54 on a guess; the title was already the working title of 52. → Change: grep the title in `GTA 6/research` and `Exports` first. → File: JOBS.md rows 52 and 54.

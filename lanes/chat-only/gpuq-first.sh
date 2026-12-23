@@ -60,7 +60,12 @@ while :; do
 done
 rm -f "$t"
 echo "$$ $(date '+%F %T') $label: $*" > "$lock/owner"
-trap 'rm -rf "$lock"' EXIT
-trap 'rm -rf "$lock"; exit 130' INT TERM
+# HEARTBEAT + OWNER CHECK (21 Dec): a render that ran past 90 min was treated as dead, so the next job started on top of it,
+# and the first one's exit then deleted the second one's lock. The holder now touches the lock every 60 s and only removes its own.
+mine() { [ "$(cut -d' ' -f1 "$lock/owner" 2>/dev/null)" = "$$" ]; }
+( while sleep 60; do kill -0 $$ 2>/dev/null || exit 0; mine || exit 0; touch "$lock"; done ) </dev/null >/dev/null 2>&1 &
+hb=$!
+trap 'kill $hb 2>/dev/null; mine && rm -rf "$lock"' EXIT
+trap 'exit 130' INT TERM
 "$@"; rc=$?
 exit $rc

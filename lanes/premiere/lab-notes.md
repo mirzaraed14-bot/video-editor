@@ -1705,3 +1705,5 @@ Always check the EDL bash can actually see before re-splicing.
 - **A file replaced at the SAME path keeps its OLD duration in Premiere** (the project item caches it). Lay every changed media file under a NEW name (Neverland: `work/pr/renames.json`, md5 snapshots before/after a rebuild with `work/snap_media.py`).
 - **The CEP bridge drops while Premiere is busy** during long placements; placement is duplicate-safe, so resume with a loop (`projects/neverland-v5/work/place_loop2.sh`) and re-verify the clip count.
 - **Tooling on this PC:** `npx hyperframes@0.8.16` can fail with npm EEXIST: use the cached binary (HFBIN). `uv run` can fail with "too many temporary files" (same family as the broken shared uv cache). After any rebuild re-run the clean pass, recopy the music bed and regenerate the placement plans: a ripple makes old plans stale.
+
+- **ExtendScript reads nested ternaries LEFT to right (lexis-star, 2026-12-22).** `a?"host":b?"guest":null` returned "guest" when `a` was true, so 262 host clips got the guest framing. Use plain `if`s; a read-back of the values caught it.

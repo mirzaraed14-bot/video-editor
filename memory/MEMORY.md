@@ -6,7 +6,7 @@
 - [One session per video](feedback-one-session-per-video.md) — a recording path → the channel editor session → ONE fresh session per video
 - [GTA: hot beats only](feedback-gta-hot-beats-only.md) — only outlandish beats measured HOT; topic = a big question players still ask on day 2
 - [GTA ideas: curiosity first](feedback-gta-ideas-curiosity-first.md) — "oh I never thought of that, I want to see"; feasibility/not-done/stakes are checks after (11-28)
-- [GTA money guides: money per minute](feedback-gta-money-guide-format.md) — rank by $/min (HUD before/after + time); $1M in stages; streamers are proof, never the frame (11-25)
+- [GTA money guides: money per minute](feedback-gta-money-guide-format.md) — rank by $/min (HUD + time); $1M in stages; streamers are proof, never the frame (11-25)
 - [GTA: his own style only](feedback-gta-own-style-only.md) — copy only his own edits (CREATOR-HAND.md); face-cam reaction/talk videos = KSI+ (REACTION-STYLE.md)
 - [Long-term self-improving workflow](feedback-long-term-self-improving.md) — nothing lives only in chat; LESSONS after every review
 - [Epidemic Sound connector](reference-epidemic-sound-connector.md) — his library; use an API key in .mcp.json
@@ -44,8 +44,8 @@
 - [Sequence text FIRST in every pitch](feedback-sequencing-before-edit.md) — every pitch opens with the word-for-word cut list, then the rest; his OK → build (10 Dec, set in stone)
 - [Google Drive = G:](reference-google-drive.md) — Drive for desktop mounts as G:\My Drive; upload = copy there; nearly full
 - [Viral pick bar](feedback-viral-pick-bar.md) — a moment ends in a usable lesson or reversed belief (VIRAL-BAR.md)
-- [Model roles: Fable advises, Opus judges, Sonnet executes](feedback-use-fable-allowance.md) — NO Fable agents; research = Opus + Fable advisor; edits = a NEW Sonnet session on his edit prompt (11-30); a Fable SESSION only when he names it (12-05); check `advisorModel`
-- [Usage costs, measured](reference-usage-costs.md) — weekly cap ≈ $2,150–2,450 (1 % ≈ $22); % per job type; Fable advisor call ≈ $5
+- [Model roles: Fable advises, Opus judges, Sonnet executes](feedback-use-fable-allowance.md) — NO Fable agents; edits = a NEW Sonnet session on his edit prompt; a Fable SESSION only when he names it; check `advisorModel`
+- [Usage costs, measured](reference-usage-costs.md) — weekly cap, % per job type, Fable advisor call ≈ $5
 - [Usage budget](feedback-usage-budget.md) — hit 100 % right at the Monday 7 AM reset; the nightly pace report says spend or go lean
 - [AW shorts session start](reference-aw-shorts-session-start.md) — AW short passes start at presets/youtube-shorts/abundance-wisdom/SESSION-START.md
 - [Reactions max 3:00](feedback-reactions-max-3-min.md) — every Onyx reaction ≤ 3 minutes; cut tangents, never verdicts
@@ -78,7 +78,7 @@
 - [No face-cam reactions](feedback-no-face-cam-reactions.md) — Onyx 11-27: code-built BEFORE/AFTER review replaces his reaction; email S7
 - [Onyx sample = the permitted Short, enhanced](feedback-onyx-sample-is-the-permitted-short.md) — re-edit the exact permitted Short; enhance from the episode
 - [AW Shorts: base style + creative layer](feedback-aw-shorts-base-plus-creative.md) — every full edit adds creative transitions/VFX on the base style; goal 1M subs by end of 2027 (18 Dec)
-- [AW full edits: house engine only](feedback-aw-full-edit-house-engine.md) — fork the shipped Hermione kit (Topaz, grade, head lock, gates); 4-6 % each, never "lean"; hub compares full-size vs an approved Short before "finished" (20 Dec)
+- [AW full edits: house engine only](feedback-aw-full-edit-house-engine.md) — fork the shipped Hermione kit, never "lean"; hub compares full-size vs an approved Short before "finished" (20 Dec)
 - [AW subscribe CTA](feedback-aw-subscribe-cta.md) — 2 subtle mid SUBSCRIBE prompts, END SCREEN off; kit abundance-wisdom/cta/, README § 12
 - [Bolt Motivation look](feedback-bolt-motivation-look.md) — AW template = projects/mj-son-step-outside/ + stacked splits & cutaways (README § 13)
 - [AW transition zoom](feedback-aw-transition-zoom.md) — one push-in per SHOT CHANGE, speeds into the cut; no sine ease or flip-flops
@@ -94,7 +94,7 @@
 - [No below-bar pitches](feedback-no-below-bar-pitches.md) — if nothing clears the bar, say "no pick" first
 - [The Michael Jackson of each space](feedback-mega-famous-per-niche.md) — AW wins on the most famous thing per space; new lanes name it first
 - [Max effort on every asset](feedback-max-effort-every-asset.md) — every sequence/pick/pitch passes MAX-EFFORT-GATE.md first
-- [AffanWiz teaches faceless only](feedback-affanwiz-teach-faceless.md) — AffanWiz lessons match his Skool (faceless Shorts); no face-led format lessons; the payoff must turn into Skool in one natural line, so streamer Twitch money fails (20 Dec)
+- [AffanWiz teaches faceless only](feedback-affanwiz-teach-faceless.md) — lessons match his Skool (faceless Shorts); the payoff must turn into Skool in one natural line (20 Dec)
 - [AffanWiz Studio access](reference-affanwiz-studio-access.md) — Studio not reachable from Chrome; ask Affan for impressions/CTR/AVD
 - [Natural speech, whole lines](feedback-natural-speech-whole-lines.md) — never cut him mid-phrase; one-take and transition lines stay whole
 - [Subtle transitions](feedback-subtle-transitions.md) — Skool VSL: soft dissolves, no zoom transitions, no CTA push, head centred
@@ -102,12 +102,12 @@
 - [Reactions: fast, not perfect](feedback-reactions-fast-not-perfect.md) — one build, one review, one fix round, deliver
 - [Don't disturb his Premiere](feedback-dont-disturb-his-premiere.md) — never move his playhead; no parallel large-v3 ASR; no write once he is in our delivered sequence, idle or not (12-08)
 - [Velio: catch formats early](feedback-velio-catch-formats-early.md) — its job is formats BEFORE they go viral; the Trending tab is the early layer (empty for AW), Formats = title shapes only
-- [Velio trial](project-velio-trial.md) — bought 18 Dec to prove it improves ideation/packaging; every pitched idea logged V/V+/U; keep-or-cancel by 14 Jan
+- [Velio trial](project-velio-trial.md) — bought 18 Dec; every pitched idea logged V/V+/U; keep-or-cancel by 14 Jan
 - [vidIQ connector](reference-vidiq-connector.md) — on his account, free 170 credits/mo; outliers ~5 credits (Shorts), ~7 (long-form); AW test 18 Dec: no winner/flop separation
 - [YouTube Data API keys](reference-youtube-data-api-key.md) — one key per job (GTA watcher, AW research); metadata only, no downloads
 - [News Shorts get GPU priority](feedback-news-shorts-gpu-priority.md) — time-sensitive Shorts outrank research on gpu.lock; never kill
 - [AffanWiz: borrowed faces, Skool members](feedback-affanwiz-borrowed-faces.md) — goal = Skool members; borrowed faces carry the point; stats-backed ideas
-- [AffanWiz ideas = viral variations](feedback-affanwiz-viral-variations.md) — DESK formats only (sit at his table); one change to an already-viral video (any niche, link + numbers), curiosity first; never self-generated; only video 4 of 23 Nov kept (11-28)
+- [AffanWiz ideas = viral variations](feedback-affanwiz-viral-variations.md) — DESK formats only; one change to an already-viral video (link + numbers), curiosity first; never self-generated (11-28)
 - [AffanWiz: no negative Tate](feedback-affanwiz-no-negative-tate.md) — never pitch a downfall/exposé Tate video; neutral angle only if he asks (20 Dec)
 - [Plain words only](feedback-plain-words-only.md) — Scott: plain everyday words, no coined terms
 - [Time words match the post date](feedback-time-words-match-post-date.md) — check every today/this week/this month line against the post date
@@ -137,23 +137,23 @@
 - [Winner = 500K+](feedback-winner-500k.md) — a Short under 500K is not a winner; pattern reads learn only from 500K+
 - [Replicate winners](feedback-replicate-winners.md) — tear a 500K+ winner down, then same arc / same topic new bits / new two-person arc
 - [Clean the hiss in samples](feedback-clean-hiss-in-samples.md) — denoise the voice (fixed-profile, zero lag), measure the final gap floor; never afftdn
-- [Onyx S7: review video only](feedback-onyx-s7-review-first.md) — first email = review link only; after their yes, send the Short with music unasked, casual "my bad, I forgot" (12-11); no thank-yous, a yes gets the video directly (12-12)
+- [Onyx S7: review video only](feedback-onyx-s7-review-first.md) — first email = review link only; after their yes, send the Short unasked, casual; no thank-yous (12-12)
 - [Paris face footage OK](feedback-paris-face-footage-ok.md) — Affan wants Paris at 14 SEEN saying her lines; audio-only is the fallback; never end a line before its last word (29 Nov)
 - [Numbers from files only](feedback-numbers-from-files-only.md) — every figure in a brief/chip/report is copied from a named file; Scott "50K average" was invented (11-30)
 - [Criteria aren't bulletproof](feedback-criteria-not-bulletproof.md) — never kill an idea only for failing our gates; rank by outside viral proof, gates = notes (11-30)
-- [@affancuts topics are his](feedback-affancuts-topics-are-his.md) — his craft opinions + ONE real example each; data-led topics rejected 6 of 7 (11-30)
+- [@affancuts topics are his](feedback-affancuts-topics-are-his.md) — his craft opinions + ONE real example each; data-led topics rejected
 - [Criteria have holes](feedback-criteria-have-holes.md) — never drop an idea only for failing our gates; best candidates always; API out = keep going in Chrome (11-30)
-- [Reactions: every line, whole video](feedback-reaction-keep-his-lines-deliver-full.md) — GTA 48 (12-01): keep every line in his order, deliver the whole timeline (no pilot gate), labels only from his words
+- [Reactions: every line, whole video](feedback-reaction-keep-his-lines-deliver-full.md) — every line in his order, the whole timeline, labels only from his words (12-01)
 - [Tight cuts, retakes, zooms, music](feedback-tight-cuts-retakes-zooms-music.md) — 12-01: cut his failed retakes, 20/15 ms pads, ~10 hard-cut zooms/min, music OUT under every zoom
 - [GTA speculation: "reportedly" is enough](feedback-gta-speculation-reportedly.md) — theory videos: rumour beats in, on screen too, said "reportedly"; no hard fact-check on them (12-03)
-- [GTA: tinfoil theories with proof](feedback-gta-tinfoil-theories-with-proof.md) — 20 Dec: lead with outlandish story theories, each built on in-game proof; opinion takes are not theories
-- [Faces never flashed out](feedback-faces-never-flashed-out.md) — no preset washes a face or whitens dark skin; skin organic, apart from the backdrop (12-03)
-- [Never ask to lift blocks](feedback-never-ask-to-lift-blocks.md) — YouTube/IG blocks are ours: hub probes + clears itself, a block never stops outreach at zero; never ask Affan to "lift" (12-08)
+- [GTA: tinfoil theories with proof](feedback-gta-tinfoil-theories-with-proof.md) — outlandish story theories, each built on in-game proof; opinions are not theories (20 Dec)
+- [Faces never flashed out](feedback-faces-never-flashed-out.md) — no GRADE washes a face or whitens dark skin (12-03); not about transitions: the E17 light leak is his pick, keep it at 0.40
+- [Never ask to lift blocks](feedback-never-ask-to-lift-blocks.md) — YouTube/IG blocks are ours; a block never stops outreach; never ask Affan to "lift" (12-08)
 - [No STOP jargon](feedback-no-stop-jargon.md) — never say "STOP 1/STOP 2" to him: "the raw cut" / "the full edit"; the pause after the raw cut stays (12-08)
-- [AW Shorts SOP](feedback-aw-shorts-sop.md) — 9 Dec: 7 mandatory rules (SOP.md): 2+ voices, no source 80 %+, HD on camera, unique description, 5/2 niche, spoken open/end, pitch format
-- [Gmail connector wraps links](reference-gmail-connector-wraps-links.md) — links typed into connector drafts save as unsigned google.com/url "Redirect Notice"; retype in Gmail web, check FULL_CONTENT (12-08)
-- [Broken premise = a stop](feedback-premise-conflict-is-a-stop.md) — GTA 51: his main claim vs its own source → his call BEFORE delivery, never a delivery-note item (12-09)
-- [Afterhours faceless Shorts](project-afterhours-faceless-shorts.md) — 9 Dec: AW-system faceless GTA 6 Shorts on Afterhours; own logs in presets/youtube-shorts/afterhours-faceless/; style approved 10 Dec, keep it going
+- [AW Shorts SOP](feedback-aw-shorts-sop.md) — 9 Dec: 7 mandatory rules in SOP.md (2+ voices, no source 80 %+, HD, unique description, niche split, pitch format)
+- [Gmail connector wraps links](reference-gmail-connector-wraps-links.md) — links in connector drafts become "Redirect Notice" pages; retype them in Gmail web, check FULL_CONTENT (12-08)
+- [Broken premise = a stop](feedback-premise-conflict-is-a-stop.md) — his main claim vs its own source → his call BEFORE delivery (12-09)
+- [Afterhours faceless Shorts](project-afterhours-faceless-shorts.md) — AW-system faceless GTA 6 Shorts; logs in presets/youtube-shorts/afterhours-faceless/; style approved 10 Dec
 - [Rules only from viral Shorts](feedback-rules-only-from-viral-shorts.md) — never turn his pitch notes into a rule; rules need 500K+ evidence, and he decides (12-11)
 - [Raw build = framing only](feedback-raw-build-no-head-tracking.md) — no head tracking/follow/pan keys on a raw cut; tracking starts on his full-edit go (15 Dec, his words)
 - [Reviews play in the hub](feedback-reviews-in-the-hub.md) — every gated Short is posted in the hub as a <30 MiB playable file; his notes forwarded verbatim (16 Dec)
@@ -161,3 +161,9 @@
 - [4K frames when yt-dlp is blocked](reference-4k-frame-grab-browser.md) — browser canvas 1:1 + zoom PNG tiles; no localhost/popups/downloads
 - [Thumbnails: AI face edit, huge text](feedback-thumbnail-fresh-image-big-text.md) — crying/new expression = AI edit of Rockstar's own shot, never a warp or a stand-in; text like video 48 (17 Dec)
 - [Thumbs: native pixels, tight zoom](feedback-thumbnail-native-pixels-tight-zoom.md) — no pasty AI upscale; zoom so shoulders drop off, no fades
+- [No invented frames](feedback-no-invented-frames.md) — AW Shorts: no torn frames AND no stutter (lanes/chat-only/aw-real-frames/); 8 frames at full size + motion checked (22 Dec)
+- [Podcast thumbnail format](feedback-thumbnail-podcast-format.md) — Chris Williamson layout, show's colours; black box on the key line, no full stops, face to chest
+- [Check the channel before a rebuild](feedback-check-live-before-rebuild.md) — AW: he uploads his own "* Final YT.mov" copies; list the latest uploads before rebuilding or saying "use this instead" (22 Dec)
+- [Never overwrite Exports](feedback-never-overwrite-exports.md) — a delivered file keeps its name; any change, even one frame, gets the next number (22 Dec)
+- [Intros: upbeat, tight, no whooshes](feedback-intro-upbeat-tight-no-whooshes.md) — 22 Dec: cold opens get an upbeat Epidemic track, real-object SFX, every pause out; never a dark suspense bed
+- [No ghost or morph transitions](feedback-no-ghost-or-morph-transitions.md) — AW Shorts: no see-through fade over a frozen frame, no morph; fade to black, both sides moving (23 Dec)

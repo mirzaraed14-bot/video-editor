@@ -465,3 +465,15 @@ is now written down in [`reel-recipe.md`](reel-recipe.md), so it can be automate
 
 - **He wants pictures of what he says under the captions (2026-12-21, ABW13 Seq 01):** first set of 17 placed on V2.
   → placement numbers, sources and scripts → `pictures/README.md`. Read what he moves or deletes before the next set.
+
+- **Spare clips parked down the timeline cost 10 minutes (2026-12-23, ABW13 Seq 05):** the short ended at 55.65 s, but three
+  spares sat at 450-583 s, so the rebuild encoded 9.7 min of picture. → `sequence_reference.py` now stops at the first hole
+  over 30 s on V1 + A1 (it prints what it left out; `--until SEC` overrides), encodes four clips at once, and keeps holes on
+  V1 as black (before, every later picture slid early).
+- **Extra CPU threads don't speed up large-v3 here** (4 → 10 threads: still ~35 s per 11 s decode). The time is in the number
+  of decodes, so drop windows, not threads.
+- **Half-second cuts: listen to the RAW TAKES too (ABW13 Seq 05).** On 62 cuts of ~0.7 s the finished cut gave "I agree / Mr."
+  and "okay but"; the same moments in the raw takes were "aakhri miss tha" and "chambered". 14 stretches took ~3.5 min.
+  → `projects/abw13-seq05-short/work/asr_once2.py` step 2b (copy this asr_once from now on), `probe_take.py`, `probe_cut.py`.
+- **Gunshots read as speech:** Silero flags bangs as uncaptioned speech. Decode each stretch alone, then list it in
+  `qa-allow.json` under "uncaptioned" with a reason → `caption_qa.py` shows it as ALLOWED.

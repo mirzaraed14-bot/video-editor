@@ -1,6 +1,6 @@
 """Turn the creator's Premiere sequence into a caption job: read it, rebuild it, check it.
 
-usage: python presets/instagram/affanwizu/sequence_reference.py "Sequence 31" projects/seq31-short
+usage: python presets/instagram/affanwizu/sequence_reference.py "Sequence 31" projects/seq31-short [--until SEC]
        (Premiere open with the project; the CEP bridge must answer `node lanes/premiere/premiere-bridge.mjs ping`)
 
 1. READ    the named sequence through the bridge: every V1/A1 clip (source, in point, timeline start/end, Motion).
@@ -18,6 +18,7 @@ Why one script: these steps used to be ad-hoc session scripts; a 114-clip sequen
 one-filtergraph rebuild on Windows (WinError 206, command line too long), which the per-clip audio path avoids.
 """
 import json, os, subprocess, sys, wave
+from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 BRIDGE = os.path.join(ROOT, "lanes", "premiere", "premiere-bridge.mjs")
@@ -71,7 +72,10 @@ def tempo(sp):
     return ",".join(out)
 
 
-def rebuild(d, job):
+PARKED = 30.0      # s of empty V1 and A1 that marks everything after it as parked spare clips
+
+
+def rebuild(d, job, until=None):
     name = os.path.basename(os.path.normpath(job))
     V = sorted([c for c in d["v"] if c["t"] == 0], key=lambda x: x["s"])
     A = sorted([c for c in d["a"] if c["t"] == 0], key=lambda x: x["s"])
@@ -79,6 +83,16 @@ def rebuild(d, job):
         sys.exit("sequence_reference: V1 or A1 is empty")
     if any(c.get("sp", 1) < 0 for c in V + A):
         sys.exit("sequence_reference: a V1/A1 clip is REVERSED; this rebuild doesn't do reverse playback yet")
+    # Clips PARKED far down the timeline are spare takes, not the short (ABW13 Seq 05: the short ended at 55.65 s, three spares
+    # sat at 450-583 s and rebuilding them cost 10 min). The cut stops at the first hole over PARKED s on V1 and A1 together.
+    stop, last = until, 0.0
+    if stop is None:
+        for c in sorted(V + A, key=lambda x: x["s"]):
+            if c["s"] - last > PARKED and last > 0:
+                stop = last; print(f"  PARKED clips after {last:.3f}s (next one at {c['s']:.3f}s) are left out; use --until SEC to override"); break
+            last = max(last, c["e"])
+    if stop is not None:
+        V, A = ([dict(c, e=min(c["e"], stop)) for c in L if c["s"] < stop - 1e-6] for L in (V, A))
     end = max(c["e"] for c in V + A)
     tmp = os.path.join(os.environ.get("TMP", "/tmp"), f"seqref_{name}")
     os.makedirs(tmp, exist_ok=True)
@@ -109,8 +123,8 @@ def rebuild(d, job):
     # Picture = one short encode PER CLIP from the main video stream only (`0:v:0`), then a stream-copy join.
     # The concat demuxer straight off the camera files gave an EMPTY picture on Seq 47: those CAM_*.MP4 carry a second
     # (MJPEG thumbnail) video stream and HEVC that the demuxer would not decode. Per clip also means per-clip framing.
-    segs = []
-    for k, v in enumerate(V):
+    def encode(kv):
+        k, v = kv
         m = v["m"]
         sc = float(m.get("Scale", 100)) / 100
         px, py = (float(x) for x in m.get("Position", "0.5,0.5").split(","))
@@ -127,8 +141,21 @@ def rebuild(d, job):
         r = subprocess.run(["ffmpeg", "-v", "error", "-y", *src, "-t", f"{v['e'] - v['s']:.4f}",          # unless looped (Seq 12)
                             "-map", "0:v:0", "-an", "-vf", vf, "-c:v", "libx264", "-preset", "ultrafast", "-crf", "30", seg],
                            capture_output=True, text=True)
-        if r.returncode: sys.exit(f"sequence_reference: picture clip {k} failed: {r.stderr[-400:]}")
-        segs.append(seg)
+        if r.returncode: raise RuntimeError(f"sequence_reference: picture clip {k} failed: {r.stderr[-400:]}")
+        return seg
+
+    with ThreadPoolExecutor(4) as ex:                             # four at a time: the PC is usually busy with other renders
+        try: done = list(ex.map(encode, enumerate(V)))
+        except RuntimeError as err: sys.exit(str(err))
+    segs, at = [], 0                                              # a hole on V1 stays a hole (black), or every later
+    for k, (v, seg) in enumerate(zip(V, done)):                   # picture time slides early (ABW13 Seq 05: 3 holes, 7 s)
+        n = round(v["s"] * fps) - at
+        if n > 0:
+            gap = os.path.join(tmp, f"gap{k:04d}.mp4")
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", f"color=black:s={W}x{H}:r={fps}", "-frames:v", str(n),
+                            "-vf", "setsar=1", "-c:v", "libx264", "-preset", "ultrafast", "-crf", "30", gap], check=True)
+            segs.append(gap)
+        segs.append(seg); at = round(v["e"] * fps)
     lst = os.path.join(tmp, "list.txt")
     with open(lst, "w", encoding="utf-8") as f:
         f.writelines(f"file '{x}'\n" for x in segs)
@@ -155,10 +182,11 @@ def main():
     if len(sys.argv) < 3:
         sys.exit(__doc__)
     name, job = sys.argv[1], sys.argv[2].rstrip("/\\")
+    until = float(sys.argv[sys.argv.index("--until") + 1]) if "--until" in sys.argv else None
     d = read_sequence(name)
     os.makedirs(os.path.join(job, "transcript"), exist_ok=True)
     json.dump(d, open(os.path.join(job, "transcript", "sequence.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    out, end, got, gaps, n, framings = rebuild(d, job)
+    out, end, got, gaps, n, framings = rebuild(d, job, until)
     srcs = sorted({c["path"] for c in d["v"] if c["t"] == 0})
     print(f"{d['project']} · {d['name']}: {n} V1 clips, {gaps} timeline gap(s), {float(d.get('fps') or 0):.3f} fps, source {', '.join(srcs)}")
     if abs(d["end"] - end) > 0.05:

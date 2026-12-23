@@ -48,3 +48,8 @@ sections only, through `pace.sh`) is OK, as long as it is transcoded locally to 
 pick AV1 399 was WAXIER than the old avc1 (~27 % less face detail). VP9 "Premium" 616/617 won on HSC and Garfield, and on Ross the old
 avc1 beat both. Never assume the newer codec is better. VP9 mkv timestamps are rounded to ms, so conform with `fps=60:round=near`
 (`round=up` duplicated 9-12 frames at each clip head).
+
+**His own IDM downloads (23 Dec 2026):** he grabs blocked YouTube videos himself with IDM, and they land in `E:\Bullshit Folder\Henry\` under the
+video's title, not in Downloads. The hub told him "none of the six Doomsday videos are here" 17 hours after he had saved five of them there.
+Before saying a clip isn't on disk, look in that folder again AND in IDM's own list (registry `HKCU\Software\DownloadManager\<id>`: `owWPage` = the
+page address, `Status` 3 = finished). Print only those fields: the other values hold cookies.

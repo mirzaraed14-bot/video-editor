@@ -19,4 +19,9 @@ brightness as the face; it also lifts and oranges dark skin. Pushing its input (
 frames, and fix a face that blends in before he has to say it. For this video v2 tried a skin-selective grade on the
 interview shots (`projects/caine-saw-her-on-tv/build/finish.py` `grade_skin`); Affan had not judged v2 when this was
 written, so it is an option, not a locked method, and not a licence to swap his grade elsewhere.
+**Scope: the colour GRADE only, not transitions.** He picked the E17 light leak himself (7 Dec 2026, smj menu), and it is in
+the trio, Thor and Humble Shorts at the house white lift (`WHITE_CAP = 0.40` in `fx_hp.py`); he shipped Thor and Humble. On
+22 Dec 2026 the hub (Dumbledore) and Paris's session both misread this rule and tried to remove or weaken that transition.
+Don't: about 4 warm frames at a cut are his style.
+
 Related: [[feedback-aw-grade-faceless-only]], [[feedback-fix-only-what-he-named]].

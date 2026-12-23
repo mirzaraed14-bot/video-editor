@@ -19,9 +19,11 @@ for a mechanism he doesn't know, and a stuck flag silently killed a whole day of
 **How to apply:**
 - Never ask Affan to lift, clear or probe a block. Never write "needs your clear it" in a report.
 - **When a flag appears:**
-  - The hub waits a cool-down (about an hour), runs ONE spaced probe itself (yt-dlp `--skip-download --print title` on a known
-    video via pace.sh), and on a normal answer renames the flag to `.cleared-<date>` with the probe noted.
-  - If the probe fails, wait and try again later.
+  - **YouTube, since 22 Dec 2026: the Windows task "YouTube block check" does it** (`X:\ClaudeData\maintenance\youtube-auto-probe.sh`,
+    hourly, asks YouTube once when the last check is 110+ min old, renames the flag to `.cleared-<date>` on a clean answer; log in
+    `X:\ClaudeData\maintenance\logs\youtube-probe\`). He asked for it: "run a probe in the command terminal whatever by itself". No session writes its own timed probe any more.
+  - Sessions with pulls waiting run `bash /x/ClaudeData/maintenance/youtube-wait.sh` in the background and carry on with everything else.
+  - Instagram: the hub still runs one spaced probe itself after about an hour and renames the flag on a normal answer.
   - If a safety check refuses the clear, say so once, plainly, as a permission question.
   - **Ask it AT ONCE (17 Dec 2026):** the 17 Dec 00:23 flag sat ~17 h with the hub's probe refused and three builds piling up behind it. Affan: "it's been more than 12 hours and you're still giving me excuses ... I want the bits inside of Premiere Pro". His plain go ("do your job") let the probe run, and it passed first try. So: if the hub's probe is refused, put the permission question to him in the very next reply, never wait for a build to ask.
 - **A block never stops a run at zero.** Do every step that doesn't need the blocked platform.
